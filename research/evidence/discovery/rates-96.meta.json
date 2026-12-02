@@ -1,0 +1,14 @@
+{
+  "key": "rates-96",
+  "url": "https://www.tayanchbank.uz/uz/exchange-rates",
+  "retrieval_started_at": "2026-12-01T14:30:29.320906+00:00",
+  "status": 200,
+  "final_url": "https://www.tayanchbank.uz/uz/exchange-rates",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:17 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "ce23ba191cb761e055b3ee36bbdac830ef643c84d50fcec41ca791a521db275d",
+  "bytes": 92568,
+  "retrieved_at": "2026-12-01T14:30:29.709221+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "home-48",
+  "url": "https://www.aloqabank.uz/uz/",
+  "retrieval_started_at": "2026-12-01T14:31:51.739344+00:00",
+  "status": 200,
+  "final_url": "https://aloqabank.uz/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:52 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "5840d2bb2b8d73244faceb8f75134688c9f346f6b731bf953b89312f7a4f5574",
+  "bytes": 404,
+  "retrieved_at": "2026-12-01T14:31:52.388496+00:00"
+}

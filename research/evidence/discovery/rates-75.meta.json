@@ -1,0 +1,14 @@
+{
+  "key": "rates-75",
+  "url": "https://www.infinbank.com/uz/private/exchange-rates/",
+  "retrieval_started_at": "2026-12-01T14:30:30.910050+00:00",
+  "status": 200,
+  "final_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:31 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "581ba7384452c80cb2a48629aa827ea2615f76a571a932c9323524b2f3f0eab7",
+  "bytes": 71775,
+  "retrieved_at": "2026-12-01T14:30:31.085189+00:00"
+}

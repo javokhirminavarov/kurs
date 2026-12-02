@@ -1,0 +1,14 @@
+{
+  "key": "cbu-69",
+  "url": "https://www.kapitalbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:24.973949+00:00",
+  "status": 200,
+  "final_url": "https://kapitalbank.uz/",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:27 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "8f1f4f9c89775eb347c41dd7a0e439b37b10a8b71e19bec2e0353798506d38ce",
+  "bytes": 588904,
+  "retrieved_at": "2026-12-01T14:29:28.851387+00:00"
+}

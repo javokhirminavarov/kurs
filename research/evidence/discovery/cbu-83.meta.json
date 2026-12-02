@@ -1,0 +1,14 @@
+{
+  "key": "cbu-83",
+  "url": "https://avobank.uz/ru",
+  "retrieval_started_at": "2026-12-01T14:29:19.771016+00:00",
+  "status": 200,
+  "final_url": "https://avobank.uz/ru",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:21 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "2386110ecc3cbd06051cc115e2ca47eeabb23868a1377b44945aaee6839d0966",
+  "bytes": 1263116,
+  "retrieved_at": "2026-12-01T14:29:22.508692+00:00"
+}

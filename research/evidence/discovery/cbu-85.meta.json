@@ -1,0 +1,14 @@
+{
+  "key": "cbu-85",
+  "url": "https://www.tengebank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:31.416270+00:00",
+  "status": 200,
+  "final_url": "https://www.tengebank.uz",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:32 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "1ef027f946ee28e250bb42277751e51f161382a416cc59be76a4e1111250f782",
+  "bytes": 137168,
+  "retrieved_at": "2026-12-01T14:29:32.479540+00:00"
+}

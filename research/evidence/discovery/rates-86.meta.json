@@ -1,0 +1,14 @@
+{
+  "key": "rates-86",
+  "url": "https://tbcbank.uz/currencies/",
+  "retrieval_started_at": "2026-12-01T14:30:30.767021+00:00",
+  "status": 200,
+  "final_url": "https://tbcbank.uz/currencies/",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:30 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "69ac0135be6d10ee9c2599b80ed5c5ce60ce258acd815343be89e31507763780",
+  "bytes": 370870,
+  "retrieved_at": "2026-12-01T14:30:31.027188+00:00"
+}

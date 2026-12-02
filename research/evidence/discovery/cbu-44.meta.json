@@ -1,0 +1,14 @@
+{
+  "key": "cbu-44",
+  "url": "https://www.trastbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:24.855030+00:00",
+  "status": 200,
+  "final_url": "https://trustbank.uz/uz/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:26 GMT",
+  "last_modified": "Tue, 01 Dec 2026 14:26:46 GMT",
+  "retry_after": null,
+  "sha256": "d03b7217502076dbbbbbe297e1a0ef6630c16ac5b063e82601395351fc9afdd4",
+  "bytes": 472963,
+  "retrieved_at": "2026-12-01T14:29:26.522583+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "cbu-87",
+  "url": "https://www.anorbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:27.359808+00:00",
+  "status": 200,
+  "final_url": "https://www.anorbank.uz",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:27 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "d889f5036d06698b699c94a1b1b4274bc9729064e50667e633056f54b38e87d2",
+  "bytes": 662944,
+  "retrieved_at": "2026-12-01T14:29:27.974601+00:00"
+}

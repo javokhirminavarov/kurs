@@ -1,0 +1,37 @@
+test_all_captured_cycles_parse (test_feasibility.CapturedTests.test_all_captured_cycles_parse) ... ok
+test_captured_branch_coordinates_and_unique_ids (test_feasibility.CapturedTests.test_captured_branch_coordinates_and_unique_ids) ... ok
+test_captured_cbu_nominal (test_feasibility.CapturedTests.test_captured_cbu_nominal) ... ok
+test_inventory_matches_authoritative_capture (test_feasibility.CapturedTests.test_inventory_matches_authoritative_capture) ... ok
+test_wrong_page_rejected (test_feasibility.CapturedTests.test_wrong_page_rejected) ... ok
+test_amount_and_direction_invalid (test_feasibility.SyntheticTests.test_amount_and_direction_invalid) ... ok
+test_both_missing (test_feasibility.SyntheticTests.test_both_missing) ... ok
+test_cbu_not_ranked (test_feasibility.SyntheticTests.test_cbu_not_ranked) ... ok
+test_deterministic_ties (test_feasibility.SyntheticTests.test_deterministic_ties) ... ok
+test_equal_bid_ask_valid (test_feasibility.SyntheticTests.test_equal_bid_ask_valid) ... ok
+test_exact_fractional_total (test_feasibility.SyntheticTests.test_exact_fractional_total) ... ok
+test_expired_boundary (test_feasibility.SyntheticTests.test_expired_boundary) ... ok
+test_future_effective (test_feasibility.SyntheticTests.test_future_effective) ... ok
+test_future_retrieval (test_feasibility.SyntheticTests.test_future_retrieval) ... ok
+test_geo_mismatch (test_feasibility.SyntheticTests.test_geo_mismatch) ... ok
+test_invalid_values_quarantined (test_feasibility.SyntheticTests.test_invalid_values_quarantined) ... ok
+test_locale (test_feasibility.SyntheticTests.test_locale) ... ok
+test_missing_sides_independent (test_feasibility.SyntheticTests.test_missing_sides_independent) ... ok
+test_nominal_invalid (test_feasibility.SyntheticTests.test_nominal_invalid) ... ok
+test_nominal_ten (test_feasibility.SyntheticTests.test_nominal_ten) ... ok
+test_nonterminating_decimal_flagged (test_feasibility.SyntheticTests.test_nonterminating_decimal_flagged) ... ok
+test_not_approved (test_feasibility.SyntheticTests.test_not_approved) ... ok
+test_product_mismatch (test_feasibility.SyntheticTests.test_product_mismatch) ... ok
+test_snapshot_mismatch (test_feasibility.SyntheticTests.test_snapshot_mismatch) ... ok
+test_spread_inverted (test_feasibility.SyntheticTests.test_spread_inverted) ... ok
+test_unknown_expiry (test_feasibility.SyntheticTests.test_unknown_expiry) ... ok
+test_user_buys_lowest_ask (test_feasibility.SyntheticTests.test_user_buys_lowest_ask) ... ok
+test_user_sells_highest_bid (test_feasibility.SyntheticTests.test_user_sells_highest_bid) ... ok
+test_wide_spread (test_feasibility.SyntheticTests.test_wide_spread) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.308s
+
+OK
+
+Local Markdown links: PASS
+All saved JSON files: parse successfully

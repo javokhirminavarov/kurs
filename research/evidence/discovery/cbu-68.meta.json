@@ -1,0 +1,14 @@
+{
+  "key": "cbu-68",
+  "url": "https://www.universalbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:23.714025+00:00",
+  "status": 200,
+  "final_url": "https://universalbank.uz/",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:24 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "b780140d7f45ea37196cd30b5f3b366cc77edef5529664d55dd6cf5a29e1df1d",
+  "bytes": 177749,
+  "retrieved_at": "2026-12-01T14:29:24.855946+00:00"
+}

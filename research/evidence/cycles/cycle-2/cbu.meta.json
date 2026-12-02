@@ -1,0 +1,14 @@
+{
+  "key": "cbu",
+  "url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+  "retrieval_started_at": "2026-12-01T14:39:46.787339+00:00",
+  "status": 200,
+  "final_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+  "content_type": "application/json",
+  "http_date": "Tue, 01 Dec 2026 14:39:47 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "bcec6f1f3bfa6f5f8e18e61f6c762b9e90de015a6633178a1a8e739863bdb0a7",
+  "bytes": 25466,
+  "retrieved_at": "2026-12-01T14:39:46.981942+00:00"
+}

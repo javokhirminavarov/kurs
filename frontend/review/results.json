@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-02",
+  "url": "http://127.0.0.1:5173/",
+  "runtime": {
+    "node": "26.13.0",
+    "browser": "Microsoft Edge (Playwright Chromium channel msedge)"
+  },
+  "results": {
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "unitTests": {
+      "passed": 22,
+      "failed": 0
+    },
+    "browserTests": {
+      "passed": 15,
+      "failed": 0
+    },
+    "viewports": [
+      "360×800",
+      "390×844",
+      "1440×1000"
+    ],
+    "reducedHeightCheck": "480px on mobile",
+    "screenshots": 24,
+    "contrastSampleCount": 14,
+    "contrastMinimum": 4.85,
+    "contrastMaximum": 14.56,
+    "externalApplicationRequests": 0,
+    "frontendHttpStatus": 200,
+    "galleryHttpStatus": 200
+  },
+  "checks": [
+    "buy/sell totals and rankings",
+    "fractional/invalid/empty input",
+    "ties and missing quotes",
+    "search preserves overall best",
+    "navigation preserves calculator state",
+    "independent notification switches",
+    "rule create/edit/pause/resume/delete and persistence",
+    "direction controls do not submit forms",
+    "scenario isolation and error retry",
+    "map/list synchronization, filters and unknown hours",
+    "dialog Escape, focus restoration and keyboard containment",
+    "44px control widths/heights",
+    "no document horizontal overflow",
+    "large amount layout",
+    "representative rendered text contrast"
+  ],
+  "limits": [
+    "Schematic map and invented rates/branches only",
+    "No real alert evaluation/scheduling/delivery",
+    "One currency per daily digest",
+    "Edge viewport emulation, not physical devices or Telegram WebView",
+    "Representative contrast samples, not a complete screen-reader accessibility audit"
+  ],
+  "filesChanged": "frontend/ added; repository README.md appended only"
+}

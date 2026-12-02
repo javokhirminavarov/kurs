@@ -1,0 +1,2262 @@
+
+
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+            <title>APEXBANK | Valyuta kurslari</title>
+
+                                
+                
+
+
+
+                    
+                
+                
+                
+                                
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet" integrity="sha384-RQYEYzAnHyG0swTqlleCCsKHN9pUKyYMflAk6KEjvY6KhE5MLlvjwZkai5538g2T" crossorigin="anonymous" />
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js" defer integrity="sha384-RbYB5yr9jD1p+2OHlV3KzOBLAY48CbFsJ87bXEFYINGgOlQJNE4cEjTUf+Q2fygb" crossorigin="anonymous"></script>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<link href="/bitrix/cache/css/uz/main/page_fa761af74dd628e2cb3e5ddb0e332279/page_fa761af74dd628e2cb3e5ddb0e332279_v1.css?17936056425759" type="text/css"  rel="stylesheet" />
+<link href="/bitrix/cache/css/uz/main/template_72475713df1e0220a0bca6b52bb511b9/template_72475713df1e0220a0bca6b52bb511b9_v1.css?179360556316456" type="text/css"  data-template-style="true" rel="stylesheet" />
+<link rel="apple-touch-icon" sizes="57x57" href="/local/templates/main/assets/images/favicon/favicon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/local/templates/main/assets/images/favicon/favicon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/local/templates/main/assets/images/favicon/favicon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/local/templates/main/assets/images/favicon/favicon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/local/templates/main/assets/images/favicon/favicon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/local/templates/main/assets/images/favicon/favicon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/local/templates/main/assets/images/favicon/favicon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/local/templates/main/assets/images/favicon/favicon-152x152.png">
+<link type="image/png" sizes="96x96" href="/local/templates/main/assets/images/favicon/favicon-96x96.png">
+<link type="image/png" sizes="192x192" href="/local/templates/main/assets/images/favicon/favicon-192x192.png">
+<link rtype="image/svg+xml" href="/local/templates/main/assets/images/favicon/favicon-128x128.svg">
+<link type="image/x-icon" href="/local/templates/main/assets/images/favicon/favicon.ico">
+<base href="/">
+<meta name="viewport" content="user-scalable=no, width=device-width, height=device-height" />
+<link rel="apple-touch-icon" sizes="180x180" href="/local/templates/main/assets/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/local/templates/main/assets/images/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/local/templates/main/assets/images/favicon/favicon-16x16.png">
+<link rel="icon" type="image/png" href="/local/templates/main/assets/images/favicon/favicon-16x16.png">
+<link rel="shortcut icon" type="image/png" href="/local/templates/main/assets/images/favicon/favicon-32x32.png">
+<meta name="msapplication-TileImage" content="/local/templates/main/assets/images/favicon/favicon-32x32.png">
+<link rel="manifest" href="/local/templates/main/assets/images/favicon/site.webmanifest">
+<link rel="mask-icon" href="/local/templates/main/assets/images/favicon/safari-pinned-tab.svg" color="#d40000">
+<meta name="msapplication-TileColor" content="#121212">
+<meta name="theme-color" content="#121212">
+<link rel="stylesheet" href="/local/templates/main/assets/styles/common.css?v=1">
+<link rel="stylesheet" href="/local/components/abflow/default-header/templates/page-banner.css?v=1">
+<link rel="preload" as="style" href="/local/templates/main/assets/styles/style.css?v=4" onload="this.rel = 'stylesheet'">
+<link rel="preload" as="style" href="/local/templates/main/assets/styles/custom.css?v=4" onload="this.rel = 'stylesheet'">
+<script src="/local/templates/main/js/header-ui.js?v=3" defer></script>
+
+
+
+<script src="/local/templates/main/js/loader.js?17906859744244"></script>
+<script src="/local/templates/main/js/jquery-3.7.1.min.js?169866110887533"></script>
+<script src="/local/templates/main/js/header-cookies.js?17936035411395"></script>
+<script src="/local/templates/main/js/main.js?17936035416021"></script>
+<script src="/local/templates/main/js/form-captcha.js?17936035412245"></script>
+<script src="/local/templates/main/vendor/selectScript.js?17936035413781"></script>
+<script src="/local/templates/main/js/jquery.maskedinput.js?169773861310317"></script>
+<script src="/local/components/abflow-utils/language-switcher/templates/.default/script.js?17936035415969"></script>
+<script src="/local/templates/main/components/bitrix/menu/header/script.js?1793603541244"></script>
+<script src="/local/templates/main/partials/form/client.js?1793603541317"></script>
+<script src="/local/components/abflow/form/templates/client/script.js?1793603541817"></script>
+<script src="/local/components/abflow/form/templates/client-credit-business/script.js?1793603541892"></script>
+<script src="/local/components/abflow/exchange-rates.detail/templates/.default/script.js?179360354110277"></script>
+
+    <script>
+var blackVersion = false;
+var speakVersion = false;
+var fontSize = '16px';
+</script>
+    <link rel="canonical" href="https://www.apexbank.uz/about/exchange-rates/" />
+<link rel="alternate" hreflang="uz" href="https://www.apexbank.uz/about/exchange-rates/" />
+<link rel="alternate" hreflang="ru" href="https://www.apexbank.uz/ru/about/exchange-rates/" />
+<link rel="alternate" hreflang="en" href="https://www.apexbank.uz/en/about/exchange-rates/" />
+
+    <meta name="yandex-verification" content="9b3d6deb95184df9" />
+    <meta name="msvalidate.01" content="88144215615AF159DB4F757DE3EEC7C3" />
+    <meta name="google-site-verification" content="bSn7hY3gWaOPiGOH5qYybCxU16iwggjI9PZvKpC4kRM" />
+
+    <meta charset="UTF-8">
+        <meta property="og:locale" content="uz_UZ" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_EN" />
+
+</head>
+
+<body style="--site-font-size: 16px;"
+    data-site-id="uz">
+        <div id="loader" class="loader">
+    <img width="192" height="35" src="/local/templates/main/assets/images/logo.svg" alt="">
+</div>
+    <header>
+        <div class="container-fluid container-xl">
+            <div class="row align-items-center p-4 justify-content-between mx-md-n5 flex-nowrap header-content">
+                <div class="col-auto px-md-5">
+                    <a href="/">
+    <picture class="d-flex align-items-center">
+        <source media="(max-width: 374px)" width="90" height="23" srcset="/local/templates/main/assets/images/logo-mobile.svg">
+        <source media="(max-width: 429px)" width="100" height="23" srcset="/local/templates/main/assets/images/logo-mobile.svg">
+        <source media="(max-width: 768px)" width="124" height="23" srcset="/local/templates/main/assets/images/logo-mobile.svg">
+        <img width="192" height="35" src="/local/templates/main/assets/images/logo.svg">
+    </picture>
+</a>                </div>
+                <div class="col-auto mx-auto d-none d-md-block px-md-3">
+                    
+<div class="row mx-n4">
+
+    <div class="col mx-auto">
+        <a
+                class="p4 color-white pb-2 text-nowrap fw-bold color-white-responsive "
+                style=""
+                href="/customer/">
+            SIZ UCHUN        </a>
+    </div>
+	
+    <div class="col mx-auto">
+        <a
+                class="p4 color-white pb-2 text-nowrap fw-bold color-white-responsive "
+                style=""
+                href="/business/">
+            BIZNES UCHUN        </a>
+    </div>
+	
+    <div class="col mx-auto">
+        <a
+                class="p4 color-white pb-2 text-nowrap fw-bold color-white-responsive "
+                style=""
+                href="/premium/">
+            PREMIUM        </a>
+    </div>
+	
+    <div class="col mx-auto">
+        <a
+                class="p4 color-white pb-2 text-nowrap fw-bold color-white-responsive bordered-bottom-1-red"
+                style=""
+                href="/about/">
+            BANK HAQIDA        </a>
+    </div>
+	
+    <div class="col mx-auto">
+        <a
+                class="p4 color-white pb-2 text-nowrap fw-bold color-white-responsive "
+                style=""
+                href="/about/offices/">
+            OFISLAR        </a>
+    </div>
+	
+    <div class="col px-4 select-container">
+        <a id="more-link"
+           class="p4 color-white pb-2 text-nowrap fw-bold color-white-responsive">
+            KO'PROQ        </a>
+        <ul id="more-list" class="rounded-4 cursor-pointer p-4" hidden
+            style="left: calc(50% - 253px/2)">
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/management/">
+                        Rahbariyat                    </a>
+                </li>
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/orgstructure/">
+                        Tashkiliy tuzilma                    </a>
+                </li>
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/compliance/">
+                        Komplayens                    </a>
+                </li>
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/documents/">
+                        Hujjatlar                    </a>
+                </li>
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/tariffs/">
+                        Tariflar                    </a>
+                </li>
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/correspondent-banks/">
+                        Korrespondent banklar                    </a>
+                </li>
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/rekvizity-banka/">
+                        Bank rekvizitlari                    </a>
+                </li>
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/ratings/">
+                        Reytinglar                    </a>
+                </li>
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/imushchestvo-banka/">
+                        Bank mulki                    </a>
+                </li>
+                            <li class="color-red-hovered mb-3">
+                    <a class="color-white color-red-hovered text-nowrap" href="/about/offices/">
+                        Filiallar                    </a>
+                </li>
+                    </ul>
+    </div>
+</div>
+
+<style>
+    [name=mobile-menu-arrow].active {
+        transform: rotate(180deg);
+        transition: all .3s ease-in-out;
+    }
+    
+    @media (min-width: 1024px) {
+        #more-link {
+            display: none;
+        }
+    }
+</style>
+                </div>
+                <div class="col-auto px-md-5">
+                    <div class="row mx-n4 align-items-center">
+                        <div class="col-auto px-md-4">
+                            <button type="button" class="secondary" onclick="triggerModal('application-modal')">
+                                MIJOZ BO'LISH                            </button>
+                        </div>
+                        <div class="col-auto d-none d-md-block px-md-4">
+                            
+<div
+    class="language-switcher select-container"
+    data-language-switcher
+    data-current-language="uz"
+>
+    <input
+        type="text"
+        readonly
+        aria-label="Language"
+        aria-expanded="false"
+        class="p4 pr-5 color-white bordered-none fw-bold bg-transparent"
+        value="O’zb"
+        data-language-switcher-trigger
+    >
+            <img
+            width="24"
+            height="24"
+            src="/local/templates/main/assets/images/collapse.svg"
+            alt=""
+        >
+        <ul
+        class="language-switcher__list i-language-list bg-black rounded-4 cursor-pointer"
+        data-language-switcher-list
+        hidden
+    >
+                    <li
+                value="O’zb"
+                hreflang="uz"
+                lang="uz"
+                data-language-code="uz"
+                class="mb-3 color-red-hovered px-4 py-2"
+                selected="true" aria-current="true"            >O’zb</li>
+                    <li
+                value="Рус"
+                hreflang="ru"
+                lang="ru"
+                data-language-code="ru"
+                class="mb-3 color-red-hovered px-4 pb-2 pt-4"
+                            >Рус</li>
+                    <li
+                value="Eng"
+                hreflang="en"
+                lang="en"
+                data-language-code="en"
+                class="color-red-hovered px-4 pt-2 pb-4"
+                            >Eng</li>
+            </ul>
+</div>
+                        </div>
+                        <div class="col-auto d-none d-md-block px-md-4">
+                            <div class="select-container">
+                                <a id="visually-version-header" class="color-white-responsive">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5.50527 3.00379C4.87635 3.04197 4.26628 3.37142 3.95664 3.97466L3.94434 3.99692L1 10.6834V11.5156C1 12.7823 1.35148 14.0653 2.13203 15.1387C2.79619 16.0523 3.925 17 5.5 17C7.15 17 8.22275 16.067 8.66758 15.2004C9.11241 14.3338 9.1 13.4932 9.1 13.4932V11.7399C9.1 11.2445 9.49147 10.8632 10 10.8632C10.5085 10.8632 10.9 11.2445 10.9 11.7399V13.4932C10.9 13.4932 10.8876 14.3338 11.3324 15.2004C11.7773 16.067 12.85 17 14.5 17C16.075 17 17.2038 16.0523 17.868 15.1387C18.6484 14.0656 19 12.783 19 11.5156V10.6834L16.0557 3.99692L16.0434 3.97466C15.4241 2.76818 13.6029 2.65717 12.8354 3.77946L12.8301 3.7846L11.9424 5.12874L13.4576 6.07734L14.333 4.75204C14.3809 4.68203 14.3937 4.6819 14.4332 4.75889L16.7342 9.98649H11.9916C11.4959 9.45332 10.7887 9.1098 10 9.1098C9.21125 9.1098 8.50405 9.45332 8.0084 9.98649H3.26582L5.5668 4.75889C5.60631 4.6819 5.61911 4.68202 5.66699 4.75204L6.54238 6.07734L8.05762 5.12874L7.16992 3.7846L7.16465 3.77946C6.78089 3.21832 6.1342 2.96562 5.50527 3.00379ZM2.81582 11.7399H7.3V13.4932C7.3 13.4932 7.28759 13.9677 7.05742 14.4162C6.82725 14.8646 6.55 15.2466 5.5 15.2466C4.645 15.2466 4.07321 14.7738 3.60156 14.1251C3.10886 13.4475 2.85481 12.6092 2.81582 11.7399ZM12.7 11.7399H17.1842C17.1452 12.6098 16.8913 13.4473 16.3984 14.1251C15.9268 14.7738 15.355 15.2466 14.5 15.2466C13.45 15.2466 13.1727 14.8646 12.9426 14.4162C12.7124 13.9677 12.7 13.4932 12.7 13.4932V11.7399Z"
+                                            fill="currentColor" />
+                                    </svg>
+                                </a>
+                                <ul id="visually-version-header-list" class="bg-black rounded-4 cursor-pointer" hidden>
+                                    <li class="mb-3 color-red-hovered px-4 pb-2 pt-4">
+                                        <a id="blackAndWhiteToggle"
+                                            class="color-white color-red-hovered text-nowrap blackAndWhiteToggle"
+                                            onclick="visualVersion(); toggleVisuallyVersionHeaderList();">
+                                            Qora va oq versiya                                        </a>
+                                    </li>
+                                    <li class="mb-3 color-red-hovered px-4 pb-2 pt-4">
+                                        <a id="speechToggle"
+                                            class="color-white color-red-hovered text-nowrap speechToggle"
+                                            onclick="toggleVisuallyVersionHeaderList(); soundVersion()">
+                                            Ovozli ijroni yoqish                                        </a>
+                                    </li>
+                                    <li class="mb-3 px-4 pb-2 pt-4">
+                                        <p class="p5 mb-2 color-gray">Shrift hajmi</p>
+                                        <div class="row">
+                                            <div class="col-auto">
+                                                <a class="fw-bold p2 color-white color-red-hovered text-nowrap"
+                                                    onclick="textSmaller()">
+                                                    А-
+                                                </a>
+                                            </div>
+                                            <div class="col-auto color-red-hovered">
+                                                <a class="fw-bold p2 color-white color-red-hovered text-nowrap"
+                                                    onclick="textNormal()">
+                                                    А
+                                                </a>
+                                            </div>
+                                            <div class="col-auto color-red-hovered">
+                                                <a class="fw-bold p2 color-white color-red-hovered text-nowrap"
+                                                    onclick="textLarger()">
+                                                    А+
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-auto d-none d-md-block px-md-4">
+                            <a class="color-white-responsive" onclick="triggerModal('search-modal')">
+                                <svg class="d-flex" width="20" height="21" viewBox="0 0 20 21" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M8.4001 1.70001C4.64072 1.70001 1.6001 4.74064 1.6001 8.50001C1.6001 12.2594 4.64072 15.3 8.4001 15.3C9.74228 15.3 10.9845 14.9063 12.0376 14.2375L16.9501 19.15L18.6501 17.45L13.8001 12.6125C14.672 11.4688 15.2001 10.0516 15.2001 8.50001C15.2001 4.74064 12.1595 1.70001 8.4001 1.70001ZM8.4001 3.30001C11.2798 3.30001 13.6001 5.62032 13.6001 8.50001C13.6001 11.3797 11.2798 13.7 8.4001 13.7C5.52041 13.7 3.2001 11.3797 3.2001 8.50001C3.2001 5.62032 5.52041 3.30001 8.4001 3.30001Z"
+                                        fill="currentColor" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="col-auto d-none d-md-block px-md-4">
+                        <a class="color-white-responsive d-flex" href="/about/appeals_of_citizens/">
+                            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="20" height="21" viewBox="0 0 96 96">
+                                <path d="M0 0 C0.69641602 -0.00700928 1.39283203 -0.01401855 2.11035156 -0.02124023 C4.40730932 -0.03881383 6.70303021 -0.02720107 9 -0.01367188 C10.59896073 -0.01636701 12.19791987 -0.0202496 13.796875 -0.02526855 C17.14599226 -0.03116269 20.49468243 -0.0226038 23.84375 -0.00390625 C28.13478591 0.01888377 32.42482111 0.00576017 36.71582031 -0.01819611 C40.01700366 -0.03265667 43.31795011 -0.02804703 46.61914062 -0.01768494 C48.20117308 -0.01501834 49.78322711 -0.0182851 51.36523438 -0.02760315 C53.57740163 -0.03777366 55.787953 -0.02226378 58 0 C59.8871875 0.00477356 59.8871875 0.00477356 61.8125 0.00964355 C65.57571979 0.60932024 66.77500929 1.46917439 69 4.51757812 C69.45410156 7.90917969 69.45410156 7.90917969 69.390625 11.90820312 C69.38496521 12.61281677 69.37930542 13.31743042 69.37347412 14.043396 C69.35115078 16.2854924 69.30096754 18.525968 69.25 20.76757812 C69.22992952 22.29099248 69.2116797 23.81443198 69.1953125 25.33789062 C69.15130118 29.06497643 69.08230372 32.79111899 69 36.51757812 C66.36 36.51757812 63.72 36.51757812 61 36.51757812 C60.67 31.89757812 60.34 27.27757812 60 22.51757812 C56.35181075 24.75908278 52.7038354 27.00092798 49.05639648 29.24365234 C47.81596095 30.00622447 46.57540213 30.76859608 45.3347168 31.53076172 C43.54964125 32.62740004 41.76501285 33.72476277 39.98046875 34.82226562 C38.90692139 35.48210449 37.83337402 36.14194336 36.72729492 36.82177734 C34.79780091 38.02151465 32.89047919 39.25725866 31 40.51757812 C26.48781948 40.22726461 23.52493647 38.91720334 19.77734375 36.46289062 C18.82666016 35.84800781 17.87597656 35.233125 16.89648438 34.59960938 C15.92001953 33.95378906 14.94355469 33.30796875 13.9375 32.64257812 C11.98850666 31.37400258 10.03929525 30.105762 8.08984375 28.83789062 C7.23253662 28.27344238 6.37522949 27.70899414 5.49194336 27.12744141 C3.02899943 25.53631255 0.51433886 24.02618144 -2 22.51757812 C-2.33 33.73757812 -2.66 44.95757812 -3 56.51757812 C12.84 56.51757812 28.68 56.51757812 45 56.51757812 C45 59.15757813 45 61.79757813 45 64.51757812 C37.66776322 64.61893274 30.33570683 64.68902462 23.00292969 64.73730469 C20.50806935 64.75742976 18.01325622 64.78473264 15.51855469 64.81933594 C11.93412632 64.86781269 8.35032115 64.89053833 4.765625 64.90820312 C3.64883362 64.92884827 2.53204224 64.94949341 1.38140869 64.97076416 C-0.17975677 64.97121735 -0.17975677 64.97121735 -1.77246094 64.97167969 C-2.68735291 64.98056213 -3.60224487 64.98944458 -4.54486084 64.99859619 C-7.86088071 64.34891185 -9.01075141 63.22023696 -11 60.51757812 C-11.50793457 57.9375 -11.50793457 57.9375 -11.51757812 54.98632812 C-11.53018677 53.87837891 -11.54279541 52.77042969 -11.55578613 51.62890625 C-11.54768921 50.43716797 -11.53959229 49.24542969 -11.53125 48.01757812 C-11.5350769 46.78974609 -11.53890381 45.56191406 -11.54284668 44.296875 C-11.54556842 41.70116353 -11.53818911 39.10542476 -11.52148438 36.50976562 C-11.50008075 32.53258213 -11.52127963 28.55720531 -11.546875 24.58007812 C-11.54423177 22.0592408 -11.53910691 19.53840459 -11.53125 17.01757812 C-11.53934692 15.82583984 -11.54744385 14.63410156 -11.55578613 13.40625 C-11.54317749 12.29830078 -11.53056885 11.19035156 -11.51757812 10.04882812 C-11.51439575 9.07494141 -11.51121338 8.10105469 -11.50793457 7.09765625 C-10.22580835 0.58503433 -5.94519734 0.01503812 0 0 Z M-3 8.51757812 C-3 9.83757813 -3 11.15757813 -3 12.51757812 C-1.32071092 14.07342457 -1.32071092 14.07342457 0.98828125 15.28710938 C1.83511475 15.78065918 2.68194824 16.27420898 3.55444336 16.78271484 C4.46460205 17.29334473 5.37476074 17.80397461 6.3125 18.33007812 C8.15460202 19.38961536 9.99575532 20.45080381 11.8359375 21.51367188 C12.72764648 22.02526855 13.61935547 22.53686523 14.53808594 23.06396484 C18.44188636 25.36892594 22.1326961 27.95105571 25.80859375 30.60351562 C28.00513233 31.80071879 28.00513233 31.80071879 30.35058594 30.73999023 C32.87151751 29.57685861 35.20792403 28.3098808 37.58203125 26.87304688 C38.43216797 26.36064453 39.28230469 25.84824219 40.15820312 25.3203125 C41.03412109 24.78728516 41.91003906 24.25425781 42.8125 23.70507812 C43.67681641 23.18365234 44.54113281 22.66222656 45.43164062 22.125 C47.14011747 21.09217739 48.8448091 20.05306401 50.54541016 19.00732422 C52.15439423 18.03079539 53.77898283 17.07942976 55.41943359 16.15673828 C56.1511377 15.73569824 56.8828418 15.3146582 57.63671875 14.88085938 C58.28729248 14.51903564 58.93786621 14.15721191 59.6081543 13.78442383 C60.06746338 13.36636475 60.52677246 12.94830566 61 12.51757812 C61 11.19757812 61 9.87757812 61 8.51757812 C39.88 8.51757812 18.76 8.51757812 -3 8.51757812 Z " fill="#FFFFFF" transform="translate(19,15.482421875)" />
+                                <path d="M0 0 C2.75 1.625 2.75 1.625 4.75 3.625 C4.75 5.935 4.75 8.245 4.75 10.625 C-5.81 10.625 -16.37 10.625 -27.25 10.625 C-27.25 8.315 -27.25 6.005 -27.25 3.625 C-20.06266182 -2.4443078 -8.74255148 -3.66742626 0 0 Z " fill="#FFFFFF" transform="translate(91.25,85.375)" />
+                                <path d="M0 0 C2.5 1.5 2.5 1.5 4 4 C4.791013 8.02098277 4.62153384 10.96411027 2.5 14.5 C-1.03588973 16.62153384 -3.97901723 16.791013 -8 16 C-10.5 14.5 -10.5 14.5 -12 12 C-12.791013 7.97901723 -12.62153384 5.03588973 -10.5 1.5 C-6.96411027 -0.62153384 -4.02098277 -0.791013 0 0 Z " fill="#FFFFFF" transform="translate(84,60)" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-auto d-block d-md-none">
+                
+<div
+    class="language-switcher select-container language-switcher--mobile bg-red rounded-2 d-flex align-items-center justify-content-center px-2 py-2"
+    data-language-switcher
+    data-current-language="uz"
+>
+    <input
+        type="text"
+        readonly
+        aria-label="Language"
+        aria-expanded="false"
+        class="p-0 p6 bordered-none fw-bold color-white text-nowrap bg-transparent"
+        value="O’zb"
+        data-language-switcher-trigger
+    >
+        <ul
+        class="language-switcher__list i-language-list bg-black rounded-4 cursor-pointer mt-8"
+        data-language-switcher-list
+        hidden
+    >
+                    <li
+                value="Ru"
+                hreflang="ru"
+                lang="ru"
+                data-language-code="ru"
+                class="mb-3 color-white px-4 pb-2 pt-4"
+                            >Русский</li>
+                    <li
+                value="O’zb"
+                hreflang="uz"
+                lang="uz"
+                data-language-code="uz"
+                class="mb-3 color-white px-4 py-2"
+                selected="true" aria-current="true"            >O’zbek</li>
+                    <li
+                value="En"
+                hreflang="en"
+                lang="en"
+                data-language-code="en"
+                class="mb-3 color-white px-4 py-2"
+                            >English</li>
+            </ul>
+</div>
+            </div>
+            <div class="col-auto d-block d-md-none">
+                <a class="burger rounded-2 d-flex align-items-center justify-content-center flex-column" onclick="toggleMenu(this)" style="font-size:0.75em">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+<!--    <div class="beta p5 bg-red color-white p-2 px-md-3 rounded-right-2">Beta</div>-->
+    <!-- Мобильная версия -->
+
+    <style>
+    .mobile-menu.application-ad.active {
+        height: 600px;
+        background: url(local/templates/main/assets/images/mobile-ad.png) 0 180px no-repeat, linear-gradient(180deg, #B71515 0%, #6E0000 101%);
+        background-size: 500px auto;
+        padding: 14px 20px;
+        left: 0;
+        right: 0;
+        display: none;
+    }
+
+    .application-ad__download-logo {
+        padding-top: 8px;
+    }
+
+    .i-application-ad--close {
+        z cursor: pointer;
+    }
+
+    @media (max-width: 767px) {
+
+        .mobile-menu.application-ad.active {
+            display: block;
+        }
+    }
+
+    span.col-12.application-ad__title {
+        font-family: 'benzin';
+        text-transform: uppercase;
+        font-size: 20px;
+        padding-top: 18px;
+        letter-spacing: 1px;
+    }
+
+    .application-ad__text {
+        font-weight: 400;
+        font-family: 'Montserrat';
+        font-size: 15px;
+        padding-top: 8px;
+    }
+
+    .application-ad__download-text {
+        font-size: 12px;
+    }
+</style>
+
+<!--- Новые изменения --->
+<!-- START NEW CHANGES -->
+<div name="mobile-menu" class="mobile-menu bg-black">
+    <div class="d-flex flex-nowrap justify-content-between overflow-auto px-2 py-4">
+            <a
+            class="p1 color-white pb-2 fw-bold color-white-responsive  text-nowrap mx-3"
+            href="/business/"
+        >BIZNES UCHUN</a>    
+        
+            <a
+            class="p1 color-white pb-2 fw-bold color-white-responsive  text-nowrap mx-3"
+            href="/customer/"
+        >O'ZINGIZ UCHUN</a>    
+        
+            <a
+            class="p1 color-white pb-2 fw-bold color-white-responsive  text-nowrap mx-3"
+            href="/premium/"
+        >PREMIUM</a>    
+        
+            <a
+            class="p1 color-white pb-2 fw-bold color-white-responsive bordered-bottom-1-red text-nowrap mx-3"
+            href="/about/"
+        >BANK HAQIDA</a>    
+        
+    </div>
+<div class="mobile-menu-banner mt-md-8 pl-4 pt-4">
+        <a class="p1-md row align-items-center" onclick="closeMenu()">
+            <h1 class="fw-low text-uppercase">
+                BANK HAQIDA            </h1>
+            <svg width="54" height="40" viewBox="0 0 54 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="ml-3 mr-1 arrow-svg">
+                <circle cx="34" cy="20" r="20" fill="#D40000"></circle>
+                <path d="M29.9999 10L39.9999 20M39.9999 20L29.9999 30M39.9999 20H0" stroke="white" stroke-width="4"></path>
+                <path d="M30 10C33.9052 13.9052 36.0948 16.0948 40 20L30 30" stroke="white" stroke-width="4"></path>
+            </svg>
+        </a>
+    </div>
+<!--- Новые изменения --->
+
+<!--<div name="mobile-menu" class="mobile-menu rounded-2 px-4 py-5">
+    <div class="row mb-2">
+        <div class="col">
+            <div class="bg-platinum d-flex align-items-center justify-content-between px-3 py-2 rounded-2">
+                <input type="text" class="bg-platinum i-search-input"
+                    style="border: none; width: 100%; padding: 0 10px; font-size: 16px;">
+                <img height="16" src="/local/templates/main/assets/images/search-gray.svg" />
+            </div>
+        </div>
+        <div class="col-auto p-0 pr-2">
+            <a href="/about/appeals_of_citizens/" id="appeals_of_citizens-mobile" class="bg-platinum d-flex px-3 py-2 rounded-2">
+                <img width="20" height="20" src="/local/templates/main/assets/images/appeals_of_citizens.svg" style="position: relative; top: unset; right: unset; bottom: unset; left: unset;" class="">
+            </a>
+        </div>
+    </div>
+    <div class="row mb-5">
+        
+
+    
+        <div class="col-12 mb-1">
+            
+                <a class="mobile-menu_button bg-white d-flex align-items-center px-4 py-3 rounded-2 text-nowrap color-black"
+                   style=""
+                   href="/customer/">
+                    <p class="p5 fw-bold">O'ZINGIZ UCHUN</p>
+                </a>
+                    </div>
+
+    
+        <div class="col-12 mb-1">
+            
+                <a class="mobile-menu_button bg-white d-flex align-items-center px-4 py-3 rounded-2 text-nowrap color-black"
+                   style=""
+                   href="/business/">
+                    <p class="p5 fw-bold">BIZNES UCHUN</p>
+                </a>
+                    </div>
+
+    
+        <div class="col-12 mb-1">
+            
+                <a class="mobile-menu_button bg-white d-flex align-items-center px-4 py-3 rounded-2 text-nowrap color-black"
+                   style=""
+                   href="/premium/">
+                    <p class="p5 fw-bold">PREMIUM</p>
+                </a>
+                    </div>
+
+    
+        <div class="col-12 mb-1">
+            
+                <a class="mobile-menu_button bg-white d-flex align-items-center px-4 py-3 rounded-2 text-nowrap color-black"
+                   style=""
+                   href="/about/">
+                    <p class="p5 fw-bold">BANK HAQIDA</p>
+                </a>
+                    </div>
+
+    
+        <div class="col-12 mb-1">
+            
+                <a class="mobile-menu_button bg-white d-flex align-items-center px-4 py-3 rounded-2 text-nowrap color-black"
+                   style=""
+                   href="/about/offices/">
+                    <p class="p5 fw-bold">OFISLAR</p>
+                </a>
+                    </div>
+
+        </div>
+    <div class="row mb-3 mx-0 rounded-2">
+        <div class="col-12 p-0">
+            <a class="d-block p2 fw-md-bold color-black mb-3" href="mailto:info@apexbank.uz">
+                info@apexbank.uz
+            </a>
+        </div>
+        <div class="row px-2 d-flex align-items-end">
+            <div class="col-auto p-0 pr-4">
+                <a class="d-block h4 fw-bold color-platinum-dark" href="tel:1881">
+                    1881
+                </a>
+            </div>
+            <div class="color-black p-0 p2">Aloqa markazi</div>
+
+        </div>
+    </div>
+    <div class="row mb-0 mb-md-3 p-1">
+        <div class="px-2">
+            <a class="color-platinum-dark" id="bx_3218110189_14" href="#">
+                <svg style="width:30px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2.91512 11.808C9.19912 9.04346 17.3311 5.67296 18.4536 5.20646C21.3981 3.98546 22.3016 4.21946 21.8511 6.92346C21.5276 8.86696 20.5941 15.3015 19.8501 19.3065C19.4086 21.6815 18.4181 21.963 16.8606 20.9355C16.1116 20.441 12.3311 17.941 11.5106 17.354C10.7616 16.819 9.72862 16.1755 11.0241 14.908C11.4851 14.4565 14.5071 11.571 16.8616 9.32496C17.1701 9.02996 16.7826 8.54546 16.4266 8.78196C13.2531 10.8865 8.85312 13.8075 8.29312 14.188C7.44712 14.7625 6.63462 15.026 5.17612 14.607C4.07412 14.2905 2.99762 13.913 2.57862 13.769C0.965116 13.215 1.34812 12.4975 2.91512 11.808Z"
+                        fill="currentColor"></path>
+                </svg>
+            </a>
+        </div>
+        <div class="px-2">
+            <a class="color-platinum-dark" id="bx_3218110189_15" href="#">
+                <svg style="width:30px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.25 2.5C5.0795 2.5 2.5 5.0795 2.5 8.25V15.75C2.5 18.9205 5.0795 21.5 8.25 21.5H15.75C18.9205 21.5 21.5 18.9205 21.5 15.75V8.25C21.5 5.0795 18.9205 2.5 15.75 2.5H8.25ZM17 6C17.5525 6 18 6.4475 18 7C18 7.552 17.5525 8 17 8C16.4475 8 16 7.552 16 7C16 6.4475 16.4475 6 17 6ZM12 7C14.757 7 17 9.243 17 12C17 14.757 14.757 17 12 17C9.243 17 7 14.757 7 12C7 9.243 9.243 7 12 7ZM12 8.5C11.5404 8.5 11.0852 8.59053 10.6606 8.76642C10.236 8.94231 9.85013 9.20012 9.52513 9.52513C9.20012 9.85013 8.94231 10.236 8.76642 10.6606C8.59053 11.0852 8.5 11.5404 8.5 12C8.5 12.4596 8.59053 12.9148 8.76642 13.3394C8.94231 13.764 9.20012 14.1499 9.52513 14.4749C9.85013 14.7999 10.236 15.0577 10.6606 15.2336C11.0852 15.4095 11.5404 15.5 12 15.5C12.4596 15.5 12.9148 15.4095 13.3394 15.2336C13.764 15.0577 14.1499 14.7999 14.4749 14.4749C14.7999 14.1499 15.0577 13.764 15.2336 13.3394C15.4095 12.9148 15.5 12.4596 15.5 12C15.5 11.5404 15.4095 11.0852 15.2336 10.6606C15.0577 10.236 14.7999 9.85013 14.4749 9.52513C14.1499 9.20012 13.764 8.94231 13.3394 8.76642C12.9148 8.59053 12.4596 8.5 12 8.5Z"
+                        fill="currentColor"></path>
+                </svg>
+            </a>
+        </div>
+        <div class="px-2 mt-2">
+            <a class="color-platinum-dark" id="bx_3218110189_17" href="#">
+                <svg style="width:30px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22.3426 12.601C21.4441 10.984 19.1296 9.041 18.1741 8.1955C17.9126 7.964 17.8846 7.5635 18.1226 7.3075C19.9461 5.348 21.4046 3.0965 21.9066 1.736C22.1281 1.135 21.6696 0.499999 21.0236 0.499999H19.1471C18.5286 0.499999 18.1666 0.721999 17.9941 1.0755C16.4786 4.181 15.1786 5.525 14.2686 6.3105C13.7591 6.7505 12.9646 6.386 12.9646 5.7165C12.9646 4.4265 12.9646 2.759 12.9646 1.5765C12.9646 1.003 12.4956 0.538999 11.9171 0.538999L8.48906 0.499999C8.05756 0.499999 7.81106 0.988498 8.07006 1.331L8.63606 2.1435C8.84906 2.425 8.96406 2.7675 8.96406 3.119L8.96106 6.778C8.96106 7.4145 8.18956 7.7255 7.73156 7.2795C6.18206 5.7705 4.83756 2.689 4.35356 1.2155C4.21356 0.788998 3.81406 0.500999 3.36106 0.499999L1.51256 0.495499C0.819065 0.495499 0.312065 1.153 0.500565 1.815C2.18956 7.7435 5.65506 13.3835 11.8311 13.995C12.4396 14.055 12.9646 13.565 12.9646 12.9585V11.0355C12.9646 10.484 13.3971 10.01 13.9531 9.996C13.9726 9.9955 13.9921 9.9955 14.0116 9.9955C15.6451 9.9955 17.4746 12.373 18.1146 13.485C18.2986 13.805 18.6426 14 19.0146 14H21.5011C22.2266 14 22.6921 13.2305 22.3426 12.601Z"
+                        fill="currentColor" />
+                </svg>
+            </a>
+        </div>
+        <div class="px-2">
+            <a class="color-platinum-dark" id="bx_3218110189_16" href="#">
+                <svg style="width:30px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.486 2 2 6.486 2 12C2 17.003 5.697 21.1475 10.5 21.875V14.5H8.5C8.224 14.5 8 14.2765 8 14V12.5C8 12.2235 8.224 12 8.5 12H10.5V10.184C10.5 7.8085 11.7135 6.5 13.917 6.5C14.81 6.5 15.5145 6.562 15.544 6.5645C15.802 6.5875 16 6.8035 16 7.0625V8.75C16 9.0265 15.776 9.25 15.5 9.25H14.5C13.9485 9.25 13.5 9.6985 13.5 10.25V12H15.5C15.6435 12 15.78 12.0615 15.875 12.169C15.97 12.277 16.014 12.42 15.9965 12.562L15.809 14.062C15.7775 14.312 15.5645 14.5 15.3125 14.5H13.5V21.875C18.303 21.1475 22 17.003 22 12C22 6.486 17.514 2 12 2Z"
+                        fill="currentColor"></path>
+                </svg>
+            </a>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-auto">
+            <div id="visually-version-mobile" class="d-flex bg-platinum rounded-2 px-3 py-2">
+                <img width="20" height="20"
+                    src="/local/templates/main/assets/images/visually-version-gray.svg"
+                    style="position: relative; top: unset; right: unset; bottom: unset; left: unset;" class="mr-2" />
+                <p class="p5 mt-1 color-black">Zaif ko'zlar uchun</p>
+            </div>
+            <ul id="visually-version-mobile-list" class="bg-black rounded-4 cursor-pointer" hidden
+                style="top: 0; left: 0;">
+                <li class="mb-3 color-red-hovered px-4 pb-2 pt-4">
+                    <a name="blackAndWhiteToggle" class="color-white color-red-hovered text-nowrap"
+                        onclick="visualVersion(); toggleVisuallyVersionMobileList();">
+                        Qora va oq versiya                    </a>
+                </li>
+                <li class="mb-3 color-red-hovered px-4 pb-2 pt-4">
+                    <a name="speechToggle" class="color-white color-red-hovered text-nowrap"
+                        onclick="toggleVisuallyVersionMobileList(); soundVersion()">
+                        Ovozli ijroni yoqish                    </a>
+                </li>
+                <li class="mb-3 px-4 pb-2 pt-4">
+                    <p class="p5 mb-2 color-gray">Shrift hajmi</p>
+                    <div class="row">
+                        <div class="col-auto">
+                            <a class="fw-bold p2 color-white color-red-hovered text-nowrap"
+                                onclick="textSmaller()">
+                                А-
+                            </a>
+                        </div>
+                        <div class="col-auto color-red-hovered">
+                            <a class="fw-bold p2 color-white color-red-hovered text-nowrap"
+                                onclick="textNormal()">
+                                А
+                            </a>
+                        </div>
+                        <div class="col-auto color-red-hovered">
+                            <a class="fw-bold p2 color-white color-red-hovered text-nowrap"
+                                onclick="textLarger()">
+                                А+
+                            </a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>-->
+</div>
+
+<!-- Мобильная версия кнопки в низу экрана -->
+<!--
+<ul class="mobile-menu-list bg-white rounded-2 d-flex justify-content-around">
+
+    <li class="p-1 active">
+        <a
+                style=";font-size:0.75em"
+                href="/">
+            Bosh&nbsp;s.        </a>
+    </li>
+	
+    <li class="p-1 ">
+        <a
+                style=";font-size:0.75em"
+                href="/customer/">
+            O'zingiz&nbsp;uchun        </a>
+    </li>
+	
+    <li class="p-1 ">
+        <a
+                style=";font-size:0.75em"
+                href="/premium/">
+            Premium        </a>
+    </li>
+	
+    <li class="p-1 ">
+        <a
+                style=";font-size:0.75em"
+                href="/business/">
+            Biznes&nbsp;uchun        </a>
+    </li>
+	
+    <li class="p-1">
+        <a name="mobile-menu-toggler" onclick="toggleMenu(this)" style="font-size:0.75em">
+
+
+            Menyu        </a>
+    </li>
+
+</ul>
+-->
+<script>
+    $('.i-search-input').on('keydown', function(e) {
+        if (e.which === 13) {
+            e.preventDefault();
+            window.location.href = '/ru/search/?q=' + $(this).val();
+        }
+    })
+
+    $('.i-application-ad--close').on('click', function(e) {
+        e.preventDefault();
+        console.log(1);
+        $('.application-ad').hide();
+        localStorage.setItem('applicationAdClosed', true);
+    })
+    if (localStorage.getItem('applicationAdClosed') === 'true' ?? false) {
+        $('.application-ad').hide();
+    }
+</script>
+<style>
+    .color-platinum-dark {
+        color: rgba(160, 160, 160, 1);
+
+    }
+</style>
+    <dialog id="search-modal">
+        <div class="px-3 px-md-5 mb-3 mb-md-7">
+            <div class="row">
+                <div class="col-auto ml-auto py-3 py-md-5">
+                    <img src="/local/templates/main/assets/images/close.svg"
+                        onclick="triggerModal('search-modal')" />
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid container-md">
+            <div class="row mb-6">
+                <div class="col-12">
+                    <div class="search-container p4 color-white">
+                        <img field-prefix src="/local/templates/main/assets/images/search.svg" />
+                        <form action="/search/">
+                            <input class="p3 bg-black color-white bordered-1-gray rounded-4" name="q" id="search"
+                                maxlength="120" placeholder="Sayt bo'yicha izlash" />
+                        </form>
+                        <img field-suffix class="d-none" onclick="resetSearch()"
+                            src="/local/templates/main/assets/images/close-small.svg" />
+                    </div>
+                </div>
+            </div>
+            <div popular-search class="row">
+                <div class="col-12 mb-3">
+                    <p class="color-gray">
+                        Tez-tez qidiriladi:
+                    </p>
+                </div>
+
+                <div class="col-12 mb-2">
+                    <a class="d-flex p3 color-white color-red-hovered" href="/customer/kredity/">
+                        Kredit                    </a>
+                </div>
+                <div class="col-12 mb-3">
+                    <hr class="bordered-none bordered-bottom-1-gray" />
+                </div>
+
+                <div class="col-12 mb-2">
+                    <a class="d-flex p3 color-white color-red-hovered"
+                        href="/customer/kredity/ipotechnyy-kredit/">
+                        Ipoteka                    </a>
+                </div>
+                <div class="col-12 mb-3">
+                    <hr class="bordered-none bordered-bottom-1-gray" />
+                </div>
+
+                <div class="col-12 mb-2">
+                    <a class="d-flex p3 color-white color-red-hovered"
+                        href="/customer/kredity/avtokredit/">
+                        Avtomobil krediti                    </a>
+                </div>
+                <div class="col-12 mb-3">
+                    <hr class="bordered-none bordered-bottom-1-gray" />
+                </div>
+
+                <div class="col-12 mb-2">
+                    <a class="d-flex p3 color-white color-red-hovered"
+                        href="/customer/vklady-s-vygodnymi-protsentami/vklad-v-sumakh/">
+                        Eng yaxshi hissa                    </a>
+                </div>
+                <div class="col-12 mb-3">
+                    <hr class="bordered-none bordered-bottom-1-gray" />
+                </div>
+
+            </div>
+            <div current-search class="row d-none">
+                
+<div class="col-12 mb-3">
+    <p class="color-gray">
+        Найдено результатов:
+        <span>0</span>
+    </p>
+</div>
+
+    <div class="col-12 mb-2">
+        
+<p><font class="errortext">Kechirasiz, qidiruv so'rovingiz uchun hech narsa topilmadi.</font></p>    </div>
+<div class="col-12">
+    <a href="/search/?q=" class="d-flex align-items-center cursor-pointer link-animated">
+        <p class="p6 mr-3">HAMMA NATIJALAR HAQIDA BATAFSIL</p>
+        <img src="/local/templates/main/assets/images/arrow-red.svg" />
+    </a>
+</div>            </div>
+        </div>
+    </dialog>
+
+    <dialog id="application-success-modal">
+        <div class="px-3 px-md-5 mb-3 mb-md-7">
+            <div class="row">
+                <div class="col-auto ml-auto py-3 py-md-5">
+                    <img src="/local/templates/main/assets/images/close.svg"
+                        onclick="triggerModal('application-success-modal')" />
+                </div>
+            </div>
+        </div>
+        <div class="row px-4">
+            <div class="col-12 col-md-8 col-lg-6 mx-auto">
+                <div class="bg-gray-dark rounded-5 px-4 py-5 p-md-6 color-white">
+                    <img class="mb-4 mb-md-5" src="/local/templates/main/assets/images/application-success.svg" />
+                    <h4 class="fw-light color-white mb-4 mb-md-5">
+                        Sizning arizangiz qabul qilindi                    </h4>
+                    <p class="p3 color-white">
+                        Tez orada bank vakili siz bilan bog'lanadi. Biz odatda uch ish kuni ichida javob beramiz. Rahmat                    </p>
+                    <button class="bg-red bordered-none button-filled color-white fw-meduim mb-2 mb-md-0 mr-md-2 mt-8 p2 px-4 py-3 rounded-3" onclick="triggerModal('application-success-modal'); return false;">
+                        Rahmat                    </button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+    <dialog id="application-modal">
+    <div
+        class="modal-overlay w-100 p-md-7 position-fixed align-items-center justify-content-center">
+        <div
+            class="modal h-100 bg-gray-dark px-4 px-md-5 py-6 rounded-md-6">
+            <div class="modal-content">
+                <div class="d-flex align-items-center justify-content-between">
+                    <h1 class="font-benzin text-uppercase p2 p1-md">
+
+                        MIJOZ BO'LISH                    </h1>
+
+                    <span onclick="triggerModal('application-modal')" id="close-modal-button-client"
+                        class=" d-md-block">
+                        <img
+                            src="/local/templates/main/assets/images/about/close-icon.svg"
+                            alt=""
+                            width="20"
+                            height="20"
+                            class="d-block" />
+                    </span>
+                </div>
+
+                <div class="my-5 flex">
+                    <div class="filter-buttons no-scroll-filter-buttons d-flex">
+                        <button class="col font-benzin text-uppercase active-button i-form-select " data-form="individual-form">
+                            Jismoniy shaxs                        </button>
+                        <button class="col font-benzin text-uppercase i-form-select " data-form="legal-form">
+                            Yuridik shaxs                        </button>
+                        <button class="col font-benzin text-uppercase i-form-select  d-none" data-form="premium-form">
+                            Premium                        </button>
+                    </div>
+                </div>
+
+                <div class='i-client-form' id="individual-form" style="">
+                    
+<form action="/about/exchange-rates/" class="i-abflow-form" method="post"
+      id="SIMPLE_FORM_7">
+    <input type="hidden" name="formSid" value="SIMPLE_FORM_7">
+    <input type="hidden" name="action" value="ajaxForm">
+    <input type="hidden" name="sessid" value="3a214493dd11414de975d3a3b3854724">
+    <input type="hidden" name="csrf_token" value="3a214493dd11414de975d3a3b3854724">
+                <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_526" class="p5 p4-md mb-2">
+                    Ism*                </label>
+                <input id="SIMPLE_QUESTION_526"
+                       name="form_text_67"
+                       type="text"
+                       placeholder=""
+                                            required="required"
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                            <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_792" class="p5 p4-md mb-2">
+                    Telefon*                </label>
+                <input id="SIMPLE_QUESTION_792"
+                       name="form_textarea_68"
+                       type="text"
+                       placeholder="+998"
+                                            required="required"
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                                <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_683" class="p5 p4-md mb-2">
+                                            </label>
+                    <div>
+                        <div class="custom-select">
+                            <select id="SIMPLE_QUESTION_683" name="form_dropdown_SIMPLE_QUESTION_683">
+                                                                                                    <option value="513"
+                                            style="text-transform: capitalize">Avtokredit</option>
+                                                                    <option value="451"
+                                            style="text-transform: capitalize">Ipoteka</option>
+                                                                    <option value="452"
+                                            style="text-transform: capitalize">Boshqa kreditlar</option>
+                                                                    <option value="526"
+                                            style="text-transform: capitalize">Kartalar</option>
+                                                                    <option value="527"
+                                            style="text-transform: capitalize">Omonatlar</option>
+                                                                    <option value="516"
+                                            style="text-transform: capitalize">Depozit qutilari</option>
+                                                                    <option value="520"
+                                            style="text-transform: capitalize">Plastik kartalarning oltin raqamlari</option>
+                                                                    <option value="521"
+                                            style="text-transform: capitalize">Oltin quymalari</option>
+                                                                    <option value="540"
+                                            style="text-transform: capitalize">Pul o'tkazmalari</option>
+                                                            </select>
+                        </div>
+                    </div>
+                </div>
+                        
+<div class="captcha-row d-flex my-5 justify-content-between">
+    <img src="/bitrix/tools/captcha.php?captcha_sid=020c0676faf15c63941d752a0076bff3">
+    <input type="text" name="captcha" class="captcha-row_input">
+    <input type="hidden" name="captcha_sid" value="020c0676faf15c63941d752a0076bff3">
+</div>
+    <div id="client-form-error" class="error-message-container" style="color: red">
+
+    </div>
+    <div>
+        <button
+                class="mb-5 button-red-hovered w-100 nav-button bg-red bordered-none color-white p2 p-3 p-md-4 fw-bold rounded-3"
+        >
+            Ariza yuborish        </button>
+    </div>
+
+    <div class="p5 color-gray">
+        <div class="mb-5 mb-md-4">
+            Arizani yuborish orqali siz shaxsiy ma’lumotlarning qayta ishlanishiga rozilik berasiz        </div>
+        <div>
+            Mutaxassislarimiz kun davomida Siz bilan bog‘lanib, kerakli hujjatlar paketini tayyorlash, shuningdek, siz uchun qulay bank filialini tanlashda yordam beradi.        </div>
+    </div>
+</form>                </div>
+
+                <div class='i-client-form' id="legal-form" style="display:none;">
+                    
+<form action="/about/exchange-rates/" class="i-abflow-form" method="post"
+      id="SIMPLE_FORM_8">
+    <input type="hidden" name="formSid" value="SIMPLE_FORM_8">
+    <input type="hidden" name="action" value="ajaxForm">
+    <input type="hidden" name="sessid" value="3a214493dd11414de975d3a3b3854724">
+    <input type="hidden" name="csrf_token" value="3a214493dd11414de975d3a3b3854724">
+                    <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_264" class="p5 p4-md mb-2">
+                        Tashkilot turi                    </label>
+                    <div>
+                        <div class="custom-select">
+                            <select id="SIMPLE_QUESTION_264" name="form_dropdown_SIMPLE_QUESTION_264">
+                                                                                                    <option value="73"
+                                            style="text-transform: capitalize">Yakka tartibdagi tadbirkor</option>
+                                                                    <option value="74"
+                                            style="text-transform: capitalize">Yuridik shaxs</option>
+                                                            </select>
+                        </div>
+                    </div>
+                </div>
+                                <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_859" class="p5 p4-md mb-2">
+                    Tashkilot nomi*                </label>
+                <input id="SIMPLE_QUESTION_859"
+                       name="form_text_75"
+                       type="text"
+                       placeholder=""
+                                            required="required"
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                            <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_506" class="p5 p4-md mb-2">
+                    Tashkilot JSHSHIRi\STIRi                </label>
+                <input id="SIMPLE_QUESTION_506"
+                       name="form_text_76"
+                       type="text"
+                       placeholder=""
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                            <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_244" class="p5 p4-md mb-2">
+                    Bog‘lanish uchun shaxs (FISH)*                </label>
+                <input id="SIMPLE_QUESTION_244"
+                       name="form_text_77"
+                       type="text"
+                       placeholder=""
+                                            required="required"
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                            <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_327" class="p5 p4-md mb-2">
+                    Aloqa telefoni*                </label>
+                <input id="SIMPLE_QUESTION_327"
+                       name="form_text_78"
+                       type="text"
+                       placeholder="+998"
+                                            required="required"
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                            <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_222" class="p5 p4-md mb-2">
+                    Elektron pochta (majburiy emas)                </label>
+                <input id="SIMPLE_QUESTION_222"
+                       name="form_text_79"
+                       type="text"
+                       placeholder=""
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                                <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_278" class="p5 p4-md mb-2">
+                        Qiziqtirayotgan mahsulot                    </label>
+                    <div>
+                        <div class="custom-select">
+                            <select id="SIMPLE_QUESTION_278" name="form_dropdown_SIMPLE_QUESTION_278">
+                                                                                                    <option value="80"
+                                            style="text-transform: capitalize">Hisob-kitob va kassa xizmatlari</option>
+                                                                    <option value="81"
+                                            style="text-transform: capitalize">Masofaviy bank xizmati</option>
+                                                                    <option value="82"
+                                            style="text-transform: capitalize">Valyuta operatsiyalari</option>
+                                                                    <option value="83"
+                                            style="text-transform: capitalize">Depozitlar</option>
+                                                                    <option value="84"
+                                            style="text-transform: capitalize">Kreditlar</option>
+                                                                    <option value="85"
+                                            style="text-transform: capitalize">Ish haqi loyhasi</option>
+                                                                    <option value="86"
+                                            style="text-transform: capitalize">Savdo ekvayringi</option>
+                                                                    <option value="87"
+                                            style="text-transform: capitalize">Korporativ kartalar</option>
+                                                            </select>
+                        </div>
+                    </div>
+                </div>
+                        
+<div class="captcha-row d-flex my-5 justify-content-between">
+    <img src="/bitrix/tools/captcha.php?captcha_sid=08c16227193ad94d75b8045b514f0225">
+    <input type="text" name="captcha" class="captcha-row_input">
+    <input type="hidden" name="captcha_sid" value="08c16227193ad94d75b8045b514f0225">
+</div>
+    <div id="client-form-error" class="error-message-container" style="color: red">
+
+    </div>
+    <div>
+        <button
+                class="mb-5 button-red-hovered w-100 nav-button bg-red bordered-none color-white p2 p-3 p-md-4 fw-bold rounded-3"
+        >
+            Ariza yuborish        </button>
+    </div>
+
+    <div class="p5 color-gray">
+        <div class="mb-5 mb-md-4">
+            Arizani yuborish orqali siz shaxsiy ma’lumotlarning qayta ishlanishiga rozilik berasiz        </div>
+        <div>
+            Mutaxassislarimiz kun davomida Siz bilan bog‘lanib, kerakli hujjatlar paketini tayyorlash, shuningdek, siz uchun qulay bank filialini tanlashda yordam beradi.        </div>
+    </div>
+</form>                </div>
+
+                <div class='i-client-form' id="premium-form" style="display:none;">
+                    
+<form action="/about/exchange-rates/" class="i-abflow-form" method="post"
+      id="SIMPLE_FORM_14">
+    <input type="hidden" name="formSid" value="SIMPLE_FORM_14">
+    <input type="hidden" name="action" value="ajaxForm">
+    <input type="hidden" name="sessid" value="3a214493dd11414de975d3a3b3854724">
+    <input type="hidden" name="csrf_token" value="3a214493dd11414de975d3a3b3854724">
+                <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_526" class="p5 p4-md mb-2">
+                    FISH*                </label>
+                <input id="SIMPLE_QUESTION_526"
+                       name="form_text_246"
+                       type="text"
+                       placeholder=""
+                                            required="required"
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                            <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_792" class="p5 p4-md mb-2">
+                    Aloqa telefoni*                </label>
+                <input id="SIMPLE_QUESTION_792"
+                       name="form_textarea_247"
+                       type="text"
+                       placeholder="+998"
+                                            required="required"
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                            <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                <label for="SIMPLE_QUESTION_356" class="p5 p4-md mb-2">
+                    Elektron pochta (majburiy emas)                </label>
+                <input id="SIMPLE_QUESTION_356"
+                       name="form_text_248"
+                       type="text"
+                       placeholder=""
+                                           class="custom-text-input custom-input w-100"/>
+            </div>
+                                <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_683" class="p5 p4-md mb-2">
+                        Qiziqtirayotgan mahsulot                    </label>
+                    <div>
+                        <div class="custom-select">
+                            <select id="SIMPLE_QUESTION_683" name="form_dropdown_SIMPLE_QUESTION_683">
+                                                                                                    <option value="251"
+                                            style="text-transform: capitalize">Visa Infinite</option>
+                                                            </select>
+                        </div>
+                    </div>
+                </div>
+                        
+<div class="captcha-row d-flex my-5 justify-content-between">
+    <img src="/bitrix/tools/captcha.php?captcha_sid=01645e88e2617d3d6c5e14b3bbbec02d">
+    <input type="text" name="captcha" class="captcha-row_input">
+    <input type="hidden" name="captcha_sid" value="01645e88e2617d3d6c5e14b3bbbec02d">
+</div>
+    <div id="client-form-error" class="error-message-container" style="color: red">
+
+    </div>
+    <div>
+        <button
+                class="mb-5 button-red-hovered w-100 nav-button bg-red bordered-none color-white p2 p-3 p-md-4 fw-bold rounded-3"
+        >
+            Ariza yuborish        </button>
+    </div>
+
+    <div class="p5 color-gray">
+        <div class="mb-5 mb-md-4">
+            Arizani yuborish orqali siz shaxsiy ma’lumotlarning qayta ishlanishiga rozilik berasiz        </div>
+        <div>
+            Mutaxassislarimiz kun davomida Siz bilan bog‘lanib, kerakli hujjatlar paketini tayyorlash, shuningdek, siz uchun qulay bank filialini tanlashda yordam beradi.        </div>
+    </div>
+</form>                </div>
+            </div>
+        </div>
+    </div>
+</dialog><dialog id="application-modal-business-credits">
+    <div
+        class="modal-overlay w-100 p-md-7 position-fixed align-items-center justify-content-center">
+        <div
+            class="modal h-100 bg-gray-dark px-4 px-md-5 py-6 rounded-md-6">
+            <div class="modal-content">
+                <div class="d-flex align-items-center justify-content-between">
+                    <h1 class="font-benzin text-uppercase p2 p1-md">
+
+                        MIJOZ BO'LISH                    </h1>
+
+                    <span onclick="triggerModal('application-modal-business-credits')"
+                        class=" d-md-block">
+                        <img
+                            src="/local/templates/main/assets/images/about/close-icon.svg"
+                            alt=""
+                            width="20"
+                            height="20"
+                            class="d-block" />
+                    </span>
+                </div>
+
+                <div class="my-5 flex">
+                    <div class="filter-buttons no-scroll-filter-buttons d-flex">
+                        <button class="col font-benzin text-uppercase i-form-select active-button" data-form="legal-form-business-credits">
+                            Yuridik shaxs                        </button>
+                    </div>
+                </div>
+
+                <div class='i-client-form' id="legal-form-business-credits">
+                    
+<form action="/about/exchange-rates/" class="i-abflow-form" method="post"
+      id="SIMPLE_FORM_20">
+    <input type="hidden" name="formSid" value="SIMPLE_FORM_20">
+    <input type="hidden" name="action" value="ajaxForm">
+    <input type="hidden" name="sessid" value="3a214493dd11414de975d3a3b3854724">
+    <input type="hidden" name="csrf_token" value="3a214493dd11414de975d3a3b3854724">
+                    <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_264" class="p5 p4-md mb-2">
+                        Tashkilot turi                    </label>
+                    <div>
+                        <div class="custom-select">
+                            <select id="SIMPLE_QUESTION_264" name="form_dropdown_SIMPLE_QUESTION_264">
+                                                                                                    <option value="307"
+                                            style="text-transform: capitalize">Yakka tartibdagi tadbirkor</option>
+                                                                    <option value="308"
+                                            style="text-transform: capitalize">Yuridik shaxs</option>
+                                                            </select>
+                        </div>
+                    </div>
+                </div>
+                                                <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_859" class="p5 p4-md mb-2">
+                        Tashkilot nomi*                    </label>
+                    <input id="SIMPLE_QUESTION_859"
+                        name="form_text_309"
+                        type="text"
+                        placeholder=""
+                                                    required="required"
+                                                class="custom-text-input custom-input w-100"/>
+                </div>
+                                                        <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_506" class="p5 p4-md mb-2">
+                        Tashkilot JSHSHIRi\STIRi                    </label>
+                    <input id="SIMPLE_QUESTION_506"
+                        name="form_text_310"
+                        type="text"
+                        placeholder=""
+                                                class="custom-text-input custom-input w-100"/>
+                </div>
+                                                        <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_244" class="p5 p4-md mb-2">
+                        Bog‘lanish uchun shaxs (FISH)*                    </label>
+                    <input id="SIMPLE_QUESTION_244"
+                        name="form_text_311"
+                        type="text"
+                        placeholder=""
+                                                    required="required"
+                                                class="custom-text-input custom-input w-100"/>
+                </div>
+                                                        <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_327" class="p5 p4-md mb-2">
+                        Aloqa telefoni*                    </label>
+                    <input id="SIMPLE_QUESTION_327"
+                        name="form_text_312"
+                        type="text"
+                        placeholder="+998"
+                                                    required="required"
+                                                class="custom-text-input custom-input w-100"/>
+                </div>
+                                                        <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_222" class="p5 p4-md mb-2">
+                        Elektron pochta (majburiy emas)                    </label>
+                    <input id="SIMPLE_QUESTION_222"
+                        name="form_text_313"
+                        type="text"
+                        placeholder=""
+                                                class="custom-text-input custom-input w-100"/>
+                </div>
+                                                                        <input type="hidden" id="hidden_value_input_form_text_328" name="form_text_328" value="">
+                <div class="d-flex flex-column select-wrapper mb-4 mb-md-5">
+                    <label for="SIMPLE_QUESTION_523" class="p5 p4-md mb-2">
+                        Qiziqtirayotgan mahsulot*                    </label>                    <div>
+                        <div class="custom-select">
+                            <select id="SIMPLE_QUESTION_523" name="form_text_328" onchange="document.getElementById('hidden_value_input_form_text_328').value = this.value"
+                                required                            >
+                                                                                                    <option value="Asosiy kapital uchun milliy va xorijiy valyutada"
+                                            style="text-transform: capitalize">Asosiy kapital uchun milliy va xorijiy valyutada</option>
+                                                                    <option value="KREDITNI QO'LLAB-QUVVATLASH"
+                                            style="text-transform: capitalize">KREDITNI QO'LLAB-QUVVATLASH</option>
+                                                                    <option value="SIMPLE"
+                                            style="text-transform: capitalize">SIMPLE</option>
+                                                                    <option value="Milliy va xorijiy valyutadagi aylanma kapitalga"
+                                            style="text-transform: capitalize">Milliy va xorijiy valyutadagi aylanma kapitalga</option>
+                                                                    <option value="MMTni Qo’llab-quvvatlash"
+                                            style="text-transform: capitalize">MMTni Qo’llab-quvvatlash</option>
+                                                                    <option value="Biznes-progress plus"
+                                            style="text-transform: capitalize">Biznes-progress plus</option>
+                                                                    <option value="Biznes-progress start"
+                                            style="text-transform: capitalize">Biznes-progress start</option>
+                                                                    <option value="Biznes-ipoteka plus"
+                                            style="text-transform: capitalize">Biznes-ipoteka plus</option>
+                                                                    <option value="Biznes-ipoteka start"
+                                            style="text-transform: capitalize">Biznes-ipoteka start</option>
+                                                                    <option value="Apex Auto"
+                                            style="text-transform: capitalize">Apex Auto</option>
+                                                                    <option value="Apex Auto Plus"
+                                            style="text-transform: capitalize">Apex Auto Plus</option>
+                                                                    <option value="Hamroh"
+                                            style="text-transform: capitalize">Hamroh</option>
+                                                            </select>
+                        </div>
+                    </div>
+                </div>
+                                
+<div class="captcha-row d-flex my-5 justify-content-between">
+    <img src="/bitrix/tools/captcha.php?captcha_sid=05ab04c5eeac79a7f1eaeef7374db883">
+    <input type="text" name="captcha" class="captcha-row_input">
+    <input type="hidden" name="captcha_sid" value="05ab04c5eeac79a7f1eaeef7374db883">
+</div>
+    <div class="error-message-container" style="color: red"></div>
+    <div>
+        <button
+                class="mb-5 button-red-hovered w-100 nav-button bg-red bordered-none color-white p2 p-3 p-md-4 fw-bold rounded-3"
+        >
+            Ariza yuborish        </button>
+    </div>
+
+    <div class="p5 color-gray">
+        <div class="mb-5 mb-md-4">
+            Arizani yuborish orqali siz shaxsiy ma’lumotlarning qayta ishlanishiga rozilik berasiz        </div>
+        <div>
+            Mutaxassislarimiz kun davomida Siz bilan bog‘lanib, kerakli hujjatlar paketini tayyorlash, shuningdek, siz uchun qulay bank filialini tanlashda yordam beradi.        </div>
+    </div>
+</form>                </div>
+            </div>
+        </div>
+    </div>
+</dialog><section>
+    <div class="bg-gradient-reverse page-banner-wrapper">
+        <div class="container-fluid container-xl container p-0 p-md-2">
+            <div class="position-relative">
+                <div class="page-banner"
+                    style="background-image: url('/local/templates/main/assets/images/business/header/abs_1.png');">
+                    <div class="px-3 px-md-0">
+                        <div>
+                                                            <div class="text-nowrap overflow-hidden breadcrumbs" style="text-overflow: ellipsis"><a class="color-gray" href="/">Bosh sahifa</a><span class="color-gray *ngif="!last"> → </span><a class="color-white" href="/about/">Bank haqida</a></div>                                                    </div>
+
+                        <div>
+                                                        <h1 class="fw-meduim text-uppercase">
+                                Valyuta kurslari                            </h1>
+                                                    </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js" integrity="sha384-hjtEWSfxVipaKknyGUhJZbhSbbepyHXBQlM78R56XnihJKl1YPeepRjUWc3aMMHH" crossorigin="anonymous"></script>
+<section class="bg-black my-4 my-md-7">
+    <div class="container container-fluid container-xl position-relative">
+        <div class="mx-n2">
+            <div class="currency-card p3">
+                <div class="filter-buttons d-flex mb-4 mb-md-7 mx-n1 overflow-x-scroll bg-gray-dark p-2 rounded-4 flex-wrap">
+                                            <button class="font-benzin text-uppercase active-button" data-type="CASH">
+                            SOTUV OFISLARIDA                        </button>
+                                            <button class="font-benzin text-uppercase" data-type="STANDARD">
+                            YURIDIK SHAXSLAR UCHUN                        </button>
+                                            <button class="font-benzin text-uppercase" data-type="ATM">
+                            BANKOMATLARDA                        </button>
+                                            <button class="font-benzin text-uppercase" data-type="MOBAPP">
+                            MOBIL ILOVADA                        </button>
+                                    </div>
+                <div class="d-flex flex-column flex-xl-row">
+                    <div class="col-12">
+                        <div class="mb-4 mb-md-0">
+                            <table>
+                                <tr class="tr-border">
+                                    <th class="fw-light">
+                                        <span class="d-none d-md-block js-rate-refreshed">Kurs yangilandi <span class="js-rate-refreshed-date">01.12.2026</span></span>
+                                    </th>
+                                    <th class="fw-light">Xarid</th>
+                                    <th class="fw-light">Sotuv</th>
+                                    <th class="actions" width="30px"></th>
+                                </tr>
+                                                                    <tr class="tr-border" data-rate-row="usd">
+                                        <td>
+                                            <div class="d-flex flex-row align-items-baseline">
+                                                <span>USD</span>
+                                                <span class="p4 d-none d-md-block ml-2">
+                                                    AQSH dollari                                                </span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="js-rate-buy">12 000,00</span>
+                                            <span class="js-rate-buy-diff p4 p5-md rate-up">
+                                                + 20,00                                                <img src="/local/templates/main/assets/images/about/rate-down.svg" />
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <div class="d-flex justify-content-end">
+                                                <span class="js-rate-sell">12 070,00</span>
+                                                <span class="js-rate-sell-diff ml-3 p4 rate-down">
+                                                    - 0,00                                                    <img src="/local/templates/main/assets/images/about/rate-up.svg" />
+                                                </span>
+                                                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg" class="align-self-center ml-4 toggle-arrow ">
+                                                    <path d="M1 7L7 0.999999L13 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                                </svg>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="tr-fold" >
+                                        <td colspan="4">
+                                            <div class="charts-block-wrapper" data-currency="usd">
+                                                <div>
+                                                    <div class="chart-filter-buttons d-flex d-md-none flex-wrap mb-2">
+                                                        <button class="active-button i-activate-buy">Xarid</button>
+                                                        <button class="i-activate-sell">Sotuv</button>
+                                                    </div>
+                                                    <div class="chart-filter-buttons d-flex flex-wrap mb-4 mb-md-5">
+                                                        <button class="active-button i-interval-button" data-interval="4 hours" data-steps="6">Kun</button>
+                                                        <button class="i-interval-button" data-interval="1 day" data-steps="7">Hafta</button>
+                                                        <button class="i-interval-button" data-interval="5 days" data-steps="6">Oy</button>
+                                                    </div>
+                                                </div>
+                                                <div class="charts-block d-flex flex-wrap align-items-stretch mx-n3">
+                                                    <div class="col-12 col-md-6 px-3 chart-block i-chart-buy mobile-active">
+                                                        <div class="chart-wrapper rounded-5 p-0 p-md-4">
+                                                            <div class="p3 d-none d-md-block mb-4">
+                                                                Xarid                                                            </div>
+                                                            <canvas id="usdBuyChart" style="width: 100%" />
+                                                        </div>
+                                                        <div class="chart-loader rounded-5 d-flex align-items-center justify-content-center">
+                                                            <img src="/local/templates/main/assets/images/about/loader.png"
+                                                                width="64" height="64" class="rotating" />
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-md-6 px-3 chart-block i-chart-sell">
+                                                        <div class="chart-wrapper rounded-5 p-0 p-md-4">
+                                                            <div class="p3 d-none d-md-block mb-4">
+                                                                Sotuv                                                            </div>
+                                                            <canvas id="usdSellChart" style="width: 100%" />
+                                                        </div>
+                                                        <div class="chart-loader rounded-5 d-flex align-items-center justify-content-center">
+                                                            <img src="/local/templates/main/assets/images/about/loader.png"
+                                                                width="64" height="64" class="rotating" />
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                                                    <tr class="tr-border" data-rate-row="eur">
+                                        <td>
+                                            <div class="d-flex flex-row align-items-baseline">
+                                                <span>EUR</span>
+                                                <span class="p4 d-none d-md-block ml-2">
+                                                    Yevro                                                </span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="js-rate-buy">12 800,00</span>
+                                            <span class="js-rate-buy-diff p4 p5-md rate-up">
+                                                + 300,00                                                <img src="/local/templates/main/assets/images/about/rate-down.svg" />
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <div class="d-flex justify-content-end">
+                                                <span class="js-rate-sell">13 300,00</span>
+                                                <span class="js-rate-sell-diff ml-3 p4 rate-down">
+                                                    - 0,00                                                    <img src="/local/templates/main/assets/images/about/rate-up.svg" />
+                                                </span>
+                                                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg" class="align-self-center ml-4 toggle-arrow active">
+                                                    <path d="M1 7L7 0.999999L13 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                                </svg>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="tr-fold" style="display: none;">
+                                        <td colspan="4">
+                                            <div class="charts-block-wrapper" data-currency="eur">
+                                                <div>
+                                                    <div class="chart-filter-buttons d-flex d-md-none flex-wrap mb-2">
+                                                        <button class="active-button i-activate-buy">Xarid</button>
+                                                        <button class="i-activate-sell">Sotuv</button>
+                                                    </div>
+                                                    <div class="chart-filter-buttons d-flex flex-wrap mb-4 mb-md-5">
+                                                        <button class="active-button i-interval-button" data-interval="4 hours" data-steps="6">Kun</button>
+                                                        <button class="i-interval-button" data-interval="1 day" data-steps="7">Hafta</button>
+                                                        <button class="i-interval-button" data-interval="5 days" data-steps="6">Oy</button>
+                                                    </div>
+                                                </div>
+                                                <div class="charts-block d-flex flex-wrap align-items-stretch mx-n3">
+                                                    <div class="col-12 col-md-6 px-3 chart-block i-chart-buy mobile-active">
+                                                        <div class="chart-wrapper rounded-5 p-0 p-md-4">
+                                                            <div class="p3 d-none d-md-block mb-4">
+                                                                Xarid                                                            </div>
+                                                            <canvas id="eurBuyChart" style="width: 100%" />
+                                                        </div>
+                                                        <div class="chart-loader rounded-5 d-flex align-items-center justify-content-center">
+                                                            <img src="/local/templates/main/assets/images/about/loader.png"
+                                                                width="64" height="64" class="rotating" />
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-md-6 px-3 chart-block i-chart-sell">
+                                                        <div class="chart-wrapper rounded-5 p-0 p-md-4">
+                                                            <div class="p3 d-none d-md-block mb-4">
+                                                                Sotuv                                                            </div>
+                                                            <canvas id="eurSellChart" style="width: 100%" />
+                                                        </div>
+                                                        <div class="chart-loader rounded-5 d-flex align-items-center justify-content-center">
+                                                            <img src="/local/templates/main/assets/images/about/loader.png"
+                                                                width="64" height="64" class="rotating" />
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                                                    <tr class="tr-border" data-rate-row="rub">
+                                        <td>
+                                            <div class="d-flex flex-row align-items-baseline">
+                                                <span>RUB</span>
+                                                <span class="p4 d-none d-md-block ml-2">
+                                                    RUB                                                </span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="js-rate-buy">120,00</span>
+                                            <span class="js-rate-buy-diff p4 p5-md rate-up">
+                                                + 20,00                                                <img src="/local/templates/main/assets/images/about/rate-down.svg" />
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <div class="d-flex justify-content-end">
+                                                <span class="js-rate-sell">146,00</span>
+                                                <span class="js-rate-sell-diff ml-3 p4 rate-down">
+                                                    - 0,00                                                    <img src="/local/templates/main/assets/images/about/rate-up.svg" />
+                                                </span>
+                                                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg" class="align-self-center ml-4 toggle-arrow active">
+                                                    <path d="M1 7L7 0.999999L13 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                                </svg>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="tr-fold" style="display: none;">
+                                        <td colspan="4">
+                                            <div class="charts-block-wrapper" data-currency="rub">
+                                                <div>
+                                                    <div class="chart-filter-buttons d-flex d-md-none flex-wrap mb-2">
+                                                        <button class="active-button i-activate-buy">Xarid</button>
+                                                        <button class="i-activate-sell">Sotuv</button>
+                                                    </div>
+                                                    <div class="chart-filter-buttons d-flex flex-wrap mb-4 mb-md-5">
+                                                        <button class="active-button i-interval-button" data-interval="4 hours" data-steps="6">Kun</button>
+                                                        <button class="i-interval-button" data-interval="1 day" data-steps="7">Hafta</button>
+                                                        <button class="i-interval-button" data-interval="5 days" data-steps="6">Oy</button>
+                                                    </div>
+                                                </div>
+                                                <div class="charts-block d-flex flex-wrap align-items-stretch mx-n3">
+                                                    <div class="col-12 col-md-6 px-3 chart-block i-chart-buy mobile-active">
+                                                        <div class="chart-wrapper rounded-5 p-0 p-md-4">
+                                                            <div class="p3 d-none d-md-block mb-4">
+                                                                Xarid                                                            </div>
+                                                            <canvas id="rubBuyChart" style="width: 100%" />
+                                                        </div>
+                                                        <div class="chart-loader rounded-5 d-flex align-items-center justify-content-center">
+                                                            <img src="/local/templates/main/assets/images/about/loader.png"
+                                                                width="64" height="64" class="rotating" />
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-md-6 px-3 chart-block i-chart-sell">
+                                                        <div class="chart-wrapper rounded-5 p-0 p-md-4">
+                                                            <div class="p3 d-none d-md-block mb-4">
+                                                                Sotuv                                                            </div>
+                                                            <canvas id="rubSellChart" style="width: 100%" />
+                                                        </div>
+                                                        <div class="chart-loader rounded-5 d-flex align-items-center justify-content-center">
+                                                            <img src="/local/templates/main/assets/images/about/loader.png"
+                                                                width="64" height="64" class="rotating" />
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="color-gray p6 d-block d-md-none mb-4">
+            <p class="js-rate-refreshed">Kurs yangilandi <span class="js-rate-refreshed-date">01.12.2026</span></p>
+        </div>
+
+            </div>
+</section>
+
+<footer class="mt-7 mb-md-1 mb-7 pt-5 bg-black container container-fluid container-xl position-relative p-md-4 px-4">
+    <div class="footer__logo">
+        <img
+            src="/local/templates/main/assets/images/logo.svg"
+            alt=""
+            class="footer__logo-img"
+            width="192" />
+    </div>
+        
+<div class="mt-4 pt-4 p-md-0 footer__contacts">
+    <div class="d-block d-md-none p5 mb-1 mb-md-0 color-gray">
+            </div>
+
+    <a href="tel:Aloqa markazi<br> 1881" class="fw-md-bold p2">Aloqa markazi<br> 1881</a>
+
+    <div class="p5 d-none d-md-block mt-2 color-gray">
+            </div>
+
+    <div class="p5 d-block d-md-none color-gray mb-1 mb-md-0">
+            </div>
+
+    <a href="mailto:info@apexbank.uz" class="p2 p5-md mt-0 mt-md-5"
+    >info@apexbank.uz</a
+    >
+    <div class="p5 color-gray mb-1 d-block d-md-none">
+            </div>
+
+    <div class="p2 d-block d-md-none">
+            </div>
+</div>
+    <div class="mt-4 footer__social">
+        <div class="p5 d-block d-md-none color-gray mb-3 mb-md-0">
+            APEX BANK ijtimoiy tarmoqlarda        </div>
+
+        <div class="d-flex justify-content-between justify-content-md-start align-items-center footer-social-links">
+                                <a  href="https://t.me/apexbank_uzb" target="_blank">
+                <img src="/local/templates/main/assets/images/social_networks/telegram-white.svg" alt=""/>
+            </a>
+                                        <a class='ml-md-3' href="https://www.instagram.com/apexbank.uz" target="_blank">
+                <img src="/local/templates/main/assets/images/social_networks/instagram-white.svg" alt=""/>
+            </a>
+                                        <a class='ml-md-3' href="https://www.facebook.com/apexbank.uz" target="_blank">
+                <img src="/local/templates/main/assets/images/social_networks/facebook-white%20.svg" alt=""/>
+            </a>
+                                        <a class='ml-md-3' href="https://www.linkedin.com/company/apexbankuz/?viewAsMember=true" target="_blank">
+                <img src="/local/templates/main/assets/images/social_networks/linkedin-white.svg" alt=""/>
+            </a>
+            </div>
+    </div>
+    <div class="mt-4 pt-4 mt-md-7 p-md-0 p5 footer__impaired">
+        <a class="d-flex align-items-center" onclick="visualVersion()">
+            <img src="/local/templates/main/assets/images/glasses.svg" alt="" class="mr-4" />
+            <div> Zaif ko‘ruvchilar uchun</div>
+        </a>
+    </div>
+    <div class="mt-4 pt-4 mt-md-7 p-md-0 p5 footer__finlit">
+
+
+        <a href="https://finlit.uz/" target="_blank" class="d-flex align-items-start">
+            <img src="/local/templates/main/assets/images/finlit.svg" alt="" class="mr-4" />
+            <div class="mt-n1">
+                Moliyaviy savodxonlik bo‘yicha ta’lim veb-sayti Finlit.uz            </div>
+        </a>
+    </div>
+    <div class="mt-4 pt-4 mt-md-7 p-md-0 p5 footer__legal">
+                    <div class="mb-3">© "APEX BANK" AJ 2026</div>
+            <div class="mb-3">
+                Litsenziya №90 24.04.2025 dan            </div>
+            <div>
+                Sayt materiallaridan foydalanishda veb-saytga havola majburiy            </div>
+            </div>
+    
+<div class="mt-4 pt-4 mt-md-0 p-md-0 footer__menu">
+                                    
+            
+                                    <div class="mt-4 mt-md-7 p5 footer__menu-item slide-element-block">
+                        <a style="" href="/customer/"
+                            class="fw-bold text-uppercase d-none d-md-block">O'ZINGIZ UCHUN</a>
+                        <div class="slide-element-header-block d-flex justify-content-between align-items-center d-md-none pt-3">
+                            <div class="fw-bold text-uppercase">O'ZINGIZ UCHUN</div>
+                            <img src="/local/templates/main/assets/images/about/expand-arrow-gray.svg"
+                                width="16"
+                                height="16" />
+                        </div>
+
+                        <div class="mt-3 mt-md-4 slide-element-content-block">
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/customer/cards"
+                                class="mb-3">Kartalar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/customer/deposit/"
+                                class="mb-3">Omonatlar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/customer/credits/"
+                                class="mb-3">Ipoteka va kreditlar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/customer/autocredits/"
+                                class="mb-3">Avtokreditlar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/customer/deposit-boxes/"
+                                class="mb-3">Depozit qutilari</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/customer/golden-cards/"
+                                class="mb-3">Plastik kartalarning oltin raqamlari</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/customer/gold-bars/"
+                                class="mb-3">Oltin quymalari</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/customer/astrasend/"
+                                class="mb-3">Pul o'tkazmalari</a>
+                        
+                    
+                    
+                                                        </div></div>            
+            
+                                    <div class="mt-4 mt-md-7 p5 footer__menu-item slide-element-block">
+                        <a style="" href="/business/"
+                            class="fw-bold text-uppercase d-none d-md-block">BIZNES UCHUN</a>
+                        <div class="slide-element-header-block d-flex justify-content-between align-items-center d-md-none pt-3">
+                            <div class="fw-bold text-uppercase">BIZNES UCHUN</div>
+                            <img src="/local/templates/main/assets/images/about/expand-arrow-gray.svg"
+                                width="16"
+                                height="16" />
+                        </div>
+
+                        <div class="mt-3 mt-md-4 slide-element-content-block">
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/business/"
+                                class="mb-3">Biznes uchun mahsulotlar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/business/settlement-services/"
+                                class="mb-3">Hisob-kitob va kassa xizmatlari</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/business/remote-banking/"
+                                class="mb-3">Masofaviy bank xizmati</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/business/exchange-services/"
+                                class="mb-3">Valyuta operatsiyalari</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/business/deposits/"
+                                class="mb-3">Depozitlar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/business/credits/"
+                                class="mb-3">Kreditlar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/business/salary-project/"
+                                class="mb-3">Ish haqi loyihasi</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/business/acquiring/"
+                                class="mb-3">Savdo ekvayringi</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/business/corporate-cards/"
+                                class="mb-3">Korporativ kartalar</a>
+                        
+                    
+                    
+                                                        </div></div>            
+            
+                                    <div class="mt-4 mt-md-7 p5 footer__menu-item slide-element-block">
+                        <a style="" href="/premium/"
+                            class="fw-bold text-uppercase d-none d-md-block">PREMIUM</a>
+                        <div class="slide-element-header-block d-flex justify-content-between align-items-center d-md-none pt-3">
+                            <div class="fw-bold text-uppercase">PREMIUM</div>
+                            <img src="/local/templates/main/assets/images/about/expand-arrow-gray.svg"
+                                width="16"
+                                height="16" />
+                        </div>
+
+                        <div class="mt-3 mt-md-4 slide-element-content-block">
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/premium/"
+                                class="mb-3">Visa infinite</a>
+                        
+                    
+                    
+                                                        </div></div>            
+            
+                                    <div class="mt-4 mt-md-7 p5 footer__menu-item slide-element-block">
+                        <a style="" href="/about/media/"
+                            class="fw-bold text-uppercase d-none d-md-block">OAV va axborot</a>
+                        <div class="slide-element-header-block d-flex justify-content-between align-items-center d-md-none pt-3">
+                            <div class="fw-bold text-uppercase">OAV va axborot</div>
+                            <img src="/local/templates/main/assets/images/about/expand-arrow-gray.svg"
+                                width="16"
+                                height="16" />
+                        </div>
+
+                        <div class="mt-3 mt-md-4 slide-element-content-block">
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/press-center/contacts/"
+                                class="mb-3">Matbuot markazi</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/mediakit/"
+                                class="mb-3">Mediakit</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/press-center/articles/"
+                                class="mb-3">Yangiliklar va FinGid</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/announcements/"
+                                class="mb-3">E'lonlar</a>
+                        
+                    
+                    
+                                                        </div></div>            
+            
+                                    <div class="mt-4 mt-md-7 p5 footer__menu-item slide-element-block">
+                        <a style="" href="/about/clients/"
+                            class="fw-bold text-uppercase d-none d-md-block">Mijozlar uchun</a>
+                        <div class="slide-element-header-block d-flex justify-content-between align-items-center d-md-none pt-3">
+                            <div class="fw-bold text-uppercase">Mijozlar uchun</div>
+                            <img src="/local/templates/main/assets/images/about/expand-arrow-gray.svg"
+                                width="16"
+                                height="16" />
+                        </div>
+
+                        <div class="mt-3 mt-md-4 slide-element-content-block">
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/appeals_of_citizens/"
+                                class="mb-3">Murojaat yuborish</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/call-statistics/"
+                                class="mb-3">Murojaatlar statistikasi</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/statements/"
+                                class="mb-3">Namunaviy shartnomalar /Arizalar shakllari</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/exchange-rates/"
+                                class="mb-3">Valyuta kurslari</a>
+                        
+                    
+                    
+                                                        </div></div>            
+            
+                                    <div class="mt-4 mt-md-7 p5 footer__menu-item slide-element-block">
+                        <a style="" href="/about/"
+                            class="fw-bold text-uppercase d-none d-md-block">BANK HAQIDA</a>
+                        <div class="slide-element-header-block d-flex justify-content-between align-items-center d-md-none pt-3">
+                            <div class="fw-bold text-uppercase">BANK HAQIDA</div>
+                            <img src="/local/templates/main/assets/images/about/expand-arrow-gray.svg"
+                                width="16"
+                                height="16" />
+                        </div>
+
+                        <div class="mt-3 mt-md-4 slide-element-content-block">
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/management/"
+                                class="mb-3">Rahbariyat</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/orgstructure/"
+                                class="mb-3">Tashkiliy tuzilma</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/compliance/"
+                                class="mb-3">Komplayens</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/documents/"
+                                class="mb-3">Hujjatlar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/tariffs/"
+                                class="mb-3">Tariflar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/correspondent-banks/"
+                                class="mb-3">Korrespondent banklar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/rekvizity-banka/"
+                                class="mb-3">Bank rekvizitlari</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/ratings/"
+                                class="mb-3">Reytinglar</a>
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/imushchestvo-banka/"
+                                class="mb-3">Bank mulki</a>
+                        
+                    
+                    
+                                                        </div></div>            
+            
+                                    <div class="mt-4 mt-md-7 p5 footer__menu-item slide-element-block">
+                        <a style="" href="/about/offices/"
+                            class="fw-bold text-uppercase d-none d-md-block">OFISLAR</a>
+                        <div class="slide-element-header-block d-flex justify-content-between align-items-center d-md-none pt-3">
+                            <div class="fw-bold text-uppercase">OFISLAR</div>
+                            <img src="/local/templates/main/assets/images/about/expand-arrow-gray.svg"
+                                width="16"
+                                height="16" />
+                        </div>
+
+                        <div class="mt-3 mt-md-4 slide-element-content-block">
+                        
+                    
+                    
+                                        
+            
+                        
+                            <a style="" href="/about/offices/"
+                                class="mb-3">Filiallar</a>
+                        
+                    
+                    
+                
+                                    </div></footer>
+<script>
+    function collapse(element) {
+        const item = element.closest('[name=mobile-menu-item]');
+        const isActive = item.classList.contains('active');
+
+        document.querySelectorAll('[name=mobile-menu-item]').forEach((e) => {
+            e.classList.remove('active');
+        });
+
+        if (!isActive) {
+            item.classList.add('active');
+        }
+    }
+
+    let textToSpeech = false;
+    let blackAndWhiteVersion = false;
+
+    if (blackAndWhiteVersion) {
+        document.getElementById('blackAndWhiteToggle').innerText = 'Oddiy versiya';
+        document.documentElement.style.filter = 'grayscale(100%)';
+    }
+
+    function visualVersion() {
+        if (blackAndWhiteVersion) {
+            blackAndWhiteVersion = false;
+            document.getElementById('blackAndWhiteToggle').innerText = 'Qora va oq versiya';
+            document.documentElement.style.filter = '';
+            setBlackVersion();
+        } else {
+            blackAndWhiteVersion = true;
+            document.getElementById('blackAndWhiteToggle').innerText = 'Oddiy versiya';
+            document.documentElement.style.filter = 'grayscale(100%)';
+            setBlackVersion();
+        }
+
+        toggleVisuallyVersionList();
+    }
+
+    if (textToSpeech) {
+        document.getElementById('speechToggle').innerText = 'Ovozli ijroni o\'chirish';
+        document.addEventListener('mouseup', handleClickVoice);
+    }
+
+    function soundVersion() {
+        toggleVisuallyVersionList();
+
+        // setTimeout(() => {
+        if (textToSpeech) {
+            textToSpeech = false;
+            document.getElementById('speechToggle').innerText = 'Ovozli ijroni yoqish';
+            document.removeEventListener('mouseup', handleClickVoice);
+        } else {
+            textToSpeech = true;
+            document.getElementById('speechToggle').innerText = 'Ovozli ijroni o\'chirish';
+            document.addEventListener('mouseup', handleClickVoice);
+        }
+        setSpeakVersion();
+        // });
+    }
+
+    function textLarger() {
+        const size = parseInt(document.body.style.fontSize.replace('px', '') || 16);
+        document.body.style.fontSize = `${size + 1}px`;
+        setFontSize(size + 1);
+    }
+
+    function textSmaller() {
+        const size = parseInt(document.body.style.fontSize.replace('px', '') || 16);
+        document.body.style.fontSize = `${size - 1}px`;
+        setFontSize(size - 1);
+    }
+
+    function textNormal() {
+        document.body.style.fontSize = '16px';
+        setFontSize(16);
+    }
+
+    function handleClickVoice(e) {
+        const selection = window.getSelection().toString();
+
+        if (selection) {
+            speechSynthesis.speak(new SpeechSynthesisUtterance(selection));
+        }
+    }
+
+    function toggleVisuallyVersionList() {
+        if (document.getElementById('visually-version-list').hidden) {
+            document.getElementById('visually-version-list').removeAttribute('hidden');
+            document.getElementById('visually-version-list').closest('.select-container').classList.add('active');
+        } else {
+            document.getElementById('visually-version-list').setAttribute('hidden', true);
+            document.getElementById('visually-version-list').closest('.select-container').classList.remove('active');
+        }
+    }
+
+    //START NEW CHANGES
+    (function(){
+        const menu = document.querySelector('[name="mobile-menu"]');
+        const burger = document.querySelector('.burger');
+        const footer = document.querySelector('footer');
+        let originalFooterParent = null;
+        let originalFooterNextSibling = null;
+
+        window.toggleMenu = function(el) {
+            if (!menu) return console.warn('mobile-menu not found');
+            const willOpen = !menu.classList.contains('active');
+
+        
+            menu.classList.toggle('active', willOpen);
+            if (el) el.classList.toggle('active', willOpen);
+
+            document.body.classList.toggle('no-scroll', willOpen);
+
+            const isMobile = window.innerWidth <= 767;
+
+            if (willOpen && isMobile && footer && !menu.contains(footer)) {
+            originalFooterParent = footer.parentNode;
+            originalFooterNextSibling = footer.nextSibling;
+            menu.appendChild(footer); 
+            }
+            if (!willOpen && footer && originalFooterParent && !originalFooterParent.contains(footer)) {
+            originalFooterParent.insertBefore(footer, originalFooterNextSibling);
+            originalFooterParent = null;
+            originalFooterNextSibling = null;
+            }
+        };
+
+        window.addEventListener('resize', function(){
+            if (window.innerWidth > 767 && footer && menu && menu.contains(footer)) {
+        
+            if (originalFooterParent) {
+                originalFooterParent.insertBefore(footer, originalFooterNextSibling);
+                originalFooterParent = null;
+                originalFooterNextSibling = null;
+            } else {
+                document.body.appendChild(footer);
+            }
+            menu.classList.remove('active');
+            document.body.classList.remove('no-scroll');
+            if (burger) burger.classList.remove('active');
+            }
+        });
+        function moveFooterToMenu() {
+            if (window.innerWidth <= 767) {
+                if (footer && !menu.contains(footer)) {
+                    menu.appendChild(footer);
+                }
+            } else {
+                const main = document.querySelector('main');
+                if (footer && main && !main.nextSibling) {
+                    main.parentNode.insertBefore(footer, main.nextSibling);
+                }
+            }
+        }
+
+        moveFooterToMenu();
+        window.addEventListener('resize', moveFooterToMenu);
+        //END NEW CHANGES
+    })();
+</script>
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WTD484JM"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- /Google Tag Manager (noscript) -->
+
+<!-- Yandex.Metrika (noscript) -->
+<noscript>
+    <div>
+        <img src="https://mc.yandex.ru/watch/99292284" style="position:absolute; left:-9999px;" alt="" />
+    </div>
+</noscript>
+<!-- /Yandex.Metrika (noscript) -->
+
+<script>
+(function () {
+    function loadGoogleTagManager() {
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l !== 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WTD484JM');
+    }
+
+    function loadYandexMetrika() {
+        (function (m, e, t, r, i, k, a) {
+            m[i] = m[i] || function () {
+                (m[i].a = m[i].a || []).push(arguments);
+            };
+            m[i].l = 1 * new Date();
+            for (var j = 0; j < document.scripts.length; j++) {
+                if (document.scripts[j].src === r) {
+                    return;
+                }
+            }
+            k = e.createElement(t);
+            a = e.getElementsByTagName(t)[0];
+            k.async = 1;
+            k.src = r;
+            a.parentNode.insertBefore(k, a);
+        })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
+
+        ym(99292284, 'init', {
+            clickmap: true,
+            trackLinks: true,
+            accurateTrackBounce: true,
+            webvisor: true,
+        });
+    }
+
+    function loadAnalytics() {
+        loadGoogleTagManager();
+        loadYandexMetrika();
+    }
+
+    if ('requestIdleCallback' in window) {
+        requestIdleCallback(loadAnalytics, { timeout: 4000 });
+    } else {
+        window.addEventListener('load', function () {
+            setTimeout(loadAnalytics, 0);
+        });
+    }
+})();
+</script>

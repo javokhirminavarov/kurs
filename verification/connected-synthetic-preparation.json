@@ -1,0 +1,54 @@
+﻿{
+  "data_kind": "synthetic",
+  "runs": [
+    {
+      "id": 19,
+      "source_id": "synthetic-a",
+      "idempotency_key": "demo-2026-12-02T07:50:22.606973+00:00",
+      "input_identity": "da5f1dfc41874e8b6d97000b695c0a2e6fa9f2b79e8f635b0bacf18f948115d9",
+      "started_at": "2026-12-02T07:50:22.629978+00:00",
+      "finished_at": "2026-12-02T07:50:22.649455+00:00",
+      "retrieved_at": "2026-12-02T07:50:22.629978+00:00",
+      "mode": "synthetic",
+      "status": "success",
+      "failure_reason": null,
+      "body_hash": "a1f8eb90aba425a05c5a42bda82f2bbb94d6ef253b75454bf9e07a4dd9535eee",
+      "price_hash": "748bee18dd2cf7c3ae81f397d00dfcb299a2f4fdfb0aed49d45eece7443220c4",
+      "observation_count": 1,
+      "recovery_count": 0
+    },
+    {
+      "id": 20,
+      "source_id": "synthetic-b",
+      "idempotency_key": "demo-2026-12-02T07:50:22.606973+00:00",
+      "input_identity": "809f3147a99fea30f2b9cb86e951f82f03431c07c900d298b14dfc8463fc43ee",
+      "started_at": "2026-12-02T07:50:22.676653+00:00",
+      "finished_at": "2026-12-02T07:50:22.690661+00:00",
+      "retrieved_at": "2026-12-02T07:50:22.676653+00:00",
+      "mode": "synthetic",
+      "status": "success",
+      "failure_reason": null,
+      "body_hash": "fd443a6526963234c656578cf4ca99d01dd50150fb393ca7ca117fdf20833337",
+      "price_hash": "74cf5a17bdbbb5a82bdaf49006fb941d2e10bb59f578180ac098c73ba814900e",
+      "observation_count": 1,
+      "recovery_count": 0
+    },
+    {
+      "id": 21,
+      "source_id": "synthetic-c",
+      "idempotency_key": "demo-2026-12-02T07:50:22.606973+00:00",
+      "input_identity": "e2b2bb657bd9c0c32a0d8511aca081b2bc6ba22a4f4a90502dfaa5fbcd21534b",
+      "started_at": "2026-12-02T07:50:22.712655+00:00",
+      "finished_at": "2026-12-02T07:50:22.732655+00:00",
+      "retrieved_at": "2026-12-02T07:50:22.712655+00:00",
+      "mode": "synthetic",
+      "status": "success",
+      "failure_reason": null,
+      "body_hash": "3fd905b9b49db29ef2276a1a225f5772f78f651978408e15919b5a96e5b9ae42",
+      "price_hash": "f74a0287757f2dc1ff7bb944e9df640c9363111a3a0f8865dbf144c5a3067d1f",
+      "observation_count": 1,
+      "recovery_count": 0
+    }
+  ],
+  "snapshot_id": "57e57a42-a627-49af-8084-e2700cc49c2a"
+}

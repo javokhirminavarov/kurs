@@ -1,0 +1,14 @@
+{
+  "key": "rates-70",
+  "url": "https://octobank.uz/jismoniy-shaxslarga/kurs-v-otdelenii",
+  "retrieval_started_at": "2026-12-01T14:30:30.076214+00:00",
+  "status": 200,
+  "final_url": "https://octobank.uz/jismoniy-shaxslarga/kurs-v-otdelenii",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:30 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "afd42425deb5e22a3dc14966db302d1ce912e70303e5b2a9b32229e8f45acdb1",
+  "bytes": 129865,
+  "retrieved_at": "2026-12-01T14:30:30.911052+00:00"
+}

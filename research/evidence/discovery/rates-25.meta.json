@@ -1,0 +1,14 @@
+{
+  "key": "rates-25",
+  "url": "https://www.xb.uz/page/valyuta-ayirboshlash",
+  "retrieval_started_at": "2026-12-01T14:30:27.727083+00:00",
+  "status": 200,
+  "final_url": "https://www.xb.uz/page/valyuta-ayirboshlash",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:28 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "f010c4740e658e2a4eb5a7563f8b77af302640d1d676aa3debe87b939e02f388",
+  "bytes": 100429,
+  "retrieved_at": "2026-12-01T14:30:28.068286+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "cbu-77",
+  "url": "https://brb.uz/",
+  "retrieval_started_at": "2026-12-01T14:29:17.270912+00:00",
+  "status": 200,
+  "final_url": "https://brb.uz/",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:19 GMT",
+  "last_modified": "Tue, 01 Dec 2026 12:57:46 GMT",
+  "retry_after": null,
+  "sha256": "32943b1ca3f0a0fc85a89895bc482b52b0473a1fdd04c3cf45b8b52d5c0f444a",
+  "bytes": 300598,
+  "retrieved_at": "2026-12-01T14:29:19.026074+00:00"
+}

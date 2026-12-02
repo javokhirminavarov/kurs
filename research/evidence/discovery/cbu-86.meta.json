@@ -1,0 +1,14 @@
+{
+  "key": "cbu-86",
+  "url": "https://www.tbcbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:27.618276+00:00",
+  "status": 200,
+  "final_url": "https://tbcbank.uz/",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:28 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "0bd17cd73d14f3047481373719e77129ac68f0ce87a188aa5c3db014a890869b",
+  "bytes": 433184,
+  "retrieved_at": "2026-12-01T14:29:28.685137+00:00"
+}

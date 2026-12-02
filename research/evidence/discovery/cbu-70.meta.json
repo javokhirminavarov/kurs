@@ -1,0 +1,14 @@
+{
+  "key": "cbu-70",
+  "url": "https://www.octobank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:24.869951+00:00",
+  "status": 200,
+  "final_url": "https://octobank.uz/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:27 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "62d2276af4a852374cfd5c15bb13500e71b83aa136f005247e93d4063c119f7c",
+  "bytes": 216096,
+  "retrieved_at": "2026-12-01T14:29:27.571499+00:00"
+}

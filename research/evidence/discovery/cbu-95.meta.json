@@ -1,0 +1,14 @@
+{
+  "key": "cbu-95",
+  "url": "https://www.saderatbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:30.859400+00:00",
+  "status": 200,
+  "final_url": "https://saderatbank.uz/",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:31 GMT",
+  "last_modified": "Tue, 01 Dec 2026 02:48:05 GMT",
+  "retry_after": null,
+  "sha256": "6b6e8873621b9dd22e1bcfcc419d6c220ae1761ad4000c2035b17deb26d1ccd3",
+  "bytes": 192067,
+  "retrieved_at": "2026-12-01T14:29:31.706548+00:00"
+}

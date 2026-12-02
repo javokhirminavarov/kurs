@@ -1,0 +1,14 @@
+{
+  "key": "rates-5",
+  "url": "https://www.kdb.uz/uz/interactive-services/exchange-rates",
+  "retrieval_started_at": "2026-12-01T14:30:31.053197+00:00",
+  "status": 200,
+  "final_url": "https://www.kdb.uz/uz/interactive-services/exchange-rates",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:31 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "2ebca0ab7fd51fd931d4dbd91595e27a92f0cafbde37b8b75f9aea6143a9d5c5",
+  "bytes": 45420,
+  "retrieved_at": "2026-12-01T14:30:31.249202+00:00"
+}

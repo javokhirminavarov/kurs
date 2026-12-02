@@ -1,0 +1,14 @@
+{
+  "key": "branches-64",
+  "url": "https://hamkorbank.uz/physical/currency-exchange-offices/",
+  "retrieval_started_at": "2026-12-01T14:30:32.036018+00:00",
+  "status": 200,
+  "final_url": "https://hamkorbank.uz/physical/currency-exchange-offices/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:32 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "e38219910ede77582ed620829e1d3737eb1298cddc1b4665ab7de58e3f1cce19",
+  "bytes": 192113,
+  "retrieved_at": "2026-12-01T14:30:32.889784+00:00"
+}

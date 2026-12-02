@@ -1,0 +1,14 @@
+{
+  "key": "rates-1",
+  "url": "https://ziraatbank.uz/ru/exchange-rates",
+  "retrieval_started_at": "2026-12-01T14:31:52.391496+00:00",
+  "status": 200,
+  "final_url": "https://ziraatbank.uz/ru/exchange-rates",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:54 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "eab33722820887d39389ef5b7d903df3773585bbd37240a5fe3399d465eb3a66",
+  "bytes": 56659,
+  "retrieved_at": "2026-12-01T14:31:55.071762+00:00"
+}

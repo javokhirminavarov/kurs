@@ -1,0 +1,86 @@
+[
+  {
+    "selector": "h1",
+    "color": "rgb(20, 38, 61)",
+    "background": "rgb(245, 247, 250)",
+    "ratio": 14.24
+  },
+  {
+    "selector": ".page-heading>p:last-child",
+    "color": "rgb(94, 110, 131)",
+    "background": "rgb(245, 247, 250)",
+    "ratio": 4.85
+  },
+  {
+    "selector": ".coverage",
+    "color": "rgb(94, 110, 131)",
+    "background": "rgb(245, 247, 250)",
+    "ratio": 4.85
+  },
+  {
+    "selector": ".basis-note",
+    "color": "rgb(94, 110, 131)",
+    "background": "rgb(245, 247, 250)",
+    "ratio": 4.85
+  },
+  {
+    "selector": ".best-total",
+    "color": "rgb(20, 38, 61)",
+    "background": "rgb(236, 253, 245)",
+    "ratio": 14.5
+  },
+  {
+    "selector": ".winner-names",
+    "color": "rgb(4, 120, 87)",
+    "background": "rgb(236, 253, 245)",
+    "ratio": 5.21
+  },
+  {
+    "selector": ".summary-label",
+    "color": "rgb(4, 120, 87)",
+    "background": "rgb(236, 253, 245)",
+    "ratio": 5.21
+  },
+  {
+    "selector": ".supporting-label",
+    "color": "rgb(83, 107, 97)",
+    "background": "rgb(236, 253, 245)",
+    "ratio": 5.47
+  },
+  {
+    "selector": ".summary-bottom",
+    "color": "rgb(82, 108, 96)",
+    "background": "rgb(236, 253, 245)",
+    "ratio": 5.43
+  },
+  {
+    "selector": ".bank-name strong",
+    "color": "rgb(20, 38, 61)",
+    "background": "rgb(241, 252, 247)",
+    "ratio": 14.56
+  },
+  {
+    "selector": ".bank-result>span",
+    "color": "rgb(94, 110, 131)",
+    "background": "rgb(241, 252, 247)",
+    "ratio": 4.96
+  },
+  {
+    "selector": ".demo-label",
+    "color": "rgb(82, 97, 118)",
+    "background": "rgb(248, 250, 252)",
+    "ratio": 6.03
+  },
+  {
+    "selector": ".main-nav .active",
+    "color": "rgb(4, 120, 87)",
+    "background": "rgb(255, 255, 255)",
+    "ratio": 5.48
+  },
+  {
+    "selector": ".reference-section>p",
+    "color": "rgb(83, 100, 121)",
+    "background": "rgb(245, 247, 250)",
+    "ratio": 5.64
+  }
+]

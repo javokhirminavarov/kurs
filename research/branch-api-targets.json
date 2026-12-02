@@ -1,0 +1,5 @@
+{
+  "branches-81-json": "https://ofb.uz/api/collections/locations/entries?filter[site]=uz&fields=id,title,coords,location_type,slug,excerpt_bard,default_option,parent,point_type,phone,city,street,house,metro,work_day_first,work_day_last,work_day_start,work_day_end,work_aday_start,work_aday_end,client_category,code_cbu,branch_internal_number,transfer_time,website,processing_center&limit=2000",
+  "branches-75-js": "https://www.infinbank.com/locations/js/app-test.78ff6ccd.js",
+  "rates-91": "https://hayotbank.uz/main/exchange-rate/individual"
+}

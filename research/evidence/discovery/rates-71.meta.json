@@ -1,0 +1,14 @@
+{
+  "key": "rates-71",
+  "url": "https://www.abbdavr-bank.uz/uz/exchange-rate",
+  "retrieval_started_at": "2026-12-01T14:30:28.167896+00:00",
+  "status": 200,
+  "final_url": "https://www.abbdavr-bank.uz/uz/exchange-rate",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:28 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "48c3a15f518e2cc3356b08f502e1aefd3f3bf4cea0dde66ea3ef36bf04360aca",
+  "bytes": 326169,
+  "retrieved_at": "2026-12-01T14:30:29.340904+00:00"
+}

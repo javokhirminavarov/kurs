@@ -1,0 +1,49 @@
+{
+  "mode": "disabled",
+  "normal_database_users": 0,
+  "normal_database_events": 0,
+  "real_source_policies": [
+    {
+      "id": "cbu",
+      "distribution": "reference_only"
+    },
+    {
+      "id": "infinbank",
+      "distribution": "research_only"
+    },
+    {
+      "id": "kapitalbank",
+      "distribution": "research_only"
+    },
+    {
+      "id": "ofb",
+      "distribution": "research_only"
+    }
+  ],
+  "http": {
+    "8000": 200,
+    "5173": 200,
+    "5174": 200,
+    "5175": 200
+  },
+  "worker": {
+    "workers": [
+      {
+        "id": "11e4c69d-d143-4866-a962-f67b068a6d0a",
+        "status": "stopped",
+        "delivery_mode": "disabled",
+        "heartbeat_at": "2026-12-02 09:27:42.803025+00:00",
+        "last_error": null,
+        "fresh": true
+      }
+    ],
+    "outbox": [],
+    "reasons": []
+  },
+  "after_verification": {
+    "user_requested_background_sessions_stopped": true,
+    "api_and_frontend_processes_stopped": true,
+    "postgresql_left_running": true,
+    "delivery_mode": "disabled"
+  }
+}

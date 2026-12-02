@@ -1,0 +1,14 @@
+{
+  "key": "ofb",
+  "url": "https://ofb.uz/kursy-valyut",
+  "retrieval_started_at": "2026-12-01T14:45:48.472215+00:00",
+  "status": 200,
+  "final_url": "https://ofb.uz/kursy-valyut",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:45:49 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "9cc6f2278d65c85421ddb516151f2334bedfedf8e49065a5086d2112fe1fc771",
+  "bytes": 693077,
+  "retrieved_at": "2026-12-01T14:45:50.043491+00:00"
+}

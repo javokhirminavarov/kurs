@@ -1,0 +1,14 @@
+{
+  "key": "cbu-64",
+  "url": "https://www.hamkorbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:28.979740+00:00",
+  "status": 200,
+  "final_url": "https://hamkorbank.uz/",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:30 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "7c17610ce60e98a77d0f53297ce61e9abd9b67aa658fef28d04d6fd57e6d08fe",
+  "bytes": 1032017,
+  "retrieved_at": "2026-12-01T14:29:31.838880+00:00"
+}

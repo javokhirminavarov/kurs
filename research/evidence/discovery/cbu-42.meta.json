@@ -1,0 +1,8 @@
+{
+  "key": "cbu-42",
+  "url": "https://www.garantbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:26.641588+00:00",
+  "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+  "status": null,
+  "retrieved_at": "2026-12-01T14:29:48.626920+00:00"
+}

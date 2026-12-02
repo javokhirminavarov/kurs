@@ -1,0 +1,6 @@
+{
+  "connected_has_no_demo_storage": true,
+  "connected_has_no_test_signing_secret": true,
+  "demo_has_no_account_endpoint": true,
+  "connected_has_status_ui": true
+}

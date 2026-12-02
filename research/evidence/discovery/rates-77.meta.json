@@ -1,0 +1,14 @@
+{
+  "key": "rates-77",
+  "url": "https://brb.uz/valyutalar-kursi",
+  "retrieval_started_at": "2026-12-01T14:30:27.728084+00:00",
+  "status": 200,
+  "final_url": "https://brb.uz/valyutalar-kursi",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:28 GMT",
+  "last_modified": "Tue, 01 Dec 2026 13:06:26 GMT",
+  "retry_after": null,
+  "sha256": "2d3cd72bdd3f301c078d5b6a6d877ad22de5427470e008d7ef48b47809a1b0c6",
+  "bytes": 247372,
+  "retrieved_at": "2026-12-01T14:30:28.093683+00:00"
+}

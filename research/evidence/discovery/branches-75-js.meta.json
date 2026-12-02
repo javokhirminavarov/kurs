@@ -1,0 +1,14 @@
+{
+  "key": "branches-75-js",
+  "url": "https://www.infinbank.com/locations/js/app-test.78ff6ccd.js",
+  "retrieval_started_at": "2026-12-01T14:34:28.032850+00:00",
+  "status": 200,
+  "final_url": "https://www.infinbank.com/locations/js/app-test.78ff6ccd.js",
+  "content_type": "application/javascript",
+  "http_date": "Tue, 01 Dec 2026 14:34:28 GMT",
+  "last_modified": "Fri, 24 Jan 2025 09:17:13 GMT",
+  "retry_after": null,
+  "sha256": "10f90edef4d9d1bdd3c95ec80c9eb4fdb9a30d9fc193045d0c7b5cd198cab74c",
+  "bytes": 29504,
+  "retrieved_at": "2026-12-01T14:34:28.318615+00:00"
+}

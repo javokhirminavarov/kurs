@@ -1,0 +1,1881 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="utf-8">
+<link rel="apple-touch-icon" sizes="180x180" href="https://www.tengebank.uz/themes/halyk/assets/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.tengebank.uz/themes/halyk/assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://www.tengebank.uz/themes/halyk/assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="https://www.tengebank.uz/themes/halyk/assets/favicon/site.webmanifest">
+<link rel="mask-icon" href="https://www.tengebank.uz/themes/halyk/assets/favicon/safari-pinned-tab.svg" color="#00805f">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="user-scalable=no, initial-scale=1.0, maximum-scale=1.0, width=device-width">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+
+
+<link rel="preload" as="style" href="https://www.tengebank.uz/themes/halyk/assets/static/css/fonts.css?ver=2"/>
+<link rel="preload" href="https://www.tengebank.uz/themes/halyk/assets/fonts/Manrope-ExtraLight.woff2" as="font" crossorigin/>
+<link rel="preload" href="https://www.tengebank.uz/themes/halyk/assets/fonts/Manrope-Regular.woff2" as="font" crossorigin/>
+<link rel="preload" href="https://www.tengebank.uz/themes/halyk/assets/fonts/Manrope-Bold.woff2" as="font" crossorigin/>
+<link rel="preload" href="https://www.tengebank.uz/themes/halyk/assets/fonts/Manrope-SemiBold.woff2" as="font" crossorigin/>
+<link rel="preload" href="https://www.tengebank.uz/themes/halyk/assets/fonts/Manrope-ExtraBold.woff2" as="font" crossorigin/>
+<link rel="preload" href="https://www.tengebank.uz/themes/halyk/assets/fonts/Manrope-Medium.woff2" as="font" crossorigin/>
+<link rel="preload" href="https://www.tengebank.uz/themes/halyk/assets/fonts/Manrope-Light.woff2" as="font" crossorigin/>
+<link rel="preconnect" href="https://back.halykbank.kz" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" media="screen" href="https://www.tengebank.uz/themes/halyk/assets/static/css/fonts.css?ver=2"/>
+<link rel="stylesheet" media="screen" href="https://www.tengebank.uz/themes/halyk/assets/css/app.css?v=1782815853"/>    <link rel="stylesheet" href="https://www.tengebank.uz/plugins/renatio/formbuilder/assets/css/form.css?v=1" />
+    <title></title>
+<meta name="title" content="">
+<meta name="description" content="">
+<meta name="keywords" content="">
+<link rel="canonical" href="https://www.tengebank.uz">
+<meta name="robots" content="index, follow">
+
+
+
+    <meta property="og:title" content="">
+    <meta property="og:description" content="">
+    <meta property="og:site_name" content="">
+    <meta property="og:url" content="https://www.tengebank.uz">
+
+    
+    
+    
+    <meta name="twitter:description" content="">
+    <meta name="twitter:title" content="">
+            <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K8L7S2FC');</script>
+<!-- End Google Tag Manager -->
+
+<meta name="yandex-verification" content="07bffae07e6c675c" />
+<meta name="google-site-verification" content="50ROLplgZoResSNdi_ysASaZiSobPge3y8qiDvZuwRw" />
+    
+    
+            <link rel="alternate" hreflang="en" href="https://www.tengebank.uz/en/"/>
+        <link rel="alternate" hreflang="kk" href="https://www.tengebank.uz/kz/"/>
+        <link rel="alternate" hreflang="x-default" href="https://www.tengebank.uz/"/>
+    </head>
+
+<body data-template="mainpage" data-twig="/">
+<!--[if lt IE 10]>
+<p class="browserupgrade">
+    You are using an <strong>outdated</strong> browser.
+    Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.
+</p>
+<![endif]-->
+<!-- .wrapper -->
+<div class="wrapper">
+    <div class="wrapper-in">
+                <!-- .header -->
+<header class="fixed inset-x-0 z-50 top-0 bg-white">
+    <div class="py-4" x-data="bvi()" x-cloak x-show="visible">
+  <div class="container">
+    <div class="flex items-center justify-between <md:flex-col <md:items-start">
+      <div class="inline-flex items-center uppercase <md:justify-between <md:w-full <md:mb-4">
+        <div class="text-lg font-semibold mr-4">SHRIFT O'LCHAMI:</div>
+        <div class="inline-flex">
+          <a href="#" @click.prevent="font = 16" :class="{'bg-gray-800 text-white': font == 16}" class="not-hf w-10 h-10 flex-xy">A</a>
+          <a href="#" @click.prevent="font = 18" :class="{'bg-gray-800 text-white': font == 18}" class="not-hf w-10 h-10 flex-xy text-lg">A</a>
+          <a href="#" @click.prevent="font = 20" :class="{'bg-gray-800 text-white': font == 20}" class="not-hf w-10 h-10 flex-xy text-xl">A</a>
+        </div>
+      </div>
+      <div class="inline-flex items-center uppercase <md:justify-between <md:w-full <md:mb-4">
+        <div class="text-lg font-semibold mr-4">SAYT RANGI:</div>
+        <div class="inline-flex not-dark">
+          <a href="#" @click.prevent="white()" :class="{'shadow-md': cl == 'white'}" class="not-hf w-10 h-10 flex-xy bg-white text-black">Ц</a>
+          <a href="#" @click.prevent="black()" :class="{'shadow-md': cl == 'black'}" class="not-hf w-10 h-10 flex-xy text-lg bg-black text-white">Ц</a>
+          <a href="#" @click.prevent="multi()" :class="{'shadow-md': cl == 'multi'}" class="not-hf w-10 h-10 flex-xy text-xl bg-primary text-white">Ц</a>
+        </div>
+      </div>
+      <div class="inline-flex items-center uppercase text-sm <md:mb-4 _js-bvi-filter">
+        <div>
+          <label class="checkbox">
+            <input type="checkbox" name="asd" x-model="hideImg" checked="" >
+            <div class="checkbox-inner">
+              <span>RASMLARNI KO'RSATISH</span>
+            </div>
+          </label>
+          <a href="#"
+            class="inline-flex items-center justify-center text-sm"
+            @click="$store.modal.show({ name: '.modal-bvi', event: $event })"
+          >
+            <span class="mr-1.5 text-primary text-[24px]"><i class="icon icon-volume"></i></span>
+            Ovozli yordamchi
+          </a>
+        </div>
+      </div>
+      <div class="inline-flex items-center uppercase  <md:w-full _js-bvi-filter">
+        <a href="#" @click.prevent="$store.bvi.toggle()" class="btn btn-hollow <md:w-full">ODDIY VERSIYA</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal modal-bvi _js-bvi-filter"
+  x-data
+    x-show.transition.opacity.duration.500ms="$store.modal.isOpened.includes('.modal-bvi')"
+  x-cloak
+>
+  <div class="modal-dialog max-w-[768px]">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" @click="$store.modal.hide({ name: '.modal-bvi', event: $event })"><span><i class="icon icon-close"></i></span></button>
+      </div>
+      <div class="modal-body p-6">
+        <div class="text-3xl font-semibold pb-3 mb-6 border-b border-black">Ovozli yordamchi</div>
+        <div class="content-inner-editer">
+          <p>SAYTDA OVOZLI YORDAMCHI MAVJUD</p>
+          <p>matnni tanlashingiz va ovoz balandligi tugmasini bosishingiz kerak</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>    
+<div class="shadow-md <md:hidden _js-bvi-filter" x-data>
+    <div class="container">
+      <div class="flex items-center -gw">
+        <div class="w-2/12 gw">
+          <a href="https://www.tengebank.uz">
+                            <img src="https://www.tengebank.uz/storage/app/uploads/public/6ae/c74/02a/6aec7402aa380240553249.svg" alt="logo">
+                        </a>
+        </div>
+        <div class="w-10/12 gw">
+          <div class="flex items-center justify-between border-b border-gray-50 py-2.5">
+            <div class="">
+
+<!-- nav-main -->
+<div class="text-sm text-gray-600 whitespace-nowrap">
+    <ul class="flex -mx-2">
+                          <li class="px-2"><a href="https://www.tengebank.uz" class=" text-primary ">Jismoniy shaxslarga</a></li>
+                                    <li class="px-2"><a href="https://www.tengebank.uz/business" class="">Yuridik shaxslarga</a></li>
+                                    <li class="px-2"><a href="https://www.tengebank.uz/organizations/korrespondentskie-otnosheniya" class="">Moliyaviy tashkilotlarga</a></li>
+                                                    <li class="px-2"><a href="https://www.tengebank.uz/about/press_center" class="">Bank haqida</a></li>
+                    </ul>
+</div><!-- end nav-main -->
+</div>
+            <div class="flex items-center">
+
+              <div class="inline-flex items-center">
+  <a href="https://www.tengebank.uz/map/atm" class="inline-flex items-center text-sm">
+    <span class="mr-1 text-primary"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 58">
+<path id="pin" fill-rule="evenodd" clip-rule="evenodd" d="M17.8585 11.3622V11.3151C17.9528 10.8913 18 10.4517 18 9.99651C18 6.6843 15.2949 4 11.9921 4C8.68938 4 6 6.7 6 9.99651C6 10.4047 6.04718 10.8128 6.12582 11.2209C6.14155 11.2523 6.14155 11.268 6.14155 11.2994C6.73919 13.968 10.671 18.0808 12.0079 19.4151C13.3447 18.0808 17.2608 13.968 17.8585 11.3622ZM9.42578 9.83994C9.42578 8.42594 10.5758 7.26147 12.0091 7.26147C13.4425 7.26147 14.5925 8.40931 14.5925 9.83994C14.5925 11.2706 13.4258 12.4184 12.0091 12.4184C10.5925 12.4184 9.42578 11.2539 9.42578 9.83994Z" fill="currentColor"/>
+</g>
+</svg>
+</span>
+    Bank xaritada
+  </a>
+</div>              <div class="mx-6 inline-flex items-center">
+                <a href="#" class="inline-flex items-center text-sm" x-data @click.prevent="$store.bvi.toggle()">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 12.0131C11.105 10.6801 12.895 10.6801 14 12.0131" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.82842 9.17157C10.3905 10.7337 10.3905 13.2663 8.82842 14.8284C7.26632 16.3905 4.73366 16.3905 3.17157 14.8284C1.60947 13.2663 1.60947 10.7337 3.17157 9.17157C4.73368 7.60947 7.26633 7.60947 8.82842 9.17157" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.8284 9.17157C22.3905 10.7337 22.3905 13.2663 20.8284 14.8284C19.2663 16.3905 16.7337 16.3905 15.1716 14.8284C13.6095 13.2663 13.6095 10.7337 15.1716 9.17157C16.7337 7.60947 19.2663 7.60947 20.8284 9.17157" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 12H1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 12H22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+                </a>
+              </div>
+              <a href="tel:1245 (24/7)" class="inline-flex items-center text-sm mr-6"><span class="text-primary text-[24px]"><i class="icon icon-phone"></i></span></a>
+              <div class="inline-flex items-center mr-6"><div class="relative" x-data="{isOpen: false}">
+  <div class="bg-gray-100 rounded flex items-center py-1 pl-2 cursor-pointer border border-solid border-transparent border-b-0
+  pr-8 h-8" @click="isOpen = !isOpen" :class="{' !border-gray-100 rounded-b-none': isOpen}">
+    <div class="text-sm pr-1">O&#039;zb</div>
+    <span class=" absolute right-2 top-1/2 transform -translate-y-1/2  duration-200 ease-in-out  w-6 h-6" :class="{'rotate-180': isOpen}">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M17 10L12 15L7 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+            </span>
+  </div>
+  <ul class="bg-gray-100 absolute top-full inset-x-0 border border-solid border-gray-100 border-t-0 rounded-b px-2 pb-2 z-[100] <md:pb-[5px]" x-cloak x-show="isOpen">
+        <li class="text-sm  mt-1 mb-1.5 last:mb-0"><a href="https://www.tengebank.uz/ru" >Рус</a></li>
+        <li class="text-sm  mt-1 mb-1.5 last:mb-0"><a href="https://www.tengebank.uz/en" >Eng</a></li>
+      </ul>
+</div></div>
+                            <div class="inline-flex items-center relative cursor-pointer h-[32px] px-3 bg-green-50 text-primary rounded-[5px]" 
+                x-data="{openEntrance: false}"
+                @click="openEntrance = !openEntrance">
+                Kirish
+                <div class="absolute w-[450px] z-[10] top-[44px] right-0" x-cloak x-show="openEntrance" @click.stop @click.outside="openEntrance = false">
+                  <div>
+                    <div class="p-10 bg-white text-black max-w-[450px] rounded-3xl md:shadow-[0_4px_24px_0_rgba(0,0,0,0.10)]">
+                      <div class="flex justify-between items-center gap-6">
+                        <div class="text-3xl font-semibold <md:pl-2 <md:text-2xl <md:font-bold">
+                            Kirish
+                        </div>
+                        <button type="button" class="relative text-[24px]" @click.stop="openEntrance = false">
+                            <div class="inline-flex items-center justify-center w-6 h-6 text-gray-400 <md:hidden">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 4L20 20" stroke="black" stroke-width="2" stroke-linecap="round"/>
+<path d="M20 4L4 20" stroke="black" stroke-width="2" stroke-linecap="round"/>
+</svg>
+                            </div>
+                            <div class="inline-flex items-center justify-center w-[30px] h-[30px] text-gray-400 md:hidden">
+                                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="30" height="30" rx="15" fill="#F1F2F6"/>
+<path d="M9.92188 20.4531C9.79167 20.3229 9.70573 20.1719 9.66406 20C9.6224 19.8229 9.6224 19.6484 9.66406 19.4766C9.70573 19.3047 9.78906 19.1562 9.91406 19.0312L13.5781 15.3672L9.91406 11.7109C9.78906 11.5859 9.70573 11.4375 9.66406 11.2656C9.6224 11.0938 9.6224 10.9219 9.66406 10.75C9.70573 10.5729 9.79167 10.4193 9.92188 10.2891C10.0469 10.1641 10.1953 10.0807 10.3672 10.0391C10.5443 9.99219 10.7188 9.99219 10.8906 10.0391C11.0677 10.0807 11.2188 10.1615 11.3438 10.2812L15 13.9453L18.6641 10.2891C18.7891 10.1641 18.9349 10.0807 19.1016 10.0391C19.2734 9.99219 19.4453 9.99219 19.6172 10.0391C19.7943 10.0807 19.9453 10.1667 20.0703 10.2969C20.2057 10.4219 20.2943 10.5729 20.3359 10.75C20.3776 10.9219 20.3776 11.0938 20.3359 11.2656C20.2943 11.4375 20.2083 11.5859 20.0781 11.7109L16.4297 15.3672L20.0781 19.0312C20.2083 19.1562 20.2943 19.3047 20.3359 19.4766C20.3776 19.6484 20.3776 19.8229 20.3359 20C20.2943 20.1719 20.2057 20.3203 20.0703 20.4453C19.9453 20.5755 19.7943 20.6641 19.6172 20.7109C19.4453 20.7526 19.2734 20.7526 19.1016 20.7109C18.9349 20.6693 18.7891 20.5833 18.6641 20.4531L15 16.7969L11.3438 20.4609C11.2188 20.5807 11.0677 20.6641 10.8906 20.7109C10.7188 20.7526 10.5443 20.7526 10.3672 20.7109C10.1953 20.6641 10.0469 20.5781 9.92188 20.4531Z" fill="currentColor"/>
+</svg>
+                            </div>
+                        </button>
+                      </div>
+                      <div class="mt-6 flex flex-col <md:mt-2" x-data="{tabOpen: 'tab-1'}">
+                        <ul class="flex items-center justify-center p-[3px] mb-3 gap-1 <md:mb-4">
+                                                        <li class="w-6/12">
+                                <a href="#" class="inline-flex items-center justify-center rounded-[10px] text-sm font-medium px-3 py-2 text-gray-700"
+                                    @click.prevent="tabOpen = 'tab-1'"
+                                    :class="{'bg-primary !text-white hover:bg-green-600' : tabOpen == 'tab-1'}">
+                                    Jismoniy shaxslar uchun
+                                </a>
+                            </li>
+                                                        <li class="w-6/12">
+                                <a href="#" class="inline-flex items-center justify-center rounded-[10px] text-sm font-medium px-3 py-2 text-gray-700"
+                                    @click.prevent="tabOpen = 'tab-2'"
+                                    :class="{'bg-primary !text-white hover:bg-green-600' : tabOpen == 'tab-2'}">
+                                    Yuridik shaxslar uchun
+                                </a>
+                            </li>
+                                                    </ul>
+                                                <div x-show="tabOpen == 'tab-1'">
+                            <a href="https://apps.apple.com/us/app/tenge24/id1586139053" class="p-4 border border-gray-100 bg-gray-50 flex items-center justify-between gap-3 rounded-xl">
+                                <div>
+                                    <div class="text-lg font-bold mb-3">
+                                        Jismoniy shaxslar uchun
+                                    </div>
+                                    <div class="text-gray-600 text-sm font-medium">
+                                        Jismoniy shaxslar uchun mobil ilova
+                                    </div>
+                                </div>
+                                <div class="inlin-flex items-center justiyf-center w-8 h-8 rounded-full <md:hidden" :class="tabOpen === 'tab-1' ? 'text-[#2AA65C]' : 'text-primary'">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="16" cy="16" r="16" fill="currentColor"/>
+<path d="M21.7071 16.7071C22.0976 16.3166 22.0976 15.6834 21.7071 15.2929L15.3431 8.92893C14.9526 8.53841 14.3195 8.53841 13.9289 8.92893C13.5384 9.31946 13.5384 9.95262 13.9289 10.3431L19.5858 16L13.9289 21.6569C13.5384 22.0474 13.5384 22.6805 13.9289 23.0711C14.3195 23.4616 14.9526 23.4616 15.3431 23.0711L21.7071 16.7071ZM0 16V17H21V16V15H0V16Z" fill="#FAFAFA"/>
+</svg>
+                                </div>
+                                <div class="inlin-flex items-center justiyf-center w-8 h-8 rounded-full md:hidden" :class="tabOpen === 'tab-1' ? 'text-[#2AA65C]' : 'text-primary'">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 0C24.8366 0 32 7.16344 32 16C32 24.8366 24.8366 32 16 32C7.16344 32 0 24.8366 0 16C0 7.16344 7.16344 0 16 0ZM16.5977 10.0098C16.5007 9.99045 16.4 10.0003 16.3086 10.0381C16.2172 10.076 16.1389 10.1404 16.084 10.2227C16.0292 10.3048 16 10.4013 16 10.5V13H11C10.7348 13 10.4805 13.1055 10.293 13.293C10.1055 13.4805 10 13.7349 10 14V19C10 19.2651 10.1055 19.5195 10.293 19.707C10.4805 19.8945 10.7348 20 11 20H16V22.5C16 22.5987 16.0292 22.6952 16.084 22.7773C16.1389 22.8596 16.2172 22.924 16.3086 22.9619C16.4 22.9997 16.5007 23.0095 16.5977 22.9902C16.6946 22.9709 16.7837 22.9234 16.8535 22.8535L22.8535 16.8535C22.8999 16.8071 22.9368 16.752 22.9619 16.6914C22.9871 16.6307 23 16.5657 23 16.5C23 16.4343 22.9871 16.3693 22.9619 16.3086C22.9368 16.248 22.8999 16.1929 22.8535 16.1465L16.8535 10.1465C16.7837 10.0766 16.6946 10.0291 16.5977 10.0098Z" fill="currentColor"/>
+</svg>
+                                </div>
+                            </a>
+                            <div class="mt-6 flex flex-col items-center px-2 <md:mt-4 <md:py-3">
+                                <div class="text-sm font-medium mb-4">
+                                    Bank xizmatlaridan xavfsiz va qulay foydalanish uchun &quot;Tenge24&quot; mobil ilovasini yuklab oling, ro‘yxatdan o‘ting va foydalaning.
+                                </div>
+                                <picture class="inline-flex items-center justify-center w-[130px] h-[130px] mb-1">
+                                    <img src="https://www.tengebank.uz/storage/app/media/Mainpage/Tenge24_QR.jpg" alt="">
+                                </picture>
+                            </div>
+                        </div>
+                                                <div x-show="tabOpen == 'tab-2'">
+                            <a href="https://business.tengebank.uz/" class="p-4 border border-gray-100 bg-gray-50 flex items-center justify-between gap-3 rounded-xl">
+                                <div>
+                                    <div class="text-lg font-bold mb-3">
+                                        Yuridik shaxslar uchun
+                                    </div>
+                                    <div class="text-gray-600 text-sm font-medium">
+                                        Biznes uchun banking
+                                    </div>
+                                </div>
+                                <div class="inlin-flex items-center justiyf-center w-8 h-8 rounded-full <md:hidden" :class="tabOpen === 'tab-1' ? 'text-[#2AA65C]' : 'text-primary'">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="16" cy="16" r="16" fill="currentColor"/>
+<path d="M21.7071 16.7071C22.0976 16.3166 22.0976 15.6834 21.7071 15.2929L15.3431 8.92893C14.9526 8.53841 14.3195 8.53841 13.9289 8.92893C13.5384 9.31946 13.5384 9.95262 13.9289 10.3431L19.5858 16L13.9289 21.6569C13.5384 22.0474 13.5384 22.6805 13.9289 23.0711C14.3195 23.4616 14.9526 23.4616 15.3431 23.0711L21.7071 16.7071ZM0 16V17H21V16V15H0V16Z" fill="#FAFAFA"/>
+</svg>
+                                </div>
+                                <div class="inlin-flex items-center justiyf-center w-8 h-8 rounded-full md:hidden" :class="tabOpen === 'tab-1' ? 'text-[#2AA65C]' : 'text-primary'">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 0C24.8366 0 32 7.16344 32 16C32 24.8366 24.8366 32 16 32C7.16344 32 0 24.8366 0 16C0 7.16344 7.16344 0 16 0ZM16.5977 10.0098C16.5007 9.99045 16.4 10.0003 16.3086 10.0381C16.2172 10.076 16.1389 10.1404 16.084 10.2227C16.0292 10.3048 16 10.4013 16 10.5V13H11C10.7348 13 10.4805 13.1055 10.293 13.293C10.1055 13.4805 10 13.7349 10 14V19C10 19.2651 10.1055 19.5195 10.293 19.707C10.4805 19.8945 10.7348 20 11 20H16V22.5C16 22.5987 16.0292 22.6952 16.084 22.7773C16.1389 22.8596 16.2172 22.924 16.3086 22.9619C16.4 22.9997 16.5007 23.0095 16.5977 22.9902C16.6946 22.9709 16.7837 22.9234 16.8535 22.8535L22.8535 16.8535C22.8999 16.8071 22.9368 16.752 22.9619 16.6914C22.9871 16.6307 23 16.5657 23 16.5C23 16.4343 22.9871 16.3693 22.9619 16.3086C22.9368 16.248 22.8999 16.1929 22.8535 16.1465L16.8535 10.1465C16.7837 10.0766 16.6946 10.0291 16.5977 10.0098Z" fill="currentColor"/>
+</svg>
+                                </div>
+                            </a>
+                            <div class="mt-6 flex flex-col items-center px-2 <md:mt-4 <md:py-3">
+                                <div class="text-sm font-medium mb-4">
+                                    Biznesingiz uchun onlayn banking
+                                </div>
+                                <picture class="inline-flex items-center justify-center w-[130px] h-[130px] mb-1">
+                                    <img src="https://www.tengebank.uz/storage/app/media/Mainpage/Tenge_business_qr.jpg" alt="">
+                                </picture>
+                            </div>
+                        </div>
+                                              </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+                          </div>
+          </div>
+          <div class="flex items-center justify-between py-1.5 <md:h-auto h-[44px]">
+            <div class="">
+              <div class="">    
+<div class="">
+    <div class="flex -mx-2">
+                        <div class="px-2 group _css-hover-group " >
+            <a href="https://www.tengebank.uz/promo" class="block relative rounded-md py-1 px-1.5 -mx-1.5 group-hover:text-primary
+                            ">
+                Aksiyalar
+                <span class="absolute inset-x-0 top-full h-[12px]"></span>
+                <span class="bg-primary absolute inset-x-0 h-[3px] bottom-[-8px] opacity-0 group-hover:opacity-100"></span>
+            </a>
+                    </div>
+                                <div class="px-2 group _css-hover-group " >
+            <a href="https://www.tengebank.uz/credits" class="block relative rounded-md py-1 px-1.5 -mx-1.5 group-hover:text-primary
+                            ">
+                Kreditlar
+                <span class="absolute inset-x-0 top-full h-[12px]"></span>
+                <span class="bg-primary absolute inset-x-0 h-[3px] bottom-[-8px] opacity-0 group-hover:opacity-100"></span>
+            </a>
+                        <div class="absolute top-full inset-x-0 z-50  _css-hover-group-sub">
+                <div class="absolute top-0 inset-x-0 h-screen bg-black/50"
+                                ></div>
+                <div class="container mt-2 relative z-[1] ">
+                    <div class="-mx-10 rounded-3xl bg-white p-10">
+                        <div class="flex flex-wrap -gw">
+                                                                                            <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/credits/ipoteka" class="text-lg block font-bold pb-3 mb-3 border-b  border-[#E8E8E8]">Ipoteka</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/ipoteka-na-novoe-jilyo" class="text-sm block mb-3 last:mb-0">Yangi turarjoyga ipoteka</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/ipoteka-na-vtorichnoe-zhile" class="text-sm block mb-3 last:mb-0">Ikkilamchi uy-joy uchun ipoteka</a>
+                                                                            </div>
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/credits/avtokredit" class="text-lg block font-bold pb-3 mb-3 border-b  border-[#E8E8E8]">Avtokredit</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/avtokredit-na-novyj-avtomobil" class="text-sm block mb-3 last:mb-0">Yangi avtomobil uchun avtokredit</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/avtokredit-drive" class="text-sm block mb-3 last:mb-0">Avtokredit - Drive Cobalt </a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/avtokredit-drive-plus" class="text-sm block mb-3 last:mb-0">Avtokredit - Drive TRACKER va ONIX</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/avtokredit-drive-damas-20" class="text-sm block mb-3 last:mb-0">Аvtokredit- Drive DAMAS 2.0</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/avtokredit-drive-labo" class="text-sm block mb-3 last:mb-0">Аvtokredit-Drive LABO 2.0</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/avtokredit-roodell-i" class="text-sm block mb-3 last:mb-0">Аvtokredit - «ROODELL»</a>
+                                                                            </div>
+                                                                    </div>
+                                                                <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/credits/mikrozajm" class="text-lg block font-bold pb-3 mb-3 border-b  border-[#E8E8E8]">Mikroqarz</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/mikrozajm-onlajn" class="text-sm block mb-3 last:mb-0">Onlayn mikroqarz</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/pervyj-shag-k-biznesu" class="text-sm block mb-3 last:mb-0">Biznesga birinchi qadam</a>
+                                                                            </div>
+                                                                    </div>
+                                                                <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/credits/dosrochnoe-pogashenie-kredita" class="text-lg block font-bold pb-3 mb-3 border-b  border-[#E8E8E8]">Kreditni muddatidan avval so&#039;ndirish</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/credit/dosrochnoe-pogashenie-kredita" class="text-sm block mb-3 last:mb-0">Kreditni muddatidan avval so’ndirish</a>
+                                                                            </div>
+                                                                    </div>
+                                                                                                                    <div class="w-3/12 gw ml-auto">
+                                <div class="">
+                                    <div class="h-full border border-gray-100 bg-gray-50 rounded-xl flex flex-col">
+                                                                                <div class=""><img src="https://www.tengebank.uz/storage/app/media/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%B7%D0%B0%D0%B9%D0%BC%20600%20600.png" class="rounded-t-xl" alt=""></div>
+                                                                                <div class="p-4 flex-3 flex flex-col justify-between">
+                                            <div class="mb-3">
+                                                <div class="text-lg font-semibold mb-3">Garovsiz onlayn mikroqarz</div>
+                                                <div class="text-sm text-gray-600 min-h-90px">Tenge24 ilovasida 90 mln so&#039;mgacha</div>
+                                            </div>
+                                                                                        <div class="">
+                                                <a href="https://tengebank.uz/credit/mikrozajm-onlajn" class="btn btn-green-light">Batafsil</a>
+                                            </div>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                    </div>
+                                <div class="px-2 group _css-hover-group " >
+            <a href="https://www.tengebank.uz/cards" class="block relative rounded-md py-1 px-1.5 -mx-1.5 group-hover:text-primary
+                            ">
+                Kartalar
+                <span class="absolute inset-x-0 top-full h-[12px]"></span>
+                <span class="bg-primary absolute inset-x-0 h-[3px] bottom-[-8px] opacity-0 group-hover:opacity-100"></span>
+            </a>
+                        <div class="absolute top-full inset-x-0 z-50  _css-hover-group-sub">
+                <div class="absolute top-0 inset-x-0 h-screen bg-black/50"
+                                ></div>
+                <div class="container mt-2 relative z-[1] ">
+                    <div class="-mx-10 rounded-3xl bg-white p-10">
+                        <div class="flex flex-wrap -gw">
+                                                                                            <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/cards/debetovye-karty" class="text-lg block font-bold pb-3 mb-3 border-b  border-[#E8E8E8]">Debet kartalar</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/visa-platinum" class="text-sm block mb-3 last:mb-0">Visa Platinum</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/visa-infinite" class="text-sm block mb-3 last:mb-0">Visa Infinite</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/mastercard-world" class="text-sm block mb-3 last:mb-0">Mastercard World</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/mastercard-black-edition" class="text-sm block mb-3 last:mb-0">Mastercard Black Edition</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/humo" class="text-sm block mb-3 last:mb-0">HUMO</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/uzcard-duo" class="text-sm block mb-3 last:mb-0">Uzcard Duo</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/uzcard-moment-karta-kotoroj-mozhno-polzovatsya-srazu" class="text-sm block mb-3 last:mb-0">UZCARD Moment</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/individual-dizayn-bilan-kartalar" class="text-sm block mb-3 last:mb-0">Individual dizayn bilan kartalar</a>
+                                                                            </div>
+                                                                    </div>
+                                                                <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/cards/7-yoshdan-bolalar-uchun-kartalar" class="text-lg block font-bold pb-3 mb-3 border-b  border-[#E8E8E8]">Bolalar uchun kartalar</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/detskaya-karta" class="text-sm block mb-3 last:mb-0">7 yoshdan bolalar uchun kartalar</a>
+                                                                            </div>
+                                                                    </div>
+                                                                <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/cards/innovacionnyj-pay-service" class="text-lg block font-bold pb-3 mb-3 border-b  border-[#E8E8E8]">Innovatsion to&#039;lov xizmati</a>
+                                                                                                                                                                <a href="https://www.tengebank.uz/card/innovacionnyj-pay-service" class="text-sm block mb-3 last:mb-0">Innovatsion to&#039;lov xizmati</a>
+                                                                            </div>
+                                                                    </div>
+                                                                                                                    <div class="w-3/12 gw ml-auto">
+                                <div class="">
+                                    <div class="h-full border border-gray-100 bg-gray-50 rounded-xl flex flex-col">
+                                                                                <div class=""><img src="https://www.tengebank.uz/storage/app/media/mastercard%20world%20png.png" class="rounded-t-xl" alt=""></div>
+                                                                                <div class="p-4 flex-3 flex flex-col justify-between">
+                                            <div class="mb-3">
+                                                <div class="text-lg font-semibold mb-3">Mastercard World kartasini Tenge Bank istalgan kartomatida chiqaring</div>
+                                                <div class="text-sm text-gray-600 min-h-90px"></div>
+                                            </div>
+                                                                                        <div class="">
+                                                <a href="https://tengebank.uz/card/mastercard-world" class="btn btn-green-light">Batafsil</a>
+                                            </div>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                    </div>
+                                <div class="px-2 group _css-hover-group " >
+            <a href="https://www.tengebank.uz/deposits" class="block relative rounded-md py-1 px-1.5 -mx-1.5 group-hover:text-primary
+                            ">
+                Omonatlar
+                <span class="absolute inset-x-0 top-full h-[12px]"></span>
+                <span class="bg-primary absolute inset-x-0 h-[3px] bottom-[-8px] opacity-0 group-hover:opacity-100"></span>
+            </a>
+                        <div class="absolute top-full inset-x-0 z-50  _css-hover-group-sub">
+                <div class="absolute top-0 inset-x-0 h-screen bg-black/50"
+                                ></div>
+                <div class="container mt-2 relative z-[1] ">
+                    <div class="-mx-10 rounded-3xl bg-white p-10">
+                        <div class="flex flex-wrap -gw">
+                                                                                            <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/deposit/gibkij" class="text-lg block font-bold pb-3 mb-3 border-b  border-transparent">Moslashuvchan</a>
+                                                                            </div>
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/deposit/stabilnyj" class="text-lg block font-bold pb-3 mb-3 border-b  border-transparent">Barqaror</a>
+                                                                            </div>
+                                                                    </div>
+                                                                <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/deposit/vklad-v-inostrannoj-valyute" class="text-lg block font-bold pb-3 mb-3 border-b  border-transparent">Xorijiy valyutada omonat</a>
+                                                                            </div>
+                                                                    </div>
+                                                                <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/deposit/garantirovanie-vseh-vkladov" class="text-lg block font-bold pb-3 mb-3 border-b  border-transparent">Omonatlarni kafolatlash</a>
+                                                                            </div>
+                                                                    </div>
+                                                                                                                    <div class="w-3/12 gw ml-auto">
+                                <div class="">
+                                    <div class="h-full border border-gray-100 bg-gray-50 rounded-xl flex flex-col">
+                                                                                <div class=""><img src="https://www.tengebank.uz/storage/app/media/%D0%B4%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BD%D0%B3.png" class="rounded-t-xl" alt=""></div>
+                                                                                <div class="p-4 flex-3 flex flex-col justify-between">
+                                            <div class="mb-3">
+                                                <div class="text-lg font-semibold mb-3">Qulay onlayn</div>
+                                                <div class="text-sm text-gray-600 min-h-90px">Tenge24 ilovasida ishonchli onlayn omonat oching!</div>
+                                            </div>
+                                                                                        <div class="">
+                                                <a href="https://tengebank.uz/deposit/udoniy-vklad" class="btn btn-green-light">Batafsil</a>
+                                            </div>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                    </div>
+                                <div class="px-2 group _css-hover-group " >
+            <a href="https://www.tengebank.uz/transfers" class="block relative rounded-md py-1 px-1.5 -mx-1.5 group-hover:text-primary
+                            ">
+                O'tkazmalar
+                <span class="absolute inset-x-0 top-full h-[12px]"></span>
+                <span class="bg-primary absolute inset-x-0 h-[3px] bottom-[-8px] opacity-0 group-hover:opacity-100"></span>
+            </a>
+                        <div class="absolute top-full inset-x-0 z-50  _css-hover-group-sub">
+                <div class="absolute top-0 inset-x-0 h-screen bg-black/50"
+                                ></div>
+                <div class="container mt-2 relative z-[1] ">
+                    <div class="-mx-10 rounded-3xl bg-white p-10">
+                        <div class="flex flex-wrap -gw">
+                                                                                            <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/transfer/mezhdunarodnye-perevody-na-schyot" class="text-lg block font-bold pb-3 mb-3 border-b  border-transparent">Hisob raqamga xalqaro pul o&#039;tkazmalari</a>
+                                                                            </div>
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/transfer/perevody-v-kazahstan" class="text-lg block font-bold pb-3 mb-3 border-b  border-transparent">Qozog&#039;istonga o&#039;tkazmalar</a>
+                                                                            </div>
+                                                                    </div>
+                                                                <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/transfer/perevody-v-prilozhenii-halyk" class="text-lg block font-bold pb-3 mb-3 border-b  border-transparent">Halyk ilovasidan o&#039;tkazmalar</a>
+                                                                            </div>
+                                                                    </div>
+                                                                <div class="w-3/12 gw">
+                                                                        <div class="mb-8 last:mb-0">
+                                                                                                                        <a href="https://www.tengebank.uz/transfer/perevody-mezhdu-kartami" class="text-lg block font-bold pb-3 mb-3 border-b  border-transparent">Kartalar o&#039;rtasida o&#039;tkazmalar</a>
+                                                                            </div>
+                                                                    </div>
+                                                                                                                </div>
+                    </div>
+                </div>
+            </div>
+                    </div>
+                                <div class="px-2 group _css-hover-group " >
+            <a href="https://www.tengebank.uz/other/kassovye" class="block relative rounded-md py-1 px-1.5 -mx-1.5 group-hover:text-primary
+                            ">
+                To'lovlar
+                <span class="absolute inset-x-0 top-full h-[12px]"></span>
+                <span class="bg-primary absolute inset-x-0 h-[3px] bottom-[-8px] opacity-0 group-hover:opacity-100"></span>
+            </a>
+                    </div>
+                                <div class="px-2 group _css-hover-group " >
+            <a href="https://www.tengebank.uz/other/tenge24" class="block relative rounded-md py-1 px-1.5 -mx-1.5 group-hover:text-primary
+                            ">
+                Tenge24
+                <span class="absolute inset-x-0 top-full h-[12px]"></span>
+                <span class="bg-primary absolute inset-x-0 h-[3px] bottom-[-8px] opacity-0 group-hover:opacity-100"></span>
+            </a>
+                    </div>
+                    </div>
+</div>
+</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>          <div class="shadow-md md:hidden py-[9px]">
+    <div class="container">
+      <div class="flex items-center justify-between">
+        <div class="min-h-[42px] flex items-center">
+          <a href="/" class="block ">
+                        <img src="https://www.tengebank.uz/storage/app/uploads/public/6ae/c74/02a/6aec7402aa380240553249.svg" width="116" height="32" alt="logo">
+                      </a>
+        </div>
+        <div class="flex items-center">
+           <div class="inline-flex items-center">
+            <a href="https://www.tengebank.uz/map" class="inline-flex items-center text-sm">
+              <span class="mr-1 text-primary"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 58">
+<path id="pin" fill-rule="evenodd" clip-rule="evenodd" d="M17.8585 11.3622V11.3151C17.9528 10.8913 18 10.4517 18 9.99651C18 6.6843 15.2949 4 11.9921 4C8.68938 4 6 6.7 6 9.99651C6 10.4047 6.04718 10.8128 6.12582 11.2209C6.14155 11.2523 6.14155 11.268 6.14155 11.2994C6.73919 13.968 10.671 18.0808 12.0079 19.4151C13.3447 18.0808 17.2608 13.968 17.8585 11.3622ZM9.42578 9.83994C9.42578 8.42594 10.5758 7.26147 12.0091 7.26147C13.4425 7.26147 14.5925 8.40931 14.5925 9.83994C14.5925 11.2706 13.4258 12.4184 12.0091 12.4184C10.5925 12.4184 9.42578 11.2539 9.42578 9.83994Z" fill="currentColor"/>
+</g>
+</svg>
+</span>
+              Bank xaritada
+            </a>
+          </div>
+
+          <div class="mx-4 inline-flex items-center">
+            <div class="relative" x-data="{isOpen: false}">
+  <div class="bg-gray-100 rounded flex items-center py-1 pl-2 cursor-pointer border border-solid border-transparent border-b-0
+  pr-6  h-7" @click="isOpen = !isOpen" :class="{' !border-gray-100 rounded-b-none': isOpen}">
+    <div class="text-sm pr-1">O&#039;zb</div>
+    <span class=" absolute right-2 top-1/2 transform -translate-y-1/2  duration-200 ease-in-out  w-4 h-4" :class="{'rotate-180': isOpen}">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="shevron-down-24pt">
+<path id="down" d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+            </span>
+  </div>
+  <ul class="bg-gray-100 absolute top-full inset-x-0 border border-solid border-gray-100 border-t-0 rounded-b px-2 pb-2 z-[100] <md:pb-[5px]" x-cloak x-show="isOpen">
+        <li class="text-sm  pt-[14px] first:pt-[10px]"><a href="https://www.tengebank.uz/ru" >Рус</a></li>
+        <li class="text-sm  pt-[14px] first:pt-[10px]"><a href="https://www.tengebank.uz/en" >Eng</a></li>
+      </ul>
+</div>          </div>
+          <div x-data class="inline-flex items-center">
+            <button class="w-6 h-6 relative focus:outline-none"
+              @click.stop="$store.sidebar.toggle()">
+              <div class="absolute inset-[-8px]"></div>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M5 7H19M5 12H19M5 17H19" stroke="black" stroke-width="2"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+      
+</header><!-- end .header -->
+
+
+<div x-cloak x-data
+  class="fixed right-0 top-0 z-[103] transform w-full max-w-full h-full bg-gray-100 transition duration-700 ease-linea ease-out flex flex-col"
+  :class="{ 'translate-x-0': $store.sidebar.on, 'translate-x-full': !$store.sidebar.on  }"
+  @click.away="$store.sidebar.close()">
+  <div class="h-full">
+    <div class="bg-white">
+      <div class="border-b border-gray-100">
+        <div class="container">
+          <div class="flex items-center justify-between pt-4 pb-[15px]">
+            <div class="flex items-center">
+              <div class="inline-flex items-center">
+  <a href="https://www.tengebank.uz/map/atm" class="inline-flex items-center text-sm">
+    <span class="mr-1 text-primary"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 58">
+<path id="pin" fill-rule="evenodd" clip-rule="evenodd" d="M17.8585 11.3622V11.3151C17.9528 10.8913 18 10.4517 18 9.99651C18 6.6843 15.2949 4 11.9921 4C8.68938 4 6 6.7 6 9.99651C6 10.4047 6.04718 10.8128 6.12582 11.2209C6.14155 11.2523 6.14155 11.268 6.14155 11.2994C6.73919 13.968 10.671 18.0808 12.0079 19.4151C13.3447 18.0808 17.2608 13.968 17.8585 11.3622ZM9.42578 9.83994C9.42578 8.42594 10.5758 7.26147 12.0091 7.26147C13.4425 7.26147 14.5925 8.40931 14.5925 9.83994C14.5925 11.2706 13.4258 12.4184 12.0091 12.4184C10.5925 12.4184 9.42578 11.2539 9.42578 9.83994Z" fill="currentColor"/>
+</g>
+</svg>
+</span>
+    Bank xaritada
+  </a>
+</div>              <div class="mx-8 inline-flex items-center">
+                <a href="#" class="inline-flex items-center text-sm"
+                  @click.prevent="$store.bvi.toggle(); $store.sidebar.close()">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 12.0131C11.105 10.6801 12.895 10.6801 14 12.0131" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.82842 9.17157C10.3905 10.7337 10.3905 13.2663 8.82842 14.8284C7.26632 16.3905 4.73366 16.3905 3.17157 14.8284C1.60947 13.2663 1.60947 10.7337 3.17157 9.17157C4.73368 7.60947 7.26633 7.60947 8.82842 9.17157" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.8284 9.17157C22.3905 10.7337 22.3905 13.2663 20.8284 14.8284C19.2663 16.3905 16.7337 16.3905 15.1716 14.8284C13.6095 13.2663 13.6095 10.7337 15.1716 9.17157C16.7337 7.60947 19.2663 7.60947 20.8284 9.17157" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 12H1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 12H22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+                </a>
+              </div>
+              <div class="relative" x-data="{isOpen: false}">
+  <div class="bg-gray-100 rounded flex items-center py-1 pl-2 cursor-pointer border border-solid border-transparent border-b-0
+  pr-6  h-7" @click="isOpen = !isOpen" :class="{' !border-gray-100 rounded-b-none': isOpen}">
+    <div class="text-sm pr-1">O&#039;zb</div>
+    <span class=" absolute right-2 top-1/2 transform -translate-y-1/2  duration-200 ease-in-out  w-4 h-4" :class="{'rotate-180': isOpen}">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="shevron-down-24pt">
+<path id="down" d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+            </span>
+  </div>
+  <ul class="bg-gray-100 absolute top-full inset-x-0 border border-solid border-gray-100 border-t-0 rounded-b px-2 pb-2 z-[100] <md:pb-[5px]" x-cloak x-show="isOpen">
+        <li class="text-sm  pt-[14px] first:pt-[10px]"><a href="https://www.tengebank.uz/ru" >Рус</a></li>
+        <li class="text-sm  pt-[14px] first:pt-[10px]"><a href="https://www.tengebank.uz/en" >Eng</a></li>
+      </ul>
+</div>              <div class="ml-4">
+                <a 
+                  href="#" 
+                  class="inline-flex items-center h-7 px-3 bg-green-50 text-primary rounded-[5px] text-sm" 
+                  x-data
+                  @click.prevent="$store.modal.show({ name: '.modal-entrance', target: $event.target })"
+                >
+                  Kirish
+                </a>
+              </div>
+            </div>
+            <div class="inline-flex items-center">
+              <button class="w-6 h-6 relative focus:outline-none"
+                @click.stop="$store.sidebar.close()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M7 7L17 17" stroke="black" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M17 7L7 17" stroke="black" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="max-h-[calc(100vh-60px)] overflow-y-auto overflow-x-hidden"  style="max-height: calc(var(--vh, 1vh) * 100 - 60px);">
+      <div class=" bg-white">
+        <div class="container">
+          <div class="py-4">
+            <form action="https://www.tengebank.uz/search" method="get" class="block">
+              <div class="form-group mb-0" x-data="{search: ''}">
+                <label class="form-group-wrap pb-0">
+                  <button type="submit"
+                    class="absolute inset-y-0 left-0 pl-3 inline-flex items-center justify-center text-primary text-[24px]">
+                    <i class="icon icon-search"></i></button>
+                  <div @click.prevent="search = ''"
+                    class="absolute inset-y-0 right-0 pr-3 inline-flex items-center justify-center text-primary text-[24px] cursor-pointer"
+                    x-show="search.length > 1">
+                    <i class="icon icon-close-sm"></i></div>
+                  <input type="text" class="form-control h-12 text-lg py-[13px] px-[44px] bg-gray-100 border-transparent"
+                    name="q" placeholder="Qidirish" x-model="search">
+                </label>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        
+
+<div x-data="{tab: 1}">
+  <ul class="shadow-base bg-white rounded-xl p-[3px] inline-flex w-full overflow-x-auto overflow-y-hidden whitespace-nowrap text-sm text-gray-700 my-6">
+        <li class="mr-1 last:mr-0 flex-3"><a href="#" class="inline-block py-2 px-3 rounded-lg "
+        :class="{'bg-primary text-white hover:!text-white': tab == 1}"
+        @click.prevent="tab = 1"
+      >Jismoniy shaxslarga</a>
+    </li>
+        <li class="mr-1 last:mr-0 flex-3"><a href="#" class="inline-block py-2 px-3 rounded-lg "
+        :class="{'bg-primary text-white hover:!text-white': tab == 2}"
+        @click.prevent="tab = 2"
+      >Yuridik shaxslarga</a>
+    </li>
+        <li class="mr-1 last:mr-0 flex-3"><a href="#" class="inline-block py-2 px-3 rounded-lg "
+        :class="{'bg-primary text-white hover:!text-white': tab == 3}"
+        @click.prevent="tab = 3"
+      >Bank haqida</a>
+    </li>
+      </ul>
+    <div class="h-full" x-show="tab == 1">
+      <div class="pb-4">
+                <div class="mb-4 bg-white rounded-xl p-4">
+          <div class="text-sm mb-2">Mahsulotlar</div>
+                          
+<div>
+        <a href="https://www.tengebank.uz/promo" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/percent.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Aksiyalar</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/credits" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/money.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Kreditlar</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/cards" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/card.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Kartalar</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/deposits" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/money-bag.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Omonatlar</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/transfers" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/arrow-transfers.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">O'tkazmalar</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/other/kassovye" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/rassrochka.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">To'lovlar</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/other/tenge24" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/smart-phone.svg" alt=""></div>
+    </div>
+      <div class=" border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Tenge24</div>
+    </a>
+</div>
+                  </div>
+                <div class="mb-4 bg-white rounded-xl p-4">
+          <div class="text-sm mb-2">Bank</div>
+                                  <a href="https://www.tengebank.uz/map/atm" class="flex items-center "  >
+                                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+                    <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/atm.svg" alt=""></div>
+                </div>
+                <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Bankomatlar</div>
+            </a>
+                        <a href="https://www.tengebank.uz/map/branch" class="flex items-center "  >
+                                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+                    <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/branches.svg" alt=""></div>
+                </div>
+                <div class=" border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Bo'limlar</div>
+            </a>
+                              </div>
+              </div>
+  </div>
+    <div class="h-full" x-show="tab == 2">
+      <div class="pb-4">
+                <div class="mb-4 bg-white rounded-xl p-4">
+          <div class="text-sm mb-2">Mahsulotlar</div>
+                      
+
+<div>
+        <a href="https://www.tengebank.uz/business/services" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/open-account.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Hisob raqamga xizmat ko'rsatish</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/business/acquirings" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/bag-location.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Ekvayring</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/business/smelendings" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/card.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Kreditlar</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/business/tradefinances" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/card.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Savdoni moliyalashtirish</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/business/other/depozity" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/deposits.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Omonatlar</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/business/other/tenge-business" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/tenge-business.svg" alt=""></div>
+    </div>
+      <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Tenge Business</div>
+    </a>
+</div>
+<div>
+        <a href="https://www.tengebank.uz/business/others" class="flex items-center "  >
+            <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+        <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/other.svg" alt=""></div>
+    </div>
+      <div class=" border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Boshqalar</div>
+    </a>
+</div>
+                  </div>
+                <div class="mb-4 bg-white rounded-xl p-4">
+          <div class="text-sm mb-2">Bank</div>
+                                  <a href="https://www.tengebank.uz/map/atm" class="flex items-center "  >
+                                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+                    <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/atm.svg" alt=""></div>
+                </div>
+                <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Bankomatlar</div>
+            </a>
+                        <a href="https://www.tengebank.uz/map/branch" class="flex items-center "  >
+                                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+                    <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/branches.svg" alt=""></div>
+                </div>
+                <div class=" border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Bo'limlar</div>
+            </a>
+                              </div>
+              </div>
+  </div>
+    <div class="h-full" x-show="tab == 3">
+      <div class="pb-4">
+                <div class="mb-4 bg-white rounded-xl p-4">
+          <div class="text-sm mb-2">Ma'lumot</div>
+                      
+
+
+          <div>
+      <a href="https://www.tengebank.uz/about" class="flex items-center "  >
+                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+          <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/halyk.svg" alt=""></div>
+      </div>
+        <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Bank haqida</div>
+      </a>
+    </div>
+              <div>
+      <a href="https://www.tengebank.uz/about/leadership" class="flex items-center "  >
+                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+          <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/brief-case.svg" alt=""></div>
+      </div>
+        <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Rahbariyat</div>
+      </a>
+    </div>
+              <div>
+      <a href="https://www.tengebank.uz/about/press_center" class="flex items-center "  >
+                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+          <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/smart-phone.svg" alt=""></div>
+      </div>
+        <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Matbuot xizmati</div>
+      </a>
+    </div>
+              <div>
+      <a href="https://www.tengebank.uz/about/career" class="flex items-center "  >
+                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+          <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/profile-doc.svg" alt=""></div>
+      </div>
+        <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Karyera</div>
+      </a>
+    </div>
+              <div>
+      <a href="https://www.tengebank.uz/about-bank/informaciya-ob-akcionerah" class="flex items-center "  >
+                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+          <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/phone-call.svg" alt=""></div>
+      </div>
+        <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Aksiyadorlar</div>
+      </a>
+    </div>
+              <div>
+      <a href="https://www.tengebank.uz/about-bank/kontakty-i-rekvizity" class="flex items-center "  >
+                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+          <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/phone-call.svg" alt=""></div>
+      </div>
+        <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Aloqa</div>
+      </a>
+    </div>
+                                    </div>
+                <div class="mb-4 bg-white rounded-xl p-4">
+          <div class="text-sm mb-2">Bank</div>
+                                  <a href="https://www.tengebank.uz/map/atm" class="flex items-center "  >
+                                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+                    <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/atm.svg" alt=""></div>
+                </div>
+                <div class="border-b border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Bankomatlar</div>
+            </a>
+                        <a href="https://www.tengebank.uz/map/branch" class="flex items-center "  >
+                                <div class="w-11 h-11 min-w-[44px] mr-4 rounded-xl border border-[#F1F2F6] flex-xy">
+                    <div class=""><img src="https://www.tengebank.uz/themes/halyk/assets/images/sidebar/branches.svg" alt=""></div>
+                </div>
+                <div class=" border-gray-200 min-h-[64px] py-2.5 w-full flex items-center">Bo'limlar</div>
+            </a>
+                              </div>
+              </div>
+  </div>
+  </div>
+      </div>
+    </div>
+  </div>
+</div>        
+        <!-- .content -->
+        <main class="content _js-bvi-filter">
+                                    <div class="page page--index-home">
+        <article class="mb-5 <md:mb-0">
+    <div class="relative"
+         x-data="carousel({
+      fade: true,
+      plugins: {autoplay: {delay: 5000, stopOnMouseEnter: true}},
+      options: {loop:true, skipSnaps:false}
+    })"
+    >
+        <div class="overflow-hidden w-full" data-carousel>
+            <div class="relative flex select-none">
+                                <div class="min-w-full bg-new-light_green"
+                     :class="{'active': active == 0}"
+                     style="opacity: 1;"
+                >
+                    <div class="overflow-hidden h-full">
+                        <div class="container h-full">
+                            <div class="flex flex-wrap h-full md:min-h-[400px] <md:justify-between <md:flex-col">
+                                <div class="w-full md:w-1/2 flex flex-col justify-between py-12 <md:pt-6 <md:pb-0">
+                                                                                                                                                <div></div>
+                                                                                                            <a href="https://tengebank.uz/promo/215" class="hidden">
+                                                                                Batafsil
+                                        </a>
+                                                                        <div
+                                        class="text-black <md:text-center">
+                                        <h1 class="text-4xl font-semibold <md:text-3xl">Tenge Travel: <br />
+chegirmali <br />
+birinchi sayohat</h1>
+                                                                            </div>
+                                                                        <div                                          class="relative <md:text-center"  class="<md:text-center mt-6">
+                                        <div class="hidden">btn-green                                        </div>
+                                        <div class="hidden">btn-green                                        </div>
+                                        <a href="https://tengebank.uz/promo/215"
+                                           class="btn btn-green"
+                                                                                      style="position: absolute;bottom: 100%;"                                         >
+                                            Batafsil                                        </a>
+                                    </div>
+                                                                    </div>
+                                <div class="w-full md:w-1/2 relative">
+                                    <div class=" <md:pb-[67.6329%] <md:-mx-4 <md:mb-10 <md:relative">
+                                        <div class="absolute inset-0 md:left-[60px]">
+                                            
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/%D1%81%D0%B0%D0%B9%D1%82_%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F_ioka.png"
+    data-background-image-sm="https://www.tengebank.uz/storage/app/media/%D1%81%D0%B0%D0%B9%D1%82_%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F_ioka.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_78a391f1609ac026b11db478ec24d921.png"
+></div>                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="min-w-full bg-new-light_green"
+                     :class="{'active': active == 1}"
+                     style="opacity: 0;"
+                >
+                    <div class="overflow-hidden h-full">
+                        <div class="container h-full">
+                            <div class="flex flex-wrap h-full md:min-h-[400px] <md:justify-between <md:flex-col">
+                                <div class="w-full md:w-1/2 flex flex-col justify-between py-12 <md:pt-6 <md:pb-0">
+                                                                                                                                                <div></div>
+                                                                                                            <a href="https://tengebank.uz/promo/218" class="hidden">
+                                                                                Batafsil
+                                        </a>
+                                                                        <div
+                                        class="text-black <md:text-center">
+                                        <h1 class="text-4xl font-semibold <md:text-3xl">Uzcard karta egalari uchun <br />
+qimmatbaho sovrinlar</h1>
+                                                                            </div>
+                                                                        <div                                          class="relative <md:text-center"  class="<md:text-center mt-6">
+                                        <div class="hidden">btn-green                                        </div>
+                                        <div class="hidden">btn-green                                        </div>
+                                        <a href="https://tengebank.uz/promo/218"
+                                           class="btn btn-green"
+                                                                                      style="position: absolute;bottom: 100%;"                                         >
+                                            Batafsil                                        </a>
+                                    </div>
+                                                                    </div>
+                                <div class="w-full md:w-1/2 relative">
+                                    <div class=" <md:pb-[67.6329%] <md:-mx-4 <md:mb-10 <md:relative">
+                                        <div class="absolute inset-0 md:left-[60px]">
+                                            
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/Acquiring/UzCard%20%D0%90%D0%BA%D1%86%D0%B8%D1%8F.png"
+    data-background-image-sm="https://www.tengebank.uz/storage/app/media/Acquiring/UzCard%20%D0%90%D0%BA%D1%86%D0%B8%D1%8F.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_c0f84e56cbd75d8c252557c8b905276d.png"
+></div>                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="min-w-full bg-new-light_green"
+                     :class="{'active': active == 2}"
+                     style="opacity: 0;"
+                >
+                    <div class="overflow-hidden h-full">
+                        <div class="container h-full">
+                            <div class="flex flex-wrap h-full md:min-h-[400px] <md:justify-between <md:flex-col">
+                                <div class="w-full md:w-1/2 flex flex-col justify-between py-12 <md:pt-6 <md:pb-0">
+                                                                                                                                                <div></div>
+                                                                                                            <a href="https://tengebank.uz/promo" class="hidden">
+                                                                                Batafsil
+                                        </a>
+                                                                        <div
+                                        class="text-black <md:text-center">
+                                        <h1 class="text-4xl font-semibold <md:text-3xl">«11.11 va Black Friday» aksiyasi</h1>
+                                                                            </div>
+                                                                        <div                                          class="relative <md:text-center"  class="<md:text-center mt-6">
+                                        <div class="hidden">btn-green                                        </div>
+                                        <div class="hidden">btn-green                                        </div>
+                                        <a href="https://tengebank.uz/promo"
+                                           class="btn btn-green"
+                                                                                      style="position: absolute;bottom: 100%;"                                         >
+                                            Batafsil                                        </a>
+                                    </div>
+                                                                    </div>
+                                <div class="w-full md:w-1/2 relative">
+                                    <div class=" <md:pb-[67.6329%] <md:-mx-4 <md:mb-10 <md:relative">
+                                        <div class="absolute inset-0 md:left-[60px]">
+                                            
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/%D0%91%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%20%D0%B0%D0%BA%D1%86%D0%B8%D0%B8%2003.11/11.11%202.png"
+    data-background-image-sm="https://www.tengebank.uz/storage/app/media/%D0%91%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%20%D0%B0%D0%BA%D1%86%D0%B8%D0%B8%2003.11/11.11%202.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_537bc9e370fca4175e391e0377d8e045.png"
+></div>                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="min-w-full bg-new-light_green"
+                     :class="{'active': active == 3}"
+                     style="opacity: 0;"
+                >
+                    <div class="overflow-hidden h-full">
+                        <div class="container h-full">
+                            <div class="flex flex-wrap h-full md:min-h-[400px] <md:justify-between <md:flex-col">
+                                <div class="w-full md:w-1/2 flex flex-col justify-between py-12 <md:pt-6 <md:pb-0">
+                                                                                                                                                <div></div>
+                                                                                                            <a href="https://tengebank.uz/promo/217" class="hidden">
+                                                                                Batafsil
+                                        </a>
+                                                                        <div
+                                        class="text-black <md:text-center">
+                                        <h1 class="text-4xl font-semibold <md:text-3xl">Uzcard bilan <br />
+yo‘l haqi uchun <br />
+chegirma</h1>
+                                                                            </div>
+                                                                        <div                                          class="relative <md:text-center"  class="<md:text-center mt-6">
+                                        <div class="hidden">btn-green                                        </div>
+                                        <div class="hidden">btn-green                                        </div>
+                                        <a href="https://tengebank.uz/promo/217"
+                                           class="btn btn-green"
+                                                                                      style="position: absolute;bottom: 100%;"                                         >
+                                            Batafsil                                        </a>
+                                    </div>
+                                                                    </div>
+                                <div class="w-full md:w-1/2 relative">
+                                    <div class=" <md:pb-[67.6329%] <md:-mx-4 <md:mb-10 <md:relative">
+                                        <div class="absolute inset-0 md:left-[60px]">
+                                            
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/%D0%91%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%20%D0%B0%D0%BA%D1%86%D0%B8%D0%B8%2003.11/ATTO%20uz.png"
+    data-background-image-sm="https://www.tengebank.uz/storage/app/media/%D0%91%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%20%D0%B0%D0%BA%D1%86%D0%B8%D0%B8%2003.11/ATTO%20uz.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_d44f6b61cff08b95f2c1d70f65c0ff0a.png"
+></div>                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="min-w-full bg-new-light_gray"
+                     :class="{'active': active == 4}"
+                     style="opacity: 0;"
+                >
+                    <div class="overflow-hidden h-full">
+                        <div class="container h-full">
+                            <div class="flex flex-wrap h-full md:min-h-[400px] <md:justify-between <md:flex-col">
+                                <div class="w-full md:w-1/2 flex flex-col justify-between py-12 <md:pt-6 <md:pb-0">
+                                                                                                                                                <div></div>
+                                                                                                            <a href="https://tengebank.uz/card/humo" class="hidden">
+                                                                                Batafsil
+                                        </a>
+                                                                        <div
+                                        class="text-green <md:text-center">
+                                        <h1 class="text-4xl font-semibold <md:text-3xl">HUMO kartasi bilan <br />
+naqd tenge yechib oling</h1>
+                                                                            </div>
+                                                                        <div                                          class="relative <md:text-center"  class="<md:text-center mt-6">
+                                        <div class="hidden">btn-green                                        </div>
+                                        <div class="hidden">btn-green                                        </div>
+                                        <a href="https://tengebank.uz/card/humo"
+                                           class="btn btn-green"
+                                                                                      style="position: absolute;bottom: 100%;"                                         >
+                                            Batafsil                                        </a>
+                                    </div>
+                                                                    </div>
+                                <div class="w-full md:w-1/2 relative">
+                                    <div class=" <md:pb-[67.6329%] <md:-mx-4 <md:mb-10 <md:relative">
+                                        <div class="absolute inset-0 md:left-[60px]">
+                                            
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/Halyk%20%D0%B1%D0%B0%D0%BD%D0%BA%D0%BE%D0%BC%D0%B0%D1%82.png"
+    data-background-image-sm="https://www.tengebank.uz/storage/app/media/Halyk%20%D0%B1%D0%B0%D0%BD%D0%BA%D0%BE%D0%BC%D0%B0%D1%82.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_c70a81c8d7b3a27a4fce304455ec12f7.png"
+></div>                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="min-w-full bg-new-light_green"
+                     :class="{'active': active == 5}"
+                     style="opacity: 0;"
+                >
+                    <div class="overflow-hidden h-full">
+                        <div class="container h-full">
+                            <div class="flex flex-wrap h-full md:min-h-[400px] <md:justify-between <md:flex-col">
+                                <div class="w-full md:w-1/2 flex flex-col justify-between py-12 <md:pt-6 <md:pb-0">
+                                                                                                                                                <div></div>
+                                                                                                            <a href="https://cis.visa.com/" class="hidden">
+                                                                                Barcha takliflar va imtiyozlar
+                                        </a>
+                                                                        <div
+                                        class="text-black <md:text-center">
+                                        <h1 class="text-4xl font-semibold <md:text-3xl">VISA kartalari bilan<br />
+ko‘proq imkoniyatlar</h1>
+                                                                            </div>
+                                                                        <div                                          class="relative <md:text-center"  class="<md:text-center mt-6">
+                                        <div class="hidden">btn-green                                        </div>
+                                        <div class="hidden">btn-green                                        </div>
+                                        <a href="https://cis.visa.com/"
+                                           class="btn btn-green"
+                                                                                      style="position: absolute;bottom: 100%;"                                         >
+                                            Barcha takliflar va imtiyozlar                                        </a>
+                                    </div>
+                                                                    </div>
+                                <div class="w-full md:w-1/2 relative">
+                                    <div class=" <md:pb-[67.6329%] <md:-mx-4 <md:mb-10 <md:relative">
+                                        <div class="absolute inset-0 md:left-[60px]">
+                                            
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/%D1%81%D0%B0%D0%B9%D1%82%202.png"
+    data-background-image-sm="https://www.tengebank.uz/storage/app/media/%D1%81%D0%B0%D0%B9%D1%82%202.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_d7bd6268b9734d83ecedd087f71034fe.png"
+></div>                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                            </div>
+        </div>
+        <div
+            class="embla__dots absolute z-10 inset-x-0 bottom-4 flex items-center justify-center <md:bottom-[-1px] <md:h-[41px] rounded-t-[20px] <md:bg-white"
+            x-show="emblaActive"
+        >
+            <template x-for="(slid, index) in slides">
+                <button class="embla__dot focus:outline-none w-2 h-2 bg-gray-100 rounded-full mr-4"
+                        :class="{'!bg-secondary': active == index}"
+                        type="button"
+                        @click.prevent="embla.scrollTo(index)"
+                >
+                </button>
+            </template>
+        </div>
+        <div
+            class="absolute z-10 inset-x-0 top-1/2 h-0 mx-6 transform -translate-y-1/2 flex items-center justify-between <md:hidden"
+            x-show="emblaActive"
+        >
+            <button class="embla-btn" @click.prevent="embla.scrollPrev" type="button"><i
+                class="icon icon-chevron-left"></i></button>
+            <button class="embla-btn" @click.prevent="embla.scrollNext" type="button"><i
+                class="icon icon-chevron-right"></i></button>
+        </div>
+    </div>
+</article>
+
+<section class="mb-5 mt-4 md:hidden">
+    <div class="container">
+        <ul class="shadow-base text-center bg-white rounded-xl p-[3px] inline-flex w-full overflow-x-auto overflow-y-hidden whitespace-nowrap text-sm text-gray-700 my-6">
+                        <li class="mr-1 last:mr-0 w-1/2">
+                <a href="https://www.tengebank.uz" class="inline-block py-2 px-3 rounded-lg w-full bg-primary text-white hover:!text-white">
+                    Jismoniy shaxslarga
+                </a>
+            </li>
+                        <li class="mr-1 last:mr-0 w-1/2">
+                <a href="https://www.tengebank.uz/business" class="inline-block py-2 px-3 rounded-lg w-full ">
+                    Yuridik shaxslarga
+                </a>
+            </li>
+                    </ul>
+        <div class="flex flex-wrap mb-10">
+                        <div class="w-1/4 text-center mb-4">
+                <a href=""
+                   class="flex-xy w-12 h-12 mx-auto mb-1 rounded ">
+                                        <div class=""><img src="https://www.tengebank.uz/storage/app/media/mobile-navigation/private/Offers.svg" alt=""></div>
+                                    </a>
+                <div class="text-sm">Aksiyalar</div>
+            </div>
+                        <div class="w-1/4 text-center mb-4">
+                <a href=""
+                   class="flex-xy w-12 h-12 mx-auto mb-1 rounded ">
+                                        <div class=""><img src="https://www.tengebank.uz/storage/app/media/mobile-navigation/private/Halyk.svg" alt=""></div>
+                                    </a>
+                <div class="text-sm">Tenge24</div>
+            </div>
+                        <div class="w-1/4 text-center mb-4">
+                <a href=""
+                   class="flex-xy w-12 h-12 mx-auto mb-1 rounded ">
+                                        <div class=""><img src="https://www.tengebank.uz/storage/app/media/mobile-navigation/private/Credits.svg" alt=""></div>
+                                    </a>
+                <div class="text-sm">Kreditlar</div>
+            </div>
+                        <div class="w-1/4 text-center mb-4">
+                <a href=""
+                   class="flex-xy w-12 h-12 mx-auto mb-1 rounded ">
+                                        <div class=""><img src="https://www.tengebank.uz/storage/app/media/mobile-navigation/private/Cards.svg" alt=""></div>
+                                    </a>
+                <div class="text-sm">Kartalar</div>
+            </div>
+                        <div class="w-1/4 text-center mb-4">
+                <a href=""
+                   class="flex-xy w-12 h-12 mx-auto mb-1 rounded ">
+                                        <div class=""><img src="https://www.tengebank.uz/storage/app/media/mobile-navigation/private/Deposits.svg" alt=""></div>
+                                    </a>
+                <div class="text-sm">Omonatlar</div>
+            </div>
+                        <div class="w-1/4 text-center mb-4">
+                <a href=""
+                   class="flex-xy w-12 h-12 mx-auto mb-1 rounded ">
+                                        <div class=""><img src="https://www.tengebank.uz/storage/app/media/mobile-navigation/private/Transfers.svg" alt=""></div>
+                                    </a>
+                <div class="text-sm">O&#039;tkazmalar</div>
+            </div>
+                        <div class="w-1/4 text-center mb-4">
+                <a href=""
+                   class="flex-xy w-12 h-12 mx-auto mb-1 rounded ">
+                                        <div class=""><img src="https://www.tengebank.uz/storage/app/media/mobile-navigation/private/Rassrochka.svg" alt=""></div>
+                                    </a>
+                <div class="text-sm">To&#039;lovlar</div>
+            </div>
+                        <div class="w-1/4 text-center mb-4">
+                <a href=""
+                   class="flex-xy w-12 h-12 mx-auto mb-1 rounded ">
+                                        <div class=""><img src="https://www.tengebank.uz/storage/app/media/mobile-navigation/private/about_bank.svg" alt=""></div>
+                                    </a>
+                <div class="text-sm"> Bank haqida</div>
+            </div>
+                    </div>
+            </div>
+</section>        <section class="section-py-5" x-data="exchangeRatesMini({
+    primaryList: ['USD', 'EUR', 'KZT']
+    })"
+    x-load
+  >
+    <div class="container">
+      <div class="border border-new-light_gray rounded-xl p-6">
+        <div class="">
+          <div class="flex flex-wrap -gw">
+            <template
+            x-for="[key, value] in Object.entries(ratesList)" :key="key">
+              <div class="gw w-full md:w-1/3 mb-6">
+                <div class="<md:flex">
+                  <div class="flex md:items-center md:mb-4 <md:mr-4 <md:min-w-[96px]">
+                    <div class="w-6 h-6 mr-3" ><img :src="`/themes/halyk/assets/images/svg-icons/${key}.svg`" :alt="key"></div>
+                    <div class="text-lg font-semibold" x-text="key"></div>
+                  </div>
+                  <div class="flex items-center">
+                    <div class="mr-10 <md:mr-2 <md:min-w-[107px]">
+                      <div class="mb-1.5 text-gray-600 text-sm">Sotib olish</div>
+                      <div class="text-2xl font-semibold <md:text-lg" x-text="value.buy+' сум'"></div>
+                    </div>
+                    <div class="">
+                      <div class="mb-1.5 text-gray-600 text-sm">Sotish</div>
+                      <div class="text-2xl font-semibold <md:text-lg" x-text="value.sell+' сум'"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </template>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <div class="text-sm text-gray-500">Bu kunga <span x-text="date"></span></div>
+          <div class="">
+            <a href="https://www.tengebank.uz/exchange-rates" class="flex items-center text-primary whitespace-nowrap">Barcha kurslar <span class="ml-1 w-6 h-6 text-[24px]"><i class="icon icon-chevron-right"></i></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>        <section class="section-py-5">
+    <div class="container">
+        <div class="mb-8">
+            <div class="font-semibold text-3xl <md:text-2xl <md:font-medium">Foydali xizmatlar</div>
+        </div>
+        <div class="flex flex-wrap -gw -mb-6">
+                        <div class="w-6/12 gw mb-6 min-h-[300px] <md:w-full <md:min-h-[207px]">
+                <div class="flex flex-wrap h-full bg-gray-100 rounded-xl relative">
+                    <div class="w-1/2 h-full flex flex-col justify-between rounded-xl p-6 <md:p-3 <md:pr-0 <md:w-1/2">
+                        <div class="w-full max-w-[246px] <md:max-w-full">
+                                                        <div class="">
+                                <div class="text-2xl font-semibold mb-2 <md:text-xl <md:font-medium">Onlayn mikroqarz<br />
+90 mln so&#039;mgacha</div>
+                                <div class="text-sm content-inner-editer"><ul><li>Ustamasi yillik 24,6% dan</li><li>Muddati 3 yilgacha</li><li>Tenge24 mobil ilovasida</li></ul></div>
+                            </div>
+                        </div>
+                                                <div class="">
+                            <a href="https://tengebank.uz/credit/mikrozajm-onlajn" class="btn btn-primary <md:hidden">Batafsil</a>
+                            <a href="https://tengebank.uz/credit/mikrozajm-onlajn" class="absolute inset-0 z-[5] md:hidden"></a>
+                        </div>
+                                            </div>
+                    <div class="w-1/2">
+                        <div class="pb-[106.383%] h-full relative <md:relative">
+                        
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat md:rounded-r-xl  _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%B7%D0%B0%D0%B9%D0%BC%20600%20600.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_4317d52a2ed59e131b114f3b49cd971b.png"
+></div>                      </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="w-6/12 gw mb-6 min-h-[300px] <md:w-full <md:min-h-[207px]">
+                <div class="flex flex-wrap h-full bg-gray-100 rounded-xl relative">
+                    <div class="w-1/2 h-full flex flex-col justify-between rounded-xl p-6 <md:p-3 <md:pr-0 <md:w-1/2">
+                        <div class="w-full max-w-[246px] <md:max-w-full">
+                                                        <div class="">
+                                <div class="text-2xl font-semibold mb-2 <md:text-xl <md:font-medium">Avtokredit Drive <br />
+Tracker va Onix</div>
+                                <div class="text-sm content-inner-editer"><ul><li>Ustamasi yillik 0 % dan</li><li>Miqdori 500 mln so'mgacha</li><li>Muddati 47 oygacha</li></ul></div>
+                            </div>
+                        </div>
+                                                <div class="">
+                            <a href="https://tengebank.uz/credit/avtokredit-drive" class="btn btn-primary <md:hidden">Batafsil</a>
+                            <a href="https://tengebank.uz/credit/avtokredit-drive" class="absolute inset-0 z-[5] md:hidden"></a>
+                        </div>
+                                            </div>
+                    <div class="w-1/2">
+                        <div class="pb-[106.383%] h-full relative <md:relative">
+                        
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat md:rounded-r-xl  _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/4.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_1d19571e9cda0c193592cb2e952c2eb3.png"
+></div>                      </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="w-6/12 gw mb-6 min-h-[300px] <md:w-full <md:min-h-[207px]">
+                <div class="flex flex-wrap h-full bg-gray-100 rounded-xl relative">
+                    <div class="w-1/2 h-full flex flex-col justify-between rounded-xl p-6 <md:p-3 <md:pr-0 <md:w-1/2">
+                        <div class="w-full max-w-[246px] <md:max-w-full">
+                                                        <div class="">
+                                <div class="text-2xl font-semibold mb-2 <md:text-xl <md:font-medium">Ogoh bo&#039;ling!</div>
+                                <div class="text-sm content-inner-editer"><ul><li><span data-src-align="13:6">Shaxsiy</span> <span data-src-align="20:6">ma'lumotlaringizni</span> <span data-src-align="27:1">va</span> <span data-src-align="29:6">parolingizni</span> hech kimga aytmang</li><li>Shubhali dasturlarni o'rnatmang</li></ul></div>
+                            </div>
+                        </div>
+                                                <div class="">
+                            <a href="https://tengebank.uz/about-bank/bezopasnost" class="btn btn-primary <md:hidden">Batafsil</a>
+                            <a href="https://tengebank.uz/about-bank/bezopasnost" class="absolute inset-0 z-[5] md:hidden"></a>
+                        </div>
+                                            </div>
+                    <div class="w-1/2">
+                        <div class="pb-[106.383%] h-full relative <md:relative">
+                        
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat md:rounded-r-xl  _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/Attention%20yellow.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_3c4c0608765e7f1b6d24e9f7ee3901ae.png"
+></div>                      </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="w-6/12 gw mb-6 min-h-[300px] <md:w-full <md:min-h-[207px]">
+                <div class="flex flex-wrap h-full bg-gray-100 rounded-xl relative">
+                    <div class="w-1/2 h-full flex flex-col justify-between rounded-xl p-6 <md:p-3 <md:pr-0 <md:w-1/2">
+                        <div class="w-full max-w-[246px] <md:max-w-full">
+                                                        <div class="">
+                                <div class="text-2xl font-semibold mb-2 <md:text-xl <md:font-medium">Xorijiy valyutada<br />
+omonat</div>
+                                <div class="text-sm content-inner-editer"><ul><li>Ustama yillik 4%&nbsp;</li><li>Muddati 6 oy</li><li>Minimal miqdori 100 AQSh dollari</li></ul></div>
+                            </div>
+                        </div>
+                                                <div class="">
+                            <a href="https://tengebank.uz/deposit/vklad-v-inostrannoj-valyute" class="btn btn-primary <md:hidden">Batafsil</a>
+                            <a href="https://tengebank.uz/deposit/vklad-v-inostrannoj-valyute" class="absolute inset-0 z-[5] md:hidden"></a>
+                        </div>
+                                            </div>
+                    <div class="w-1/2">
+                        <div class="pb-[106.383%] h-full relative <md:relative">
+                        
+<div class="lazy absolute inset-0 bg-center bg-contain bg-no-repeat md:rounded-r-xl  _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/Mainpage/%D0%92%D0%B0%D0%BB%D1%8E%D1%82%D0%BD%D1%8B%D0%B9%20%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%20600x600.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_c2b8aced36c21e362112c8d3ae83192c.png"
+></div>                      </div>
+                    </div>
+                </div>
+            </div>
+                    </div>
+    </div>
+</section>        <section class="section-py-5" data-block="search">
+    <div class="container">
+      <div class="border border-new-light_gray rounded-xl pt-8 px-10 pb-12 <md:px-6">
+        <div class="mb-8">
+          <div class="font-semibold text-3xl <md:text-2xl <md:font-medium text-center">Sayt bo'yicha qidirish</div>
+        </div>
+        <div class="md:w-10/12 mx-auto">
+            <form action="https://www.tengebank.uz/search" method="get" class="block">
+                <div class="form-group mb-0" x-data="{search: ''}">
+                    <label class="form-group-wrap pb-0">
+                        <button type="submit"
+                                class="absolute inset-y-0 left-0 pl-3 inline-flex items-center justify-center text-primary text-[24px]">
+                            <i class="icon icon-search"></i></button>
+                        <div @click.prevent="search = ''"
+                             class="absolute inset-y-0 right-0 pr-3 inline-flex items-center justify-center text-primary text-[24px] cursor-pointer"
+                             x-show="search.length > 1"
+                        >
+                            <i class="icon icon-close-sm"></i></div>
+                        <input type="text"
+                               class="form-control h-12 text-lg py-[13px] px-[44px] bg-[#efefef] border-transparent"
+                               name="q"
+                               placeholder="Qidirish"
+                               x-model="search"
+                        >
+                    </label>
+                </div>
+            </form>
+        </div>
+      </div>
+    </div>
+  </section>        <section class="base-section constructor-block- " id="-">
+    <div class="container">
+
+        <h4 class="text-3xl font-bold   mb-8">Hayotning barcha ehtiyojlari uchun mahsulotlar</h4>
+        <div class="base-section-inner">
+            <div class="" x-data="carousel({
+options: {align: 'start', loop: false, skipSnaps: false, containScroll: 'keepSnaps'}
+})" x-load>
+    <div class="overflow-hidden <md:-mx-4 <md:px-4" data-carousel>
+        <div class="flex h-full -ml-6 <md:ml-[-14px]">
+                        <div class="pl-6 min-w-10/12 <md:pl-[14px] md:min-w-1/3">
+                <div class="h-full flex flex-col bg-gray-50 rounded-xl border border-gray-100 overflow-hidden">
+                    <div class="ratio-pb-[200/368]">
+                        
+<div class="lazy absolute inset-0 bg-center bg-cover bg-no-repeat _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/Tenge24.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_c4248e739c946cead81aa3d7c1fe2394.png"
+></div>                                            </div>
+                    <div class="p-6 flex-3 flex flex-col justify-between">
+                        <div class="">
+                            <div class="text-lg font-bold">Tenge24 mobil ilovasi</div>
+                                                        <div class="mt-2 text-gray-800">
+                                <ul><li>Onlayn mikroqarz</li><li>Onlayn omonat</li><li>To'lovlar va o'tkazmalar va boshqalar</li></ul>
+                            </div>
+                                                    </div>
+                                                <div class="mt-6">
+                            <a href="https://tengebank.uz/other/tenge24" class="btn btn-primary">
+                                Batafsil
+                            </a>
+                        </div>
+                                            </div>
+                </div>
+            </div>
+                        <div class="pl-6 min-w-10/12 <md:pl-[14px] md:min-w-1/3">
+                <div class="h-full flex flex-col bg-gray-50 rounded-xl border border-gray-100 overflow-hidden">
+                    <div class="ratio-pb-[200/368]">
+                        
+<div class="lazy absolute inset-0 bg-center bg-cover bg-no-repeat _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/Garmin.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_4c12138e16b9082e0c75e92889e1dc1b.png"
+></div>                                            </div>
+                    <div class="p-6 flex-3 flex flex-col justify-between">
+                        <div class="">
+                            <div class="text-lg font-bold">Visa karta egalari uchun innovatsion to&#039;lov xizmati</div>
+                                                        <div class="mt-2 text-gray-800">
+                                <section><ul><li>O'zbekistonda ham, chet elda ham zamonaviy gadjetlar bilan to'lovlarni amalga oshiring!</li></ul></section>
+                            </div>
+                                                    </div>
+                                                <div class="mt-6">
+                            <a href="https://tengebank.uz/card/innovacionnyj-pay-service" class="btn btn-primary">
+                                Batafsil
+                            </a>
+                        </div>
+                                            </div>
+                </div>
+            </div>
+                        <div class="pl-6 min-w-10/12 <md:pl-[14px] md:min-w-1/3">
+                <div class="h-full flex flex-col bg-gray-50 rounded-xl border border-gray-100 overflow-hidden">
+                    <div class="ratio-pb-[200/368]">
+                        
+<div class="lazy absolute inset-0 bg-center bg-cover bg-no-repeat _js-bvi-img"
+    data-background-image="https://www.tengebank.uz/storage/app/media/Mastercard%20Black%20Edition.png"
+    data-background-image-gradient="https://www.tengebank.uz/storage/app/resources/resize/30_0_0_0_auto/img_66abf2064ec02061d499c8ccd35dc825.png"
+></div>                                            </div>
+                    <div class="p-6 flex-3 flex flex-col justify-between">
+                        <div class="">
+                            <div class="text-lg font-bold">Mastercard Black Edition</div>
+                                                        <div class="mt-2 text-gray-800">
+                                <p>Yuqori darajadagi xizmat va noyob imtiyozlar</p><p><br></p>
+                            </div>
+                                                    </div>
+                                                <div class="mt-6">
+                            <a href="https://tengebank.uz/card/mastercard-black-edition" class="btn btn-primary">
+                                Batafsil
+                            </a>
+                        </div>
+                                            </div>
+                </div>
+            </div>
+                    </div>
+    </div>
+    <div class="mt-8 py-4 z-10 flexi-x w-full justify-center md:hidden" x-show="emblaActive">
+        <template x-for="(slid, index) in slides">
+            <a href="#" class="s-2 relative flex-xy rounded-full mr-4 last:mr-0 bg-gray-400"
+                :class="{'!bg-secondary': active == index}" @click.prevent="embla.scrollTo(index)">
+            </a>
+        </template>
+    </div>
+</div>
+
+
+        </div>
+    </div>
+</section>    </div>        </main>
+        <div class="modal modal-entrance"
+  x-data
+  x-show.transition.opacity.duration.500ms="$store.modal.isOpened.includes('.modal-entrance')"
+  x-cloak
+>
+  <div class="modal-dialog" @click.stop="$store.modal.hide({ name: '.modal-entrance', event: $event })">
+    <div class="modal-content" @click.stop @click.outside="$store.modal.hide({ name: '.modal-entrance', event: $event })">
+      <div class="modal-header">
+        <div class="text-3xl font-semibold <md:pl-2 <md:text-2xl <md:font-bold">
+            Kirish
+        </div>
+        <button type="button" class="close" @click.stop="$store.modal.hide({ name: '.modal-entrance', event: $event })">
+            <span class="<md:hidden"><i class="icon icon-close"></i></span>
+            <div class="inline-flex items-center justify-center w-[30px] h-[30px] text-gray-400 md:hidden">
+                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="30" height="30" rx="15" fill="#F1F2F6"/>
+<path d="M9.92188 20.4531C9.79167 20.3229 9.70573 20.1719 9.66406 20C9.6224 19.8229 9.6224 19.6484 9.66406 19.4766C9.70573 19.3047 9.78906 19.1562 9.91406 19.0312L13.5781 15.3672L9.91406 11.7109C9.78906 11.5859 9.70573 11.4375 9.66406 11.2656C9.6224 11.0938 9.6224 10.9219 9.66406 10.75C9.70573 10.5729 9.79167 10.4193 9.92188 10.2891C10.0469 10.1641 10.1953 10.0807 10.3672 10.0391C10.5443 9.99219 10.7188 9.99219 10.8906 10.0391C11.0677 10.0807 11.2188 10.1615 11.3438 10.2812L15 13.9453L18.6641 10.2891C18.7891 10.1641 18.9349 10.0807 19.1016 10.0391C19.2734 9.99219 19.4453 9.99219 19.6172 10.0391C19.7943 10.0807 19.9453 10.1667 20.0703 10.2969C20.2057 10.4219 20.2943 10.5729 20.3359 10.75C20.3776 10.9219 20.3776 11.0938 20.3359 11.2656C20.2943 11.4375 20.2083 11.5859 20.0781 11.7109L16.4297 15.3672L20.0781 19.0312C20.2083 19.1562 20.2943 19.3047 20.3359 19.4766C20.3776 19.6484 20.3776 19.8229 20.3359 20C20.2943 20.1719 20.2057 20.3203 20.0703 20.4453C19.9453 20.5755 19.7943 20.6641 19.6172 20.7109C19.4453 20.7526 19.2734 20.7526 19.1016 20.7109C18.9349 20.6693 18.7891 20.5833 18.6641 20.4531L15 16.7969L11.3438 20.4609C11.2188 20.5807 11.0677 20.6641 10.8906 20.7109C10.7188 20.7526 10.5443 20.7526 10.3672 20.7109C10.1953 20.6641 10.0469 20.5781 9.92188 20.4531Z" fill="currentColor"/>
+</svg>
+            </div>
+        </button>
+      </div>
+      <div class="modal-body" x-data="{tabOpen: 'tab-1'}">
+        <ul class="flex items-center justify-center p-[3px] mb-3 gap-1 <md:mb-4">
+                        <li class="w-6/12">
+                <a href="#" class="inline-flex items-center justify-center rounded-[10px] text-sm font-medium px-3 py-2 text-gray-700"
+                    @click.prevent="tabOpen = 'tab-1'"
+                    :class="{'bg-primary !text-white hover:bg-green-600' : tabOpen == 'tab-1'}">
+                    Jismoniy shaxslar uchun
+                </a>
+            </li>
+                        <li class="w-6/12">
+                <a href="#" class="inline-flex items-center justify-center rounded-[10px] text-sm font-medium px-3 py-2 text-gray-700"
+                    @click.prevent="tabOpen = 'tab-2'"
+                    :class="{'bg-primary !text-white hover:bg-green-600' : tabOpen == 'tab-2'}">
+                    Yuridik shaxslar uchun
+                </a>
+            </li>
+                    </ul>
+                <div x-show="tabOpen == 'tab-1'">
+            <a href="https://apps.apple.com/us/app/tenge24/id1586139053" class="p-4 border border-gray-100 bg-gray-50 flex items-center justify-between gap-3 rounded-xl">
+                <div>
+                    <div class="text-lg font-bold mb-3">
+                        Jismoniy shaxslar uchun
+                    </div>
+                    <div class="text-gray-600 text-sm font-medium">
+                        Jismoniy shaxslar uchun mobil ilova
+                    </div>
+                </div>
+                <div class="inlin-flex items-center justiyf-center w-8 h-8 rounded-full <md:hidden" :class="tabOpen === 'tab-1' ? 'text-[#2AA65C]' : 'text-primary'">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="16" cy="16" r="16" fill="currentColor"/>
+<path d="M21.7071 16.7071C22.0976 16.3166 22.0976 15.6834 21.7071 15.2929L15.3431 8.92893C14.9526 8.53841 14.3195 8.53841 13.9289 8.92893C13.5384 9.31946 13.5384 9.95262 13.9289 10.3431L19.5858 16L13.9289 21.6569C13.5384 22.0474 13.5384 22.6805 13.9289 23.0711C14.3195 23.4616 14.9526 23.4616 15.3431 23.0711L21.7071 16.7071ZM0 16V17H21V16V15H0V16Z" fill="#FAFAFA"/>
+</svg>
+                </div>
+                <div class="inlin-flex items-center justiyf-center w-8 h-8 rounded-full md:hidden" :class="tabOpen === 'tab-1' ? 'text-[#2AA65C]' : 'text-primary'">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 0C24.8366 0 32 7.16344 32 16C32 24.8366 24.8366 32 16 32C7.16344 32 0 24.8366 0 16C0 7.16344 7.16344 0 16 0ZM16.5977 10.0098C16.5007 9.99045 16.4 10.0003 16.3086 10.0381C16.2172 10.076 16.1389 10.1404 16.084 10.2227C16.0292 10.3048 16 10.4013 16 10.5V13H11C10.7348 13 10.4805 13.1055 10.293 13.293C10.1055 13.4805 10 13.7349 10 14V19C10 19.2651 10.1055 19.5195 10.293 19.707C10.4805 19.8945 10.7348 20 11 20H16V22.5C16 22.5987 16.0292 22.6952 16.084 22.7773C16.1389 22.8596 16.2172 22.924 16.3086 22.9619C16.4 22.9997 16.5007 23.0095 16.5977 22.9902C16.6946 22.9709 16.7837 22.9234 16.8535 22.8535L22.8535 16.8535C22.8999 16.8071 22.9368 16.752 22.9619 16.6914C22.9871 16.6307 23 16.5657 23 16.5C23 16.4343 22.9871 16.3693 22.9619 16.3086C22.9368 16.248 22.8999 16.1929 22.8535 16.1465L16.8535 10.1465C16.7837 10.0766 16.6946 10.0291 16.5977 10.0098Z" fill="currentColor"/>
+</svg>
+                </div>
+            </a>
+            <div class="mt-6 flex flex-col items-center px-2 <md:mt-4 <md:py-3">
+                <div class="text-sm font-medium mb-4">
+                    Bank xizmatlaridan xavfsiz va qulay foydalanish uchun &quot;Tenge24&quot; mobil ilovasini yuklab oling, ro‘yxatdan o‘ting va foydalaning.
+                </div>
+                <picture class="inline-flex items-center justify-center w-[130px] h-[130px] mb-1">
+                    <img src="https://www.tengebank.uz/storage/app/media/Mainpage/Tenge24_QR.jpg" alt="">
+                </picture>
+            </div>
+        </div>
+                <div x-show="tabOpen == 'tab-2'">
+            <a href="https://business.tengebank.uz/" class="p-4 border border-gray-100 bg-gray-50 flex items-center justify-between gap-3 rounded-xl">
+                <div>
+                    <div class="text-lg font-bold mb-3">
+                        Yuridik shaxslar uchun
+                    </div>
+                    <div class="text-gray-600 text-sm font-medium">
+                        Biznes uchun banking
+                    </div>
+                </div>
+                <div class="inlin-flex items-center justiyf-center w-8 h-8 rounded-full <md:hidden" :class="tabOpen === 'tab-1' ? 'text-[#2AA65C]' : 'text-primary'">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="16" cy="16" r="16" fill="currentColor"/>
+<path d="M21.7071 16.7071C22.0976 16.3166 22.0976 15.6834 21.7071 15.2929L15.3431 8.92893C14.9526 8.53841 14.3195 8.53841 13.9289 8.92893C13.5384 9.31946 13.5384 9.95262 13.9289 10.3431L19.5858 16L13.9289 21.6569C13.5384 22.0474 13.5384 22.6805 13.9289 23.0711C14.3195 23.4616 14.9526 23.4616 15.3431 23.0711L21.7071 16.7071ZM0 16V17H21V16V15H0V16Z" fill="#FAFAFA"/>
+</svg>
+                </div>
+                <div class="inlin-flex items-center justiyf-center w-8 h-8 rounded-full md:hidden" :class="tabOpen === 'tab-1' ? 'text-[#2AA65C]' : 'text-primary'">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 0C24.8366 0 32 7.16344 32 16C32 24.8366 24.8366 32 16 32C7.16344 32 0 24.8366 0 16C0 7.16344 7.16344 0 16 0ZM16.5977 10.0098C16.5007 9.99045 16.4 10.0003 16.3086 10.0381C16.2172 10.076 16.1389 10.1404 16.084 10.2227C16.0292 10.3048 16 10.4013 16 10.5V13H11C10.7348 13 10.4805 13.1055 10.293 13.293C10.1055 13.4805 10 13.7349 10 14V19C10 19.2651 10.1055 19.5195 10.293 19.707C10.4805 19.8945 10.7348 20 11 20H16V22.5C16 22.5987 16.0292 22.6952 16.084 22.7773C16.1389 22.8596 16.2172 22.924 16.3086 22.9619C16.4 22.9997 16.5007 23.0095 16.5977 22.9902C16.6946 22.9709 16.7837 22.9234 16.8535 22.8535L22.8535 16.8535C22.8999 16.8071 22.9368 16.752 22.9619 16.6914C22.9871 16.6307 23 16.5657 23 16.5C23 16.4343 22.9871 16.3693 22.9619 16.3086C22.9368 16.248 22.8999 16.1929 22.8535 16.1465L16.8535 10.1465C16.7837 10.0766 16.6946 10.0291 16.5977 10.0098Z" fill="currentColor"/>
+</svg>
+                </div>
+            </a>
+            <div class="mt-6 flex flex-col items-center px-2 <md:mt-4 <md:py-3">
+                <div class="text-sm font-medium mb-4">
+                    Biznesingiz uchun onlayn banking
+                </div>
+                <picture class="inline-flex items-center justify-center w-[130px] h-[130px] mb-1">
+                    <img src="https://www.tengebank.uz/storage/app/media/Mainpage/Tenge_business_qr.jpg" alt="">
+                </picture>
+            </div>
+        </div>
+              </div>
+    </div>
+  </div>
+</div>        <!-- end .content -->
+    </div>
+        <!-- .footer -->
+<footer class="bg-gray-50 py-10 _js-bvi-filter">
+    <div class="container">
+        <div class="flex flex-wrap justify-between -gw">
+            <div class="w-6/12 gw <md:w-full <md:order-1">
+                <div class="mb-6 <md:hidden">
+                    <ul class="flex -gw">
+                        <li class="gw" role="presentation">
+                            <a href="https://www.tengebank.uz/tariffs">
+                                Tariflar va Hujjatlar
+                            </a>
+                        </li>
+                        <li class="gw" role="presentation">
+                            <a href="https://www.tengebank.uz/about-bank/feedback">
+                                Murojaatlar qabuli
+                            </a>
+                        </li>
+
+                                            </ul>
+                </div>
+                <div class="mb-6 text-sm font-medium <md:hidden">
+                    O‘zbekiston Respublikasi, 100027, Toshkent shahri, Shayxontohur tumani, O‘qchi MFY, Islom Karimov ko‘chasi, 1, 1-B-uy
+                </div>
+                <div class="text-sm text-gray-600 mb-6">
+                                        <p>Saytdagi ma’lumotlardan foydalanilganda www.tengebank.uz veb-saytiga havola qilish majburiy.</p>
+                                                            <p>O&#039;zbekiston Respublikasi Markaziy Bankining bank operatsiyalarini amalga oshirish huquqini beruvchi 2026-yil 12-maydagi 85-sonli litsenziyasi.</p>
+                                    </div>
+                <div class="text-sm text-gray-600">
+                    powered by <a href="http://amphibia.kz/" class="underline underline-offset-3">amphibia</a>
+                </div>
+            </div>
+            <div class="w-5/12 gw <md:w-full <md:mb-8">
+                <div class="mb-8 md:hidden">
+                    <ul class="flex -gw">
+                        <li class="gw" role="presentation">
+                            <a href="https://www.tengebank.uz/tariffs">
+                                Tariflar va Hujjatlar
+                            </a>
+                        </li>
+                        <!-- <li class="gw" role="presentation">
+                            <a href="https://www.tengebank.uz/documents">
+                                Hujjatlar
+                            </a>
+                        </li> -->
+                    </ul>
+                </div>
+                <div class="mb-8 md:hidden">
+                    O‘zbekiston Respublikasi, 100027, Toshkent shahri, Shayxontohur tumani, O‘qchi MFY, Islom Karimov ko‘chasi, 1, 1-B-uy
+                </div>
+                                                                <div class="mb-4">Tenge24</div>
+                                <div class="mb-8">
+                    <ul class="flex flex-wrap -mx-1 not-dark">
+                                                                        <li class="px-1"><a href="https://apps.apple.com/uz/app/tenge24/id1586139053" class="inline-block bg-black rounded-md"><img
+                            src="https://www.tengebank.uz/themes/halyk/assets/images/appstore.svg" alt=""></a></li>
+                                                                                                <li class="px-1"><a href="https://play.google.com/store/apps/details?id=uz.tune.tenge&amp;hl=ru" class="inline-block bg-black rounded-md"><img
+                            src="https://www.tengebank.uz/themes/halyk/assets/images/google-play.svg" alt=""></a></li>
+                                                                                                <li class="px-1"><a href="https://appgallery.huawei.com/app/C112332069" class="inline-block bg-black rounded-md"><img
+                            src="https://www.tengebank.uz/themes/halyk/assets/images/appgallery.svg" alt=""></a></li>
+                                                                    </ul>
+                </div>
+                <div class="flex flex-wrap -gw -mb-6">
+                    <div class="w-1/2 gw mb-6">
+                        <div class="mb-2">Aloqa markazi</div>
+                        <a href="tel:1245 (24/7)" class="inline-flex items-center text-sm"><span
+                            class="mr-1 w-6 h-6 text-primary text-[24px]"><i class="icon icon-phone"></i></span>1245 (24/7)</a>
+                    </div>
+                    <div class="w-1/2 gw mb-6">
+                        <div class="mb-2">Ishonch telefoni</div>
+                        <a href="tel:+998 71 203 00 65" class="inline-flex items-center text-sm"><span
+                            class="mr-1 w-6 h-6 text-primary text-[24px]"><i class="icon icon-phone"></i></span>+998 71 203 00 65</a>
+                    </div>
+                    <div class="w-1/2 gw mb-6">
+                        <div class="mb-2">Ma'lumot xizmatining telefon raqami:</div>
+                        <a href="tel:+998 71 200 12 45" class="inline-flex items-center text-sm"><span
+                            class="mr-1 w-6 h-6 text-primary text-[24px]"><i class="icon icon-phone"></i></span>+998 71 200 12 45</a>
+                    </div>
+                    <div class="w-1/2 gw mb-6">
+                        <div class="mb-2">Ishonch telefoni ish tartibi:</div>
+                        <div class="text-sm">
+                            09:00-18:00 (Tushlik vaqti: 13:00-14:00)
+                        </div>
+                    </div>
+                    <div class="w-1/2 gw mb-6">
+                        <div class="mb-2">E-mail</div>
+                        <a href="mailto:info@tengebank.uz" class="inline-flex items-center text-sm"><span
+                            class="mr-1 w-6 h-6 text-primary text-[24px]"><i class="icon icon-email"></i></span>info@tengebank.uz</a>
+                    </div>
+                    <div class="w-1/2 gw mb-6">
+                        <div class="mb-2">Biz ijtimoiy tarmoqlardamiz</div>
+                        <ul class="flex -mx-1 text-[24px]">
+                                                        <li class="px-1"><a href="https://www.facebook.com/tengebank.uz" target="_blank" class="inline-block">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="fb">
+<path id="Subtract" d="M4 2C2.89543 2 2 2.89543 2 4V20C2 21.1046 2.89543 22 4 22H12.6603V14.2455H10V11.2234H12.6603V8.99473C12.6603 6.40832 14.2706 5 16.6227 5C17.7494 5 18.7177 5.08229 19 5.11903V7.82198L17.3685 7.8227C16.0894 7.8227 15.8417 8.41897 15.8417 9.29395V11.2234H18.8925L18.4952 14.2455H15.8417V22H20C21.1046 22 22 21.1046 22 20V4C22 2.89543 21.1046 2 20 2H4Z" fill="currentColor"/>
+</g>
+</svg>
+                            </a></li>
+                                                        <li class="px-1"><a href="https://www.instagram.com/tengebankuz" target="_blank" class="inline-block">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="instagram">
+<g id="Union">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12 7C9.243 7 7 9.243 7 12C7 14.757 9.243 17 12 17C14.757 17 17 14.757 17 12C17 9.24297 14.757 7 12 7ZM12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3432 9 12 9C13.6569 9 15 10.3431 15 12C15 13.6568 13.6568 15 12 15Z" fill="currentColor"/>
+<path d="M18 7C18 7.55228 17.5523 8 17 8C16.4477 8 16 7.55228 16 7C16 6.44772 16.4477 6 17 6C17.5523 6 18 6.44772 18 7Z" fill="currentColor"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16.0419 2H7.95811C4.67279 2 2 4.67279 2 7.95811V16.0419C2 19.3272 4.67279 22 7.95811 22H16.0419C19.3272 22 22 19.3272 22 16.0419V7.95811C22 4.67279 19.3272 2 16.0419 2ZM20 16.048C20 18.2306 18.2306 20 16.048 20H7.95204C5.76941 20 4 18.2306 4 16.048V7.95204C4 5.76937 5.76941 4 7.95204 4H16.048C18.2306 4 20 5.76937 20 7.95204V16.048Z" fill="currentColor"/>
+</g>
+</g>
+</svg>
+                            </a></li>
+                                                        <li class="px-1"><a href="https://t.me/Tengebankuz" target="_blank" class="inline-block">
+                                                            </a></li>
+                                                        <li class="px-1"><a href="https://m.youtube.com/channel/UCB-JB-MsGv4sy7dFuRnEX7g" target="_blank" class="inline-block">
+                                                            </a></li>
+                                                    </ul>
+                    </div>
+                    <div class="w-1/2 gw mb-6">
+                        <div class="mb-2">Aloqa markazi</div>
+                        <div class="text-sm">
+                                                        <a href="https://t.me/tengebanksupport_bot">@tengebanksupport_bot</a><br>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer><!-- end .footer -->
+
+
+
+    </div>
+<!-- end .wrapper -->
+
+
+
+<script src="https://www.tengebank.uz/themes/halyk/assets/static/js/jquery.js"></script>
+
+<script type="module" src="https://www.tengebank.uz/themes/halyk/assets/js/home.js?v=1782815853"></script>
+
+<script src="/modules/system/assets/js/framework-extras.js"></script>
+<link rel="stylesheet" property="stylesheet" href="/modules/system/assets/css/framework-extras.css">
+    <script>
+        $(document).on('ajaxSetup', '[data-request][data-request-flash]', function(event, context) {
+            context.options.handleErrorMessage = function(message) {
+                $.oc.flashMsg({ text: message, class: 'error', interval : 10})
+            }
+            context.options.handleFlashMessage = function(message, type) {
+                $.oc.flashMsg({ text: message, class: type, interval : 10 })
+            }
+        })
+    </script>
+
+<script src="https://www.tengebank.uz/plugins/renatio/formbuilder/assets/js/form.js?v=1"></script>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K8L7S2FC"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "key": "cbu-74",
+  "url": "https://www.ipotekabank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:31.761719+00:00",
+  "status": 200,
+  "final_url": "https://www.ipotekabank.uz",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:35 GMT",
+  "last_modified": "Tue, 01 Dec 2026 14:29:35 GMT",
+  "retry_after": null,
+  "sha256": "31b4f0cdc52c562a8d216193dbc52300bf39f8209cddc16cbbdb89cfe932a20b",
+  "bytes": 248329,
+  "retrieved_at": "2026-12-01T14:29:35.564498+00:00"
+}

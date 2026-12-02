@@ -1,0 +1,14 @@
+{
+  "key": "rates-78",
+  "url": "https://agrobank.uz/en",
+  "retrieval_started_at": "2026-12-01T14:37:44.348553+00:00",
+  "status": 200,
+  "final_url": "https://agrobank.uz/en",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:37:44 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "1d8ee8a37ca39fb0ae8aeb741f525b87c809fa501a9f2432a19f37b52c8cbe06",
+  "bytes": 9587,
+  "retrieved_at": "2026-12-01T14:37:44.612251+00:00"
+}

@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+     <!-- CSRF Token -->
+    <meta name="csrf-token" content="wGpyFQhGzpIT9n7PhY1H8Qu3vudVn6Sdv3tj693h">
+
+     <title> Valyutalar kursi </title>
+
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="robots" content="noindex">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+     <meta name="description" content=" Valyutalar kursi ">
+    <meta name="keywords" content=" Valyutalar kursi ">
+    <meta property="og:title" content=" Valyutalar kursi " />
+    <meta property="og:url" content="https://www.madadinvestbank.uz/currency" />
+    <meta property="og:image" content="https://www.madadinvestbank.uz/img/logo.svg" />
+
+    <meta itemprop="name" content="madadinvestbank.uz" />
+    <meta itemprop="description" content="" />
+    <meta itemprop="image" content="https://www.madadinvestbank.uz/img/logo.svg" />
+
+    <link rel="icon" type="image/png" href="https://madadinvestbank.uz/storage/settings/May2024/X5G8rDIX5E57KKccFMSI.png"/>   
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+   
+
+    <!-- Styles -->
+    <link rel="stylesheet" type="text/css" href="https://www.madadinvestbank.uz/css/plugins.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   
+    <!-- FONTS -->
+    
+    <!-- END_FONTS -->
+
+    <link rel="stylesheet" type="text/css" href="https://www.madadinvestbank.uz/css/vn-main.css">
+    <link rel="stylesheet" type="text/css" href="https://www.madadinvestbank.uz/css/fontawesome.css">
+    <!-- <link rel="stylesheet" type="text/css" href="css/vi.css"> -->
+    <link rel="stylesheet" type="text/css" href="https://www.madadinvestbank.uz/css/main.css">
+    <link rel="stylesheet" type="text/css" href="https://www.madadinvestbank.uz/css/jquery-ui.css">
+    </head>
+<body>
+     <!--zaglushka  -->
+    <div class="uk-inline zaglush">
+        <div class="uk-position-center uk-text-center uk-overlay zaglush__bl">
+            <div class="">
+                <img src="https://madadinvestbank.uz/storage/settings/May2022/lwI5t8rgj5OuDbawcp6a.png" style="width:150px" alt="">
+            </div>
+            <!--<span>Madad Invest Bank</span>-->
+            <b>Yuksak taraqqiyot sari</b>
+        </div>   
+    </div>
+    <!-- zaglushka -->
+    <div class="site-wrap">
+        <div class="dark-fn"></div>
+        
+        
+        <!-- right-block -->
+        <div class="rgblokc">
+			<ul>
+			    <li><a href="/online-credit"><span><img src="/svg/coins.svg"></span>Elektron kreditga ariza</a></li>
+			    <li><a href="/virtual"><span><img src="/svg/check.svg"></span>Virtual qabulxona</a></li>	
+				<li><a href="/vklads"><span><img src="/svg/rich.svg"></span>Omonatlar</a></li>
+				<li><a href="/page/banksvoskie-karty"><span><img src="/svg/credit-card-1.svg"></span>Bank kartalari</a></li>
+			</ul>
+		</div>
+        <!-- right- block-->
+        
+        <header class="hd" id="top">
+        <div class="hd-top 123">
+            <div class="center-wrap  uk-flex uk-flex-between">
+                <div class="uk-flex"> 
+                    <div class="hd-top__item tell-item">
+                        <span>Ishonch tefon raqami :
+                        &nbsp; &nbsp;
+                        <a href="tel:+9989732417032" class="uk-block" target="_blank">
+                          <b></b>
+                        </a>
+                       </span>
+                    </div>
+                 
+                     
+                  
+                    <!--<a href="/page/fillialy-i-mini-banki" class="hd-top__item uk-flex">-->
+                    <!--    <i class="fas fa-map-marker-alt"></i>-->
+                    <!--    <span>Filliallar va minibanklar</span>-->
+                    <!--</a>-->
+                    
+                    <div  class="hd-top__item uk-flex">
+                        <a href="/cabinet" style='color:white!important'>
+                            <i class="fas fa-user"></i>
+                            <span>
+                                                                    Shaxsiy kabinet                                                            </span>
+                        </a>
+                        &nbsp;&nbsp;
+                                            </div>
+                    
+                    
+                    
+                    <a href="" class="hd-top__item uk-flex night-bl">
+                        <span class="toggle-bg">
+                             <input type="radio" name="toggle" value="off">
+                             <input type="radio" name="toggle" value="on"> 
+                             <span class="switch"></span>
+                        </span>
+                        <span class="tg-text">Tungi rejim</span>
+                    </a>
+                    <div class="hd-top__item ey-ln uk-flex">
+                        <i class="far fa-eye-slash"></i>
+                        <span>Maxsus imkoniyatlar</span>
+                        <div class="ey-bl">
+                            <a href="#">A<sup>++</sup></a>
+                            <a href="#">A<sup>+</sup></a>
+                            <a href="#">A</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="uk-flex">
+                    <form action="https://www.madadinvestbank.uz/search" class="uk-flex uk-flex-middle">
+                        <div class="search-bl">
+                            <label for="">
+                                <input type="search" placeholder="qidiruv..." name="q">
+                                <span><i class="fas fa-search"></i></span>
+                            </label>
+                            <input type="submit" hidden="">
+                        </div>
+                    </form>
+                    <div class="lang-w uk-flex uk-flex-middle" >
+                        <span>uz</span>
+                        <ul>
+                                                                                       
+                                                                                                 <li><a href="/lang/ru">ru</a></li> 
+                                  
+                                                                                                 <li><a href="/lang/en">en</a></li> 
+                                  
+                                                    </ul>
+                    </div>
+                    <a href="/virtual" class="site_btn uk-flex uk-flex-middle uk-flex-center">
+                        Virtual qabulxona                    </a>
+                </div>
+            </div>
+        </div>
+    
+        <div class="hd-top2 centered uk-flex">
+            <a href="/" class="site-logo">
+                <img src="https://madadinvestbank.uz/storage/settings/May2022/lwI5t8rgj5OuDbawcp6a.png" style="padding-top:10px; height:150x!important" alt="">
+                <!--<span>Madad Invest Bank</span>-->
+            </a>
+            
+            <ul class="drop-bl uk-nav-default uk-nav-parent-icon uk-flex" uk-nav>
+                
+                <li  class="uk-parent"  ><a href="#">Korporativ mijozlarga</a>
+                    <span></span>
+                    <ul class="uk-nav-sub">
+                                                <li ><a href="https://www.madadinvestbank.uz/credits/corporate">Korporativ mijozlar uchun kreditlar</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/garantii-i-poruchitel-stva">Kafolat va kafilliklar</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/oferta-shartnomalari">Xizmat ko&#039;rsatish shartnomasi</a></li>
+                                            </ul>
+                </li>
+                                                    <li  class="uk-parent"  ><a href="#">Jismoniy shaxslarga</a>
+                    <span></span>
+                    <ul class="uk-nav-sub">
+                                                <li ><a href="https://www.madadinvestbank.uz/credits/physical">Kreditlar</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/vklads">Depozitlar</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/banksvoskie-karty">Bank plastik kartalari</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/pul-o-tkazmalari">Pul o&#039;tkazmalari</a></li>
+                                            </ul>
+                </li>
+                                                    <li  class="uk-parent"  ><a href="#">Moliyaviy tashkilotlarga</a>
+                    <span></span>
+                    <ul class="uk-nav-sub">
+                                                <li ><a href="https://www.madadinvestbank.uz/page/korrespondentskie-otnosheniya">Vakillik munosabatlari</a></li>
+                                            </ul>
+                </li>
+                                                    <li  class="uk-parent"  ><a href="#">Internet banking</a>
+                    <span></span>
+                    <ul class="uk-nav-sub">
+                                                <li ><a href="https://www.madadinvestbank.uz/page/korporativnyj-internet-banking">Korporativ internet banking</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/personal-nyj-kabinet">Shaxsiy kabinet</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/mobil-banking">Mobil banking </a></li>
+                                            </ul>
+                </li>
+                
+
+            </ul>
+    
+            <div class="site-menu">
+                <button class="uk-button uk-button-default" type="button" uk-toggle="target: #offcanvas-reveal">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div id="offcanvas-reveal" uk-offcanvas=" flip: true; overlay: true">
+                    <div class="uk-offcanvas-bar">
+                        <button class="uk-offcanvas-close" type="button" uk-close></button>
+                        <a href="/" class="site-logo">
+                            <img src="https://madadinvestbank.uz/storage/settings/May2022/lwI5t8rgj5OuDbawcp6a.png" alt="">
+                            <span>Madad Invest Bank</span>
+                        </a>
+    
+                        <ul class="uk-nav-default uk-nav-parent-icon" uk-nav>
+                            
+                            <li  class="uk-parent"  ><a href="#">Yangiliklar</a>
+                    <span></span>
+                    <ul class="uk-nav-sub">
+                                                <li ><a href="https://www.madadinvestbank.uz/posts">Yangiliklar </a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/posts">Ommaviy tadbirlar</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/posts">E&#039;lonlar</a></li>
+                                            </ul>
+                </li>
+                                                    <li  class="uk-parent"  ><a href="#">Bank haqida</a>
+                    <span></span>
+                    <ul class="uk-nav-sub">
+                                                <li ><a href="https://www.madadinvestbank.uz/page/istoriya-banka">Bank haqida</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/cel-i-deyatel-nost-banka">Bankning maqsadi va faoliyati</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/ustav-banka">Bank ustavi</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/strategiya-razvitiya-banka">Bank rivojlanish strategiyasi</a></li>
+                                            </ul>
+                </li>
+                                                    <li  class="uk-parent"  ><a href="#">Korporativ boshqaruv</a>
+                    <span></span>
+                    <ul class="uk-nav-sub">
+                                                <li ><a href="https://www.madadinvestbank.uz/page/pravlenie-banka">Korporativ boshqaruv</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/organizacionnaya-struktura-banka">Bankning tashkiliy tuzilmasi </a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/kodeks-korporativnogo-upravleniya">Korporativ boshqaruv kodeksi</a></li>
+                                            </ul>
+                </li>
+                                                    <li  class="uk-parent"  ><a href="#">Ichki va normativ hujjatlar</a>
+                    <span></span>
+                    <ul class="uk-nav-sub">
+                                                <li ><a href="https://www.madadinvestbank.uz/page/vnutrennie-dokumenty">Ichki hujjatlar</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/normativnye-dokumenty-po-bankovskoj-i-bankovskoj-deyatel-nosti">Normativ hujjatlar</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/finansovaya-otchetnost">Moliyaviy hisobot</a></li>
+                                            </ul>
+                </li>
+                                                    <li  class="uk-parent"  ><a href="#">Ma&#039;lumotlarni oshkor qilish</a>
+                    <span></span>
+                    <ul class="uk-nav-sub">
+                                                <li ><a href="https://www.madadinvestbank.uz/page/oshkorqilish">Axborotni oshkor qilish</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/otkrytye-konkursy-i-aukciony">Bank tomonidan o&#039;tkazilgan ochiq tanlovlar va kimoshdi savdolari</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/nachislennye-i-vyplachennye-dividendy-za-poslednie-tri-goda">Oxirgi uch yilda hisoblangan va to&#039;langan dividendlar</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/osnovnye-pokazateli-harakterizuyushie-finansovo-hozyajstvennoe-sostoyanie-i-dinamiku-ego-razvitiya">Bankning moliya-xo&#039;jalik holatini va uni rivojlantirish dinamikasini tavsiflovchi asosiy ko&#039;rsatkichlar</a></li>
+                                                <li ><a href="https://www.madadinvestbank.uz/page/pokupka-akcij">Aksiyalarni sotib olish</a></li>
+                                            </ul>
+                </li>
+                                                    <li ><a href="https://www.madadinvestbank.uz/page/vakansii">Bo&#039;sh ish o&#039;rinlari</a></li>
+                                                    <li ><a href="https://www.madadinvestbank.uz/page/razvitie">Bankning rivojlanishi</a></li>
+                                                    <li ><a href="https://www.madadinvestbank.uz/page/bankovskie-tarifnye-plany">Bank tarif rejalari</a></li>
+                                                    <li ><a href="https://www.madadinvestbank.uz/page/fillialy-i-mini-banki">Bank xizmatlari ofislari</a></li>
+                                                    <li ><a href="https://www.madadinvestbank.uz/online-credit">Elektron kreditga ariza</a></li>
+                                                    <li ><a href="https://www.madadinvestbank.uz/check-status">Ariza holatini tekshirish</a></li>
+                                                    <li ><a href="https://www.madadinvestbank.uz/page/istemolchi-burchagi">Iste&#039;molchilar burchagi</a></li>
+                
+
+                        </ul>
+                        
+                        <div class="menu-num">
+                            <span>Yagona axborot xizmati</span>
+                            <a href="tel:+998 55 520-44-44">+998 55 520-44-44</a>
+                        </div>
+                        <div class="menu-num">
+                            <span>Ishonch tefon raqami</span>
+                            <a href="tel: ">
+                                
+                            </a>
+                        </div>
+                        <div class="menu-mail">
+                            <a href="mailto:info@madadunvest.uz">
+                                 info@my-bank.uz
+                            </a>
+                        </div>
+                        <div class="menu-adr">
+                            100077, O‘zbekiston Respublikasi, Toshkent shahri, Mirzo Ulug‘bek tumani, Sayram, 6-tor ko‘chasi, 9-uy
+                        </div>
+    
+                        <a class="uk-button uk-button-default" href="#modal-sections" uk-toggle>Bizga yozing</a>
+                        <div class="menu-icon">
+                                                            <a href="https://www.facebook.com/mybankuzb" target="_blank"><img src="https://madadinvestbank.uz/storage/socials/June2019/wn9Sufjo0aTk3oh5Sh3X.png" alt="Facebook"></a>
+                                                            <a href="https://t.me/mybank_uzb" target="_blank"><img src="https://madadinvestbank.uz/storage/socials/June2019/v4m1BhTooX57jAB8SZrQ.png" alt="Telegram"></a>
+                                                            <a href="https://www.instagram.com/mybankuzb" target="_blank"><img src="https://madadinvestbank.uz/storage/socials/June2019/3y1MTs35yDSPMl5k6wol.png" alt="Instagram"></a>
+                                                    </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>   <!-- .header -->
+    
+            <main class="vnut-content">
+    <div class="centered">
+      <div class="content-breadcrump">
+        <ul class="content-breadcrump__bl">
+          <li class=""><a href="/">Bosh sahifa</a></li>
+          
+          <li class="active">Valyutalar kursi</li>
+        </ul>
+      </div>
+      <h1>Valyutalar kursi</h1>
+      <div class="ab-bl uk-flex uk-flex-between">
+        <div class="ab-bl-left">
+          <div class="ab-bl__txt">
+           
+
+            <div class="link-down">
+             
+               
+             
+            
+            <table class="uk-table uk-table-divider uk-table-striped uk-table-hover uk-table-hover uk-overflow-auto">
+                <thead>
+                    <tr>
+                        <th>Valyuta</th>
+                        <th>Belgilar kodi</th>
+                        <th>Sotib olish</th>
+                        <th>Sotish</th>
+                    </tr>
+                </thead>
+                <tbody>
+                   
+                                       <tr>
+                        <td>AQSh dollari</td>
+                        <td>USD</td>
+                        <td>11 970.00</td>
+                        <td>12 080.00</td>
+                    </tr>
+                                        <tr>
+                        <td>Yevro</td>
+                        <td>EUR</td>
+                        <td>12 350.00</td>
+                        <td>13 450.00</td>
+                    </tr>
+                                        <tr>
+                        <td>Funt sterling</td>
+                        <td>GBR</td>
+                        <td>0.00</td>
+                        <td>0.00</td>
+                    </tr>
+                                        <tr>
+                        <td>Yaponiya yenasi</td>
+                        <td>JPY</td>
+                        <td>0.00</td>
+                        <td>0.00</td>
+                    </tr>
+                                        <tr>
+                        <td>Rossiya rubli</td>
+                        <td>RUB</td>
+                        <td>90.00</td>
+                        <td>148.00</td>
+                    </tr>
+                                        
+                </tbody>
+            </table>
+            
+            <br>
+             <table class="uk-table uk-table-divider uk-table-striped uk-table-hover uk-table-hover uk-overflow-auto">
+                <h4>Bankomat</h4>
+                <thead>
+                    <tr>
+                        <th>Valyuta</th>
+                        <th>Belgilar kodi</th>
+                        <th>Sotib olish</th>
+                        <th>Sotish</th>
+                    </tr>
+                </thead>
+                <tbody>
+                   
+                                                           <tr>
+                        <td>AQSh dollari</td>
+                        <td>USD</td>
+                        <td>11 500.00</td>
+                        <td>-</td>
+                    </tr>
+                                                                                <tr>
+                        <td>Yevro</td>
+                        <td>EUR</td>
+                        <td>11 500.00</td>
+                        <td>-</td>
+                    </tr>
+                                                                                                                                                                                    
+                </tbody>
+            </table>
+            
+            </div>
+          </div>
+         
+        </div>
+        <div class="ab-bl-right">
+          <div class="burger"><img src="/img/burger.svg" alt=""></div> 
+          <div class="close"><span>x</span></div> 
+          <nav>
+            <ul>
+             <ul>
+
+
+
+    
+    <li class="">
+        <a href="#" target="_self" style="">
+            
+            <span>Yangiliklar</span>
+        </a>
+                    <ul>
+
+
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/posts" target="_self" style="">
+            
+            <span>Yangiliklar </span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/posts" target="_self" style="">
+            
+            <span>Ommaviy tadbirlar</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/posts" target="_self" style="">
+            
+            <span>E&#039;lonlar</span>
+        </a>
+            </li>
+
+</ul>
+            </li>
+
+    
+    <li class="">
+        <a href="#" target="_self" style="">
+            
+            <span>Bank haqida</span>
+        </a>
+                    <ul>
+
+
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/istoriya-banka" target="_self" style="">
+            
+            <span>Bank haqida</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/cel-i-deyatel-nost-banka" target="_self" style="">
+            
+            <span>Bankning maqsadi va faoliyati</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/ustav-banka" target="_self" style="">
+            
+            <span>Bank ustavi</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/strategiya-razvitiya-banka" target="_blank" style="">
+            
+            <span>Bank rivojlanish strategiyasi</span>
+        </a>
+            </li>
+
+</ul>
+            </li>
+
+    
+    <li class="">
+        <a href="#" target="_self" style="">
+            
+            <span>Korporativ boshqaruv</span>
+        </a>
+                    <ul>
+
+
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/pravlenie-banka" target="_self" style="">
+            
+            <span>Korporativ boshqaruv</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/organizacionnaya-struktura-banka" target="_blank" style="">
+            
+            <span>Bankning tashkiliy tuzilmasi </span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/kodeks-korporativnogo-upravleniya" target="_self" style="">
+            
+            <span>Korporativ boshqaruv kodeksi</span>
+        </a>
+            </li>
+
+</ul>
+            </li>
+
+    
+    <li class="">
+        <a href="#" target="_self" style="">
+            
+            <span>Ichki va normativ hujjatlar</span>
+        </a>
+                    <ul>
+
+
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/vnutrennie-dokumenty" target="_self" style="">
+            
+            <span>Ichki hujjatlar</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/normativnye-dokumenty-po-bankovskoj-i-bankovskoj-deyatel-nosti" target="_self" style="">
+            
+            <span>Normativ hujjatlar</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/finansovaya-otchetnost" target="_self" style="">
+            
+            <span>Moliyaviy hisobot</span>
+        </a>
+            </li>
+
+</ul>
+            </li>
+
+    
+    <li class="">
+        <a href="#" target="_self" style="">
+            
+            <span>Ma&#039;lumotlarni oshkor qilish</span>
+        </a>
+                    <ul>
+
+
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/oshkorqilish" target="_self" style="">
+            
+            <span>Axborotni oshkor qilish</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/otkrytye-konkursy-i-aukciony" target="_self" style="">
+            
+            <span>Bank tomonidan o&#039;tkazilgan ochiq tanlovlar va kimoshdi savdolari</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/nachislennye-i-vyplachennye-dividendy-za-poslednie-tri-goda" target="_self" style="">
+            
+            <span>Oxirgi uch yilda hisoblangan va to&#039;langan dividendlar</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/osnovnye-pokazateli-harakterizuyushie-finansovo-hozyajstvennoe-sostoyanie-i-dinamiku-ego-razvitiya" target="_self" style="">
+            
+            <span>Bankning moliya-xo&#039;jalik holatini va uni rivojlantirish dinamikasini tavsiflovchi asosiy ko&#039;rsatkichlar</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/pokupka-akcij" target="_self" style="">
+            
+            <span>Aksiyalarni sotib olish</span>
+        </a>
+            </li>
+
+</ul>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/vakansii" target="_self" style="">
+            
+            <span>Bo&#039;sh ish o&#039;rinlari</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/razvitie" target="_self" style="">
+            
+            <span>Bankning rivojlanishi</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/bankovskie-tarifnye-plany" target="_self" style="">
+            
+            <span>Bank tarif rejalari</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/fillialy-i-mini-banki" target="_blank" style="">
+            
+            <span>Bank xizmatlari ofislari</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/online-credit" target="_self" style="">
+            
+            <span>Elektron kreditga ariza</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/check-status" target="_self" style="">
+            
+            <span>Ariza holatini tekshirish</span>
+        </a>
+            </li>
+
+    
+    <li class="">
+        <a href="https://www.madadinvestbank.uz/page/istemolchi-burchagi" target="_self" style="">
+            
+            <span>Iste&#039;molchilar burchagi</span>
+        </a>
+            </li>
+
+</ul>
+
+            </ul>
+          </nav>
+        </div>
+      </div>
+      
+    </div>
+  </main> 
+
+              
+                <div class="mobApl">
+          <div class="img-pos"><img src="/img/bg-img2.png" alt=""></div>
+          <div class="centered">
+                <div class="mobApl-logo" data-aos="fade-up-left" data-aos-duration="500">
+                    <a href="/" class="site-logo">
+                      <img src="/img/lsvg.svg" alt="">
+                      <div>Mobil ilova</div>
+                      <span>Madad Invest Bank</span>
+                    </a>    
+                </div>
+                <div class="clear"></div>
+           </div>
+           <div class="mobApl-bl">
+              <div class="centered uk-flex">
+                <div class="mobApl-bl_pic"><img src="https://madadinvestbank.uz/storage/adverts/November2022/sF0MPjKrfc1wcw4e64rR.png" alt=""></div>
+                <div class="mobApl-main" data-aos="fade-up-right" data-aos-duration="700">
+                  <div class="mobApl-bl-tit"><span>Masofaviy bank</span> xizmatlari yanada yaqinroq</div>
+                  <div class="mobApl-bl-txt">
+                      <p>&quot;MADAD INVEST BANK” ATB
+o'z mijozlariga qulaylik yaratish maqsadida, bankning mobil versiyalar uchun mo'ljallangan  ilovasini ishlab chiqdi.
+Ushbu dastur orqali foydalanuvchi bank xizmatlaridan tezkor va qulay tarzda foydalanishi mumkin.
+Dasturning tashqi interfeysi sodda va tushunarli qilib yaratilgan. Ilovaning dizayni bank dizayniga hamohang tarzda ishlangan.</p>
+                  </div>
+                  
+                  <div class="mobApl-bl__link">
+                      <a href="https://play.google.com/store/apps/details?id=uz.startsoft.madad&hl=ru&gl=US" target="_blank"><img src="/img/googplay.jpg" alt="" data-aos="fade-up" data-aos-duration="500"></a>
+                       <a href="https://apps.apple.com/sn/app/madad-invest-business/id1545337183" target="_blank"><img src="/img/appstore.jpg" alt="" data-aos="fade-up" data-aos-duration="500"></a>
+                      <!--<a   ><img src="/img/appstore.jpg" alt="" data-aos="fade-up" data-aos-duration="700"></a>-->
+                  </div>
+                </div>
+              </div>
+           </div>    
+        </div>
+        
+        
+                <div class="works" data-aos="fade-up-right" data-aos-duration="300">
+            <div class="centered">
+                <ul class="uk-subnav" uk-switcher="animation: uk-animation-slide-left-medium, uk-animation-slide-right-medium">
+                                            <li><a href="#">Bank yangiliklari</a></li>
+                                            <li><a href="#">E&#039;lonlar</a></li>
+                                        
+                </ul>
+                <div class="work__link">
+                   
+                    <a href="https://www.madadinvestbank.uz/posts" class="more">Barcha <span>yangiliklar</span></a>
+                </div>
+                <hr>
+                <ul class="uk-switcher">
+                                        <li class="news uk-flex">
+                                                    
+                            <a href="/post/vnimaniyu-akcionerov" class="news-item">
+                                <div class="news-item__pic">
+                                                                        <img src="https://madadinvestbank.uz/storage/posts/July2025/IPmvyQTxw68NlYgpX9HV-medium.png" alt="">
+                                                                        </div>
+                                <time datetime="">02.07.25</time>
+                                <div class="news-item__tit">
+                                    “Madad Invest Bank” акциядорлик тижорат банки акциядорлари диққатига!
+                                </div>
+                                <div class="news-item__txt">
+                                   
+                                    
+                                </div>
+                            </a>
+                                                    
+                            <a href="/post/“Madad Invest Bank” aksiyadorlik tijorat banki" class="news-item">
+                                <div class="news-item__pic">
+                                                                        <img src="https://madadinvestbank.uz/storage/posts/June2025/lXgrReOD4EvEpnwrG1Qp-medium.png" alt="">
+                                                                        </div>
+                                <time datetime="">16.05.25</time>
+                                <div class="news-item__tit">
+                                    “Madad Invest Bank” акциядорлик тижорат банки акциядорлари диққатига!
+                                </div>
+                                <div class="news-item__txt">
+                                   
+                                    
+                                </div>
+                            </a>
+                                                    
+                            <a href="/post/vstupil-v-silu-zakon-respubliki-uzbekistan-o-garantiyah-zashity-vkladov-v-bankah" class="news-item">
+                                <div class="news-item__pic">
+                                                                        <img src="https://madadinvestbank.uz/storage/posts/June2025/1i3FAnwkttRpgLznkKd8-medium.png" alt="">
+                                                                        </div>
+                                <time datetime="">27.02.25</time>
+                                <div class="news-item__tit">
+                                    O&#039;zbekiston Respublikasining “Banklardagi omonatlarni himoya qilish kafolatlari to‘g‘risida”gi qonun kuchga kirdi
+                                </div>
+                                <div class="news-item__txt">
+                                   
+                                    
+                                </div>
+                            </a>
+                                                    
+                            <a href="/post/dorogie-zashitniki-rodiny-otvazhnye-i-sil-nye-muzhchiny-nashej-strany14.01.2025" class="news-item">
+                                <div class="news-item__pic">
+                                                                        <img src="https://madadinvestbank.uz/storage/posts/January2025/fpr3OWFWUX8dC9fPhEF5-medium.jpg" alt="">
+                                                                        </div>
+                                <time datetime="">14.01.25</time>
+                                <div class="news-item__tit">
+                                    Hurmatli Vatan himoyachilari! Yurtimizning mard va jasur oʻgʻlonlari!
+                                </div>
+                                <div class="news-item__txt">
+                                   
+                                    
+                                </div>
+                            </a>
+                                            </li>
+                                        <li class="news uk-flex">
+                                                    
+                            <a href="/post/uvazhaemye-klienty" class="news-item">
+                                <div class="news-item__pic">
+                                                                        <img src="https://madadinvestbank.uz/storage/posts/November2024/Yf7hzUEQMISnjGoKewYg-medium.png" alt="">
+                                                                        </div>
+                                <time datetime="">15.11.24</time>
+                                <div class="news-item__tit">
+                                    Hurmatli mijozlar!
+                                </div>
+                                <div class="news-item__txt">
+                                   
+                                    
+                                </div>
+                            </a>
+                                                    
+                            <a href="/post/madad-invest-bank-akciyadorlik-tizhorat-bankining-ovoz-beruvchi-oddij-akciyalarining-egalari-b-lgan-akciyadorlari-di-atiga" class="news-item">
+                                <div class="news-item__pic">
+                                                                        <img src="https://madadinvestbank.uz/storage/posts/November2024/7LzhLvshikhz5B6f1uow-medium.png" alt="">
+                                                                        </div>
+                                <time datetime="">15.11.24</time>
+                                <div class="news-item__tit">
+                                    “Madad Invest Bank” акциядорлик тижорат банкининг овоз берувчи  (оддий) акцияларининг эгалари бўлган акциядорлари диққатига!
+                                </div>
+                                <div class="news-item__txt">
+                                   
+                                    
+                                </div>
+                            </a>
+                                                    
+                            <a href="/post/osteregajtes-moshenniikov" class="news-item">
+                                <div class="news-item__pic">
+                                                                        <img src="https://madadinvestbank.uz/storage/posts/July2024/j0yBbo3i66idwkp0Y8XC-medium.png" alt="">
+                                                                        </div>
+                                <time datetime="">24.07.24</time>
+                                <div class="news-item__tit">
+                                    
+                                </div>
+                                <div class="news-item__txt">
+                                   
+                                    
+                                </div>
+                            </a>
+                                            </li>
+                                    </ul>
+            </div>
+        </div>
+        
+            <div class="remodal" data-remodal-id="modal1">
+          <button data-remodal-action="close" class="remodal-close"><img src="/img/x.svg" alt=""></button>
+          <div class="mod-title">Обратная связь</div>
+          <form action="https://www.madadinvestbank.uz/callback" class="mod-form" method="post">
+            <div class="mod-form__item">
+                <label for=""></label>
+                <input type="text" placeholder="Имя" name="name" required="">
+            </div>
+            <div class="mod-form__item">
+                <label for=""></label>
+                <input type="text" placeholder="Tелефон" name="phone" required="">
+            </div>
+            <div class="mod-form__item">
+                <textarea name="body" id="tets" cols="30" rows="10" placeholder="Сообщение" required=""></textarea>
+            </div>
+            <div class="mod-form__chek">
+                <label for="">
+                    <input type="checkbox" required="">
+                    Я подтверждаю свое согласие  на обработку
+                    моих персональных данных
+                </label>
+                <input type="hidden" name="goal" value="Обратная связь">
+            </div>
+            <div class="mod-form__item">
+                <button type="submit">Отправить</button>
+            </div>      
+          </form>
+        </div>
+        
+    
+
+
+        <div id="modal-sections" class="my-modal1" uk-modal>
+          <div class="uk-modal-dialog">
+              <button class="uk-modal-close-default" type="button" uk-close></button>
+              <div class="uk-modal-header">
+                  <h2 class="uk-modal-title">Bizga yozing</h2>
+              </div>
+              <div class="uk-modal-body">
+                 <form action="https://www.madadinvestbank.uz/callback" class="form-bl" method="post">
+                      
+                      <div class="form-bl__it">
+                          <label for=""></label>
+                          <input type="text" name="name" placeholder="Ism" required="">
+                      </div>
+                      
+                      <div class="form-bl__it">
+                          <label for=""></label>
+                          <input type="email" name="email" placeholder="Elektron pochta" required="">
+                      </div>
+                      
+                      <div class="form-bl__it">
+                          <label for=""></label>
+                          <input type="text" name="phone" placeholder="Telefon" required="">
+                      </div>
+
+                      <input type="hidden" name="_token" value="wGpyFQhGzpIT9n7PhY1H8Qu3vudVn6Sdv3tj693h">
+
+                      <div class="form-bl__sub">
+                          <input type="submit" value="Yuborish">
+                          <input type="hidden" name="goal" value="Писмо">
+                      </div>
+                
+                 </form>
+              </div>
+          </div>
+      </div>
+
+
+
+      <a href="" id="zayavka" data-remodal-target="modal5"></a>
+      <div class="remodal" data-remodal-id="modal5">
+        <button data-remodal-action="close" class="remodal-close"><img src="/img/x.svg" alt=""></button>
+        <div class="text-otprevlen">Sizning so'rovingiz yuborildi. 
+                        </div>
+      </div>
+      
+      <!-- Telegram channel -->
+        <div class="remodal" id="channel-modal" data-remodal-id="telegram-modal">
+          <button data-remodal-action="close" class="remodal-close"><img src="/img/x.svg" alt=""></button>
+          <div class="mod-title">Обратная связь</div>
+          <form action="https://www.madadinvestbank.uz/callback" class="mod-form" method="post">
+            <div class="mod-form__item">
+                <label for=""></label>
+                <input type="text" placeholder="Имя" name="name" required="">
+            </div>
+            <div class="mod-form__item">
+                <label for=""></label>
+                <input type="text" placeholder="Tелефон" name="phone" required="">
+            </div>
+            <div class="mod-form__item">
+                <textarea name="body" id="tets" cols="30" rows="10" placeholder="Сообщение" required=""></textarea>
+            </div>
+            <div class="mod-form__chek">
+                <label for="">
+                    <input type="checkbox" required="">
+                    Я подтверждаю свое согласие  на обработку
+                    моих персональных данных
+                </label>
+                <input type="hidden" name="goal" value="Обратная связь">
+            </div>
+            <div class="mod-form__item">
+                <button type="submit">Отправить</button>
+            </div>      
+          </form>
+        </div>
+      
+        <footer class="fot">
+        <div class="centered">
+            <div class="uk-flex">
+                <div class="fot-item" data-aos="fade-up" data-aos-duration="300">
+                    <a href="/" class="site-logo">
+                        <img src="/img/lwhite.svg" alt="" style="width:120px!important">
+                        <!--<span>Madad Invest Bank</span>-->
+                    </a>
+                    <div class="sidebar_module sidebar_module_">
+	     			
+                <div class="sidebar_module_content">
+<div class="poll" style="border:none; padding:1px;">
+
+    <h4 style="color:#ffffff">Saytimizning ko'rinishi qanday?</h4>
+
+<div id="polldiv_5">
+
+			
+			<div>
+				<div style="padding:3px;">Ajoyib - 60.7%</div>
+				<div style="height:18px; padding:1px; border:1px solid #cccccc;border-radius: 2px;">
+					<div style="width: 66.7%; height:14px;background:#339966;"></div>
+				</div>
+			</div>
+			
+			<div>
+				<div style="padding:3px;">Menga yoqdi - 0%</div>
+				<div style="height:14px; padding:1px; border:1px solid #cccccc; border-radius: 2px;">
+					<div style="width: 2%; height:10px;background:#ffff99; border-radius: 2px;"></div>
+				</div>
+			</div>
+			
+			<div>
+				<div style="padding:3px; border-radius: 2px;">Yomon emas - 0%</div>
+				<div style="height:14px; padding:1px; border:1px solid #cccccc;">
+					<div style="width: 2%; height:10px;background:#0000ff; border-radius: 2px;"></div>
+				</div>
+			</div>
+			
+			<div>
+				<div style="padding:3px;">Qoniqarli - 33.3%</div>
+				<div style="height:14px; padding:1px; border:1px solid #cccccc; border-radius: 2px;">
+					<div style="width: 33.3%; height:10px;background:#ff0000;"></div>
+				</div>
+			</div>
+
+<br><b>Jami ovozlar:</b>: 3
+<!-- End of #polldiv -->
+</div>
+<div id="poll_links" style="padding-top:5px; ">
+    
+<div class="sidebar_module sidebar_module_">
+        	
+			     			
+	<div class="sidebar_module_content">
+			<form action="https://feedburner.google.com/fb/a/mailverify" method="post" onsubmit="window.open('https://feedburner.google.com/fb/a/mailverify?uri=quqonspirt" target="popupwindow" style="padding: 3px; text-align: center; background-color: #fff;padding: 3px;text-align: center;background: transparent;">
+			    
+				<p>Saytimizga obuna bo'ling</p>
+				
+				<p style="color: #fff;"><input name="email" type="text" style="width: 100%; color: #fff; background: border-box; text-align: center; padding: 2px 0px; border-radius: 16px;" placeholder="Elektron manzilingiz">
+				</p><input name="uri" type="hidden" value="quqonspirt"><input name="loc" type="hidden" value="ru_RU"><input style="color: #ffffff; background: #5711ba; border-radius: 7px; padding: 5px;
+    border-color: #fff;" type="submit" value="Obuna bo'lish" class="btn icebtn">
+			<p>&nbsp;</p>
+		</form>
+	</div>
+		
+ </div>
+
+
+		
+	
+</div>
+</div></div>
+		
+</div>
+                    <div class="fot-item__txt">
+                       Ushbu sayt &quot;Madad Invest Bank&quot; ATB ning rasmiy veb sayti hisoblanib, undagi ma&#039;lumotlardan foydalanganda, ma&#039;lumotning asl manbai ko&#039;rsatilishi shart
+                    </div>
+                    <div class="fot-item__icon">
+                       
+                                                     <a href="https://www.facebook.com/mybankuzb" target="_blank"><img src="https://madadinvestbank.uz/storage/socials/June2019/wn9Sufjo0aTk3oh5Sh3X.png" alt="Facebook"></a>
+                                                    <a href="https://t.me/mybank_uzb" target="_blank"><img src="https://madadinvestbank.uz/storage/socials/June2019/v4m1BhTooX57jAB8SZrQ.png" alt="Telegram"></a>
+                                                    <a href="https://www.instagram.com/mybankuzb" target="_blank"><img src="https://madadinvestbank.uz/storage/socials/June2019/3y1MTs35yDSPMl5k6wol.png" alt="Instagram"></a>
+                                            </div>
+                    <div class="fot-item__card">
+                        <ul class="uk-nav uk-flex">
+                            <!--<li><a href="#">Sayt xaritasi</a></li>-->
+                            <!--<li><a href="#">Sayt haqida</a></li>-->
+                            <!--<li><a href="#">Xavfsizlik</a></li>-->
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="fot-item" data-aos="fade-up" data-aos-duration="600">
+                     <div class="fot-item__tit">Foydali havolalar:</div>
+                     <ul class="uk-nav polez-ul">
+                                                    <li><a href="http://gov.uz">
+                                Hukumat portali
+                            </a></li>
+                                                    <li><a href="http://cbu.uz">
+                                O&#039;z Res markaziy banki
+                            </a></li>
+                                                    <li><a href="https://strategy.uz/">
+                                Taraqqiyot strategiyasi markazi
+                            </a></li>
+                                             </ul>
+                     <div class="fot-item__apl">
+                        <div>Mobil ilovani yuklab oling:</div>
+                        <a href="https://play.google.com/store/apps/details?id=uz.startsoft.madad&hl=ru&gl=US" target="_blank"><img src="/img/playM.png" alt=""></a>
+                        
+                         <a href="https://apps.apple.com/sn/app/madad-invest-business/id1545337183" target="_blank"><img src="/img/Ios.png" alt=""></a>
+                       
+                        <!--<a ><img src="/img/Ios.png" alt=""></a>-->
+                     </div>
+                </div>
+    
+                <div class="fot-item valute-course" data-aos="fade-up" data-aos-duration="900">
+                     <div class="fot-item__tit">Valyutalar kursi:</div>
+                     <div class="valute-course-bl">
+                   <a href="http://cbu.uz/" target="_blank" title="Ўзбекистон Республикаси Марказий банки"><img src="http://cbu.uz/uzc/informer/?txtclr=ffffff&brdclr=3366cc&bgclr=3366cc&r_choose=USD_EUR_RUB" alt=""></a>
+                     </div>
+                </div>
+    
+                <div class="fot-item contact-it" data-aos="fade-up" data-aos-duration="1200">
+                     <div class="fot-item__tit">Bog'lanish:</div>
+                     <div class="contact-it-bl">
+                        <div class="contact-it-bl__item">
+                            <div>Yagona axborot xizmati</div>
+                            <a href="tel:+998 55 520-44-44">+998 55 520-44-44</a>    
+                        </div>
+                        <div class="contact-it-bl__item">
+                            <div>Ishonch tefon raqami</div>
+                            <a href="tel:"></a>    
+                        </div>
+                        <div class="contact-it-bl__item mail">
+                            <a href="mailto:info@my-bank.uz">info@my-bank.uz</a>   
+                        </div>
+                        <div class="address">
+                             100077, O‘zbekiston Respublikasi, Toshkent shahri, Mirzo Ulug‘bek tumani, Sayram, 6-tor ko‘chasi, 9-uy
+                        </div>
+                     </div>
+                </div> 
+            </div>
+        </div>
+        <div class="fot-bot">
+            <div class="centered" style="display: flex;justify-content: space-between;align-items: center;">
+                <div class="copyright">© 2026 Barcha xuquqlar himoyalangan. Madad Invest Bank</div>
+                <div class="footer-couters">
+                <!--LiveInternet counter--><a href="https://www.liveinternet.ru/click"
+target="_blank"><img id="licnt10CE" width="88" height="31" style="border:0" 
+title="LiveInternet: показано число просмотров и посетителей за 24 часа"
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script>(function(d,s){d.getElementById("licnt10CE").src=
+"https://counter.yadro.ru/hit?t52.6;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script><!--/LiveInternet-->
+            </div>
+            </div>
+        </div>
+    </footer>    <!-- .site-footer -->
+
+   
+    
+   
+    </div>
+
+    <!-- Scripts -->
+   
+    <script type="text/javascript" src="https://www.madadinvestbank.uz/js/jquery-3.3.1.min.js"></script>
+    <script type="text/javascript" src="https://www.madadinvestbank.uz/js/plugins.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script type="text/javascript" src="https://www.madadinvestbank.uz/js/jquery-ui.js"></script>
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"></script>
+   
+    
+    <!-- map -->
+    <!-- <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU&amp;apikey=<ваш API-ключ>" type="text/javascript"></script>-->
+    <!--<script src="https://www.madadinvestbank.uz/js/placemark.js" type="text/javascript"></script>-->
+    <!-- map -->
+    <script type="text/javascript" src="https://www.madadinvestbank.uz/js/main.js"></script>
+
+
+        
+    <script type="text/javascript">
+         window.onload = function() {
+               $('.zaglush').hide();
+               //$('.zaglush').hide(1000);
+              };
+    </script>
+                
+            <!--<script src="//code.jivosite.com/widget/E92l4YEHxt" async></script>-->
+            <!-- Yandex.Metrika counter -->
+        <script type="text/javascript" >
+           (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+           m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+           (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+        
+           ym(64978609, "init", {
+                clickmap:true,
+                trackLinks:true,
+                accurateTrackBounce:true
+           });
+        </script>
+        <noscript><div><img src="https://mc.yandex.ru/watch/64978609" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+        <!-- /Yandex.Metrika counter -->
+</body>
+</html>

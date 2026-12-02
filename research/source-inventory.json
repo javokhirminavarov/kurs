@@ -1,0 +1,1600 @@
+[
+  {
+    "bank_id": "cbu-22",
+    "official_name": "“O‘zbekiston Respublikasi Tashqi iqtisodiy faoliyat milliy banki” aksiyadorlik jamiyati",
+    "license_raw": "22, 15.02.2020",
+    "website": "https://www.nbu.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/nbu/",
+    "short_name": "NBU",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
+    "inspected_url": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
+    "resolved_url": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
+    "inspection_at": "2026-12-01T14:30:29.449012+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CNY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "KZT": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "Office/Milliy/legal-entity sections; select office rates. Effective date 01.12.2026. No branch quote verified.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-22.body",
+    "evidence_metadata": "evidence/discovery/rates-22.meta.json"
+  },
+  {
+    "bank_id": "cbu-25",
+    "official_name": "\"O‘zbekiston Respublikasi aksiyadorlik tijorat Xalqbanki\"",
+    "license_raw": "25, 21.10.1993",
+    "website": "https://www.xb.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/xb/",
+    "short_name": "Xalq Bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.xb.uz/page/valyuta-ayirboshlash",
+    "inspected_url": "https://www.xb.uz/page/valyuta-ayirboshlash",
+    "resolved_url": "https://www.xb.uz/page/valyuta-ayirboshlash",
+    "inspection_at": "2026-12-01T14:30:28.068286+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "Static page exposes headings/placeholders; no usable prices captured. Do not ingest displayed converter zero.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-25.body",
+    "evidence_metadata": "evidence/discovery/rates-25.meta.json"
+  },
+  {
+    "bank_id": "cbu-53",
+    "official_name": "\"Asaka\" aksiyadorlik jamiyati",
+    "license_raw": "53, 18.01.1996",
+    "website": "https://www.asakabank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/asakabank/",
+    "short_name": "Asakabank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": null,
+    "inspected_url": "https://www.asakabank.uz",
+    "resolved_url": "https://www.asakabank.uz/uz",
+    "inspection_at": "2026-12-01T14:29:17.208904+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "HTTP 200 contains app markup/scripts but no readable rate values. Dedicated rate URL/feed unresolved.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/cbu-53.body",
+    "evidence_metadata": "evidence/discovery/cbu-53.meta.json"
+  },
+  {
+    "bank_id": "cbu-17",
+    "official_name": "\"O‘zbekiston sanoat-qurilish banki\" aksiyadorlik tijorat banki",
+    "license_raw": "17, 25.06.1991",
+    "website": "https://www.sqb.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/sqb/",
+    "short_name": "SQB",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.sqb.uz/uz/individuals/exchange-money/",
+    "inspected_url": "https://www.sqb.uz/uz/individuals/exchange-money/",
+    "resolved_url": "https://www.sqb.uz/uz/individuals/exchange-money/",
+    "inspection_at": "2026-12-01T14:30:28.092690+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "product_page_only",
+    "findings": "Official page describes office/ATM/mobile exchange and lists USD EUR GBP CHF RUB JPY as services; no numeric table captured.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-17.body",
+    "evidence_metadata": "evidence/discovery/rates-17.meta.json"
+  },
+  {
+    "bank_id": "cbu-78",
+    "official_name": "\"Agrobank\" aksiyadorlik tijorat banki",
+    "license_raw": "78, 30.04.2009",
+    "website": "https://www.agrobank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/agrobank/",
+    "short_name": "Agrobank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://agrobank.uz/en",
+    "inspected_url": "https://agrobank.uz/en",
+    "resolved_url": "https://agrobank.uz/en",
+    "inspection_at": "2026-12-01T14:37:44.612251+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "Direct HTML shell lacks rates. Search-rendered official English page showed USD/EUR/GBP/JPY/CHF two-sided and RUB sell-only, dated 14.10.2026; not accepted as a current direct capture.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-78.body",
+    "evidence_metadata": "evidence/discovery/rates-78.meta.json"
+  },
+  {
+    "bank_id": "cbu-77",
+    "official_name": "\"Biznesni rivojlantirish banki\" aksiyadorlik tijorat banki",
+    "license_raw": "77, 30.04.2009",
+    "website": "https://brb.uz/",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/brb/",
+    "short_name": "BRB",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://brb.uz/valyutalar-kursi",
+    "inspected_url": "https://brb.uz/valyutalar-kursi",
+    "resolved_url": "https://brb.uz/valyutalar-kursi",
+    "inspection_at": "2026-12-01T14:30:28.093683+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "Rate table headers and individual/legal-entity selector only; prices require further client-data investigation.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-77.body",
+    "evidence_metadata": "evidence/discovery/rates-77.meta.json"
+  },
+  {
+    "bank_id": "cbu-8",
+    "official_name": "\"Turonbank\" aksiyadorlik tijorat banki",
+    "license_raw": "8, 31.12.1990",
+    "website": "https://www.turonbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/turonbank/",
+    "short_name": "Turonbank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://turonbank.uz/uz/services/exchange-rates/",
+    "inspected_url": "https://turonbank.uz/uz/services/exchange-rates/",
+    "resolved_url": "https://turonbank.uz/uz/services/exchange-rates/",
+    "inspection_at": "2026-12-01T14:34:50.932287+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "KZT": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "future_dated_hold",
+    "findings": "Office/mobile/ATM tables accessible at canonical non-www host. Office effective time 02.12.2026 09:00 is in the future at capture; exclude until effective time clarified.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-8.body",
+    "evidence_metadata": "evidence/discovery/rates-8.meta.json"
+  },
+  {
+    "bank_id": "cbu-37",
+    "official_name": "\"Mikrokreditbank\"aksiyadorlik tijorat-banki",
+    "license_raw": "37, 13.05.2006",
+    "website": "https://www.mikrokreditbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/mkb/",
+    "short_name": "Mikrokreditbank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://mkbank.uz/uz/services/exchange-rates/",
+    "inspected_url": "https://mkbank.uz/uz/services/exchange-rates/",
+    "resolved_url": "https://mkbank.uz/uz/services/exchange-rates/",
+    "inspection_at": "2026-12-01T14:34:50.932287+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "missing",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "geography_review",
+    "findings": "RUB buy blank, sell 147. Separate regional USD table differs from generic table; cannot flatten into one national quote.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-37.body",
+    "evidence_metadata": "evidence/discovery/rates-37.meta.json"
+  },
+  {
+    "bank_id": "cbu-48",
+    "official_name": "Aksiyadorlik tijorat \"Aloqabank\"",
+    "license_raw": "48, 22.03.1995",
+    "website": "https://www.aloqabank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/aloqabank/",
+    "short_name": "Aloqabank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://aloqabank.uz/uz/services/exchange-rates/",
+    "inspected_url": "https://aloqabank.uz/uz/services/exchange-rates/",
+    "resolved_url": "https://aloqabank.uz/uz/services/exchange-rates/",
+    "inspection_at": "2026-12-01T14:34:50.932287+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "geography_review",
+    "findings": "Separate regional KXKM USD table; Navoiy differs from other offices. Requires geographic applicability model.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-48.body",
+    "evidence_metadata": "evidence/discovery/rates-48.meta.json"
+  },
+  {
+    "bank_id": "cbu-83",
+    "official_name": "\"AVO bank\" aksiyadorlik tijorat banki",
+    "license_raw": "83, 28.02.2025",
+    "website": "https://avobank.uz/ru",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/avobank/",
+    "short_name": "AVO bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": null,
+    "inspected_url": "https://avobank.uz/ru",
+    "resolved_url": "https://avobank.uz/ru",
+    "inspection_at": "2026-12-01T14:29:22.508692+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "no_rate_source_found",
+    "findings": "Homepage inspected; no comparable public office-rate table located. Does not prove absence of FX service.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/cbu-83.body",
+    "evidence_metadata": "evidence/discovery/cbu-83.meta.json"
+  },
+  {
+    "bank_id": "cbu-82",
+    "official_name": "\"Madad Invest Bank\" aksiyadorlik tijorat banki",
+    "license_raw": "82, 02.03.2024",
+    "website": "https://www.madadinvestbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/madad-invest-bank-aksiyadorlik-jamiyati/",
+    "short_name": "Madad Invest Bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.madadinvestbank.uz/currency",
+    "inspected_url": "https://www.madadinvestbank.uz/currency",
+    "resolved_url": "https://www.madadinvestbank.uz/currency",
+    "inspection_at": "2026-12-01T14:30:29.297909+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBR": {
+        "buy": "zero_invalid",
+        "sell": "zero_invalid"
+      },
+      "JPY": {
+        "buy": "zero_invalid",
+        "sell": "zero_invalid"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "Main exchange table plus separate ATM table. GBR (as published) and JPY are zero; never correct GBR to GBP or ingest zero without bank clarification.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-82.body",
+    "evidence_metadata": "evidence/discovery/rates-82.meta.json"
+  },
+  {
+    "bank_id": "cbu-71",
+    "official_name": "“ABB Davr Bank” Aksiyadorlik jamiyati",
+    "license_raw": "71, 18.11.2026",
+    "website": "https://www.abbdavr-bank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/davr-bank/",
+    "short_name": "ABB Davr Bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.abbdavr-bank.uz/uz/exchange-rate",
+    "inspected_url": "https://www.abbdavr-bank.uz/uz/exchange-rate",
+    "resolved_url": "https://www.abbdavr-bank.uz/uz/exchange-rate",
+    "inspection_at": "2026-12-01T14:30:29.340904+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "zero_invalid",
+        "sell": "zero_invalid"
+      },
+      "JPY": {
+        "buy": "zero_invalid",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "stale_hold",
+    "findings": "Bank-office date 23 November 2026; RUB all zero, JPY buy zero/sell positive. Mobile and corporate tables separate. Use current CBU name, preserve source spelling.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-71.body",
+    "evidence_metadata": "evidence/discovery/rates-71.meta.json"
+  },
+  {
+    "bank_id": "cbu-81",
+    "official_name": "\"Orient Finans\" Xususiy aksiyadorlik tijorat banki",
+    "license_raw": "81, 25.12.2021",
+    "website": "https://www.ofb.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/orientfinansbank/",
+    "short_name": "Orient Finans",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://ofb.uz/kursy-valyut",
+    "inspected_url": "https://ofb.uz/kursy-valyut",
+    "resolved_url": "https://ofb.uz/kursy-valyut",
+    "inspection_at": "2026-12-01T14:30:29.622218+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "pilot_probed",
+    "findings": "Office rates selected; explicit 1-unit labels; date 01.12.2026. Homepage has distinct app/business/ATM rates. Site displays test-mode notice. RUB/JPY wide-spread review.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "explicit 1",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-81.body",
+    "evidence_metadata": "evidence/discovery/rates-81.meta.json"
+  },
+  {
+    "bank_id": "cbu-84",
+    "official_name": "\"Poytaxt bank\" aksiyadorlik jamiyati",
+    "license_raw": "84, 25.12.2021",
+    "website": "https://www.poytaxtbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/poytaxtbank/",
+    "short_name": "Poytaxt Bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://poytaxtbank.uz/uz/services/exchange-rates/",
+    "inspected_url": "https://poytaxtbank.uz/uz/services/exchange-rates/",
+    "resolved_url": "https://poytaxtbank.uz/uz/services/exchange-rates/",
+    "inspection_at": "2026-12-01T14:34:50.848288+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "geography_review",
+    "findings": "Tashkent table distinct from Bukhara/Fergana USD tables, plus mobile/ATM. Rate time 01.12.2026 12:45:00 without offset.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-84.body",
+    "evidence_metadata": "evidence/discovery/rates-84.meta.json"
+  },
+  {
+    "bank_id": "cbu-96",
+    "official_name": "\"Tayanch mikromoliya banki\" aksiyadorlik jamiyati",
+    "license_raw": "96, 17.06.2026",
+    "website": "https://www.tayanchbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/tayanch-mikromoliya-banki-aksiyadorlik-jamiyati/",
+    "short_name": "Tayanch mikromoliya banki",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.tayanchbank.uz/uz/exchange-rates",
+    "inspected_url": "https://www.tayanchbank.uz/uz/exchange-rates",
+    "resolved_url": "https://www.tayanchbank.uz/uz/exchange-rates",
+    "inspection_at": "2026-12-01T14:30:29.709221+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "Listed in CBU commercial-bank directory; include in universe. Effective 01/12/2026 09:00. Office/app meaning needs confirmation.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-96.body",
+    "evidence_metadata": "evidence/discovery/rates-96.meta.json"
+  },
+  {
+    "bank_id": "cbu-10",
+    "official_name": "\"Ipak Yo‘li\" aksiyadorlik innovatsiya tijorat banki",
+    "license_raw": "10, 25.12.2021",
+    "website": "https://www.ipakyulibank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/ipakyulibank/",
+    "short_name": "Ipak Yuli",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
+    "inspected_url": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
+    "resolved_url": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
+    "inspection_at": "2026-12-01T14:30:30.085208+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "partial_html",
+    "findings": "USD quote in header. Product text explicitly describes buying/selling USD EUR RUB; EUR/RUB numerical quotes not captured. Exchange-office directory table includes identifiers, addresses and phones.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-10.body",
+    "evidence_metadata": "evidence/discovery/rates-10.meta.json"
+  },
+  {
+    "bank_id": "cbu-68",
+    "official_name": "Aksiyadorlik tijorat banki \"Universal bank\"",
+    "license_raw": "68, 25.12.2021",
+    "website": "https://www.universalbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/universalbank/",
+    "short_name": "Universalbank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://universalbank.uz/currency",
+    "inspected_url": "https://universalbank.uz/currency",
+    "resolved_url": "https://universalbank.uz/currency",
+    "inspection_at": "2026-12-01T14:37:44.800466+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "Direct response inspected; branch-aware currency interface requires client data. Search-rendered official page shows head-office USD/EUR/JPY/GBP two-sided, RUB buy zero; regional differences disclosed. Not treated as directly captured quotes.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-68.body",
+    "evidence_metadata": "evidence/discovery/rates-68.meta.json"
+  },
+  {
+    "bank_id": "cbu-89",
+    "official_name": "\"Open bank\" aksiyadorlik tijorat banki",
+    "license_raw": "89, 15.09.2025",
+    "website": "https://www.openbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/open-bank/",
+    "short_name": "Open bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": null,
+    "inspected_url": "https://www.openbank.uz",
+    "resolved_url": "https://openbank.uz/",
+    "inspection_at": "2026-12-01T14:29:24.940947+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "no_rate_source_found",
+    "findings": "Homepage and official search inspected; comparable exchange-office quote source not identified. Transfer conversion is a different product.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/cbu-89.body",
+    "evidence_metadata": "evidence/discovery/cbu-89.meta.json"
+  },
+  {
+    "bank_id": "cbu-90",
+    "official_name": "“APEX BANK” aksiyadorlik tijorat banki",
+    "license_raw": "90, 24.04.2025",
+    "website": "https://www.apexbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/apexbank/",
+    "short_name": "APEX BANK",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.apexbank.uz/about/exchange-rates/",
+    "inspected_url": "https://www.apexbank.uz/about/exchange-rates/",
+    "resolved_url": "https://www.apexbank.uz/about/exchange-rates/",
+    "inspection_at": "2026-12-01T14:30:30.469597+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "HTML rate table with date 01.12.2026 and directional change indicators. Parser must isolate rate values from change amounts; product/nominal confirmation pending.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-90.body",
+    "evidence_metadata": "evidence/discovery/rates-90.meta.json"
+  },
+  {
+    "bank_id": "cbu-44",
+    "official_name": "\"Trastbank\" xususiy aksiyadorlik banki",
+    "license_raw": "44, 25.12.2021",
+    "website": "https://www.trastbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/trast-bank/",
+    "short_name": "Trastbank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://trustbank.uz/uz/services/exchange-rates/",
+    "inspected_url": "https://trustbank.uz/uz/services/exchange-rates/",
+    "resolved_url": "https://trustbank.uz/uz/services/exchange-rates/",
+    "inspection_at": "2026-12-01T14:30:29.956871+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CNY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "HTML table, buy/sell time 01.12.2026 09:00; separate office table exists but USD cells were empty. Do not treat generic rate as verified office-specific rate.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-44.body",
+    "evidence_metadata": "evidence/discovery/rates-44.meta.json"
+  },
+  {
+    "bank_id": "cbu-70",
+    "official_name": "\"Octobank\" aksiyadorlik jamiyati",
+    "license_raw": "70, 23.09.2023",
+    "website": "https://www.octobank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/octobank/",
+    "short_name": "Octobank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://octobank.uz/jismoniy-shaxslarga/kurs-v-otdelenii",
+    "inspected_url": "https://octobank.uz/jismoniy-shaxslarga/kurs-v-otdelenii",
+    "resolved_url": "https://octobank.uz/jismoniy-shaxslarga/kurs-v-otdelenii",
+    "inspection_at": "2026-12-01T14:30:30.911052+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "Dedicated branch-rate page, dated 01.12.2026. Mobile/ATM links are separate; good next adapter candidate.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-70.body",
+    "evidence_metadata": "evidence/discovery/rates-70.meta.json"
+  },
+  {
+    "bank_id": "cbu-69",
+    "official_name": "\"Kapitalbank\" aksiyadorlik- tijorat banki",
+    "license_raw": "69, 25.12.2021",
+    "website": "https://www.kapitalbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/kapital-bank/",
+    "short_name": "Kapitalbank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "inspected_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "resolved_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "inspection_at": "2026-12-01T14:30:31.912228+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "KZT": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CNY": {
+        "buy": "null",
+        "sell": "null"
+      }
+    },
+    "feasibility_status": "pilot_probed",
+    "findings": "Public Nuxt JSON embedded in HTML; physicalClients.bankRate matched against visible branch table. lastUpdate has no offset. CNY sides null; scale is not nominal.",
+    "format": "HTML with embedded public Nuxt JSON",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-69.body",
+    "evidence_metadata": "evidence/discovery/rates-69.meta.json"
+  },
+  {
+    "bank_id": "cbu-79",
+    "official_name": "Aksiyadorlik tijorat banki \"ASIA ALLIANCE BANK\"",
+    "license_raw": "79, 25.12.2021",
+    "website": "https://www.aab.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/asia-alliance-bank/",
+    "short_name": "Asia Alliance Bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.aab.uz/uz/private/currency-operations/",
+    "inspected_url": "https://www.aab.uz/uz/private/currency-operations/",
+    "resolved_url": "https://www.aab.uz/uz/private/currency-operations/",
+    "inspection_at": "2026-12-01T14:30:30.688953+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "Exchange-office rates accessible; ATM/app separate. Date 01.12.2026. Office and branch-detail directory links available.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-79.body",
+    "evidence_metadata": "evidence/discovery/rates-79.meta.json"
+  },
+  {
+    "bank_id": "cbu-42",
+    "official_name": "“Garant bank” aksiyadorlik jamiyati",
+    "license_raw": "42, 16.07.2022",
+    "website": "https://www.garantbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/garantbank/",
+    "short_name": "Garant bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://garantbank.uz/uz/exchange-rates",
+    "inspected_url": "https://garantbank.uz/uz/exchange-rates",
+    "resolved_url": "https://garantbank.uz/uz/exchange-rates",
+    "inspection_at": "2026-12-01T14:31:53.014568+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "Registry www host timed out; canonical official rate page succeeded. Cash/app/ATM sections. Quote date 01.12.2026; generic page date 2023 and CBU widget mismatch must not be used as quote time/reference.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-42.body",
+    "evidence_metadata": "evidence/discovery/rates-42.meta.json"
+  },
+  {
+    "bank_id": "cbu-87",
+    "official_name": "\"ANOR BANK\" aksiyadorlik jamiyati",
+    "license_raw": "87, 15.09.2025",
+    "website": "https://www.anorbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/anorbank/",
+    "short_name": "ANOR BANK",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.anorbank.uz/about/exchange-rates/",
+    "inspected_url": "https://www.anorbank.uz/about/exchange-rates/",
+    "resolved_url": "https://www.anorbank.uz/about/exchange-rates/",
+    "inspection_at": "2026-12-01T14:30:30.869025+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "KZT": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "zero_invalid"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "zero_invalid"
+      }
+    },
+    "feasibility_status": "geography_review",
+    "findings": "Office USD region rows, ATM and amount-tiered app USD quotes separate. CHF/JPY sell zero. GBP buy 1490 vs sell 16350 is suspicious; preserve and quarantine.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-87.body",
+    "evidence_metadata": "evidence/discovery/rates-87.meta.json"
+  },
+  {
+    "bank_id": "cbu-86",
+    "official_name": "\"TBC Bank\" aksiyadorlik tijorat banki",
+    "license_raw": "86, 17.03.2022",
+    "website": "https://www.tbcbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/tbcbank/",
+    "short_name": "TBC Bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://tbcbank.uz/currencies/",
+    "inspected_url": "https://tbcbank.uz/currencies/",
+    "resolved_url": "https://tbcbank.uz/currencies/",
+    "inspection_at": "2026-12-01T14:30:31.027188+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "product_review",
+    "findings": "USD/EUR two-sided; RUB/GBP/AUD rows only CBU values. Page contains 28.11.2026 table time and 30.11.2026 calculator time. Office applicability not established; no office ranking.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-86.body",
+    "evidence_metadata": "evidence/discovery/rates-86.meta.json"
+  },
+  {
+    "bank_id": "cbu-88",
+    "official_name": "\"UZUM BANK\" aksiyadorlik jamiyati",
+    "license_raw": "88, 20.01.2026",
+    "website": "https://www.uzumbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/uzumbank/",
+    "short_name": "UZUM BANK",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": null,
+    "inspected_url": "https://www.uzumbank.uz",
+    "resolved_url": "https://www.uzumbank.uz",
+    "inspection_at": "2026-12-01T14:29:28.970421+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "Direct homepage loading shell. Official tariffs discuss app/card conversion; no verified public exchange-office offer source. Partner transfer API is not an authorized office quote feed.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/cbu-88.body",
+    "evidence_metadata": "evidence/discovery/cbu-88.meta.json"
+  },
+  {
+    "bank_id": "cbu-91",
+    "official_name": "\"HAYOT BANK\" aksiyadorlik jamiyati",
+    "license_raw": "91, 08.01.1900",
+    "website": "https://www.hayotbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/hayot-bank-aksiyadorlik-jamiyati/",
+    "short_name": "HAYOT BANK",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://hayotbank.uz/main/exchange-rate/individual",
+    "inspected_url": "https://hayotbank.uz/main/exchange-rate/individual",
+    "resolved_url": "https://hayotbank.uz/main/exchange-rate/individual",
+    "inspection_at": "2026-12-01T14:34:28.265619+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "Official individual-rate route found; direct page is client-rendered shell. Currency/value support not verified.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-91.body",
+    "evidence_metadata": "evidence/discovery/rates-91.meta.json"
+  },
+  {
+    "bank_id": "cbu-75",
+    "official_name": "Chet el kapitali ishtirokidagi “Invest Finance Bank” aksiyadorlik tijorat banki",
+    "license_raw": "75, 21.12.2025",
+    "website": "https://www.infinbank.com",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/infinbank/",
+    "short_name": "Invest Finance Bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "inspected_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "resolved_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "inspection_at": "2026-12-01T14:30:31.085189+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "pilot_probed",
+    "findings": "Explicit exchange-office rows separate from app/ATM. No rate timestamp on this page. One-unit convention inferred, not an explicit nominal field. RUB/JPY wide-spread review.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-75.body",
+    "evidence_metadata": "evidence/discovery/rates-75.meta.json"
+  },
+  {
+    "bank_id": "cbu-64",
+    "official_name": "Chet el kapitali ishtirokidagi \"Hamkorbank\" aksiyadorlik tijorat banki",
+    "license_raw": "64, 31.08.1991",
+    "website": "https://www.hamkorbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/hamkorbank/",
+    "short_name": "Hamkorbank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://hamkorbank.uz/exchange-rate/",
+    "inspected_url": "https://hamkorbank.uz/exchange-rate/",
+    "resolved_url": "https://hamkorbank.uz/exchange-rate/",
+    "inspection_at": "2026-12-01T14:30:32.120024+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "Official rate and exchange-office pages inspectable; USD EUR RUB JPY CHF GBP labels but numeric values absent in direct response. Branch names/hours appear in search-rendered page; no machine feed verified.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-64.body",
+    "evidence_metadata": "evidence/discovery/rates-64.meta.json"
+  },
+  {
+    "bank_id": "cbu-5",
+    "official_name": "\"KDB Bank O‘zbekiston\" aksiyadorlik jamiyati",
+    "license_raw": "5, 21.10.2017",
+    "website": "https://www.kdb.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/kdb/",
+    "short_name": "KDB Bank Uzbekistan",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.kdb.uz/uz/interactive-services/exchange-rates",
+    "inspected_url": "https://www.kdb.uz/uz/interactive-services/exchange-rates",
+    "resolved_url": "https://www.kdb.uz/uz/interactive-services/exchange-rates",
+    "inspection_at": "2026-12-01T14:30:31.249202+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "RUB": {
+        "buy": "n/a",
+        "sell": "n/a"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "UZS office quote table has RUB n/a/n/a. Other tables include ATM, legal-entity, reference and cross-rates; must remain separate. Page-update date is not necessarily quote timestamp.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-5.body",
+    "evidence_metadata": "evidence/discovery/rates-5.meta.json"
+  },
+  {
+    "bank_id": "cbu-1",
+    "official_name": "\"Ziraat Bank Uzbekistan\" aksiyadorlik jamiyati",
+    "license_raw": "1, 13.05.1993",
+    "website": "https://www.utbk.com",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/ziraatbank/",
+    "short_name": "Ziraat Bank Uzbekistan",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://ziraatbank.uz/ru/exchange-rates",
+    "inspected_url": "https://ziraatbank.uz/ru/exchange-rates",
+    "resolved_url": "https://ziraatbank.uz/ru/exchange-rates",
+    "inspection_at": "2026-12-01T14:31:55.071762+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "CBU-listed utbk.com is a coming-soon page. Official ziraatbank.uz rate page found by primary-source search; direct table has headers only. Search-rendered USD/EUR/TRY values not accepted as captured quotes; reconcile registry website.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-1.body",
+    "evidence_metadata": "evidence/discovery/rates-1.meta.json"
+  },
+  {
+    "bank_id": "cbu-95",
+    "official_name": "\"SODEROT\" Bank aksiyadorlik jamiyati",
+    "license_raw": "95, 08.01.1900",
+    "website": "https://www.saderatbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/saderatbank/",
+    "short_name": "SODEROT / Saderat",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.saderatbank.uz",
+    "inspected_url": "https://www.saderatbank.uz",
+    "resolved_url": "https://saderatbank.uz/",
+    "inspection_at": "2026-12-01T14:29:31.706548+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "stale_hold",
+    "findings": "CBU name is SODEROT; website calls bank Saderat. Homepage rate date 07.07.2026. Registry licence date 08.01.1900 is anomalous; preserve, do not correct.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/cbu-95.body",
+    "evidence_metadata": "evidence/discovery/cbu-95.meta.json"
+  },
+  {
+    "bank_id": "cbu-85",
+    "official_name": "\"Tenge Bank\" aksiyadorlik tijorat banki",
+    "license_raw": "85, 12.05.2026",
+    "website": "https://www.tengebank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/tenge/",
+    "short_name": "Tenge Bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.tengebank.uz/exchange-rates",
+    "inspected_url": "https://www.tengebank.uz/exchange-rates",
+    "resolved_url": "https://www.tengebank.uz/exchange-rates",
+    "inspection_at": "2026-12-01T14:30:31.871890+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": false,
+    "observed_currency_sides": null,
+    "feasibility_status": "dynamic_unresolved",
+    "findings": "Direct page has individual/legal-entity/ATM/Tenge24 selectors but no numeric quotes. Page-level update 05.11.2026 17:18; not verified as rate time.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "unknown; attribution recommended",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": null,
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-85.body",
+    "evidence_metadata": "evidence/discovery/rates-85.meta.json"
+  },
+  {
+    "bank_id": "cbu-74",
+    "official_name": "\"Ipoteka-bank\" aksiyadorlik tijorat ipoteka banki",
+    "license_raw": "74, 30.04.2005",
+    "website": "https://www.ipotekabank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/ipoteka-bank-aksiyadorlik-tijorat-ipoteka-banki/",
+    "short_name": "Ipoteka-bank",
+    "registry_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+    "registry_capture": "2026-12-01T14:28:20.811934+00:00",
+    "rate_source_url": "https://www.ipotekabank.uz/services/currency/",
+    "inspected_url": "https://www.ipotekabank.uz/services/currency/",
+    "resolved_url": "https://www.ipotekabank.uz/services/currency/",
+    "inspection_at": "2026-12-01T14:30:31.990721+00:00",
+    "http_status": 200,
+    "page_inspected": true,
+    "numeric_rate_source_inspected": true,
+    "observed_currency_sides": {
+      "USD": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "EUR": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "GBP": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "JPY": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      },
+      "CHF": {
+        "buy": "positive_observed",
+        "sell": "positive_observed"
+      }
+    },
+    "feasibility_status": "html_candidate",
+    "findings": "Branch table plus separate ATM and mobile tables. RUB not in captured branch table. Homepage reports update time but dedicated table timestamp association needs review; do not substitute mobile USD/EUR prices.",
+    "format": "HTML (may require client data)",
+    "collection_method": "source-specific HTTP GET and strict parse; pilot only implemented for 69/75/81",
+    "documented_api": null,
+    "redistribution_permission": "unknown",
+    "attribution": "source link required by inspected page/footer",
+    "terms_scope": "Public access and attribution notice do not establish automated commercial redistribution rights.",
+    "nominal": "unknown/not verified in inventory",
+    "quote_currency": "UZS",
+    "source_timezone": "unknown unless separately documented",
+    "rate_limit": "not published in inspected material",
+    "evidence_file": "evidence/discovery/rates-74.body",
+    "evidence_metadata": "evidence/discovery/rates-74.meta.json"
+  }
+]

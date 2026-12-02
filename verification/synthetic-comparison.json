@@ -1,0 +1,76 @@
+{
+  "snapshot_id": "7cdf2bce-eb7a-48e5-aba1-9275b5544dc7",
+  "calculated_at": "2026-12-02T05:00:31.096024+00:00",
+  "policy_version": "core-v1",
+  "data_kind": "synthetic",
+  "amount": "100.25",
+  "currency": "USD",
+  "direction": "Sotaman",
+  "winner_description": "Best among eligible covered banks",
+  "offers": [
+    {
+      "bank_id": "synthetic-b",
+      "source_id": "synthetic-b",
+      "observation_id": 284,
+      "rate": "12050",
+      "total_uzs": "1208012.50",
+      "display_total_uzs": "1208012.50",
+      "checked_at": "2026-12-02T04:59:25.017855+00:00",
+      "expires_at": "2026-12-02T05:14:25.017855+00:00",
+      "source_time": null,
+      "source_time_precision": null,
+      "source_timezone": null,
+      "source_url": "https://example.invalid/synthetic-b",
+      "review_flags": [],
+      "age_seconds": 66,
+      "is_best": true
+    },
+    {
+      "bank_id": "synthetic-c",
+      "source_id": "synthetic-c",
+      "observation_id": 285,
+      "rate": "12050",
+      "total_uzs": "1208012.50",
+      "display_total_uzs": "1208012.50",
+      "checked_at": "2026-12-02T04:59:25.063617+00:00",
+      "expires_at": "2026-12-02T05:14:25.063617+00:00",
+      "source_time": null,
+      "source_time_precision": null,
+      "source_timezone": null,
+      "source_url": "https://example.invalid/synthetic-c",
+      "review_flags": [],
+      "age_seconds": 66,
+      "is_best": true
+    },
+    {
+      "bank_id": "synthetic-a",
+      "source_id": "synthetic-a",
+      "observation_id": 283,
+      "rate": "12000",
+      "total_uzs": "1203000.00",
+      "display_total_uzs": "1203000.00",
+      "checked_at": "2026-12-02T04:59:24.975398+00:00",
+      "expires_at": "2026-12-02T05:14:24.975398+00:00",
+      "source_time": null,
+      "source_time_precision": null,
+      "source_timezone": null,
+      "source_url": "https://example.invalid/synthetic-a",
+      "review_flags": [],
+      "age_seconds": 66,
+      "is_best": false
+    }
+  ],
+  "best_bank_ids": [
+    "synthetic-b",
+    "synthetic-c"
+  ],
+  "coverage": {
+    "eligible_banks": 3,
+    "covered_sources": 3,
+    "excluded": []
+  },
+  "freshness": {
+    "checked_at_label": "Source checked at; not bank update time",
+    "next_expiry": "2026-12-02T05:14:24.975398+00:00"
+  }
+}

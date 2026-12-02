@@ -1,0 +1,14 @@
+{
+  "key": "rates-74",
+  "url": "https://www.ipotekabank.uz/services/currency/",
+  "retrieval_started_at": "2026-12-01T14:30:31.270704+00:00",
+  "status": 200,
+  "final_url": "https://www.ipotekabank.uz/services/currency/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:31 GMT",
+  "last_modified": "Tue, 01 Dec 2026 00:00:00 GMT",
+  "retry_after": null,
+  "sha256": "054083d3cbbc9cfaab485d01e99a3bf15369020fab44801cbc9192fc4608436c",
+  "bytes": 178750,
+  "retrieved_at": "2026-12-01T14:30:31.990721+00:00"
+}

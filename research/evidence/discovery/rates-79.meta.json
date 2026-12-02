@@ -1,0 +1,14 @@
+{
+  "key": "rates-79",
+  "url": "https://www.aab.uz/uz/private/currency-operations/",
+  "retrieval_started_at": "2026-12-01T14:30:30.105217+00:00",
+  "status": 200,
+  "final_url": "https://www.aab.uz/uz/private/currency-operations/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:30 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "e79a9696f83bff1eb30a253a7dba26f7812f2dc5b8f1039466ac05297d34d5a4",
+  "bytes": 308384,
+  "retrieved_at": "2026-12-01T14:30:30.688953+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "matches": 24,
+  "total": 24,
+  "files": {
+    "desktop-1440-alert-creation.png": true,
+    "desktop-1440-bank-detail.png": true,
+    "desktop-1440-bildirishnomalar.png": true,
+    "desktop-1440-branch-detail.png": true,
+    "desktop-1440-kurslar.png": true,
+    "desktop-1440-xarita.png": true,
+    "mobile-360-alert-creation.png": true,
+    "mobile-360-bank-detail.png": true,
+    "mobile-360-bildirishnomalar-full.png": true,
+    "mobile-360-bildirishnomalar.png": true,
+    "mobile-360-branch-detail.png": true,
+    "mobile-360-kurslar-full.png": true,
+    "mobile-360-kurslar.png": true,
+    "mobile-360-xarita-full.png": true,
+    "mobile-360-xarita.png": true,
+    "mobile-390-alert-creation.png": true,
+    "mobile-390-bank-detail.png": true,
+    "mobile-390-bildirishnomalar-full.png": true,
+    "mobile-390-bildirishnomalar.png": true,
+    "mobile-390-branch-detail.png": true,
+    "mobile-390-kurslar-full.png": true,
+    "mobile-390-kurslar.png": true,
+    "mobile-390-xarita-full.png": true,
+    "mobile-390-xarita.png": true
+  }
+}

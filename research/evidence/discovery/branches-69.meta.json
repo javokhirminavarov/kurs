@@ -1,0 +1,14 @@
+{
+  "key": "branches-69",
+  "url": "https://kapitalbank.uz/branches?tab=branch",
+  "retrieval_started_at": "2026-12-01T14:31:52.393496+00:00",
+  "status": 200,
+  "final_url": "https://kapitalbank.uz/branches?tab=branch",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:53 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "d99e194e46e17e45b246d8171e00a783e90810c77e9417c5318432027df3ed98",
+  "bytes": 1366829,
+  "retrieved_at": "2026-12-01T14:31:55.449008+00:00"
+}

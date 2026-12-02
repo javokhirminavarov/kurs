@@ -1,0 +1,14 @@
+{
+  "key": "rates-82",
+  "url": "https://www.madadinvestbank.uz/currency",
+  "retrieval_started_at": "2026-12-01T14:30:28.087103+00:00",
+  "status": 200,
+  "final_url": "https://www.madadinvestbank.uz/currency",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:28 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "4c7a2d9bffa6cfc5a3d3e26b74e7a4928d0bdb40a2523ac01e86c6ac77329a21",
+  "bytes": 54248,
+  "retrieved_at": "2026-12-01T14:30:29.297909+00:00"
+}

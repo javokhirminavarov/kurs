@@ -1,0 +1,14 @@
+{
+  "key": "rates-10",
+  "url": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
+  "retrieval_started_at": "2026-12-01T14:30:29.377941+00:00",
+  "status": 200,
+  "final_url": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:29 GMT",
+  "last_modified": "Tue, 01 Dec 2026 14:30:29 GMT",
+  "retry_after": null,
+  "sha256": "d701fdac76abe13cfc32dcc8ce4de88096dc77f2ae4d4250c952ce85347ea6d1",
+  "bytes": 143157,
+  "retrieved_at": "2026-12-01T14:30:30.085208+00:00"
+}

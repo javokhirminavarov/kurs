@@ -1,0 +1,1113 @@
+<!DOCTYPE html><html lang="uz" data-site-dir="/uz/"><head><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><title>Valyutalar kursi - «Turonbank» ATB</title><link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png"><link rel="manifest" href="/favicons/site.webmanifest"><meta name="msapplication-TileColor" content="#173f73"><meta name="theme-color" content="#173f73"><meta name="msapplication-config" content="/favicons/browserconfig.xml"><link href="/bitrix/templates/main_new/css/jquery.reject-1.1.0.min.css" type="text/css" rel="stylesheet" data-skip-moving="true"><script type="text/javascript" src="/bitrix/templates/main_new/mk/js/jquery.min.js" data-skip-moving="true"></script><script type="text/javascript" src="/bitrix/templates/main_new/js/jquery.reject-1.1.0_new.min.js" data-skip-moving="true"></script><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="robots" content="index, follow" />
+<meta name="keywords" content="Turonbank, bank, банк, карточки, пластиковые, карты, visa, конверсионная, карта, валютная, валюта, узкард, uzcard, кредит, вклады, денежные переводы, выгодно, быстро, качественно, ташкент, узбекистан, bank" />
+<meta name="description" content="&quot;Turonbank&quot; aksiyadorlik tijorat banki" />
+<style type="text/css">.bx-composite-btn {background: url(/bitrix/images/main/composite/sprite-1x.png) no-repeat right 0 #e94524;border-radius: 15px;color: #fff !important;display: inline-block;line-height: 30px;font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;font-size: 12px !important;font-weight: bold !important;height: 31px !important;padding: 0 42px 0 17px !important;vertical-align: middle !important;text-decoration: none !important;}@media screen   and (min-device-width: 1200px)   and (max-device-width: 1600px)   and (-webkit-min-device-pixel-ratio: 2)  and (min-resolution: 192dpi) {.bx-composite-btn {background-image: url(/bitrix/images/main/composite/sprite-2x.png);background-size: 42px 124px;}}.bx-composite-btn-fixed {position: absolute;top: -45px;right: 15px;z-index: 10;}.bx-btn-white {background-position: right 0;color: #fff !important;}.bx-btn-black {background-position: right -31px;color: #000 !important;}.bx-btn-red {background-position: right -62px;color: #555 !important;}.bx-btn-grey {background-position: right -93px;color: #657b89 !important;}.bx-btn-border {border: 1px solid #d4d4d4;height: 29px !important;line-height: 29px !important;}.bx-composite-loading {display: block;width: 40px;height: 40px;background: url(/bitrix/images/main/composite/loading.gif);}</style>
+<script data-skip-moving="true">(function(w, d) {var v = w.frameCacheVars = {"CACHE_MODE":"HTMLCACHE","banner":{"url":"https:\/\/www.1c-bitrix.ru\/composite\/","text":"Быстро с 1С-Битрикс","bgcolor":"#003978","style":"white"},"storageBlocks":[],"dynamicBlocks":{"my_da_lh":"d41d8cd98f00","pc-ppcs":"2f43b42fd833","pc-auo":"5252c07efce3","pc-lmd":"bd58f67d131d","V8fFUU":"d41d8cd98f00"},"AUTO_UPDATE":true,"AUTO_UPDATE_TTL":120,"version":2};var inv = false;if (v.AUTO_UPDATE === false){if (v.AUTO_UPDATE_TTL && v.AUTO_UPDATE_TTL > 0){var lm = Date.parse(d.lastModified);if (!isNaN(lm)){var td = new Date().getTime();if ((lm + v.AUTO_UPDATE_TTL * 1000) >= td){w.frameRequestStart = false;w.preventAutoUpdate = true;return;}inv = true;}}else{w.frameRequestStart = false;w.preventAutoUpdate = true;return;}}var r = w.XMLHttpRequest ? new XMLHttpRequest() : (w.ActiveXObject ? new w.ActiveXObject("Microsoft.XMLHTTP") : null);if (!r) { return; }w.frameRequestStart = true;var m = v.CACHE_MODE; var l = w.location; var x = new Date().getTime();var q = "?bxrand=" + x + (l.search.length > 0 ? "&" + l.search.substring(1) : "");var u = l.protocol + "//" + l.host + l.pathname + q;r.open("GET", u, true);r.setRequestHeader("BX-ACTION-TYPE", "get_dynamic");r.setRequestHeader("X-Bitrix-Composite", "get_dynamic");r.setRequestHeader("BX-CACHE-MODE", m);r.setRequestHeader("BX-CACHE-BLOCKS", v.dynamicBlocks ? JSON.stringify(v.dynamicBlocks) : "");if (inv){r.setRequestHeader("BX-INVALIDATE-CACHE", "Y");}try { r.setRequestHeader("BX-REF", d.referrer || "");} catch(e) {}if (m === "APPCACHE"){r.setRequestHeader("BX-APPCACHE-PARAMS", JSON.stringify(v.PARAMS));r.setRequestHeader("BX-APPCACHE-URL", v.PAGE_URL ? v.PAGE_URL : "");}r.onreadystatechange = function() {if (r.readyState != 4) { return; }var a = r.getResponseHeader("BX-RAND");var b = w.BX && w.BX.frameCache ? w.BX.frameCache : false;if (a != x || !((r.status >= 200 && r.status < 300) || r.status === 304 || r.status === 1223 || r.status === 0)){var f = {error:true, reason:a!=x?"bad_rand":"bad_status", url:u, xhr:r, status:r.status};if (w.BX && w.BX.ready && b){BX.ready(function() {setTimeout(function(){BX.onCustomEvent("onFrameDataRequestFail", [f]);}, 0);});}w.frameRequestFail = f;return;}if (b){b.onFrameDataReceived(r.responseText);if (!w.frameUpdateInvoked){b.update(false);}w.frameUpdateInvoked = true;}else{w.frameDataString = r.responseText;}};r.send();var p = w.performance;if (p && p.addEventListener && p.getEntries && p.setResourceTimingBufferSize){var e = 'resourcetimingbufferfull';var h = function() {if (w.BX && w.BX.frameCache && w.BX.frameCache.frameDataInserted){p.removeEventListener(e, h);}else {p.setResourceTimingBufferSize(p.getEntries().length + 50);}};p.addEventListener(e, h);}})(window, document);</script>
+<script data-skip-moving="true">(function(w, d, n) {var cl = "bx-core";var ht = d.documentElement;var htc = ht ? ht.className : undefined;if (htc === undefined || htc.indexOf(cl) !== -1){return;}var ua = n.userAgent;if (/(iPad;)|(iPhone;)/i.test(ua)){cl += " bx-ios";}else if (/Windows/i.test(ua)){cl += ' bx-win';}else if (/Macintosh/i.test(ua)){cl += " bx-mac";}else if (/Linux/i.test(ua) && !/Android/i.test(ua)){cl += " bx-linux";}else if (/Android/i.test(ua)){cl += " bx-android";}cl += (/(ipad|iphone|android|mobile|touch)/i.test(ua) ? " bx-touch" : " bx-no-touch");cl += w.devicePixelRatio && w.devicePixelRatio >= 2? " bx-retina": " bx-no-retina";if (/Safari/i.test(ua) && !/Chrome/i.test(ua)){cl += " bx-safari";}else if (/AppleWebKit/.test(ua)){cl += " bx-chrome";}else if (/Opera/.test(ua)){cl += " bx-opera";}else if (/Firefox/.test(ua)){cl += " bx-firefox";}ht.className = htc ? htc + " " + cl : cl;})(window, document, navigator);</script>
+
+
+<link href="/bitrix/js/ui/design-tokens/dist/ui.design-tokens.min.css?178413745623463" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/js/ui/fonts/opensans/ui.font.opensans.min.css?17841374542320" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/js/main/popup/dist/main.popup.bundle.min.css?179268723522500" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/js/altasib.errorsend/css/window.css?1784137454910" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/cache/css/s3/main_new/template_ebe337186bea462dd94eea56dcc58507/template_ebe337186bea462dd94eea56dcc58507_v1.css?1792687549823993" type="text/css" rel="stylesheet" data-template-style="true"/>
+
+
+<script type="extension/settings" data-extension="main.baseline">{"collectData":false,"helpUrl":"https:\/\/helpdesk.bitrix24.com\/open\/code_27229654\/","helpCode":"redirect=detail\u0026code=27229654"}</script>
+
+
+
+
+
+
+<script type="extension/settings" data-extension="ui.a11y">{"restoreLostFocus":false,"useFocusTrapInDialogs":false}</script>
+
+
+
+
+<meta property="fb:app_id" content="275463183400810"><meta property="og:title" content=""><meta property="og:type" content="article"><meta property="og:url" content="https://turonbank.uz/uz/services/exchange-rates/"><meta property="og:image" content="https://turonbank.uz/bitrix/templates/main_new/images/social/social.webp"><meta property="og:site_name" content="&laquo;Turonbank&raquo; ATB"><meta property="og:description" content="&quot;Turonbank&quot; aksiyadorlik tijorat banki"><link rel="image_src" href="https://turonbank.uz/bitrix/templates/main_new/images/social/social.webp">
+</head>
+<body class="lang-uz is-inner" id="top">
+<div id="panel"></div>
+<div class="root" >
+            <div class="special-settings"><div class="container-fluid special-panel-container"><div class="special-settings__wrap"><div class="aa-block aaFontsize"><div class="fl-l">Размер: </div><a class="aaFontsize-small a-current" data-aa-fontsize="small" href="#" title="Уменьшенный размер шрифта">A</a><a class="aaFontsize-normal" href="#" data-aa-fontsize="normal" title="Нормальный размер шрифта">A</a><a class="aaFontsize-big" data-aa-fontsize="big" href="#" title="Увеличенный размер шрифта">A</a></div><div class="aa-block aaColor">Цвет: <a class="aaColor-black a-current" data-aa-color="black" href="#" title="Черным по белому"><span>C</span></a><a class="aaColor-yellow" data-aa-color="yellow" href="#" title="Желтым по черному"><span>C</span></a></div><div class="aa-block aaImage">Изображения: <span class="aaImage-wrapper"><a class="aaImage-on a-current" data-aa-image="on" href="#">Вкл.</a><a class="aaImage-off" data-aa-image="off" href="#">Выкл.</a></span></div><span class="aa-block"><a href="/?set-aa=normal" data-aa-off="">Обычная версия сайта</a></span></div></div></div>    
+    <nav class="mobile-nav"><div class="container-fluid"><div class="swiper" data-mobile-nav><div class="swiper-wrapper"><div class="swiper-slide"><a href="/uz/private/" class="mobile-nav__link">Jismoniy shaxslarga</a></div><div class="swiper-slide"><a href="/uz/small-business/" class="mobile-nav__link">Kichik biznes uchun</a></div><div class="swiper-slide"><a href="/uz/corporate/" class="mobile-nav__link">Korporativ mijozlarga</a></div><div class="swiper-slide"><a href="/uz/shareholders/" class="mobile-nav__link">Aksiyadorlar uchun</a></div><div class="swiper-slide"><a href="/uz/about/" class="mobile-nav__link">Bank haqida</a></div><div class="swiper-slide"><a href="/uz/shareholders/" class="mobile-nav__link">Aksiyadorlar uchun</a></div><div class="swiper-slide"><a href="/uz/financial-organizations/" class="mobile-nav__link">Moliyaviy institutlarga</a></div><div class="swiper-slide"><a href="/uz/press_center/" class="mobile-nav__link">Matbuot markazi</a></div><div class="swiper-slide"><a href="/uz/services/open_data/" class="mobile-nav__link">Ochiq ma’lumotlar</a></div><div class="swiper-slide"><a href="/uz/services/" class="mobile-nav__link active">Interaktiv xizmatlar</a></div><div class="swiper-slide"><a href="/uz/documents/" class="mobile-nav__link">Qonunlar</a></div><div class="swiper-slide"><a href="/uz/contacts/" class="mobile-nav__link">Bog‘lanish</a></div><div class="swiper-slide"><a href="/uz/services/corruption/" class="mobile-nav__link">Korrupsiyaga qarshi kurashish va uni oldini olish</a></div><div class="swiper-slide"><a href="/uz/branches/" class="mobile-nav__link">Bank xizmatlari markazlari va ofislari</a></div><div class="swiper-slide"><a href="https://fondbozori.uz/usx/m/" class="mobile-nav__link">Qimmatli qog'ozlar bozori</a></div></div></div></div></nav>
+    <div id="bxdynamic_my_da_lh_start" style="display:none"></div><div id="bxdynamic_my_da_lh_end" style="display:none"></div>
+    <header class="header-mobile">
+        <div class="container-fluid">
+            <div class="header-mobile__main">
+                <a href="/uz/" class="header-mobile__logo" title="35 yil siz bilan birga">
+                                                                                    <svg width="100%" height="56" viewBox="0 0 340 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="false" role="img">
+    <style>
+        .header__logo {
+            width: 12rem;
+        }
+        .header-mobile__logo {
+            width: 10rem;
+        }
+        .header-menu > ul > li > a {
+            padding: .25rem 1rem;
+        }
+
+        /* начальное состояние */
+        #logo-anim { opacity: 1; transform-origin: 50% 50%; }
+
+        #logo-anim-extra {
+            opacity: 0;
+            transform-origin: 50% 50%;
+
+            /* задержка 1s перед началом, затем 600ms анимации, forwards — сохранить конечное состояние */
+            /*animation: extraIn 600ms cubic-bezier(.2,.9,.2,1) 1s forwards;*/
+
+            animation:
+                extraIn 600ms ease-out 1s forwards, /* появляется через 1с */
+                extraLoop 15s ease-in-out 1.6s infinite; /* далее цикл каждые 15с */
+        }
+
+        /* небольшая анимация появления (сдвиг + масштаб + прозрачность) */
+        @keyframes extraIn {
+            from { opacity: 0; transform: translateY(8px) scale(.95); }
+            to   { opacity: 1; transform: translateY(0)    scale(1); }
+        }
+
+        /* пример анимации логотипа (если нужно) — появляется мгновенно, но с лёгким "прыжком" */
+        #logo-anim { animation: logoIn 500ms ease-out 0s forwards; }
+
+        @keyframes logoIn {
+            from { opacity: 0; transform: translateY(6px) scale(.98); }
+            to   { opacity: 1; transform: translateY(0)   scale(1); }
+        }
+
+        /* --- Периодическое исчезание/появление --- */
+        @keyframes extraLoop {
+            0%   { opacity: 1; }
+            65%  { opacity: 1; }  /* держим видимой первые ~4.5с */
+            70%  { opacity: 0; }  /* затем плавно исчезает */
+            95%  { opacity: 0; }  /* невидима ~5с */
+            100% { opacity: 1; }  /* снова появляется */
+        }
+    </style>
+
+    <!-- Пример логотипа (замените на свои пути / группы) -->
+    <g id="logo-anim">
+        <path d="M64.1296 14.8536V20.7574H63.5676C63.221 19.3943 62.8412 18.416 62.4234 17.8226C62.0047 17.2227 61.4261 16.7501 60.6941 16.3985C60.2874 16.2065 59.5721 16.1078 58.548 16.1078H56.8963V32.9934C56.8963 34.1194 56.9573 34.8236 57.0784 35.1041C57.1995 35.3838 57.4417 35.6311 57.7938 35.8406C58.1515 36.0547 58.6358 36.159 59.2523 36.159H59.9677V36.7192H48.5734V36.159H49.2943C49.9219 36.159 50.4284 36.0437 50.8138 35.8185C51.0892 35.6643 51.3092 35.4059 51.4691 35.0377C51.5846 34.7793 51.6447 34.0972 51.6447 32.9934V16.1078H50.0596C48.5956 16.1078 47.5327 16.4207 46.8672 17.0418C45.9365 17.9102 45.3533 19.1469 45.1056 20.7574H44.478V14.8536H64.1296ZM77.9731 21.648V33.4549C77.9731 34.6085 78.0785 35.3293 78.2929 35.6145C78.5073 35.9006 78.9417 36.0815 79.5915 36.159V36.7192H73.4479V34.7082C72.7279 35.5656 72.0061 36.1867 71.2852 36.5716C70.5643 36.9555 69.7602 37.1484 68.8627 37.1484C68.0152 37.1484 67.261 36.89 66.5955 36.3676C65.9347 35.8452 65.4947 35.2352 65.2683 34.543C65.0427 33.8453 64.9272 32.6243 64.9272 30.8873V24.9133C64.9272 23.7643 64.8228 23.0444 64.6139 22.7638C64.405 22.4777 63.9697 22.2969 63.3088 22.2083V21.648H69.4524V31.9431C69.4524 33.0146 69.5023 33.7068 69.6067 34.0206C69.7047 34.3335 69.8701 34.5707 70.091 34.7294C70.311 34.8891 70.5643 34.9721 70.8563 34.9721C71.2408 34.9721 71.5883 34.8679 71.9017 34.6639C72.3314 34.3833 72.849 33.8231 73.4479 32.9704V24.9133C73.4479 23.7643 73.3435 23.0444 73.1346 22.7638C72.9257 22.4777 72.4904 22.2969 71.8305 22.2083V21.648H77.9731ZM88.0189 21.648L88.0299 25.0776C89.0207 23.5225 89.896 22.4888 90.6447 21.9831C91.3933 21.4718 92.1142 21.2198 92.8084 21.2198C93.4082 21.2198 93.8925 21.4062 94.2502 21.7745C94.6079 22.1427 94.79 22.6642 94.79 23.3407C94.79 24.0559 94.6134 24.6161 94.2668 25.0121C93.9193 25.408 93.5015 25.6055 93.0061 25.6055C92.4387 25.6055 91.9497 25.4237 91.5366 25.0619C91.1179 24.6927 90.8702 24.4897 90.799 24.4509C90.689 24.3854 90.567 24.3522 90.4302 24.3522C90.1215 24.3522 89.8249 24.4675 89.5494 24.7038C89.1095 25.0721 88.7786 25.5944 88.5531 26.2709C88.212 27.3092 88.041 28.4582 88.041 29.7171L88.0521 33.1743V34.0815C88.0521 34.6971 88.0909 35.0931 88.1677 35.2684C88.2943 35.56 88.4865 35.7742 88.7398 35.9061C88.9995 36.0437 89.4283 36.1258 90.0337 36.159V36.7192H81.843V36.159C82.5038 36.1036 82.9493 35.9228 83.1804 35.62C83.4114 35.3127 83.527 34.5042 83.527 33.1909V24.8469C83.527 23.9729 83.4835 23.4182 83.3957 23.1755C83.2904 22.8681 83.1305 22.6485 82.9271 22.5054C82.7238 22.3624 82.3605 22.2636 81.843 22.2083V21.648H88.0189ZM102.953 21.2198C104.258 21.2198 105.474 21.5548 106.603 22.2304C107.726 22.9069 108.585 23.8686 109.168 25.1108C109.751 26.3531 110.043 27.7107 110.043 29.1892C110.043 31.322 109.503 33.1088 108.419 34.543C107.109 36.2799 105.303 37.1484 103.003 37.1484C100.74 37.1484 98.9953 36.3565 97.7735 34.7682C96.5516 33.1854 95.9407 31.3442 95.9407 29.2556C95.9407 27.1006 96.5627 25.2262 97.8123 23.6212C99.061 22.0218 100.774 21.2198 102.953 21.2198ZM103.025 22.3402C102.48 22.3402 102.012 22.5488 101.621 22.9614C101.23 23.3739 100.971 24.187 100.85 25.4025C100.724 26.6226 100.663 28.3096 100.663 30.4757C100.663 31.6238 100.74 32.6962 100.889 33.6967C101.005 34.4553 101.258 35.0377 101.643 35.4336C102.028 35.8295 102.469 36.027 102.959 36.027C103.443 36.027 103.845 35.8951 104.164 35.6256C104.582 35.2629 104.858 34.7525 105.001 34.0972C105.216 33.0811 105.32 31.0202 105.32 27.9192C105.32 26.1002 105.221 24.8469 105.018 24.1658C104.814 23.4837 104.511 22.989 104.115 22.6752C103.839 22.4501 103.476 22.3402 103.025 22.3402ZM118.531 21.648V23.5935C119.302 22.7638 120.045 22.1649 120.755 21.7856C121.465 21.4062 122.225 21.2198 123.04 21.2198C124.02 21.2198 124.828 21.4884 125.473 22.0329C126.117 22.5774 126.546 23.253 126.76 24.0559C126.931 24.6715 127.02 25.8473 127.02 27.5842V33.4549C127.02 34.6141 127.124 35.3349 127.333 35.62C127.542 35.9061 127.977 36.0815 128.637 36.159V36.7192H121.008V36.159C121.58 36.0815 121.988 35.8452 122.236 35.4502C122.406 35.1807 122.495 34.5153 122.495 33.4549V26.749C122.495 25.5123 122.445 24.7315 122.351 24.4122C122.252 24.0882 122.093 23.8409 121.861 23.66C121.63 23.4837 121.377 23.396 121.096 23.396C120.177 23.396 119.323 24.0449 118.531 25.3415V33.4549C118.531 34.5818 118.636 35.2961 118.845 35.5933C119.054 35.8951 119.445 36.0815 120.018 36.159V36.7192H112.388V36.159C113.021 36.0926 113.467 35.8895 113.737 35.549C113.918 35.3127 114.006 34.6141 114.006 33.4549V24.9133C114.006 23.7643 113.902 23.0444 113.693 22.7638C113.483 22.4777 113.049 22.2969 112.388 22.2083V21.648H118.531ZM144.26 25.1164C146.346 25.6 147.816 26.1879 148.658 26.8754C149.869 27.8537 150.474 29.1227 150.474 30.6843C150.474 32.328 149.814 33.6911 148.487 34.7682C146.864 36.0713 144.501 36.7192 141.409 36.7192H130.289V36.159C131.302 36.159 131.989 36.0658 132.347 35.8729C132.71 35.6865 132.965 35.4391 133.107 35.1364C133.256 34.8337 133.327 34.0871 133.327 32.8937V18.68C133.327 17.4876 133.256 16.74 133.107 16.4317C132.965 16.1244 132.705 15.8761 132.343 15.6897C131.973 15.5079 131.291 15.4147 130.289 15.4147V14.8536H140.78C143.291 14.8536 145.063 15.0797 146.109 15.5245C147.155 15.9703 147.974 16.6348 148.581 17.5199C149.181 18.4049 149.484 19.3509 149.484 20.3449C149.484 21.4007 149.097 22.3347 148.328 23.1598C147.557 23.9784 146.203 24.6327 144.26 25.1164ZM138.381 24.6826C139.921 24.6826 141.061 24.5118 141.793 24.1658C142.525 23.8252 143.087 23.3407 143.478 22.714C143.869 22.0929 144.067 21.2964 144.067 20.3283C144.067 19.3611 143.874 18.5701 143.488 17.9545C143.104 17.3325 142.553 16.8655 141.832 16.5416C141.117 16.2176 139.966 16.0635 138.381 16.0746V24.6826ZM138.381 25.935V33.7456C138.381 34.3233 138.524 34.7626 138.815 35.0543C139.107 35.3505 139.537 35.4991 140.109 35.4991C140.957 35.4991 141.733 35.3072 142.448 34.9278C143.165 34.5485 143.709 33.9985 144.089 33.2731C144.469 32.5532 144.661 31.7456 144.661 30.8606C144.661 29.8435 144.447 28.9308 144.023 28.1232C143.594 27.3147 142.966 26.7435 142.129 26.413C141.293 26.0836 140.043 25.9248 138.381 25.935ZM161.076 34.4775C159.237 36.1036 157.58 36.9177 156.122 36.9177C155.258 36.9177 154.541 36.6371 153.969 36.0713C153.402 35.5102 153.116 34.8014 153.116 33.9551C153.116 32.8061 153.612 31.7724 154.602 30.855C155.593 29.9367 157.751 28.7166 161.076 27.1938V25.6821C161.076 24.5497 161.015 23.8354 160.888 23.5391C160.767 23.2475 160.531 22.989 160.184 22.7694C159.837 22.5488 159.446 22.439 159.017 22.439C158.312 22.439 157.735 22.5931 157.284 22.9069C157.003 23.0989 156.865 23.3241 156.865 23.5825C156.865 23.8077 157.014 24.0827 157.316 24.4177C157.724 24.8801 157.927 25.3249 157.927 25.7541C157.927 26.2765 157.735 26.7268 157.338 27.0951C156.947 27.4633 156.436 27.6498 155.802 27.6498C155.125 27.6498 154.559 27.4467 154.101 27.0397C153.645 26.6336 153.413 26.1556 153.413 25.611C153.413 24.8358 153.722 24.0993 154.332 23.396C154.949 22.6983 155.802 22.1593 156.898 21.78C157.998 21.4062 159.138 21.2198 160.322 21.2198C161.753 21.2198 162.886 21.5216 163.718 22.1261C164.555 22.7306 165.094 23.385 165.342 24.0938C165.49 24.5441 165.568 25.5778 165.568 27.1938V33.0257C165.568 33.7068 165.595 34.1415 165.65 34.3178C165.705 34.4932 165.782 34.6251 165.892 34.7137C166.002 34.7959 166.123 34.8393 166.261 34.8393C166.547 34.8393 166.834 34.6473 167.131 34.2624L167.616 34.6362C167.075 35.4336 166.52 36.016 165.942 36.3731C165.369 36.7368 164.715 36.9177 163.983 36.9177C163.124 36.9177 162.447 36.7137 161.962 36.3122C161.478 35.9061 161.186 35.2961 161.076 34.4775ZM161.076 33.2897V28.2764C159.777 29.0406 158.808 29.8546 158.169 30.7231C157.751 31.2999 157.541 31.8878 157.541 32.4757C157.541 32.9703 157.718 33.405 158.076 33.7788C158.346 34.0705 158.72 34.2126 159.204 34.2126C159.744 34.2126 160.366 33.9053 161.076 33.2897ZM175.443 21.648V23.5935C176.213 22.7638 176.956 22.1649 177.666 21.7856C178.377 21.4062 179.137 21.2198 179.951 21.2198C180.931 21.2198 181.74 21.4884 182.384 22.0329C183.028 22.5774 183.458 23.253 183.672 24.0559C183.843 24.6715 183.931 25.8473 183.931 27.5842V33.4549C183.931 34.6141 184.035 35.3349 184.245 35.62C184.454 35.9061 184.888 36.0815 185.549 36.159V36.7192H177.919V36.159C178.493 36.0815 178.9 35.8452 179.147 35.4502C179.318 35.1807 179.407 34.5153 179.407 33.4549V26.749C179.407 25.5123 179.357 24.7315 179.263 24.4122C179.164 24.0882 179.005 23.8409 178.774 23.66C178.542 23.4837 178.289 23.396 178.008 23.396C177.089 23.396 176.236 24.0449 175.443 25.3415V33.4549C175.443 34.5818 175.548 35.2961 175.757 35.5933C175.966 35.8951 176.357 36.0815 176.929 36.159V36.7192H169.3V36.159C169.933 36.0926 170.378 35.8895 170.648 35.549C170.83 35.3127 170.918 34.6141 170.918 33.4549V24.9133C170.918 23.7643 170.813 23.0444 170.604 22.7638C170.395 22.4777 169.96 22.2969 169.3 22.2083V21.648H175.443ZM193.751 14.8536V29.2612L197.247 25.8039C197.968 25.1108 198.419 24.6051 198.595 24.2867C198.771 23.9729 198.859 23.6655 198.859 23.3684C198.859 23.0767 198.744 22.8294 198.506 22.6319C198.27 22.439 197.808 22.2969 197.12 22.2083V21.648H203.901V22.2083C203.252 22.2415 202.691 22.3956 202.206 22.6752C201.721 22.9503 200.775 23.7864 199.366 25.1773L197.714 26.8145L201.264 31.993C202.696 34.1028 203.544 35.285 203.813 35.5434C204.182 35.9117 204.644 36.1147 205.201 36.159V36.7192H197.411V36.159C197.752 36.159 198.006 36.0926 198.16 35.9661C198.314 35.8351 198.397 35.6976 198.397 35.5434C198.397 35.2961 198.171 34.8337 197.72 34.1692L194.714 29.7826L193.751 30.7341V33.4549C193.751 34.6085 193.861 35.3293 194.076 35.6145C194.29 35.9006 194.736 36.0815 195.403 36.159V36.7192H187.608V36.159C188.241 36.0926 188.686 35.8895 188.956 35.5434C189.138 35.3072 189.226 34.6085 189.226 33.4549V18.1188C189.226 16.9707 189.121 16.2499 188.918 15.9703C188.709 15.6842 188.274 15.5033 187.608 15.4147V14.8536H193.751Z" fill="#1F467A"/>
+        <path d="M45.0326 40.4773H204.658V41.8183H45.0326V40.4773Z" fill="#1F467A"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M0 28.0005L19.914 8.11444L33.398 21.5788C30.1992 21.5788 27.8913 19.3601 24.7886 19.3601C21.0684 19.0436 17.3483 20.3107 15.1782 21.2613C17.4768 21.2254 19.6904 21.1792 21.6581 21.7699C25.4152 22.8977 28.6538 25.0647 32.5394 25.0647C33.4692 25.0647 34.8047 24.8552 36.0451 24.2221L39.1543 27.3267C37.2938 27.6442 33.4692 28.234 29.4394 26.6493C24.3865 24.4352 20.2782 25.049 15.1782 27.2834C17.0378 27.2834 19.2079 27.2834 21.0684 27.6008C23.8588 27.9174 25.4088 28.5514 28.1991 29.8186C30.0596 30.7701 31.299 31.0867 32.5394 31.0867C34.399 31.0867 37.3039 29.6229 39.4732 28.3549L34.1994 33.621C32.6494 33.621 31.299 33.3054 29.4394 32.3548C27.2693 31.4032 25.4088 31.0867 24.7886 31.0867C21.0684 30.7701 17.3483 32.0373 15.1782 33.3054C20.0702 33.3054 23.6989 33.7964 28.1991 35.8406C29.4394 36.4746 30.1733 36.7128 31.1031 36.7128L19.914 47.8856L0 28.0005Z" fill="#1F467A"/>
+    </g>
+
+    <!-- Доп. фигура — появится через 1s -->
+    <g id="logo-anim-extra">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M274.164 46.1496C271.173 41.727 271.108 38.9269 271.108 38.9269C269.372 43.0255 265.308 45.9013 260.572 45.9013C254.265 45.9013 249.15 40.8013 249.139 34.5052H241.641C241.631 34.7488 241.627 34.9925 241.627 35.238C241.627 35.3376 241.628 35.4382 241.629 35.5388C241.797 45.438 250.214 53.4129 260.572 53.4129C266.282 53.4129 271.403 50.9893 274.876 47.1556C274.622 46.8122 274.385 46.4763 274.164 46.1496ZM275.652 44.4625C275.853 44.7818 276.062 45.0956 276.28 45.402C279.733 50.2501 285.41 53.4129 291.827 53.4129C302.351 53.4129 310.882 44.9073 310.882 34.4147C310.882 24.1058 302.646 15.7147 292.376 15.4249L292.422 15.3649L296.512 9.44346H308.877L314.865 0.897279H292.273L277.618 21.8022C277.618 21.8022 280.26 24.7518 281.268 29.8325C281.971 28.5939 282.597 27.2695 284.448 25.708C286.439 24.0292 289.014 23.0168 291.827 23.0168C298.141 23.0168 303.26 28.1195 303.26 34.4147C303.26 40.7108 298.141 45.8136 291.827 45.8136C286.571 45.8136 282.143 42.278 280.807 37.4613C280.729 37.1816 280.663 36.8983 280.606 36.6103L278.859 29.2141C278.327 27.1486 277.426 25.2225 276.227 23.5022C274.365 20.8304 271.784 18.6588 268.749 17.2412L280.221 0.874207H252.707L246.586 9.50068L263.899 9.46561L254.363 22.978L260.572 23.0684C266.545 23.0684 270.171 26.8671 271.761 32.2957C273.081 36.8005 273.002 40.2291 275.652 44.4625Z" fill="#1F467A"/>
+        <path d="M292.368 32.5265L292.316 32.747L288.307 38.326C287.977 38.7884 287.641 39.1124 287.297 39.2979C286.953 39.4834 286.5 39.5766 285.939 39.5766H284.477L284.761 38.2734H286.066C286.248 38.2734 286.399 38.2476 286.518 38.195C286.637 38.1424 286.756 38.0529 286.876 37.9264L285.351 32.747L285.403 32.5265H286.939L287.981 36.351L290.622 32.5265H292.368ZM294.893 32.5265L293.715 37.7898H292.158L293.337 32.5265H294.893ZM294.41 31.9063C294.15 31.9063 293.933 31.8297 293.758 31.6755C293.582 31.5214 293.494 31.3184 293.494 31.0655C293.494 30.7785 293.591 30.5496 293.783 30.3779C293.977 30.2062 294.21 30.1204 294.483 30.1204C294.743 30.1204 294.96 30.1952 295.136 30.3465C295.311 30.497 295.399 30.6945 295.399 30.94C295.399 31.2408 295.303 31.4771 295.11 31.6488C294.917 31.8204 294.684 31.9063 294.41 31.9063ZM297.062 37.7898C296.585 37.7898 296.212 37.6763 295.946 37.4483C295.679 37.2213 295.546 36.9075 295.546 36.5088C295.546 36.3612 295.56 36.2209 295.589 36.088L296.809 30.4776H298.356L297.114 36.0151C297.1 36.0843 297.093 36.1369 297.093 36.172C297.093 36.3824 297.236 36.4876 297.525 36.4876H297.977L297.693 37.7898H297.062Z" fill="#1F467A"/>
+        <path d="M316.383 37.2158C315.349 37.2158 314.564 37.0312 314.027 36.6611C313.49 36.2919 313.222 35.7493 313.222 35.0359V34.9399H314.64V35.0359C314.64 35.3413 314.794 35.5748 315.1 35.7336C315.406 35.8932 315.853 35.9726 316.441 35.9726C316.964 35.9726 317.361 35.9172 317.633 35.8056C317.905 35.6939 318.04 35.5296 318.04 35.3127V35.2463C318.04 35.0737 317.963 34.9417 317.81 34.8494C317.657 34.7562 317.385 34.6815 316.996 34.6242L315.396 34.3954C314.017 34.1914 313.328 33.6238 313.328 32.6926V32.5975C313.328 32.0041 313.588 31.5417 314.109 31.2104C314.629 30.8791 315.358 30.7129 316.296 30.7129C317.293 30.7129 318.053 30.892 318.577 31.2482C319.1 31.6054 319.361 32.1222 319.361 32.7978V32.8836H317.944V32.7978C317.944 32.2367 317.395 31.9561 316.296 31.9561C315.806 31.9561 315.43 32.0078 315.172 32.1093C314.913 32.2117 314.783 32.3612 314.783 32.5588V32.6354C314.783 32.7821 314.856 32.8965 314.999 32.9796C315.143 33.0627 315.391 33.1291 315.741 33.1808L317.35 33.4097C318.085 33.5186 318.626 33.7142 318.974 33.9985C319.322 34.2818 319.495 34.6759 319.495 35.1789V35.2749C319.495 35.8868 319.225 36.363 318.682 36.7045C318.139 37.045 317.373 37.2158 316.383 37.2158ZM322.11 32.3105V37.1013H320.731V32.3105H322.11ZM321.421 31.7457C321.165 31.7457 320.958 31.6709 320.799 31.5214C320.639 31.371 320.558 31.1753 320.558 30.9335C320.558 30.6908 320.639 30.4951 320.799 30.3447C320.958 30.1952 321.165 30.1204 321.421 30.1204C321.682 30.1204 321.891 30.1952 322.048 30.3447C322.204 30.4951 322.283 30.6908 322.283 30.9335C322.283 31.1753 322.202 31.371 322.044 31.5214C321.884 31.6709 321.676 31.7457 321.421 31.7457ZM328.364 33.4863L325.241 35.9246H328.364V37.1013H323.365V35.9246L326.477 33.4964H323.365V32.3105H328.364V33.4863ZM316.373 40.3371C316.929 40.3371 317.413 40.4377 317.824 40.6379C318.236 40.8391 318.553 41.1243 318.773 41.4944C318.993 41.8636 319.103 42.2973 319.103 42.7948V42.8908C319.103 43.3873 318.992 43.8229 318.768 44.1958C318.544 44.5686 318.228 44.8557 317.82 45.0569C317.411 45.2571 316.929 45.3577 316.373 45.3577C315.697 45.3577 315.138 45.1824 314.698 44.8317L314.66 45.2433H313.367V38.5872H314.755V40.8253C315.202 40.4995 315.741 40.3371 316.373 40.3371ZM317.666 42.7948C317.666 42.4182 317.536 42.1257 317.273 41.9152C317.012 41.7048 316.645 41.5996 316.173 41.5996C315.872 41.5996 315.596 41.6476 315.344 41.7427C315.091 41.8386 314.895 41.9697 314.755 42.1349V43.5507C314.902 43.7159 315.1 43.8478 315.349 43.9475C315.598 44.0463 315.872 44.0952 316.173 44.0952C316.645 44.0952 317.012 43.99 317.273 43.7795C317.536 43.5691 317.666 43.2729 317.666 42.8908V42.7948ZM321.526 40.4515V45.2433H320.147V40.4515H321.526ZM320.836 39.8876C320.581 39.8876 320.373 39.8129 320.213 39.6633C320.055 39.5129 319.974 39.3173 319.974 39.0745C319.974 38.8327 320.055 38.6361 320.213 38.4866C320.373 38.3371 320.581 38.2614 320.836 38.2614C321.098 38.2614 321.307 38.3371 321.464 38.4866C321.62 38.6361 321.698 38.8327 321.698 39.0745C321.698 39.3173 321.618 39.5129 321.459 39.6633C321.299 39.8129 321.092 39.8876 320.836 39.8876ZM324.495 45.2433C323.984 45.2433 323.588 45.1205 323.307 44.875C323.026 44.6295 322.886 44.2871 322.886 43.8469V38.5872H324.264V43.5977C324.264 43.7445 324.303 43.8534 324.38 43.9235C324.457 43.9937 324.581 44.0287 324.753 44.0287H325.165V45.2433H324.495ZM332.051 44.0287V45.2433H331.237C330.943 45.2433 330.69 45.1934 330.476 45.0947C330.262 44.9959 330.1 44.8538 329.992 44.6692C329.507 45.1279 328.817 45.3577 327.924 45.3577C327.246 45.3577 326.72 45.2304 326.343 44.9756C325.966 44.72 325.778 44.3628 325.778 43.9041C325.778 43.5156 325.919 43.2046 326.2 42.972C326.48 42.7394 326.889 42.5936 327.425 42.5364L329.791 42.2789C329.714 41.8063 329.287 41.571 328.508 41.571C328.099 41.571 327.781 41.6264 327.555 41.7381C327.327 41.8497 327.215 42.0039 327.215 42.2023V42.2309H325.816V42.2023C325.816 41.8257 325.926 41.4972 326.147 41.2166C326.367 40.936 326.681 40.7192 327.09 40.5669C327.498 40.4137 327.974 40.3371 328.517 40.3371C329.36 40.3371 330.016 40.5253 330.485 40.901C330.954 41.2775 331.189 41.7971 331.189 42.4598V43.6457C331.189 43.9014 331.336 44.0287 331.63 44.0287H332.051ZM328.019 44.2484C328.427 44.2484 328.79 44.1865 329.106 44.0619C329.422 43.9374 329.654 43.7703 329.801 43.5599V43.235L327.79 43.4639C327.579 43.4897 327.422 43.534 327.32 43.5977C327.217 43.6614 327.167 43.7509 327.167 43.8663C327.167 44.121 327.451 44.2484 328.019 44.2484ZM335.767 40.3371C336.597 40.3371 337.226 40.5503 337.653 40.9776C338.081 41.4049 338.296 42.0389 338.296 42.8806V45.2433H336.906V42.8806C336.906 42.4662 336.794 42.1497 336.566 41.9291C336.34 41.7094 336.01 41.5996 335.576 41.5996C335.275 41.5996 335.004 41.6679 334.761 41.8054C334.519 41.942 334.333 42.1284 334.206 42.3647V45.2433H332.818V40.4515H334.11L334.149 40.9111C334.57 40.541 335.11 40.35 335.767 40.3371ZM316.373 48.479C316.929 48.479 317.413 48.5796 317.824 48.7799C318.236 48.9811 318.553 49.2663 318.773 49.6354C318.993 50.0055 319.103 50.4393 319.103 50.9367V51.0318C319.103 51.5292 318.992 51.9649 318.768 52.3377C318.544 52.7106 318.228 52.9976 317.82 53.1979C317.411 53.3991 316.929 53.4997 316.373 53.4997C315.697 53.4997 315.138 53.3243 314.698 52.9736L314.66 53.3843H313.367V46.7292H314.755V48.9663C315.202 48.6414 315.741 48.479 316.373 48.479ZM317.666 50.9367C317.666 50.5602 317.536 50.2667 317.273 50.0563C317.012 49.8468 316.645 49.7406 316.173 49.7406C315.872 49.7406 315.596 49.7886 315.344 49.8846C315.091 49.9806 314.895 50.1107 314.755 50.2768V51.6917C314.902 51.8578 315.1 51.9898 315.349 52.0885C315.598 52.1873 315.872 52.2371 316.173 52.2371C316.645 52.2371 317.012 52.1319 317.273 51.9215C317.536 51.7111 317.666 51.4148 317.666 51.0318V50.9367ZM321.526 48.5935V53.3843H320.147V48.5935H321.526ZM320.836 48.0296C320.581 48.0296 320.373 47.9548 320.213 47.8044C320.055 47.6548 319.974 47.4583 319.974 47.2165C319.974 46.9737 320.055 46.7781 320.213 46.6286C320.373 46.4781 320.581 46.4034 320.836 46.4034C321.098 46.4034 321.307 46.4781 321.464 46.6286C321.62 46.7781 321.698 46.9737 321.698 47.2165C321.698 47.4583 321.618 47.6548 321.459 47.8044C321.299 47.9548 321.092 48.0296 320.836 48.0296ZM326.602 48.5935V49.8172H325.529C324.929 49.8172 324.508 49.9677 324.264 50.2667V53.3843H322.886V48.5935H324.179L324.217 49.0337C324.619 48.7402 325.118 48.5935 325.711 48.5935H326.602ZM332.645 48.5935V52.849C332.645 54.3792 331.696 55.1378 329.801 55.1249C328.901 55.1249 328.198 54.9625 327.693 54.6376C327.189 54.3127 326.937 53.8596 326.937 53.2791V53.2219H328.354V53.2791C328.354 53.4646 328.488 53.6178 328.756 53.7387C329.024 53.8596 329.363 53.9205 329.771 53.9205C330.257 53.9205 330.625 53.8328 330.878 53.6575C331.13 53.4821 331.257 53.2283 331.257 52.897V52.6487C330.809 52.9478 330.282 53.0973 329.676 53.0973C328.789 53.0973 328.106 52.9062 327.626 52.5241C327.147 52.1411 326.908 51.5929 326.908 50.8795V50.7835C326.908 50.0563 327.151 49.4905 327.636 49.0863C328.121 48.6811 328.802 48.479 329.676 48.479C330.328 48.479 330.877 48.6414 331.323 48.9663L331.352 48.5935H332.645ZM329.819 51.9123C330.126 51.9123 330.407 51.8643 330.662 51.7683C330.917 51.6732 331.116 51.5422 331.257 51.376V50.2575C331.116 50.0913 330.916 49.9575 330.658 49.856C330.399 49.7536 330.12 49.7028 329.819 49.7028C328.837 49.7028 328.345 50.0627 328.345 50.7835V50.8795C328.345 51.2293 328.464 51.4896 328.704 51.6584C328.943 51.8273 329.316 51.9123 329.819 51.9123ZM340 52.1697V53.3843H339.186C338.892 53.3843 338.639 53.3354 338.425 53.2366C338.211 53.1379 338.05 52.9958 337.941 52.8112C337.456 53.2699 336.766 53.4997 335.872 53.4997C335.196 53.4997 334.669 53.3723 334.292 53.1166C333.916 52.8619 333.727 52.5048 333.727 52.0461C333.727 51.6566 333.868 51.3465 334.149 51.113C334.429 50.8804 334.838 50.7355 335.374 50.6783L337.74 50.4199C337.663 49.9483 337.236 49.712 336.456 49.712C336.048 49.712 335.73 49.7683 335.503 49.88C335.277 49.9917 335.163 50.1458 335.163 50.3433V50.3719H333.765V50.3433C333.765 49.9677 333.876 49.6391 334.096 49.3586C334.316 49.078 334.63 48.8611 335.039 48.7079C335.448 48.5556 335.923 48.479 336.467 48.479C337.309 48.479 337.965 48.6664 338.434 49.0429C338.904 49.4195 339.138 49.9391 339.138 50.6017V51.7877C339.138 52.0424 339.285 52.1697 339.579 52.1697H340ZM335.968 52.3903C336.377 52.3903 336.739 52.3276 337.055 52.2039C337.371 52.0793 337.602 51.9122 337.749 51.7018V51.376L335.738 51.6058C335.528 51.6317 335.371 51.676 335.269 51.7397C335.167 51.8033 335.115 51.8929 335.115 52.0073C335.115 52.263 335.4 52.3903 335.968 52.3903Z" fill="#1F467A"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M222.818 0.00390625H224.009V55.9961H222.818V0.00390625Z" fill="#1F467A"/>
+    </g>
+</svg>                                    </a>
+                <div class="header-mobile__content header-mobile__logo--mg">
+                    <div class="header-mobile__lng"><div class="lng js-lang-menu" data-dropdown data-lng><button class="lng__button" data-dropdown-toggle><i class="lng__active"><i class="lng__icon" data-lng-icon><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#lng-usz" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="lng__value" data-lng-value>O‘zb</span></i><i class="lng__arrow"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></button><div class="lng__content"><a href="/uz/services/exchange-rates/" class="lng__item active" data-lng-item="O‘zb" data-lang="uz"><i class="lng__item--icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#lng-usz" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="lng__item--text">O‘zbekcha</span></a><a href="/ru/services/exchange-rates/" class="lng__item" data-lng-item="Рус" data-lang="ru"><i class="lng__item--icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#lng-russia" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="lng__item--text">На русском</span></a><a href="/en/services/exchange-rates/" class="lng__item" data-lng-item="Eng" data-lang="en"><i class="lng__item--icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#lng-gbp" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="lng__item--text">In english</span></a></div></div></div>                    <div class="header-mobile__order">
+                        <div class="header-order" data-dropdown>
+                            <button type="button" class="btn btn-outline-primary btn-small text-nowrap" data-dropdown-toggle>
+                                <span>Arizani topshirish</span>
+                                <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-small-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                            </button>
+                            <div class="header-order__dropdown" data-dropdown-content>
+                                <div class="header-order__content">
+                                                                                                                <div class="header-order__title"></div><div class="header-order__action"><a href="https://turonbank.uz/uz/press_center/action/tracker-yutib-olish-imkoniyati-turonbank-bilan-orzularingiz-sari-yana-bir-qadam/" class="header-action"><i class="header-action__image"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/520/k90malu3gkpvo2cw2hwi46rn5hg5ckh6/98.png" width="151" height="151" class="_lazy img-cover" alt="«Tracker yutib olish» aksiyasi"></i><i class="header-action__content"><span class="header-action__title">«Tracker yutib olish» aksiyasi</span><span class="header-action__text">Turonbank orqali yangi UZCARD kartasini oching, kamida 100 000 so‘mlik to‘lovlarni amalga oshiring va aksiya ishtirokchisiga aylaning!</span></i></a></div><a href="https://turonbank.uz/uz/press_center/action/tracker-yutib-olish-imkoniyati-turonbank-bilan-orzularingiz-sari-yana-bir-qadam/" class="btn btn-primary w-100"><span>Ishtirok etish</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#arrow-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a><div class="header-order__divider"></div>                                    
+                                    <div class="header-order__title">Arizani topshirish</div>
+                                    <ul class="header-order__menu">
+                                        <li>
+                                            <a href="/uz/private/deposit/" class="header-order__link">
+                                                <i><svg class="ico-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#strongbox" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                <span>Omonatni ochish</span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/uz/private/crediting/request/" class="header-order__link">
+                                                <i><svg class="ico-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#discount-shape" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                <span>Kreditni olish</span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/uz/private/plastic-cards/" class="header-order__link">
+                                                <i><svg class="ico-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#cards" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                <span>Bank kartasini chiqarish</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="header-mobile__bank">
+                        <button class="btn btn-primary btn-small text-nowrap" data-bs-toggle="modal" data-bs-target="#bank">
+                            <span>Mening bankim</span>
+                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <header class="header">
+        <div class="container-fluid">
+            <div class="header__wrap">
+                <a href="/uz/" class="header__logo" title="35 yil siz bilan birga">
+                                            <svg width="100%" height="56" viewBox="0 0 340 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="false" role="img">
+    <style>
+        .header__logo {
+            width: 12rem;
+        }
+        .header-mobile__logo {
+            width: 10rem;
+        }
+        .header-menu > ul > li > a {
+            padding: .25rem 1rem;
+        }
+
+        /* начальное состояние */
+        #logo-anim { opacity: 1; transform-origin: 50% 50%; }
+
+        #logo-anim-extra {
+            opacity: 0;
+            transform-origin: 50% 50%;
+
+            /* задержка 1s перед началом, затем 600ms анимации, forwards — сохранить конечное состояние */
+            /*animation: extraIn 600ms cubic-bezier(.2,.9,.2,1) 1s forwards;*/
+
+            animation:
+                extraIn 600ms ease-out 1s forwards, /* появляется через 1с */
+                extraLoop 15s ease-in-out 1.6s infinite; /* далее цикл каждые 15с */
+        }
+
+        /* небольшая анимация появления (сдвиг + масштаб + прозрачность) */
+        @keyframes extraIn {
+            from { opacity: 0; transform: translateY(8px) scale(.95); }
+            to   { opacity: 1; transform: translateY(0)    scale(1); }
+        }
+
+        /* пример анимации логотипа (если нужно) — появляется мгновенно, но с лёгким "прыжком" */
+        #logo-anim { animation: logoIn 500ms ease-out 0s forwards; }
+
+        @keyframes logoIn {
+            from { opacity: 0; transform: translateY(6px) scale(.98); }
+            to   { opacity: 1; transform: translateY(0)   scale(1); }
+        }
+
+        /* --- Периодическое исчезание/появление --- */
+        @keyframes extraLoop {
+            0%   { opacity: 1; }
+            65%  { opacity: 1; }  /* держим видимой первые ~4.5с */
+            70%  { opacity: 0; }  /* затем плавно исчезает */
+            95%  { opacity: 0; }  /* невидима ~5с */
+            100% { opacity: 1; }  /* снова появляется */
+        }
+    </style>
+
+    <!-- Пример логотипа (замените на свои пути / группы) -->
+    <g id="logo-anim">
+        <path d="M64.1296 14.8536V20.7574H63.5676C63.221 19.3943 62.8412 18.416 62.4234 17.8226C62.0047 17.2227 61.4261 16.7501 60.6941 16.3985C60.2874 16.2065 59.5721 16.1078 58.548 16.1078H56.8963V32.9934C56.8963 34.1194 56.9573 34.8236 57.0784 35.1041C57.1995 35.3838 57.4417 35.6311 57.7938 35.8406C58.1515 36.0547 58.6358 36.159 59.2523 36.159H59.9677V36.7192H48.5734V36.159H49.2943C49.9219 36.159 50.4284 36.0437 50.8138 35.8185C51.0892 35.6643 51.3092 35.4059 51.4691 35.0377C51.5846 34.7793 51.6447 34.0972 51.6447 32.9934V16.1078H50.0596C48.5956 16.1078 47.5327 16.4207 46.8672 17.0418C45.9365 17.9102 45.3533 19.1469 45.1056 20.7574H44.478V14.8536H64.1296ZM77.9731 21.648V33.4549C77.9731 34.6085 78.0785 35.3293 78.2929 35.6145C78.5073 35.9006 78.9417 36.0815 79.5915 36.159V36.7192H73.4479V34.7082C72.7279 35.5656 72.0061 36.1867 71.2852 36.5716C70.5643 36.9555 69.7602 37.1484 68.8627 37.1484C68.0152 37.1484 67.261 36.89 66.5955 36.3676C65.9347 35.8452 65.4947 35.2352 65.2683 34.543C65.0427 33.8453 64.9272 32.6243 64.9272 30.8873V24.9133C64.9272 23.7643 64.8228 23.0444 64.6139 22.7638C64.405 22.4777 63.9697 22.2969 63.3088 22.2083V21.648H69.4524V31.9431C69.4524 33.0146 69.5023 33.7068 69.6067 34.0206C69.7047 34.3335 69.8701 34.5707 70.091 34.7294C70.311 34.8891 70.5643 34.9721 70.8563 34.9721C71.2408 34.9721 71.5883 34.8679 71.9017 34.6639C72.3314 34.3833 72.849 33.8231 73.4479 32.9704V24.9133C73.4479 23.7643 73.3435 23.0444 73.1346 22.7638C72.9257 22.4777 72.4904 22.2969 71.8305 22.2083V21.648H77.9731ZM88.0189 21.648L88.0299 25.0776C89.0207 23.5225 89.896 22.4888 90.6447 21.9831C91.3933 21.4718 92.1142 21.2198 92.8084 21.2198C93.4082 21.2198 93.8925 21.4062 94.2502 21.7745C94.6079 22.1427 94.79 22.6642 94.79 23.3407C94.79 24.0559 94.6134 24.6161 94.2668 25.0121C93.9193 25.408 93.5015 25.6055 93.0061 25.6055C92.4387 25.6055 91.9497 25.4237 91.5366 25.0619C91.1179 24.6927 90.8702 24.4897 90.799 24.4509C90.689 24.3854 90.567 24.3522 90.4302 24.3522C90.1215 24.3522 89.8249 24.4675 89.5494 24.7038C89.1095 25.0721 88.7786 25.5944 88.5531 26.2709C88.212 27.3092 88.041 28.4582 88.041 29.7171L88.0521 33.1743V34.0815C88.0521 34.6971 88.0909 35.0931 88.1677 35.2684C88.2943 35.56 88.4865 35.7742 88.7398 35.9061C88.9995 36.0437 89.4283 36.1258 90.0337 36.159V36.7192H81.843V36.159C82.5038 36.1036 82.9493 35.9228 83.1804 35.62C83.4114 35.3127 83.527 34.5042 83.527 33.1909V24.8469C83.527 23.9729 83.4835 23.4182 83.3957 23.1755C83.2904 22.8681 83.1305 22.6485 82.9271 22.5054C82.7238 22.3624 82.3605 22.2636 81.843 22.2083V21.648H88.0189ZM102.953 21.2198C104.258 21.2198 105.474 21.5548 106.603 22.2304C107.726 22.9069 108.585 23.8686 109.168 25.1108C109.751 26.3531 110.043 27.7107 110.043 29.1892C110.043 31.322 109.503 33.1088 108.419 34.543C107.109 36.2799 105.303 37.1484 103.003 37.1484C100.74 37.1484 98.9953 36.3565 97.7735 34.7682C96.5516 33.1854 95.9407 31.3442 95.9407 29.2556C95.9407 27.1006 96.5627 25.2262 97.8123 23.6212C99.061 22.0218 100.774 21.2198 102.953 21.2198ZM103.025 22.3402C102.48 22.3402 102.012 22.5488 101.621 22.9614C101.23 23.3739 100.971 24.187 100.85 25.4025C100.724 26.6226 100.663 28.3096 100.663 30.4757C100.663 31.6238 100.74 32.6962 100.889 33.6967C101.005 34.4553 101.258 35.0377 101.643 35.4336C102.028 35.8295 102.469 36.027 102.959 36.027C103.443 36.027 103.845 35.8951 104.164 35.6256C104.582 35.2629 104.858 34.7525 105.001 34.0972C105.216 33.0811 105.32 31.0202 105.32 27.9192C105.32 26.1002 105.221 24.8469 105.018 24.1658C104.814 23.4837 104.511 22.989 104.115 22.6752C103.839 22.4501 103.476 22.3402 103.025 22.3402ZM118.531 21.648V23.5935C119.302 22.7638 120.045 22.1649 120.755 21.7856C121.465 21.4062 122.225 21.2198 123.04 21.2198C124.02 21.2198 124.828 21.4884 125.473 22.0329C126.117 22.5774 126.546 23.253 126.76 24.0559C126.931 24.6715 127.02 25.8473 127.02 27.5842V33.4549C127.02 34.6141 127.124 35.3349 127.333 35.62C127.542 35.9061 127.977 36.0815 128.637 36.159V36.7192H121.008V36.159C121.58 36.0815 121.988 35.8452 122.236 35.4502C122.406 35.1807 122.495 34.5153 122.495 33.4549V26.749C122.495 25.5123 122.445 24.7315 122.351 24.4122C122.252 24.0882 122.093 23.8409 121.861 23.66C121.63 23.4837 121.377 23.396 121.096 23.396C120.177 23.396 119.323 24.0449 118.531 25.3415V33.4549C118.531 34.5818 118.636 35.2961 118.845 35.5933C119.054 35.8951 119.445 36.0815 120.018 36.159V36.7192H112.388V36.159C113.021 36.0926 113.467 35.8895 113.737 35.549C113.918 35.3127 114.006 34.6141 114.006 33.4549V24.9133C114.006 23.7643 113.902 23.0444 113.693 22.7638C113.483 22.4777 113.049 22.2969 112.388 22.2083V21.648H118.531ZM144.26 25.1164C146.346 25.6 147.816 26.1879 148.658 26.8754C149.869 27.8537 150.474 29.1227 150.474 30.6843C150.474 32.328 149.814 33.6911 148.487 34.7682C146.864 36.0713 144.501 36.7192 141.409 36.7192H130.289V36.159C131.302 36.159 131.989 36.0658 132.347 35.8729C132.71 35.6865 132.965 35.4391 133.107 35.1364C133.256 34.8337 133.327 34.0871 133.327 32.8937V18.68C133.327 17.4876 133.256 16.74 133.107 16.4317C132.965 16.1244 132.705 15.8761 132.343 15.6897C131.973 15.5079 131.291 15.4147 130.289 15.4147V14.8536H140.78C143.291 14.8536 145.063 15.0797 146.109 15.5245C147.155 15.9703 147.974 16.6348 148.581 17.5199C149.181 18.4049 149.484 19.3509 149.484 20.3449C149.484 21.4007 149.097 22.3347 148.328 23.1598C147.557 23.9784 146.203 24.6327 144.26 25.1164ZM138.381 24.6826C139.921 24.6826 141.061 24.5118 141.793 24.1658C142.525 23.8252 143.087 23.3407 143.478 22.714C143.869 22.0929 144.067 21.2964 144.067 20.3283C144.067 19.3611 143.874 18.5701 143.488 17.9545C143.104 17.3325 142.553 16.8655 141.832 16.5416C141.117 16.2176 139.966 16.0635 138.381 16.0746V24.6826ZM138.381 25.935V33.7456C138.381 34.3233 138.524 34.7626 138.815 35.0543C139.107 35.3505 139.537 35.4991 140.109 35.4991C140.957 35.4991 141.733 35.3072 142.448 34.9278C143.165 34.5485 143.709 33.9985 144.089 33.2731C144.469 32.5532 144.661 31.7456 144.661 30.8606C144.661 29.8435 144.447 28.9308 144.023 28.1232C143.594 27.3147 142.966 26.7435 142.129 26.413C141.293 26.0836 140.043 25.9248 138.381 25.935ZM161.076 34.4775C159.237 36.1036 157.58 36.9177 156.122 36.9177C155.258 36.9177 154.541 36.6371 153.969 36.0713C153.402 35.5102 153.116 34.8014 153.116 33.9551C153.116 32.8061 153.612 31.7724 154.602 30.855C155.593 29.9367 157.751 28.7166 161.076 27.1938V25.6821C161.076 24.5497 161.015 23.8354 160.888 23.5391C160.767 23.2475 160.531 22.989 160.184 22.7694C159.837 22.5488 159.446 22.439 159.017 22.439C158.312 22.439 157.735 22.5931 157.284 22.9069C157.003 23.0989 156.865 23.3241 156.865 23.5825C156.865 23.8077 157.014 24.0827 157.316 24.4177C157.724 24.8801 157.927 25.3249 157.927 25.7541C157.927 26.2765 157.735 26.7268 157.338 27.0951C156.947 27.4633 156.436 27.6498 155.802 27.6498C155.125 27.6498 154.559 27.4467 154.101 27.0397C153.645 26.6336 153.413 26.1556 153.413 25.611C153.413 24.8358 153.722 24.0993 154.332 23.396C154.949 22.6983 155.802 22.1593 156.898 21.78C157.998 21.4062 159.138 21.2198 160.322 21.2198C161.753 21.2198 162.886 21.5216 163.718 22.1261C164.555 22.7306 165.094 23.385 165.342 24.0938C165.49 24.5441 165.568 25.5778 165.568 27.1938V33.0257C165.568 33.7068 165.595 34.1415 165.65 34.3178C165.705 34.4932 165.782 34.6251 165.892 34.7137C166.002 34.7959 166.123 34.8393 166.261 34.8393C166.547 34.8393 166.834 34.6473 167.131 34.2624L167.616 34.6362C167.075 35.4336 166.52 36.016 165.942 36.3731C165.369 36.7368 164.715 36.9177 163.983 36.9177C163.124 36.9177 162.447 36.7137 161.962 36.3122C161.478 35.9061 161.186 35.2961 161.076 34.4775ZM161.076 33.2897V28.2764C159.777 29.0406 158.808 29.8546 158.169 30.7231C157.751 31.2999 157.541 31.8878 157.541 32.4757C157.541 32.9703 157.718 33.405 158.076 33.7788C158.346 34.0705 158.72 34.2126 159.204 34.2126C159.744 34.2126 160.366 33.9053 161.076 33.2897ZM175.443 21.648V23.5935C176.213 22.7638 176.956 22.1649 177.666 21.7856C178.377 21.4062 179.137 21.2198 179.951 21.2198C180.931 21.2198 181.74 21.4884 182.384 22.0329C183.028 22.5774 183.458 23.253 183.672 24.0559C183.843 24.6715 183.931 25.8473 183.931 27.5842V33.4549C183.931 34.6141 184.035 35.3349 184.245 35.62C184.454 35.9061 184.888 36.0815 185.549 36.159V36.7192H177.919V36.159C178.493 36.0815 178.9 35.8452 179.147 35.4502C179.318 35.1807 179.407 34.5153 179.407 33.4549V26.749C179.407 25.5123 179.357 24.7315 179.263 24.4122C179.164 24.0882 179.005 23.8409 178.774 23.66C178.542 23.4837 178.289 23.396 178.008 23.396C177.089 23.396 176.236 24.0449 175.443 25.3415V33.4549C175.443 34.5818 175.548 35.2961 175.757 35.5933C175.966 35.8951 176.357 36.0815 176.929 36.159V36.7192H169.3V36.159C169.933 36.0926 170.378 35.8895 170.648 35.549C170.83 35.3127 170.918 34.6141 170.918 33.4549V24.9133C170.918 23.7643 170.813 23.0444 170.604 22.7638C170.395 22.4777 169.96 22.2969 169.3 22.2083V21.648H175.443ZM193.751 14.8536V29.2612L197.247 25.8039C197.968 25.1108 198.419 24.6051 198.595 24.2867C198.771 23.9729 198.859 23.6655 198.859 23.3684C198.859 23.0767 198.744 22.8294 198.506 22.6319C198.27 22.439 197.808 22.2969 197.12 22.2083V21.648H203.901V22.2083C203.252 22.2415 202.691 22.3956 202.206 22.6752C201.721 22.9503 200.775 23.7864 199.366 25.1773L197.714 26.8145L201.264 31.993C202.696 34.1028 203.544 35.285 203.813 35.5434C204.182 35.9117 204.644 36.1147 205.201 36.159V36.7192H197.411V36.159C197.752 36.159 198.006 36.0926 198.16 35.9661C198.314 35.8351 198.397 35.6976 198.397 35.5434C198.397 35.2961 198.171 34.8337 197.72 34.1692L194.714 29.7826L193.751 30.7341V33.4549C193.751 34.6085 193.861 35.3293 194.076 35.6145C194.29 35.9006 194.736 36.0815 195.403 36.159V36.7192H187.608V36.159C188.241 36.0926 188.686 35.8895 188.956 35.5434C189.138 35.3072 189.226 34.6085 189.226 33.4549V18.1188C189.226 16.9707 189.121 16.2499 188.918 15.9703C188.709 15.6842 188.274 15.5033 187.608 15.4147V14.8536H193.751Z" fill="#1F467A"/>
+        <path d="M45.0326 40.4773H204.658V41.8183H45.0326V40.4773Z" fill="#1F467A"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M0 28.0005L19.914 8.11444L33.398 21.5788C30.1992 21.5788 27.8913 19.3601 24.7886 19.3601C21.0684 19.0436 17.3483 20.3107 15.1782 21.2613C17.4768 21.2254 19.6904 21.1792 21.6581 21.7699C25.4152 22.8977 28.6538 25.0647 32.5394 25.0647C33.4692 25.0647 34.8047 24.8552 36.0451 24.2221L39.1543 27.3267C37.2938 27.6442 33.4692 28.234 29.4394 26.6493C24.3865 24.4352 20.2782 25.049 15.1782 27.2834C17.0378 27.2834 19.2079 27.2834 21.0684 27.6008C23.8588 27.9174 25.4088 28.5514 28.1991 29.8186C30.0596 30.7701 31.299 31.0867 32.5394 31.0867C34.399 31.0867 37.3039 29.6229 39.4732 28.3549L34.1994 33.621C32.6494 33.621 31.299 33.3054 29.4394 32.3548C27.2693 31.4032 25.4088 31.0867 24.7886 31.0867C21.0684 30.7701 17.3483 32.0373 15.1782 33.3054C20.0702 33.3054 23.6989 33.7964 28.1991 35.8406C29.4394 36.4746 30.1733 36.7128 31.1031 36.7128L19.914 47.8856L0 28.0005Z" fill="#1F467A"/>
+    </g>
+
+    <!-- Доп. фигура — появится через 1s -->
+    <g id="logo-anim-extra">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M274.164 46.1496C271.173 41.727 271.108 38.9269 271.108 38.9269C269.372 43.0255 265.308 45.9013 260.572 45.9013C254.265 45.9013 249.15 40.8013 249.139 34.5052H241.641C241.631 34.7488 241.627 34.9925 241.627 35.238C241.627 35.3376 241.628 35.4382 241.629 35.5388C241.797 45.438 250.214 53.4129 260.572 53.4129C266.282 53.4129 271.403 50.9893 274.876 47.1556C274.622 46.8122 274.385 46.4763 274.164 46.1496ZM275.652 44.4625C275.853 44.7818 276.062 45.0956 276.28 45.402C279.733 50.2501 285.41 53.4129 291.827 53.4129C302.351 53.4129 310.882 44.9073 310.882 34.4147C310.882 24.1058 302.646 15.7147 292.376 15.4249L292.422 15.3649L296.512 9.44346H308.877L314.865 0.897279H292.273L277.618 21.8022C277.618 21.8022 280.26 24.7518 281.268 29.8325C281.971 28.5939 282.597 27.2695 284.448 25.708C286.439 24.0292 289.014 23.0168 291.827 23.0168C298.141 23.0168 303.26 28.1195 303.26 34.4147C303.26 40.7108 298.141 45.8136 291.827 45.8136C286.571 45.8136 282.143 42.278 280.807 37.4613C280.729 37.1816 280.663 36.8983 280.606 36.6103L278.859 29.2141C278.327 27.1486 277.426 25.2225 276.227 23.5022C274.365 20.8304 271.784 18.6588 268.749 17.2412L280.221 0.874207H252.707L246.586 9.50068L263.899 9.46561L254.363 22.978L260.572 23.0684C266.545 23.0684 270.171 26.8671 271.761 32.2957C273.081 36.8005 273.002 40.2291 275.652 44.4625Z" fill="#1F467A"/>
+        <path d="M292.368 32.5265L292.316 32.747L288.307 38.326C287.977 38.7884 287.641 39.1124 287.297 39.2979C286.953 39.4834 286.5 39.5766 285.939 39.5766H284.477L284.761 38.2734H286.066C286.248 38.2734 286.399 38.2476 286.518 38.195C286.637 38.1424 286.756 38.0529 286.876 37.9264L285.351 32.747L285.403 32.5265H286.939L287.981 36.351L290.622 32.5265H292.368ZM294.893 32.5265L293.715 37.7898H292.158L293.337 32.5265H294.893ZM294.41 31.9063C294.15 31.9063 293.933 31.8297 293.758 31.6755C293.582 31.5214 293.494 31.3184 293.494 31.0655C293.494 30.7785 293.591 30.5496 293.783 30.3779C293.977 30.2062 294.21 30.1204 294.483 30.1204C294.743 30.1204 294.96 30.1952 295.136 30.3465C295.311 30.497 295.399 30.6945 295.399 30.94C295.399 31.2408 295.303 31.4771 295.11 31.6488C294.917 31.8204 294.684 31.9063 294.41 31.9063ZM297.062 37.7898C296.585 37.7898 296.212 37.6763 295.946 37.4483C295.679 37.2213 295.546 36.9075 295.546 36.5088C295.546 36.3612 295.56 36.2209 295.589 36.088L296.809 30.4776H298.356L297.114 36.0151C297.1 36.0843 297.093 36.1369 297.093 36.172C297.093 36.3824 297.236 36.4876 297.525 36.4876H297.977L297.693 37.7898H297.062Z" fill="#1F467A"/>
+        <path d="M316.383 37.2158C315.349 37.2158 314.564 37.0312 314.027 36.6611C313.49 36.2919 313.222 35.7493 313.222 35.0359V34.9399H314.64V35.0359C314.64 35.3413 314.794 35.5748 315.1 35.7336C315.406 35.8932 315.853 35.9726 316.441 35.9726C316.964 35.9726 317.361 35.9172 317.633 35.8056C317.905 35.6939 318.04 35.5296 318.04 35.3127V35.2463C318.04 35.0737 317.963 34.9417 317.81 34.8494C317.657 34.7562 317.385 34.6815 316.996 34.6242L315.396 34.3954C314.017 34.1914 313.328 33.6238 313.328 32.6926V32.5975C313.328 32.0041 313.588 31.5417 314.109 31.2104C314.629 30.8791 315.358 30.7129 316.296 30.7129C317.293 30.7129 318.053 30.892 318.577 31.2482C319.1 31.6054 319.361 32.1222 319.361 32.7978V32.8836H317.944V32.7978C317.944 32.2367 317.395 31.9561 316.296 31.9561C315.806 31.9561 315.43 32.0078 315.172 32.1093C314.913 32.2117 314.783 32.3612 314.783 32.5588V32.6354C314.783 32.7821 314.856 32.8965 314.999 32.9796C315.143 33.0627 315.391 33.1291 315.741 33.1808L317.35 33.4097C318.085 33.5186 318.626 33.7142 318.974 33.9985C319.322 34.2818 319.495 34.6759 319.495 35.1789V35.2749C319.495 35.8868 319.225 36.363 318.682 36.7045C318.139 37.045 317.373 37.2158 316.383 37.2158ZM322.11 32.3105V37.1013H320.731V32.3105H322.11ZM321.421 31.7457C321.165 31.7457 320.958 31.6709 320.799 31.5214C320.639 31.371 320.558 31.1753 320.558 30.9335C320.558 30.6908 320.639 30.4951 320.799 30.3447C320.958 30.1952 321.165 30.1204 321.421 30.1204C321.682 30.1204 321.891 30.1952 322.048 30.3447C322.204 30.4951 322.283 30.6908 322.283 30.9335C322.283 31.1753 322.202 31.371 322.044 31.5214C321.884 31.6709 321.676 31.7457 321.421 31.7457ZM328.364 33.4863L325.241 35.9246H328.364V37.1013H323.365V35.9246L326.477 33.4964H323.365V32.3105H328.364V33.4863ZM316.373 40.3371C316.929 40.3371 317.413 40.4377 317.824 40.6379C318.236 40.8391 318.553 41.1243 318.773 41.4944C318.993 41.8636 319.103 42.2973 319.103 42.7948V42.8908C319.103 43.3873 318.992 43.8229 318.768 44.1958C318.544 44.5686 318.228 44.8557 317.82 45.0569C317.411 45.2571 316.929 45.3577 316.373 45.3577C315.697 45.3577 315.138 45.1824 314.698 44.8317L314.66 45.2433H313.367V38.5872H314.755V40.8253C315.202 40.4995 315.741 40.3371 316.373 40.3371ZM317.666 42.7948C317.666 42.4182 317.536 42.1257 317.273 41.9152C317.012 41.7048 316.645 41.5996 316.173 41.5996C315.872 41.5996 315.596 41.6476 315.344 41.7427C315.091 41.8386 314.895 41.9697 314.755 42.1349V43.5507C314.902 43.7159 315.1 43.8478 315.349 43.9475C315.598 44.0463 315.872 44.0952 316.173 44.0952C316.645 44.0952 317.012 43.99 317.273 43.7795C317.536 43.5691 317.666 43.2729 317.666 42.8908V42.7948ZM321.526 40.4515V45.2433H320.147V40.4515H321.526ZM320.836 39.8876C320.581 39.8876 320.373 39.8129 320.213 39.6633C320.055 39.5129 319.974 39.3173 319.974 39.0745C319.974 38.8327 320.055 38.6361 320.213 38.4866C320.373 38.3371 320.581 38.2614 320.836 38.2614C321.098 38.2614 321.307 38.3371 321.464 38.4866C321.62 38.6361 321.698 38.8327 321.698 39.0745C321.698 39.3173 321.618 39.5129 321.459 39.6633C321.299 39.8129 321.092 39.8876 320.836 39.8876ZM324.495 45.2433C323.984 45.2433 323.588 45.1205 323.307 44.875C323.026 44.6295 322.886 44.2871 322.886 43.8469V38.5872H324.264V43.5977C324.264 43.7445 324.303 43.8534 324.38 43.9235C324.457 43.9937 324.581 44.0287 324.753 44.0287H325.165V45.2433H324.495ZM332.051 44.0287V45.2433H331.237C330.943 45.2433 330.69 45.1934 330.476 45.0947C330.262 44.9959 330.1 44.8538 329.992 44.6692C329.507 45.1279 328.817 45.3577 327.924 45.3577C327.246 45.3577 326.72 45.2304 326.343 44.9756C325.966 44.72 325.778 44.3628 325.778 43.9041C325.778 43.5156 325.919 43.2046 326.2 42.972C326.48 42.7394 326.889 42.5936 327.425 42.5364L329.791 42.2789C329.714 41.8063 329.287 41.571 328.508 41.571C328.099 41.571 327.781 41.6264 327.555 41.7381C327.327 41.8497 327.215 42.0039 327.215 42.2023V42.2309H325.816V42.2023C325.816 41.8257 325.926 41.4972 326.147 41.2166C326.367 40.936 326.681 40.7192 327.09 40.5669C327.498 40.4137 327.974 40.3371 328.517 40.3371C329.36 40.3371 330.016 40.5253 330.485 40.901C330.954 41.2775 331.189 41.7971 331.189 42.4598V43.6457C331.189 43.9014 331.336 44.0287 331.63 44.0287H332.051ZM328.019 44.2484C328.427 44.2484 328.79 44.1865 329.106 44.0619C329.422 43.9374 329.654 43.7703 329.801 43.5599V43.235L327.79 43.4639C327.579 43.4897 327.422 43.534 327.32 43.5977C327.217 43.6614 327.167 43.7509 327.167 43.8663C327.167 44.121 327.451 44.2484 328.019 44.2484ZM335.767 40.3371C336.597 40.3371 337.226 40.5503 337.653 40.9776C338.081 41.4049 338.296 42.0389 338.296 42.8806V45.2433H336.906V42.8806C336.906 42.4662 336.794 42.1497 336.566 41.9291C336.34 41.7094 336.01 41.5996 335.576 41.5996C335.275 41.5996 335.004 41.6679 334.761 41.8054C334.519 41.942 334.333 42.1284 334.206 42.3647V45.2433H332.818V40.4515H334.11L334.149 40.9111C334.57 40.541 335.11 40.35 335.767 40.3371ZM316.373 48.479C316.929 48.479 317.413 48.5796 317.824 48.7799C318.236 48.9811 318.553 49.2663 318.773 49.6354C318.993 50.0055 319.103 50.4393 319.103 50.9367V51.0318C319.103 51.5292 318.992 51.9649 318.768 52.3377C318.544 52.7106 318.228 52.9976 317.82 53.1979C317.411 53.3991 316.929 53.4997 316.373 53.4997C315.697 53.4997 315.138 53.3243 314.698 52.9736L314.66 53.3843H313.367V46.7292H314.755V48.9663C315.202 48.6414 315.741 48.479 316.373 48.479ZM317.666 50.9367C317.666 50.5602 317.536 50.2667 317.273 50.0563C317.012 49.8468 316.645 49.7406 316.173 49.7406C315.872 49.7406 315.596 49.7886 315.344 49.8846C315.091 49.9806 314.895 50.1107 314.755 50.2768V51.6917C314.902 51.8578 315.1 51.9898 315.349 52.0885C315.598 52.1873 315.872 52.2371 316.173 52.2371C316.645 52.2371 317.012 52.1319 317.273 51.9215C317.536 51.7111 317.666 51.4148 317.666 51.0318V50.9367ZM321.526 48.5935V53.3843H320.147V48.5935H321.526ZM320.836 48.0296C320.581 48.0296 320.373 47.9548 320.213 47.8044C320.055 47.6548 319.974 47.4583 319.974 47.2165C319.974 46.9737 320.055 46.7781 320.213 46.6286C320.373 46.4781 320.581 46.4034 320.836 46.4034C321.098 46.4034 321.307 46.4781 321.464 46.6286C321.62 46.7781 321.698 46.9737 321.698 47.2165C321.698 47.4583 321.618 47.6548 321.459 47.8044C321.299 47.9548 321.092 48.0296 320.836 48.0296ZM326.602 48.5935V49.8172H325.529C324.929 49.8172 324.508 49.9677 324.264 50.2667V53.3843H322.886V48.5935H324.179L324.217 49.0337C324.619 48.7402 325.118 48.5935 325.711 48.5935H326.602ZM332.645 48.5935V52.849C332.645 54.3792 331.696 55.1378 329.801 55.1249C328.901 55.1249 328.198 54.9625 327.693 54.6376C327.189 54.3127 326.937 53.8596 326.937 53.2791V53.2219H328.354V53.2791C328.354 53.4646 328.488 53.6178 328.756 53.7387C329.024 53.8596 329.363 53.9205 329.771 53.9205C330.257 53.9205 330.625 53.8328 330.878 53.6575C331.13 53.4821 331.257 53.2283 331.257 52.897V52.6487C330.809 52.9478 330.282 53.0973 329.676 53.0973C328.789 53.0973 328.106 52.9062 327.626 52.5241C327.147 52.1411 326.908 51.5929 326.908 50.8795V50.7835C326.908 50.0563 327.151 49.4905 327.636 49.0863C328.121 48.6811 328.802 48.479 329.676 48.479C330.328 48.479 330.877 48.6414 331.323 48.9663L331.352 48.5935H332.645ZM329.819 51.9123C330.126 51.9123 330.407 51.8643 330.662 51.7683C330.917 51.6732 331.116 51.5422 331.257 51.376V50.2575C331.116 50.0913 330.916 49.9575 330.658 49.856C330.399 49.7536 330.12 49.7028 329.819 49.7028C328.837 49.7028 328.345 50.0627 328.345 50.7835V50.8795C328.345 51.2293 328.464 51.4896 328.704 51.6584C328.943 51.8273 329.316 51.9123 329.819 51.9123ZM340 52.1697V53.3843H339.186C338.892 53.3843 338.639 53.3354 338.425 53.2366C338.211 53.1379 338.05 52.9958 337.941 52.8112C337.456 53.2699 336.766 53.4997 335.872 53.4997C335.196 53.4997 334.669 53.3723 334.292 53.1166C333.916 52.8619 333.727 52.5048 333.727 52.0461C333.727 51.6566 333.868 51.3465 334.149 51.113C334.429 50.8804 334.838 50.7355 335.374 50.6783L337.74 50.4199C337.663 49.9483 337.236 49.712 336.456 49.712C336.048 49.712 335.73 49.7683 335.503 49.88C335.277 49.9917 335.163 50.1458 335.163 50.3433V50.3719H333.765V50.3433C333.765 49.9677 333.876 49.6391 334.096 49.3586C334.316 49.078 334.63 48.8611 335.039 48.7079C335.448 48.5556 335.923 48.479 336.467 48.479C337.309 48.479 337.965 48.6664 338.434 49.0429C338.904 49.4195 339.138 49.9391 339.138 50.6017V51.7877C339.138 52.0424 339.285 52.1697 339.579 52.1697H340ZM335.968 52.3903C336.377 52.3903 336.739 52.3276 337.055 52.2039C337.371 52.0793 337.602 51.9122 337.749 51.7018V51.376L335.738 51.6058C335.528 51.6317 335.371 51.676 335.269 51.7397C335.167 51.8033 335.115 51.8929 335.115 52.0073C335.115 52.263 335.4 52.3903 335.968 52.3903Z" fill="#1F467A"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M222.818 0.00390625H224.009V55.9961H222.818V0.00390625Z" fill="#1F467A"/>
+    </g>
+</svg>                                    </a>
+                <div class="header__menu"><nav class="header-menu"><ul><li><a href="/uz/private/">Jismoniy shaxslarga</a></li><li><a href="/uz/small-business/">Kichik biznes uchun</a></li><li><a href="/uz/corporate/">Korporativ mijozlarga</a></li><li><a href="/uz/shareholders/">Aksiyadorlar uchun</a></li><li><a href="/uz/about/">Bank haqida</a></li><li><a href="#" class="header-menu-button"><span>Yana</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a><ul><li><a href="/uz/shareholders/">Aksiyadorlar uchun</a></li><li><a href="/uz/financial-organizations/">Moliyaviy institutlarga</a></li><li><a href="/uz/press_center/">Matbuot markazi</a></li><li><a href="/uz/services/open_data/">Ochiq ma’lumotlar</a></li><li class="active"><a href="/uz/services/">Interaktiv xizmatlar</a></li><li><a href="/uz/documents/">Qonunlar</a></li><li><a href="/uz/contacts/">Bog‘lanish</a></li><li><a href="/uz/services/corruption/">Korrupsiyaga qarshi kurashish va uni oldini olish</a></li><li><a href="/uz/branches/">Bank xizmatlari markazlari va ofislari</a></li><li><a href="https://fondbozori.uz/usx/m/">Qimmatli qog'ozlar bozori</a></li></ul></li></ul></nav></div>
+                <div class="header__content">
+                    <div class="header-contact">
+                                                                            <a href="/uz/contacts/" class="header-contact__primary"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#call-calling" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>1220</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a><div class="header-contact__main"><div class="header-contact__group"><div class="header-contact__title">Yagona telefon-markazi</div><div class="header-contact__value"><a href="tel:1220" >1220</a></div><div class="header-contact__value"><a href="tel:+998712020101" >+998 71 202-01-01</a></div><div class="header-contact__info"><span>Ish tartibi: </span><span>Uzluksiz</span></div></div><div class="header-contact__group"><div class="header-contact__title">Ishonch telefoni</div><div class="header-contact__value"><a href="tel:+998712443876" data-phone>+998 71 244-38-76</a></div><div class="header-contact__info"><span>Ish tartibi: DU-JU 09:00-18:00</span></div></div><div class="header-contact__group"><a href="/uz/contacts/" class="btn btn-outline-primary w-100"><span>Barcha aloqalar</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#arrow-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a></div><div class="header-contact__divider"></div><div class="header-contact__group"><div class="header-contact__title">Korrupsiyaga qarshi kurashish</div><div class="header-contact__value"><a href="tel:+998712442889" >+998 71 244-28-89</a></div><div class="header-contact__info"><span>Ish tartibi: DU-JU 09:00-18:00</span></div></div><div class="header-contact__divider"></div><div class="header-contact__group"><a href="/uz/services/compliance/send/" class="btn btn-outline-primary w-100"><span>Yozma fikringizni bildiring</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#arrow-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a></div><div class="header-contact__divider"></div><div class="header-contact__group mb-0"><a href="https://pm.gov.uz/oz#/authorities/15/186/_info" class="btn btn-primary w-100"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#fast-mail" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Boshqaruv Raisining virtual qabulxonasi</span></a></div></div>                                            </div>
+                    <div class="header__lng"><div class="lng js-lang-menu" data-dropdown data-lng><button class="lng__button" data-dropdown-toggle><i class="lng__active"><i class="lng__icon" data-lng-icon><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#lng-usz" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="lng__value" data-lng-value>O‘zb</span></i><i class="lng__arrow"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></button><div class="lng__content"><a href="/uz/services/exchange-rates/" class="lng__item active" data-lng-item="O‘zb" data-lang="uz"><i class="lng__item--icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#lng-usz" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="lng__item--text">O‘zbekcha</span></a><a href="/ru/services/exchange-rates/" class="lng__item" data-lng-item="Рус" data-lang="ru"><i class="lng__item--icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#lng-russia" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="lng__item--text">На русском</span></a><a href="/en/services/exchange-rates/" class="lng__item" data-lng-item="Eng" data-lang="en"><i class="lng__item--icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#lng-gbp" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="lng__item--text">In english</span></a></div></div></div>                    <noindex>
+                        <div class="header-special">
+                            <button type="button" class="header-special__button" title="Maxsus imkoniyatlar">
+                                <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#eye-slash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                            </button>
+                            <div class="header-special__dropdown">
+                                <a rel="nofollow" href="/?set-aa=special" class="header-special__item" id="specialversion" data-aa-on>
+                                    <i class="header-special__item--icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#eye-slash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    <span class="header-special__item--text">Ko‘z nuri pastlar uchun sayt talqini</span>
+                                </a>
+                                <button class="header-special__item" data-bs-toggle="modal" data-bs-target="#myModalSpeech">
+                                    <i class="header-special__item--icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#volume-high" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    <span class="header-special__item--text">Ovozli olib borish</span>
+                                </button>
+                                <a rel="nofollow" href="#" class="header-special__item btn-open-adaptive" id="btn-open-adaptive">
+                                    <i class="header-special__item--icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#mobile" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    <span class="header-special__item--text">Mobil talqin</span>
+                                </a>
+                            </div>
+                        </div>
+                    </noindex>
+                    <button type="button" class="btn btn-icon btn-no-border btn-transparent" data-bs-toggle="modal" data-bs-target="#search" aria-label="Search">
+                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#search-normal2" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                    </button>
+                    <button type="button" class="btn btn-icon btn-no-border btn-transparent header__toggle js-btn-lazyload" data-bs-toggle="modal" data-bs-target="#main-nav" data-ll-target="#js-asmc" data-ll-url="/uz/lazyload/menu.php" aria-label="Menu">
+                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#menu" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                    </button>
+                                    </div>
+            </div>
+        </div>
+    </header>
+
+    
+    <div class="top-bar">
+        <div class="container-fluid">
+            <div class="top-bar__row">
+                <div class="top-bar__nav">
+                    
+                                                                <nav class="top-nav"><ul class="top-nav__content"><li><a href="/uz/services/citizens/">Yuridik va jismoniy shaxslarning murojaatlarini koʻrib chiqish</a></li><li><a href="/uz/services/corruption/">Korrupsiyaga qarshi kurashish va uni oldini olish</a></li><li><a href="/uz/services/exchange-rates/" class="active">Valyutalar kursi</a></li><li><a href="/uz/services/internet-banking/">Internet-banking</a></li><li><a href="/uz/services/online-application/">Onlayn-ariza</a></li><li><a href="/uz/services/calculators/">Kalkulyator</a></li><li><a href="/uz/services/blanks/">Blanka namunalari</a></li><li><a href="/uz/services/useful-links/">Foydali ilovalar</a></li><li><a href="/uz/services/votes/">So‘rovlar</a></li><li><a href="/uz/services/survey/">Anketa-so‘rovnoma</a></li><li><a href="/uz/services/open_data/">Ochiq ma’lumotlar</a></li><li><a href="/uz/services/suggestions/">Ochiqlikni yaxshilash bo'yicha takliflar</a></li><li><a href="/uz/services/question_answer/">Savol-javoblar</a></li></ul></nav>                                    </div>
+                <div class="top-bar__content">
+                    <div class="top-bar__order">
+                        <div class="header-order">
+                            <div class="header-order__toggle">
+                                <button type="button" class="btn btn-outline-primary text-nowrap">
+                                    <span>Arizani topshirish</span>
+                                    <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-small-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                </button>
+                            </div>
+                            <div class="header-order__dropdown">
+                                <div class="header-order__content">
+                                                                                                                <div class="header-order__title"></div><div class="header-order__action"><a href="https://turonbank.uz/uz/press_center/action/tracker-yutib-olish-imkoniyati-turonbank-bilan-orzularingiz-sari-yana-bir-qadam/" class="header-action"><i class="header-action__image"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/520/k90malu3gkpvo2cw2hwi46rn5hg5ckh6/98.png" width="151" height="151" class="_lazy img-cover" alt="«Tracker yutib olish» aksiyasi"></i><i class="header-action__content"><span class="header-action__title">«Tracker yutib olish» aksiyasi</span><span class="header-action__text">Turonbank orqali yangi UZCARD kartasini oching, kamida 100 000 so‘mlik to‘lovlarni amalga oshiring va aksiya ishtirokchisiga aylaning!</span></i></a></div><a href="https://turonbank.uz/uz/press_center/action/tracker-yutib-olish-imkoniyati-turonbank-bilan-orzularingiz-sari-yana-bir-qadam/" class="btn btn-primary w-100"><span>Ishtirok etish</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#arrow-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a><div class="header-order__divider"></div>                                    
+                                    <div class="header-order__title">Arizani topshirish</div>
+                                                                                                                                                                <ul class="header-order__menu"><li><a href="/uz/private/deposit/" class="header-order__link"><i><svg class="ico-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#strongbox" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Omonatni ochish</span></a></li><li><a href="/uz/private/crediting/request/" class="header-order__link"><i><svg class="ico-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#discount-shape" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Kreditni olish</span></a></li><li><a href="/uz/private/plastic-cards/" class="header-order__link"><i><svg class="ico-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#cards" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Bank kartasini chiqarish</span></a></li></ul>                                                                                                                                                                                        </div>
+                            </div>
+                        </div>
+                    </div>
+                                                                <div class="top-bar__bank"><div class="header-bank"><button class="btn btn-primary text-nowrap"><span>Mening bankim</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-small-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></button><div class="header-bank__dropdown"><div class="header-bank__wrap"><div class="header-bank__group"><div class="header-bank__title">Jismoniy shaxslar uchun</div><ul class="header-bank__nav"><li class="header-bank__item"><a href="/uz/private/remote-account-servicing/mobile-bank-myturon/" class="header-bank__link" target="_blank"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#turon" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>MyTuron</span></a></li><li class="header-bank__item"><a href="https://cabinet.turonbank.uz" class="header-bank__link" target="_blank"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#bank" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Komissiyasiz onlayn to‘lov</span></a></li></ul></div><div class="header-bank__divider"></div><div class="header-bank__group"><div class="header-bank__title">Korporativ mijozlar uchun</div><ul class="header-bank__nav"><li class="header-bank__item"><a href="/uz/corporate/banking/internet/" class="header-bank__link" target="_blank"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#bank" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Internet-banking</span></a></li><li class="header-bank__item"><a href="/uz/corporate/banking/mobile/" class="header-bank__link" target="_blank"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#turon" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Turon Business</span></a></li><li class="header-bank__item"><a href="https://cbsib.turonbank.uz/" class="header-bank__link" target="_blank"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#monitor-link" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Internet-bankingga o'tish</span></a></li><li class="header-bank__item"><a href="/upload/medialibrary/f77/lgnfk44gpk1ajw4k41jo28bs173ron6n/Bank_Client_Drivers.zip" class="header-bank__link" target="_blank"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#usb-drivers" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Kalit drayverlari</span></a></li></ul></div></div></div></div></div>                                    </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="display:none;">
+        <button id="js-btn-update-lazyload" class="hide"></button>
+    </div>
+
+                <div class="heading heading--about">
+            <div class="heading__body">
+                <div class="container">
+                    <div class="heading__wrap">
+                        <div class="heading__top">
+
+                            <div class="heading__breadcrumb">
+                                <div class="heading__breadcrumb--sm">
+                                                                        <ol class="breadcrumb pc-breadcrumb-mobile"><li class="breadcrumb__item" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="/uz/" title="Bosh sahifa">Bosh sahifa</a></li><li class="breadcrumb__item" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="/uz/services/" title="Interaktiv xizmatlar">Interaktiv xizmatlar</a></li><li class="breadcrumb__item active" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb" aria-current="page"><span title="Valyutalar kursi">Valyutalar kursi</span></li></ol>                                </div>
+                                <div class="heading__breadcrumb--xl">
+                                    <ol class="breadcrumb"><li class="breadcrumb__item" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="/uz/" class="breadcrumb__link breadcrumb__link--home" aria-label="Home page"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#home-icon" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a></li><li class="breadcrumb__item" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="/uz/services/" title="Interaktiv xizmatlar">Interaktiv xizmatlar</a></li><li class="breadcrumb__item active" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb" aria-current="page"><span title="Valyutalar kursi">Valyutalar kursi</span></li></ol>                                </div>
+                            </div>
+
+                            <div class="heading__meta">
+                                <div class="heading-meta">
+                                    <div class="heading-meta__item no-print" title="Miqdori qarab chiqishlar sahifalar"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#eye2" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span id="pc-ppcs" class="js-ppcs">...</span></div>                                                                        <a rel="nofollow" href="#" data-href="?print=Y" class="btn btn-icon js-btn-print no-print" aria-label="Print">
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#print" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </a>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        
+                                            <div class="heading__row align-center justify-content-between">
+                    
+                        <div class="heading__content">
+                            <div class="heading__header">
+                                <h1 class="heading__title">Valyutalar kursi</h1>
+                                                            </div>
+                                                    </div>
+
+                        
+                        
+                        <div class="heading__btn btn-group">
+                                                                                </div>
+
+                                            </div>                    
+                        <div class="heading__row align-center justify-content-between">
+                                                    </div>
+                                                                    </div>                </div>
+            </div>
+                                                        <div class="heading__media">
+                <div class="heading__pattern"></div>
+                <div class="container heading__media--container">
+                    <div class="heading__image">
+                                                <img src="/upload/iblock/338/vr7hbzi72snuqydln9bui01srqcycrum/61_curency_new.webp" class="img-fluid" alt="Image">
+                    </div>
+                </div>
+            </div>
+                <style>.heading__media::before{opacity:0.8!important;}</style>
+            </div>
+    
+            <div class="main _root__main pb-0">
+            <div class="container">
+                                    <div class="d-lg-none no-print"><div class="row"><div class="col-2"><div class="mt-2 text-right">Menyu</div></div><div class="col-10"><label class="page-nav"><form><label class="sr-only hide" for="menu-all-site-select">Menu:</label><select class="page-nav__select" onchange="window.location.href=this.options[this.selectedIndex].value" id="menu-all-site-select" aria-label="Menu"><option value="/uz/services/" selected="selected"> › Interaktiv xizmatlar</option><option value="/uz/services/citizens/"> ›  › Yuridik va jismoniy shaxslarning murojaatlarini koʻrib chiqish</option><option value="/uz/services/citizens/law/"> ›  ›  › “Jismoniy va yuridik shaxslarning murojaatlari toʻgʻrisiga”gi Qonun</option><option value="/uz/services/citizens/send/"> ›  ›  › Murojaatni yuborish</option><option value="/uz/services/citizens/status/"> ›  ›  › Arizaning maqomini tekshirish</option><option value="/uz/services/citizens/schedule-reception/"> ›  ›  › Fuqarolarni qabul qilish jadvali</option><option value="/uz/services/citizens/statistics/"> ›  ›  › Murojaatlar statistikasi</option><option value="/uz/services/citizens/reception-schedule/"> ›  ›  › Sayyor qabullarni o‘tkazish jadvali</option><option value="/uz/services/citizens/dispute-resolution/"> ›  ›  › Nizoni sudgacha hal qilish usullari</option><option value="/uz/services/corruption/"> ›  › Korrupsiyaga qarshi kurashish va uni oldini olish</option><option value="/uz/services/compliance/send/"> ›  ›  › Komplaens ofitseriga murojaat</option><option value="/uz/services/corruption/documents/"> ›  ›  › Korrupsiyaga qarshi kurashish bo'yicha me’yoriy hujjatlar</option><option value="/uz/services/corruption/reports/"> ›  ›  › Hisobotlar</option><option value="/uz/services/corruption/edu/"> ›  ›  › Korrupsiyaga qarshi kurashishga qaratilgan maxsus o'quv dasturlar</option><option value="/uz/services/corruption/handouts/"> ›  ›  › Targ‘ibot materiallari</option><option value="/uz/services/corruption/certificates/"> ›  ›  › Sertifikatlar</option><option value="/uz/services/corruption/events/"> ›  ›  › Tadbirlar</option><option value="/uz/services/corruption/vacancies/"> ›  ›  › Karyera</option><option value="/uz/services/corruption/vacancies/personnel-policy/"> ›  ›  ›  › Kadrlar siyosati</option><option value="/uz/services/corruption/vacancies/list/"> ›  ›  ›  › Vakansiyalar</option><option value="/uz/services/corruption/survey/"> ›  ›  › So‘rovnoma</option><option value="/uz/services/corruption/conflict-interest/"> ›  ›  › Manfaatlar to‘qnashuvi</option><option value="/uz/services/corruption/appointments/"> ›  ›  › Tayinlovlar</option><option value="/uz/services/exchange-rates/" selected="selected"> ›  › Valyutalar kursi</option><option value="/uz/services/internet-banking/"> ›  › Internet-banking</option><option value="/uz/services/online-application/"> ›  › Onlayn-ariza</option><option value="/uz/services/calculators/"> ›  › Kalkulyator</option><option value="/uz/services/blanks/"> ›  › Blanka namunalari</option><option value="/uz/services/useful-links/"> ›  › Foydali ilovalar</option><option value="/uz/services/votes/"> ›  › So‘rovlar</option><option value="/uz/services/survey/"> ›  › Anketa-so‘rovnoma</option><option value="/uz/services/open_data/"> ›  › Ochiq ma’lumotlar</option><option value="/uz/services/suggestions/"> ›  › Ochiqlikni yaxshilash bo'yicha takliflar</option><option value="/uz/services/question_answer/"> ›  › Savol-javoblar</option></select></form></label></div></div></div>                                                                            <div class="root__row mb-60">
+                            <div class="root__content js-page-content">
+                                        
+
+
+<div class="exchange" data-tabs>
+    <div class="exchange__header">
+        <div class="exchange__title text-gradient">Valyutalar kurslari</div>
+        <div class="exchange__switcher">
+            <div class="exchange-switcher" data-dropdown data-selector>
+                <button type="button" class="exchange-switcher__button" data-dropdown-toggle>
+                    <span class="exchange-switcher__active" data-selector-active>ayirboshlash shoxobchasida</span>
+                    <i class="exchange-switcher__arrow"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                </button>
+                <ul class="exchange-switcher__content" data-dropdown-content>
+                    <li data-tabs-nav="tab1" data-selector-item="ayirboshlash shoxobchasida" class="active">Ayirboshlash shoxobchasida</li>
+                    <li data-tabs-nav="tab2" data-selector-item="ilovada">Ilovada</li>
+                    <li data-tabs-nav="tab3" data-selector-item="bankomatda">Bankomatda</li>
+                </ul>
+            </div>
+        </div><!-- .exchange__switcher -->
+    </div><!-- .exchange__header -->
+    <div class="exchange__main">
+                    <div class="exchange__group active" data-tabs-target="tab1">
+                <table class="exchange__table">
+                    <tr>
+                        <th>Valyuta</th>
+                        <th>Sotib olish</th>
+                        <th>Sotish</th>
+                        <th>MB kursi</th>
+                    </tr>
+                                                                        <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">USD</div>
+                                        <div class="currency-name__text">AQSh dollari</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>11970</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>12050</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>12029.22</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#up" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">EUR</div>
+                                        <div class="currency-name__text">Evro</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>12500</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>14500</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>13119.07</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">GBP</div>
+                                        <div class="currency-name__text">Angliya funt sterlingi</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>15000</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>17000</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>15712.57</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">JPY</div>
+                                        <div class="currency-name__text">Yaponiya iyenasi</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>50</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>120</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>75.36</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">CHF</div>
+                                        <div class="currency-name__text">Shveytsariya franki</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>13500</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>15000</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>14340.99</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">RUB</div>
+                                        <div class="currency-name__text">Rossiya rubli</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>80</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>146</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>146.16</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">KZT</div>
+                                        <div class="currency-name__text">Qozog‘iston tengesi</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>15</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>30</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>26.29</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#up" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                            </table>
+                <div class="exchange__date">
+                    <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#refresh-2" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                    <span>02.12.2026 09:00:00 dan ma’lumotlar</span>
+                </div>
+            </div>
+                    <div class="exchange__group" data-tabs-target="tab2">
+                <table class="exchange__table">
+                    <tr>
+                        <th>Valyuta</th>
+                        <th>Sotib olish</th>
+                        <th>Sotish</th>
+                        <th>MB kursi</th>
+                    </tr>
+                                                                        <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">USD</div>
+                                        <div class="currency-name__text">AQSh dollari</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>11970</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>12050</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>12029.22</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#up" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                                                                                                                                                                                                                                                    </table>
+                <div class="exchange__date">
+                    <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#refresh-2" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                    <span>02.12.2026 09:00:00 dan ma’lumotlar</span>
+                </div>
+            </div>
+                    <div class="exchange__group" data-tabs-target="tab3">
+                <table class="exchange__table">
+                    <tr>
+                        <th>Valyuta</th>
+                        <th>Sotib olish</th>
+                        <th>Sotish</th>
+                        <th>MB kursi</th>
+                    </tr>
+                                                                        <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">USD</div>
+                                        <div class="currency-name__text">AQSh dollari</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>11500</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>12050</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>12029.22</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#up" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">EUR</div>
+                                        <div class="currency-name__text">Evro</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>12000</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                            </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>13119.07</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">GBP</div>
+                                        <div class="currency-name__text">Angliya funt sterlingi</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>13000</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                            </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>15712.57</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">JPY</div>
+                                        <div class="currency-name__text">Yaponiya iyenasi</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>50</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                            </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>75.36</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">CHF</div>
+                                        <div class="currency-name__text">Shveytsariya franki</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>12000</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                            </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>14340.99</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                                                                                                            <tr>
+                                <td>
+                                    <div class="currency-name">
+                                        <div class="currency-name__code">KZT</div>
+                                        <div class="currency-name__text">Qozog‘iston tengesi</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                                    <span>14</span>
+                                                                                            <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#dash" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                                                                                                        </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                                                            </div>
+                                </td>
+                                <td>
+                                    <div class="exchange-value">
+                                        <span>26.29</span>
+                                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#up" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                    </div>
+                                </td>
+                            </tr>
+                                                            </table>
+                <div class="exchange__date">
+                    <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#refresh-2" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                    <span>02.12.2026 09:00:00 dan ma’lumotlar</span>
+                </div>
+            </div>
+            </div><!-- .exchange__main -->
+</div><!-- .exchange -->
+
+<br><br>
+<div class="text-center">
+    <a class="btn btn-primary btn-lg" href="https://cbu.uz/uz/arkhiv-kursov-valyut/dinamika-kursov-valyut/">Valyutalar kurslari dinamikasi</a>
+</div>    
+                <div class="page-informer no-print">
+                    <div class="page-informer__item" style="display: none">
+                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#eye2" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                        <span class="js-ppc"></span>
+                    </div>
+                    <div class="page-informer__item" style="display: none">
+                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#time-forward" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                        <span class="js-pdu"></span>
+                    </div>
+                    <a rel="nofollow" href="#" data-href="?print=Y" class="page-informer__print js-btn-print">
+                        <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#print" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                    </a>
+                </div>
+
+                                                            </div>                        <div class="root__sidebar no-print">
+                            <div class="aside">
+                                                                                                            <nav class="sidenav"><h2 class="sidenav__title text-gradient">Interaktiv xizmatlar</h2><ul class="sidenav__menu"><li class="sidenav__item"><a href="/uz/services/citizens/" class="sidenav__link" data-sidenav-toggle><span>Yuridik va jismoniy shaxslarning murojaatlarini koʻrib chiqish</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a><ul class="sidenav__second"><li class="sidenav__item"><a href="/uz/services/citizens/law/" class="sidenav__link">“Jismoniy va yuridik shaxslarning murojaatlari toʻgʻrisiga”gi Qonun</a></li><li class="sidenav__item"><a href="/uz/services/citizens/send/" class="sidenav__link">Murojaatni yuborish</a></li><li class="sidenav__item"><a href="/uz/services/citizens/status/" class="sidenav__link">Arizaning maqomini tekshirish</a></li><li class="sidenav__item"><a href="/uz/services/citizens/schedule-reception/" class="sidenav__link">Fuqarolarni qabul qilish jadvali</a></li><li class="sidenav__item"><a href="/uz/services/citizens/statistics/" class="sidenav__link">Murojaatlar statistikasi</a></li><li class="sidenav__item"><a href="/uz/services/citizens/reception-schedule/" class="sidenav__link">Sayyor qabullarni o‘tkazish jadvali</a></li><li class="sidenav__item"><a href="/uz/services/citizens/dispute-resolution/" class="sidenav__link">Nizoni sudgacha hal qilish usullari</a></li></ul></li><li class="sidenav__item"><a href="/uz/services/corruption/" class="sidenav__link" data-sidenav-toggle><span>Korrupsiyaga qarshi kurashish va uni oldini olish</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a><ul class="sidenav__second"><li class="sidenav__item"><a href="/uz/services/compliance/send/" class="sidenav__link">Komplaens ofitseriga murojaat</a></li><li class="sidenav__item"><a href="/uz/services/corruption/documents/" class="sidenav__link">Korrupsiyaga qarshi kurashish bo'yicha me’yoriy hujjatlar</a></li><li class="sidenav__item"><a href="/uz/services/corruption/reports/" class="sidenav__link">Hisobotlar</a></li><li class="sidenav__item"><a href="/uz/services/corruption/edu/" class="sidenav__link">Korrupsiyaga qarshi kurashishga qaratilgan maxsus o'quv dasturlar</a></li><li class="sidenav__item"><a href="/uz/services/corruption/handouts/" class="sidenav__link">Targ‘ibot materiallari</a></li><li class="sidenav__item"><a href="/uz/services/corruption/certificates/" class="sidenav__link">Sertifikatlar</a></li><li class="sidenav__item"><a href="/uz/services/corruption/events/" class="sidenav__link">Tadbirlar</a></li><li class="sidenav__item "><a href="/uz/services/corruption/vacancies/" class="sidenav__link" data-sidenav-toggle><span>Karyera</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-down" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a><ul ><li class="sidenav__item"><a href="/uz/services/corruption/vacancies/personnel-policy/" class="sidenav__link">Kadrlar siyosati</a></li><li class="sidenav__item"><a href="/uz/services/corruption/vacancies/list/" class="sidenav__link">Vakansiyalar</a></li></ul></li><li class="sidenav__item"><a href="/uz/services/corruption/survey/" class="sidenav__link">So‘rovnoma</a></li><li class="sidenav__item"><a href="/uz/services/corruption/conflict-interest/" class="sidenav__link">Manfaatlar to‘qnashuvi</a></li><li class="sidenav__item"><a href="/uz/services/corruption/appointments/" class="sidenav__link">Tayinlovlar</a></li></ul></li><li class="sidenav__item active"><a href="/uz/services/exchange-rates/" class="sidenav__link">Valyutalar kursi</a></li><li class="sidenav__item"><a href="/uz/services/internet-banking/" class="sidenav__link">Internet-banking</a></li><li class="sidenav__item"><a href="/uz/services/online-application/" class="sidenav__link">Onlayn-ariza</a></li><li class="sidenav__item"><a href="/uz/services/calculators/" class="sidenav__link">Kalkulyator</a></li><li class="sidenav__item"><a href="/uz/services/blanks/" class="sidenav__link">Blanka namunalari</a></li><li class="sidenav__item"><a href="/uz/services/useful-links/" class="sidenav__link">Foydali ilovalar</a></li><li class="sidenav__item"><a href="/uz/services/votes/" class="sidenav__link">So‘rovlar</a></li><li class="sidenav__item"><a href="/uz/services/survey/" class="sidenav__link">Anketa-so‘rovnoma</a></li><li class="sidenav__item"><a href="/uz/services/open_data/" class="sidenav__link">Ochiq ma’lumotlar</a></li><li class="sidenav__item"><a href="/uz/services/suggestions/" class="sidenav__link">Ochiqlikni yaxshilash bo'yicha takliflar</a></li><li class="sidenav__item"><a href="/uz/services/question_answer/" class="sidenav__link">Savol-javoblar</a></li></ul></nav>                                    
+                                    
+                                                                                                                                                    <div class="aside__block"><div class="white-box"><h2 class="white-box__header">Me’yoriy hujjatlar</h2><div class="white-box__body"><div class="white-box__docs"><div class="doc-item"><div class="doc-item__icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/bitrix/templates/main_new/mk/images/file/docx.svg" width="128" height="128" class="_lazy ico-svg" alt="docx"></div><div class="doc-item__content"><h3 class="doc-item__link"><a href="/uz/services/blanks/153446/">Yuridik shaxslar va yakka tartibdagi tadbirkorlarga kompleks bank xizmatlari ko‘rsatish Universal Shartnomasi</a></h3><div class="doc-item__size">Hajmi: 342.05 KB</div></div></div><div class="doc-item"><div class="doc-item__icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/bitrix/templates/main_new/mk/images/file/pdf.svg" width="128" height="128" class="_lazy ico-svg" alt="pdf"></div><div class="doc-item__content"><h3 class="doc-item__link"><a href="/uz/services/blanks/184468/">Humo Virtual kartasini ochish OFERTA SHARTNOMASI</a></h3><div class="doc-item__size">Hajmi: 274.50 KB</div></div></div><div class="doc-item"><div class="doc-item__icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/bitrix/templates/main_new/mk/images/file/pdf.svg" width="128" height="128" class="_lazy ico-svg" alt="pdf"></div><div class="doc-item__content"><h3 class="doc-item__link"><a href="/uz/services/blanks/184452/">Uzcard Virtual kartasini ochish OFERTA SHARTNOMASI</a></h3><div class="doc-item__size">Hajmi: 274.50 KB</div></div></div></div></div></div></div>                                                                                                </div>
+                        </div>                    </div>
+                                    
+                
+                <div class="mb-50 mt-5">
+                    <div class="content-footer justify-content-center">
+                        <div class="content-footer__back" style="display: none">
+                            <a rel="nofollow" href="#" class="btn btn-primary js-btn-back">
+                                <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-small-left" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                <span>Ro‘yxatga qaytish</span>
+                            </a>
+                        </div>
+                        <div class="content-footer__social">
+                            <ul class="social-group social-likes js-social-likes" data-url="https://turonbank.uz/uz/services/exchange-rates/" data-site="АКБ «Туронбанк»" data-counters="false"><li class="social-group__item social-group__item--share js-btn-share"><button type="button" class="social-button social-button--share btn-hover" aria-label="Ulashish"><i class="social-button__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#basic-share" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="social-button__text">Ulashish</span></button></li><li class="social-group__item social-group__item--share js-heading-share" style="display: none"><span class="h5 mb-0">Ulashish:</span></li><li class="social-group__item telegram" title="Отправить в Telegram"><button type="button" class="social-button social-button--telegram btn-hover" aria-label="Опубликовать в Telegram"><i class="social-button__icon"><svg class="ico-svg" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#telegram" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="social-button__text">Telegram</span></button></li><li class="social-group__item facebook" title="Опубликовать на Facebook"><button type="button" class="social-button social-button--facebook btn-hover" aria-label="Опубликовать в Facebook"><i class="social-button__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#facebook" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="social-button__text">Facebook</span></button></li><li class="social-group__item twitter" title="Опубликовать в X"><button type="button" class="social-button social-button--x btn-hover" aria-label="Опубликовать в X"><i class="social-button__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#x" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="social-button__text">X</span></button></li></ul>                        </div>
+                    </div>
+                </div>
+
+                
+                
+            </div>        </div>
+    
+                        <div class="section no-print">
+                <div class="container">
+                                                                <div class="mobile"><div class="mobile__slider"><div class="swiper pc-cursor-swipe" data-apps><div class="swiper-wrapper"><div class="swiper-slide"><div class="mobile__item"><div class="mobile__phone"><img src="/upload/iblock/641/or9547tv1vooyqc6edir7vfxj129ny6d/app_dashbord.webp" width="436" height="900" class="img-fluid" alt="Qulay"></div><div class="mobile__image mobile__image--comfort"><img src="/upload/iblock/f74/3gkeitwb638ovylsqqbwvg0cy9ndzu0b/app_slider_dashboard.webp" width="1360" height="1000" class="img-fluid" alt="Qulay"></div><div class="mobile__content"><div class="mobile__logo"><div class="mobile__logo__icon"><i><svg class="ico-svg" viewBox="0 0 819 827" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#logo" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></div><div class="mobile__logo__text">MyTuron</div></div><div class="mobile__box"><div class="mobile__header">Qulay</div><div class="mobile__text">Yangi mijozlarni masofadan turib My ID tizimi orqali ro‘yxatga olish va identifikatsiyalash.</div></div><div class="mobile__apps"><div class="apps"><a href="https://play.google.com/store/apps/details?id=com.colvir.turon.mobile&hl=ru&gl=US" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 28 32" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#gplay" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Mavjud</span> <span class="apps__name">Google Play</span></i></a><a href="https://apps.apple.com/us/app/my-turon/id1639122039" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#appstore" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Yuklang</span> <span class="apps__name">App Store</span></i></a><div class="apps__qr"><div class="qr"><div class="qr__button qr__button--gray"><i><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#scan-barcode" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></div><div class="qr__main qr__main--right"><div class="qr__content"><div class="qr__title">Mobil ilova MyTuron</div><div class="qr__text">Barcha bank xizmatlaridan tez foydalnish uchun smartfoningiz bilan QR-kodni skaner qiling</div><div class="qr__media"><div class="qr__code"><img src="/upload/iblock/ba6/nie75mu0gjp4astsnryby54bnhc2xvum/myturon_uzb.png" width="500" height="500" class="img-fluid" alt="QR code"></div></div></div></div></div></div></div></div></div></div></div><div class="swiper-slide"><div class="mobile__item"><div class="mobile__phone"><img src="/upload/iblock/5f8/9mp3qpr0o46rarq5jkwuny7aq9hvfjjj/app_conversion.webp" width="429" height="900" class="img-fluid" alt="Konversiya"></div><div class="mobile__image mobile__image--comfort"><img src="/upload/iblock/f94/c87hfap59hcl4ref84totvcd2rmthxg8/app_slider_conversion.webp" width="1360" height="1000" class="img-fluid" alt="Konversiya"></div><div class="mobile__content"><div class="mobile__logo"><div class="mobile__logo__icon"><i><svg class="ico-svg" viewBox="0 0 819 827" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#logo" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></div><div class="mobile__logo__text">MyTuron</div></div><div class="mobile__box"><div class="mobile__header">Konversiya</div><div class="mobile__text">Konvertatsiya qilinadigan xorijiy valyutalar bo‘yicha konversion xizmatlar.</div></div><div class="mobile__apps"><div class="apps"><a href="https://play.google.com/store/apps/details?id=com.colvir.turon.mobile&hl=ru&gl=US" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 28 32" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#gplay" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Mavjud</span> <span class="apps__name">Google Play</span></i></a><a href="https://apps.apple.com/us/app/my-turon/id1639122039" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#appstore" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Yuklang</span> <span class="apps__name">App Store</span></i></a><div class="apps__qr"><div class="qr"><div class="qr__button qr__button--gray"><i><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#scan-barcode" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></div><div class="qr__main qr__main--right"><div class="qr__content"><div class="qr__title">Mobil ilova MyTuron</div><div class="qr__text">Barcha bank xizmatlaridan tez foydalnish uchun smartfoningiz bilan QR-kodni skaner qiling</div><div class="qr__media"><div class="qr__code"><img src="/upload/iblock/ba6/nie75mu0gjp4astsnryby54bnhc2xvum/myturon_uzb.png" width="500" height="500" class="img-fluid" alt="QR code"></div></div></div></div></div></div></div></div></div></div></div><div class="swiper-slide"><div class="mobile__item"><div class="mobile__phone"><img src="/upload/iblock/a79/ilih0ww33pelymbqmah6a2b6452bualc/app_qr.webp" width="429" height="900" class="img-fluid" alt="To‘lov QR-kod orqali"></div><div class="mobile__image mobile__image--comfort"><img src="/upload/iblock/ba0/2bqj0n3x8ppgz18z0qh4td1fx7wgz9qp/app_slider_qr.webp" width="1360" height="1000" class="img-fluid" alt="To‘lov QR-kod orqali"></div><div class="mobile__content"><div class="mobile__logo"><div class="mobile__logo__icon"><i><svg class="ico-svg" viewBox="0 0 819 827" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#logo" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></div><div class="mobile__logo__text">MyTuron</div></div><div class="mobile__box"><div class="mobile__header">To‘lov QR-kod orqali</div><div class="mobile__text">Xaridlar uchun to‘lovni joylarda HUMO PAY, QR‑kod orqali amalga oshirish mumkin.</div></div><div class="mobile__apps"><div class="apps"><a href="https://play.google.com/store/apps/details?id=com.colvir.turon.mobile&hl=ru&gl=US" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 28 32" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#gplay" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Mavjud</span> <span class="apps__name">Google Play</span></i></a><a href="https://apps.apple.com/us/app/my-turon/id1639122039" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#appstore" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Yuklang</span> <span class="apps__name">App Store</span></i></a><div class="apps__qr"><div class="qr"><div class="qr__button qr__button--gray"><i><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#scan-barcode" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></div><div class="qr__main qr__main--right"><div class="qr__content"><div class="qr__title">Mobil ilova MyTuron</div><div class="qr__text">Barcha bank xizmatlaridan tez foydalnish uchun smartfoningiz bilan QR-kodni skaner qiling</div><div class="qr__media"><div class="qr__code"><img src="/upload/iblock/ba6/nie75mu0gjp4astsnryby54bnhc2xvum/myturon_uzb.png" width="500" height="500" class="img-fluid" alt="QR code"></div></div></div></div></div></div></div></div></div></div></div></div><div class="swiper-pagination" data-apps-pagination></div></div></div><div class="mobile__nav mobile__nav--prev"><button type="button" class="btn btn-icon" aria-label="Prev" data-apps-prev><i><svg class="ico-svg" viewBox="0 0 319 60" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-left" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></button></div><div class="mobile__nav mobile__nav--next"><button type="button" class="btn btn-icon" aria-label="Next" data-apps-next><i><svg class="ico-svg" viewBox="0 0 319 60" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></button></div></div>                                    </div>
+            </div>
+            
+                                <div class="section no-print"><div class="container" _data-aos="fade-up" _data-aos-delay="100"><div class="questions"><div class="questions__header">Savollaringiz bormi yoki maslahat kerakmi?</div><div class="questions__main"><a href="/uz/services/question_answer/" class="questions__item"><i class="questions__icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/a91/qyz0vezutk23np4y69ni60migw0kvbwr/questions_icon_01.svg" width="68" height="68" class="_lazy ico-svg" alt="Icon"></i><i class="questions__content"><span class="questions__title">Tez-tez so'raladigan savollar</span><span class="questions__text">va ularga javoblar</span></i></a><a href="/uz/about/feedback-and-suggestions/" class="questions__item"><i class="questions__icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/4bf/usc45cvzubti5ov3786piaod1p0csxhv/questions_icon_02.svg" width="68" height="68" class="_lazy ico-svg" alt="Icon"></i><i class="questions__content"><span class="questions__title">Murojaatni yuborish</span><span class="questions__text">fikringiz biz uchun muhim</span></i></a><a href="/uz/contacts/" class="questions__item"><i class="questions__icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/533/k6svgyvusehfiw0usih3gbfotsldebsi/questions_icon_03.svg" width="68" height="68" class="_lazy ico-svg" alt="Icon"></i><i class="questions__content"><span class="questions__title">Bank bilan bog‘lanish</span><span class="questions__text">qo'llab-quvvatlash uchun qo'ng'iroq qilish</span></i></a><a href="/uz/services/compliance/send/" class="questions__item"><i class="questions__icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/393/shvnma5t0i7uyjyp2guganf1e0v8nuao/questions_icon_04.svg" width="68" height="68" class="_lazy ico-svg" alt="Icon"></i><i class="questions__content"><span class="questions__title">Korrupsiyaga qarshi kurashish</span><span class="questions__text">Siz korruptsiya hodisasiga duch keldingizmi?</span></i></a></div></div></div></div>            
+                                <nav class="sticky-nav no-print"><a href="/uz/services/open_data/" class="sticky-nav__item"><i class="sticky-nav__icon"><svg class="ico-svg" viewBox="0 0 37 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#sticky_icon__01" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="sticky-nav__text">Ochiq ma’lumotlar</span></a><a href="/uz/branches/" class="sticky-nav__item"><i class="sticky-nav__icon"><svg class="ico-svg" viewBox="0 0 37 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#sticky_icon__02" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="sticky-nav__text">Ofislar</span></a><a href="/uz/press_center/real-estate/" class="sticky-nav__item"><i class="sticky-nav__icon"><svg class="ico-svg" viewBox="0 0 37 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#sticky_icon__03" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="sticky-nav__text">Savdodagi mulklar</span></a><a href="/uz/shareholders/investors/" class="sticky-nav__item"><i class="sticky-nav__icon"><svg class="ico-svg" viewBox="0 0 37 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#sticky_icon__04" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="sticky-nav__text">Investorlarga</span></a><a href="/uz/about/vacancies/list/" class="sticky-nav__item"><i class="sticky-nav__icon"><svg class="ico-svg" viewBox="0 0 37 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#sticky_icon__05" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="sticky-nav__text">Vakansiyalar</span></a><a href="/uz/services/corruption/" class="sticky-nav__item"><i class="sticky-nav__icon"><svg class="ico-svg" viewBox="0 0 37 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#sticky_icon__06" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="sticky-nav__text">Antikorrupsiya</span></a><a href="/uz/services/citizens/send/" class="sticky-nav__item"><i class="sticky-nav__icon"><svg class="ico-svg" viewBox="0 0 37 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#sticky_icon__07" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span class="sticky-nav__text">Murojaatni yuborish</span></a><a href="#top" class="sticky-nav__top" aria-label="Top" data-anchor><i><svg class="ico-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#u_arrow-up" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a></nav>            
+        <div class="footer no-print">
+        <div class="footer__wrap">
+            <div class="container">
+                <div class="footer__primary">
+                    <div class="footer__contact">
+                        <div class="footer-contact">
+                                                                                        <div class="footer-contact__group"><div class="footer-contact__title">Yagona telefon-markazi</div><div class="footer-contact__item"><a href="tel:1220" class="footer-contact__phone" >1220</a></div><div class="footer-contact__item"><a href="tel:+998712020101" class="footer-contact__phone" >+998 71 202-01-01</a></div><div class="footer-contact__item"></div></div><div class="footer-contact__group"><div class="footer-contact__title">Ishonch telefoni</div><div class="footer-contact__item"><a href="tel:+998712443876" class="footer-contact__phone" data-phone>+998 71 244-38-76</a></div><div class="footer-contact__text">Ish tartibi: DU-JU 09:00-18:00</div></div><div class="footer-contact__group"><a href="/uz/contacts/helpline/" class="btn btn-primary btn-sm w-100"><span>Mintaqaviy ishonch telefonlari</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#arrow-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a></div><div class="footer-contact__divider"></div>                            
+                                                                                        <div class="footer-contact__group"><div class="footer-contact__heading">Biz ijtimoiy tarmoqlardamiz:</div><div class="footer-social"><a href="https://t.me/turonbankuz" class="footer-social__link _social-link--telegram" title="TELEGRAM" aria-label="TELEGRAM"><svg class="ico-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#social_telegram" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></a><a href="https://telegram.me/turon_bank_bot" class="footer-social__link _social-link--bot" title="TELEGRAM_BOT" aria-label="TELEGRAM_BOT"><svg class="ico-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#social_bot" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></a><a href="https://www.facebook.com/turonbank/" class="footer-social__link _social-link--facebook" title="FACEBOOK" aria-label="FACEBOOK"><svg class="ico-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#social_facebook" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></a><a href="https://www.instagram.com/turonbank" class="footer-social__link _social-link--instagram" title="INSTAGRAM" aria-label="INSTAGRAM"><svg class="ico-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#social_instagram" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></a><a href="https://www.youtube.com/@turonbankmedia" class="footer-social__link _social-link--youtube" title="YOUTUBE" aria-label="YOUTUBE"><svg class="ico-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#social_youtube" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></a></div></div>                                                    </div>
+                                                <div class="mb-1"></div>
+                        <div class="fin__logo">
+                            <a href="https://finlit.uz" target="_blank" aria-label="www.finlit.uz">
+                                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/bitrix/templates/main_new/images/finlit/finlit-logo.svg" width="200" height="50" class="_lazy img-fluid" alt="Finlit.uz">                                                                                            </a>
+                        </div>
+                    </div>
+                    <div class="footer__content">
+                                                                            <div class="footer__title">Foydali saytlar:</div><ul class="footer__links"><li><a href="https://www.gov.uz">O‘zbekiston Respublikasi hukumat portali</a></li><li><a href="https://www.cbu.uz">O‘zbekiston Respublikasi Markaziy banki</a></li><li><a href="https://strategy.gov.uz">2017-2021 yillarda O'zbekiston Respublikasini rivo...</a></li><li><a href="https://my.gov.uz">Yagona interaktiv davlat xizmatlari portali</a></li><li><a href="https://www.press-service.uz">O‘zbekiston Respublikasi Prezidentining matbuot xi...</a></li></ul>                        
+                        <div class="footer__insurance">
+                            <div class="footer-insurance">
+                                <div class="footer-insurance__media">
+                                    <div class="footer-insurance__image">
+                                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/bitrix/templates/main_new/mk/images/footer_insurance.webp" width="150" height="152" class="_lazy img-fluid" alt="Insurance">                                                                                                                                                            </div>
+                                </div>
+                                <div class="footer-insurance__text">Barcha omonatlar davlat tomonidan sug‘urtalangan</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer__group">
+                        <ul class="footer__nav"><li><a href="/uz/about/">Bank haqida</a></li><li><a href="/uz/press_center/">Matbuot markazi</a></li><li><a href="/uz/services/">Interaktiv xizmatlar</a></li><li><a href="/uz/documents/">Qonunlar</a></li><li><a href="/uz/contacts/">Bog‘lanish</a></li><li><a href="/uz/map/">Sayt xaritasi</a></li></ul>                        <div class="footer__counters">
+                            <div class="footer__bitrix" id="bx-composite-banner">
+                                                            </div>
+                            <div id="js-counters">
+                                                                                                                    </div>
+                        </div>
+                        <div class="footer__info">
+                            <div class="footer-info footer-info--visitors">
+    <div class="footer-info__icon">
+        <svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#people" xmlns:xlink="http://www.w3.org/1999/xlink"></use>
+        </svg>
+    </div>
+    <div class="footer-info__content">
+        <div class="footer-info__title">Hozir saytda:</div>
+        <div class="footer-info__text" id="pc-auo">
+                            <span>ro'yhatdan o'tganlar - ..., </span>
+                <span>mehmonlar - ...</span>
+                    </div>
+    </div>
+</div>                            <div class="footer-info footer-info--error">
+                                <div class="footer-info__icon">
+                                    <svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#note-remove" xmlns:xlink="http://www.w3.org/1999/xlink"></use>
+                                    </svg>
+                                </div>
+                                <div class="footer-info__content">
+                                    <div class="footer-info__title">Xato topdingizmi?</div>
+                                    <div class="footer-info__text">
+                                        Matnni tanlang va Ctrl+Enter tugmalarini bosing                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                                                <div class="footer__apps"><div class="footer-app"><div class="footer-app__header"><div class="footer-app__logo"><i><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/bcb/3vlrb9va0pghgv3wwlkpu5iy7e6ic40s/footer_logo.svg" width="300" height="300" class="_lazy img-fluid" alt="MyTuron"></i></div><div class="footer-app__title">MyTuron</div></div><div class="footer-app__content"><div class="apps"><a href="https://play.google.com/store/apps/details?id=com.colvir.turon.mobile&hl=ru&gl=US" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 28 32" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#gplay" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Mavjud</span> <span class="apps__name">Google Play</span></i></a><a href="https://apps.apple.com/us/app/my-turon/id1639122039" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#appstore" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Yuklang</span> <span class="apps__name">App Store</span></i></a><div class="apps__qr"><div class="qr"><div class="qr__button qr__button--gray"><i><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#scan-barcode" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></div><div class="qr__main qr__main--right"><div class="qr__content"><div class="qr__title">Mobil ilova MyTuron</div><div class="qr__text">Barcha bank xizmatlaridan tez foydalnish uchun smartfoningiz bilan QR-kodni skaner qiling</div><div class="qr__media"><div class="qr__code"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/ba6/nie75mu0gjp4astsnryby54bnhc2xvum/myturon_uzb.png" width="500" height="500" class="_lazy img-fluid" alt="QR code"></div></div></div></div></div></div></div></div></div><div class="footer-app"><div class="footer-app__header"><div class="footer-app__logo"><i><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/bcb/3vlrb9va0pghgv3wwlkpu5iy7e6ic40s/footer_logo.svg" width="300" height="300" class="_lazy img-fluid" alt="Turon Business"></i></div><div class="footer-app__title">Turon Business</div></div><div class="footer-app__content"><div class="apps"><a href="https://play.google.com/store/apps/details?id=com.colvir.turon.ul&hl=en_US" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 28 32" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#gplay" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Mavjud</span> <span class="apps__name">Google Play</span></i></a><a href="https://apps.apple.com/uz/app/turon-business/id1639114897" class="apps__item"><i class="apps__logo"><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#appstore" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><i class="apps__content"><span class="apps__text">Yuklang</span> <span class="apps__name">App Store</span></i></a><div class="apps__qr"><div class="qr"><div class="qr__button qr__button--gray"><i><svg class="ico-svg" viewBox="0 0 30 36" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#scan-barcode" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></div><div class="qr__main qr__main--right"><div class="qr__content"><div class="qr__title">Mobil ilova Turon Business</div><div class="qr__text">Barcha bank xizmatlaridan tez foydalnish uchun smartfoningiz bilan QR-kodni skaner qiling</div><div class="qr__media"><div class="qr__code"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/upload/iblock/08f/6lalghgagpnc70vjhdl5qr2opb8fvzii/turon_business.png" width="500" height="500" class="_lazy img-fluid" alt="QR code"></div></div></div></div></div></div></div></div></div></div>                    
+                </div>
+                <div class="footer__secondary">
+                    <a href="/uz/" class="footer__logo" data-app-open>
+                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/bitrix/templates/main_new/mk/images/footer_logo.svg" width="300" height="300" class="_lazy img-fluid" alt="Logo">                                                                    </a>
+                    <div class="footer__data">
+                        <div class="footer__copy">
+                            2014 – 2026 ©
+                            !«Turonbank» ATB                        </div>
+                        <div class="footer__text">
+                            <p>
+	 «Turonbank» ATB rasmiy sayti, O‘zbekiston Respublikasi Markaziy Bankining 2021 yil <br>
+	25 dekabrdagi 8-sonli bank operatsiyalarini amalga oshirish uchun Litsenziya.
+</p>
+<p>
+	 Mazkur veb-sayt materiallaridan foydalanganda <a href="https://turonbank.uz">www.turonbank.uz</a> saytini ko‘rsatish majburiy
+</p>                            <div id="pc-lmd"><p>Oxirgi yangilanish: ...&nbsp;(GMT+5)</p></div>                        </div>
+                    </div>
+                    <div class="footer__dev footer-dev">
+                        <div class="footer-dev__content">
+                            <a href="https://pixelcraft.uz" class="footer-dev__text">Sayt yaratuvchisi Pixelcraft®</a>
+                            <a href="https://1c-bitrix.ru" class="footer-dev__text">Sayt 1C-Bitriksda ishlaydi</a>
+                        </div>
+                        <a href="https://1c-bitrix.ru" class="footer-dev__text footer-dev__text--sm">Sayt 1C-Bitriksda ishlaydi</a>
+                        <a href="https://pixelcraft.uz" class="footer-dev__logo">
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-src="/bitrix/templates/main_new/mk/images/dev_logo.svg" width="600" height="145" class="_lazy img-fluid" alt="pixelcraft.uz">                                                    </a>
+                        <a href="https://pixelcraft.uz" class="footer-dev__text footer-dev__text--sm">Sayt yaratuvchisi Pixelcraft®</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer__pattern"><svg class="img-fluid" viewBox="0 0 819 827" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#logo" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></div>
+    </div>    
+    
+    <div class="tabbar" data-tabbar>
+        <div class="tabbar__menu">
+            <div class="container">
+                <div class="tabbar__wrap">
+                    <a href="/uz/" class="tabbar__item" aria-label="Main">
+                        <i class="tabbar__elem">
+                            <i class="tabbar__media"><i class="tabbar__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#home" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></i>
+                            <span class="tabbar__text">Asosiy</span>
+                        </i>
+                    </a>
+                    <button type="button" class="tabbar__item" data-tabbar-button="contact" aria-label="Bog‘lanish">
+                        <i class="tabbar__elem">
+                            <i class="tabbar__media"><i class="tabbar__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#tap_phone" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></i>
+                            <span class="tabbar__text">Bog‘lanish</span>
+                        </i>
+                    </button>
+                    <a href="/uz/branches/" class="tabbar__item" aria-label="Branches">
+                        <i class="tabbar__elem">
+                            <i class="tabbar__media"><i class="tabbar__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#location" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></i>
+                            <span class="tabbar__text">Kartada</span>
+                        </i>
+                    </a>
+                    <button type="button" class="tabbar__item" data-tabbar-button="search" aria-label="Izlash">
+                        <i class="tabbar__elem">
+                            <i class="tabbar__media"><i class="tabbar__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#search-normal" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></i>
+                            <span class="tabbar__text">Izlash</span>
+                        </i>
+                    </button>
+                    <button type="button" class="tabbar__item tabbar__item--menu js-btn-lazyload" data-tabbar-button="nav" data-ll-target="#js-asmc-mobile" data-ll-url="/uz/lazyload/menu-mobile.php" aria-label="Menyu">
+                        <i class="tabbar__elem">
+                            <i class="tabbar__media"><i class="tabbar__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#tabmenu" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></i>
+                            <span class="tabbar__text">Menyu</span>
+                        </i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="tabbar__section tabbar-section" data-tabbar-section="contact" data-fullscreen>
+            <div class="tabbar-section__outer">
+                <div class="container">
+                    <div class="tabbar-section__wrap">
+                        <div class="tabbar-section__main">
+                            <div class="tabbar-section__header">
+                                <div class="tabbar-section__title color-blue">Biz bilan bog‘lanish</div>
+                                <button class="tabbar-section__close" data-tabbar-close>
+                                    <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#close-circle" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                </button>
+                            </div>
+                            <div class="tabbar-section__body">
+                                <div class="tabbar-section__content">
+                                                                                                                <div class="tabbar-contact"><div class="tabbar-contact__main"><div class="tabbar-contact__column"><div class="tabbar-contact__group"><div class="tabbar-contact__title">Yagona telefon-markazi</div><div class="tabbar-contact__value"><a href="tel:1220" >1220</a></div><div class="tabbar-contact__value"><a href="tel:+998712020101" >+998 71 202-01-01</a></div><div class="tabbar-contact__info"><span>Ish tartibi: </span><span>Uzluksiz</span></div></div><div class="tabbar-contact__group"><div class="tabbar-contact__title">Ishonch telefoni</div><div class="tabbar-contact__value"><a href="tel:+998712443876" data-phone>+998 71 244-38-76</a></div><div class="tabbar-contact__info"><span>Ish tartibi: DU-JU 09:00-18:00</span></div></div><div class="tabbar-contact__group"><a href="/uz/contacts/" class="btn btn-outline-primary w-100"><span>Barcha aloqalar</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#arrow-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a></div></div><div class="tabbar-contact__column"><div class="tabbar-contact__group"><div class="tabbar-contact__title">Korrupsiyaga qarshi kurashish</div><div class="tabbar-contact__value"><a href="tel:+998712442889" >+998 71 244-28-89</a></div><div class="tabbar-contact__info">Ish tartibi: DU-JU 09:00-18:00</div></div><div class="tabbar-contact__group d-flex flex-column row-gap-2"><a href="/uz/services/compliance/send/" class="btn btn-outline-primary w-100"><span>Yozma fikringizni bildiring</span><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#arrow-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></a><a href="https://pm.gov.uz/oz#/authorities/15/186/_info" class="btn btn-outline-primary w-100"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#fast-mail" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Boshqaruv Raisining virtual qabulxonasi</span></a></div></div></div></div>                                                                    </div>
+                            </div>
+                        </div>
+                        <div class="tabbar-section__layout" data-tabbar-close></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tabbar__section tabbar-section" data-tabbar-section="nav" data-fullscreen>
+            <div class="tabbar-section__outer">
+                <div class="container">
+                    <div class="tabbar-section__wrap">
+                        <div class="tabbar-section__main tabbar-section__main--nav">
+                            <div class="tabbar-section__header">
+                                <div class="tabbar-section__title text-gradient">Sayt menyusi</div>
+                                <button class="tabbar-section__close" data-tabbar-close>
+                                    <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#close-circle" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                                </button>
+                            </div>
+                            <div class="tabbar-section__body pl-0">
+                                <div class="tabbar-section__scroll" data-simplebar>
+                                    <div class="tabbar-section__content">
+                                        <div id="js-asmc-mobile"></div>
+                                                                            </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tabbar-section__layout" data-tabbar-close></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tabbar__section tabbar-section" data-tabbar-section="search" data-fullscreen>
+            <div class="tabbar-section__outer">
+                <div class="container">
+                    <div class="tabbar-section__wrap d-flex align-center">
+                        <div class="search-bar"><div class="search-bar__form"><form action="/uz/search/index.php"><div class="input-field input-field--icon"><input type="text" class="custom-input__field" name="q" placeholder="Portalda qidirish" maxlength="50"><div class="input-field__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#search" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></div></div></form></div><button class="search-bar__close" data-tabbar-close><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#close-circle" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></button></div>                        <div class="tabbar-section__layout" data-tabbar-close></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tabbar__layout" data-tabbar-close data-fullscreen></div>
+
+    </div>
+    
+    <div class="modal fade" id="search" tabindex="-1" aria-labelledby="search" aria-hidden="true"><div class="modal-dialog modal-dialog-xl modal-dialog-centered modal-dialog-fullscreen"><div class="container"><div class="modal-content modal-content-search"><div class="search-bar"><div class="search-bar__form"><form action="/uz/search/index.php"><div class="input-field input-field--icon input-field--outline input-field--lg"><input type="text" class="custom-input__field" name="q" placeholder="Portalda qidirish" maxlength="50" autofocus><div class="input-field__icon"><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#search" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></div></div></form></div><button class="search-bar__close" data-bs-dismiss="modal" aria-label="Close"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#close-circle" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></button><div style="position:absolute;bottom:2px;right:6rem;font-size:90%;"><a href="/uz/search/advanced.php">Kengaytirilgan qidiruv</a></div></div></div></div></div></div>
+    <div class="modal fade" id="main-nav" tabindex="-1" aria-labelledby="main-nav" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-fullscreen">
+            <div class="modal-content main-nav-modal">
+                <button type="button" class="btn-close btn-modal-close" data-bs-dismiss="modal" aria-label="Close">
+                    <i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#close-circle" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i>
+                </button>
+                <div class="modal-wrap">
+                    <div class="modal-scroll" data-simplebar>
+                        <div id="js-asmc"></div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="myModalOrder" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content js-modal-body"></div>
+        </div>
+    </div>
+
+                                <div class="modal fade" id="bank" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-sm modal-dialog-centered"><div class="modal-content"><div class="modal-body"><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#cross" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></button><div class="header-bank__group"><div class="header-bank__title">Jismoniy shaxslar uchun</div><ul class="header-bank__nav"><li class="header-bank__item"><a href="/uz/private/remote-account-servicing/mobile-bank-myturon/" class="header-bank__link"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#turon" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>MyTuron</span><b><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></b></a></li><li class="header-bank__item"><a href="https://cabinet.turonbank.uz" class="header-bank__link"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#bank" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Komissiyasiz onlayn to‘lov</span><b><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></b></a></li></ul></div><div class="header-bank__divider"></div><div class="header-bank__group"><div class="header-bank__title">Korporativ mijozlar uchun</div><ul class="header-bank__nav"><li class="header-bank__item"><a href="/uz/corporate/banking/internet/" class="header-bank__link"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#bank" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Internet-banking</span><b><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></b></a></li><li class="header-bank__item"><a href="/uz/corporate/banking/mobile/" class="header-bank__link"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#turon" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Turon Business</span><b><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></b></a></li><li class="header-bank__item"><a href="https://cbsib.turonbank.uz/" class="header-bank__link"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#monitor-link" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Internet-bankingga o'tish</span><b><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></b></a></li><li class="header-bank__item"><a href="/upload/medialibrary/f77/lgnfk44gpk1ajw4k41jo28bs173ron6n/Bank_Client_Drivers.zip" class="header-bank__link"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#usb-drivers" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i><span>Kalit drayverlari</span><b><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#angle-right" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></b></a></li></ul></div></div></div></div></div>            
+    <div id="js-footer"></div>
+
+</div>
+<span id="sexy_tooltip_title"><span class="the-tooltip top left dark-midnight-blue"><span class="tooltip_inner">Belgilangan matnni tinglash uchun quyidagi tugmani bosing</span></span></span><span style="position: absolute; margin-top: -50000px;" id="sexy_tooltip"><span class="the-tooltip bottom left dark-midnight-blue"><span class="tooltip_inner powered_by_3 powered_by">Powered by <a href="#" target="_top" class="backlink_a">X</a></span></span></span><div id="sound_container" class="sound_div sound_div_basic size_1 speaker_32" title=""><div id="sound_text"></div></div><div id="sound_audio"></div><div class="modal fade" id="myModalSpeech" tabindex="-1" role="dialog" aria-labelledby="myModalSpeechLabel" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h4 class="modal-title" id="myModalSpeechLabel">Ovozli olib borish</h4><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"><i><svg class="ico-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><use xlink:href="/bitrix/templates/main_new/mk/images/sprites/sprite.svg#cross" xmlns:xlink="http://www.w3.org/1999/xlink"></use></svg></i></button></div><div class="modal-body"><p>Sayt audio qo‘llab-quvvatlash bor. <br><br>Matn eshitish uchun, sichqoncha bilan tanlash mumkin, keyin tugmasini bosing.</p><br><br><h5>Ekran suxandoni</h5><label><input id="speechSwitcher" title="Ekran suxandon funksiyasi yoqildi" name="speechSwitcher" type="checkbox"> Yoqish / O‘chirish</label></div></div></div></div>
+<div id="bxdynamic_V8fFUU_start" style="display:none"></div><div id="bxdynamic_V8fFUU_end" style="display:none"></div>
+                                                        
+<script>var PORTAL_MESS = {"TEST_VERSION_1":"Sayt test rejimida ishlaydi","TEST_VERSION_2":"#URL_START#Aloqa formasi#URL_END# orqali yuboriladi sharxlar va takliflar","TEST_VERSION_3":"Sayt eski versiyasi bu manzilda #SITE# joylashgan","CALC_WAIT":"hisoblash... kutish...","MONTH_SHORT":"oy","OB_TEXT_0":"","OB_TEXT_1":"Siz, eski brauzerdan foydalanayotganligingizni bilasizmi?","OB_TEXT_2":"Sizning brauzeringiz juda eski va mazkur saytni noto\u2018g\u2018ri aks ettirishi mumkin. Siz o\u2018zingizga istalgan zamonaviyroq brauzerni o\u2018rnatishingiz mumkin","OB_TEXT_3":"Oddiygina, o\u2018zingiz yoqtirgan brauzer tugmachasini bosing va uni ko\u2018chirib olish sahifasiga o\u2018tasiz","OB_TEXT_4":"Ushbu oynani yopish orqali Siz brauzeringiz eskiligiga rozilik bildirasiz va zamonaviyroq brauzerni ko\u2018chirib olish istagingizni tasdiqlaysiz","OB_TEXT_5":"Ushbu oyna yopilsin","OB_TEXT_6":"","OB_TEXT_7":"","OB_TEXT_8":"","OB_TEXT_9":"","SHOW_ON_MAP":"Xaritada ko\u2018rsatish","CURRENCY_SHORT_UZS":"so\u2018m","CURRENCY_SHORT_USD":"$","CURRENCY_SHORT_EUR":"\u20ac"};</script><script>if(!window.BX)window.BX={};if(!window.BX.message)window.BX.message=function(mess){if(typeof mess==='object'){for(let i in mess) {BX.message[i]=mess[i];} return true;}};</script>
+<script>(window.BX||top.BX).message({"MAIN_BASELINE_BROWSER_OUTDATED":"Вы используете устаревшую версию браузера. Обновите его для безопасной и стабильной работы","MAIN_BASELINE_DETAILS":"Подробнее","MAIN_BASELINE_CLOSE":"Закрыть"});</script><script src="/bitrix/js/main/baseline/dist/baseline.bundle.min.js?17848984864439"></script><script>(window.BX||top.BX).message({"JS_CORE_LOADING":"Загрузка...","JS_CORE_NO_DATA":"- Ma’lumot yo‘q -","JS_CORE_WINDOW_CLOSE":"Yopish","JS_CORE_WINDOW_EXPAND":"Развернуть","JS_CORE_WINDOW_NARROW":"Свернуть в окно","JS_CORE_WINDOW_SAVE":"Сохранить","JS_CORE_WINDOW_CANCEL":"Bekor qilish","JS_CORE_WINDOW_CONTINUE":"Продолжить","JS_CORE_H":"ч","JS_CORE_M":"м","JS_CORE_S":"с","JSADM_AI_HIDE_EXTRA":"Скрыть лишние","JSADM_AI_ALL_NOTIF":"Показать все","JSADM_AUTH_REQ":"Требуется авторизация!","JS_CORE_WINDOW_AUTH":"Kirish","JS_CORE_IMAGE_FULL":"Полный размер"});</script><script src="/bitrix/js/main/core/core.min.js?1792687220181629"></script><script>BX.Runtime.registerExtension({"name":"main.core","namespace":"BX","loaded":true});</script>
+<script>BX.setJSList(["\/bitrix\/js\/main\/core\/core_ajax.js","\/bitrix\/js\/main\/core\/core_promise.js","\/bitrix\/js\/main\/polyfill\/promise\/js\/promise.js","\/bitrix\/js\/main\/loadext\/loadext.js","\/bitrix\/js\/main\/loadext\/extension.js","\/bitrix\/js\/main\/polyfill\/promise\/js\/promise.js","\/bitrix\/js\/main\/polyfill\/find\/js\/find.js","\/bitrix\/js\/main\/polyfill\/includes\/js\/includes.js","\/bitrix\/js\/main\/polyfill\/matches\/js\/matches.js","\/bitrix\/js\/ui\/polyfill\/closest\/js\/closest.js","\/bitrix\/js\/main\/polyfill\/fill\/main.polyfill.fill.js","\/bitrix\/js\/main\/polyfill\/find\/js\/find.js","\/bitrix\/js\/main\/polyfill\/matches\/js\/matches.js","\/bitrix\/js\/main\/polyfill\/core\/dist\/polyfill.bundle.js","\/bitrix\/js\/main\/core\/core.js","\/bitrix\/js\/main\/polyfill\/intersectionobserver\/js\/intersectionobserver.js","\/bitrix\/js\/main\/lazyload\/dist\/lazyload.bundle.js","\/bitrix\/js\/main\/polyfill\/core\/dist\/polyfill.bundle.js","\/bitrix\/js\/main\/parambag\/dist\/parambag.bundle.js"]);
+</script>
+<script>BX.Runtime.registerExtension({"name":"ui.dexie","namespace":"BX.DexieExport","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"fc","namespace":"window","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"ui.a11y","namespace":"BX.UI.Accessibility","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"ui.design-tokens","namespace":"","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"ui.fonts.opensans","namespace":"window","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"main.popup","namespace":"BX.Main","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"popup","namespace":"window","loaded":true});</script>
+<script>(window.BX||top.BX).message({"LANGUAGE_ID":"uz","FORMAT_DATE":"DD.MM.YYYY","FORMAT_DATETIME":"DD.MM.YYYY HH:MI:SS","COOKIE_PREFIX":"BITRIX_SM","SERVER_TZ_OFFSET":"18000","UTF_MODE":"Y","SITE_ID":"s3","SITE_DIR":"\/uz\/"});</script><script src="/bitrix/js/main/core/core_frame_cache.min.js?178413745710246"></script>
+<script src="/bitrix/js/ui/a11y/dist/a11y.bundle.min.js?179268735132758"></script>
+<script src="/bitrix/js/main/popup/dist/main.popup.bundle.min.js?179268723575692"></script>
+<script>BX.setJSList(["\/bitrix\/templates\/main_new\/js\/common.min.js","\/bitrix\/templates\/main_new\/js\/common-inner.min.js","\/bitrix\/templates\/main_new\/js\/jquery.cookie-1.4.1.min.js","\/bitrix\/templates\/main_new\/js\/jquery.fancybox-3.5.7.min.js","\/bitrix\/templates\/main_new\/js\/jquery.fitvids-1.2.0.min.js","\/bitrix\/templates\/main_new\/mk\/js\/js.cookie.min.js","\/bitrix\/templates\/main_new\/mk\/js\/special_version.min.js","\/bitrix\/templates\/main_new\/mk\/js\/app.min.js","\/bitrix\/templates\/main_new\/mk\/js\/app_inner.min.js","\/bitrix\/templates\/main_new\/js\/jquery.inviewport.min.js","\/bitrix\/templates\/main_new\/js\/social-likes-telegram-3.1.3.js","\/bitrix\/templates\/main_new\/js\/social-likes-3.1.3.js","\/bitrix\/templates\/main_new\/js\/jQueryRotate-2.1.min.js","\/bitrix\/templates\/main_new\/js\/jquery.easing-1.3.min.js","\/bitrix\/templates\/main_new\/js\/mediaelement-and-player-2.16.4.min.js","\/bitrix\/templates\/main_new\/js\/gspeech-1.0.3.min.js","\/bitrix\/templates\/main_new\/js\/narrator\/hoverIntent.min.js","\/bitrix\/templates\/main_new\/js\/narrator\/specialView.min.js","\/bitrix\/templates\/main_new\/js\/narrator\/mousetrap.min.js"]);</script>
+<script>BX.setCSSList(["\/bitrix\/templates\/main_new\/less\/bootstrap-inner.min.css","\/bitrix\/templates\/main_new\/css\/jquery.fancybox-3.5.7.min.css","\/bitrix\/templates\/main_new\/mk\/css\/main.min.css","\/bitrix\/templates\/main_new\/mk\/css\/inner.min.css","\/bitrix\/templates\/main_new\/styles.css","\/bitrix\/templates\/main_new\/template_styles.css","\/bitrix\/templates\/main_new\/css\/gspeech.min.css","\/bitrix\/templates\/main_new\/css\/narrator\/main.min.css"]);</script>
+<script>
+            var ALXerrorSendMessages={
+                'head':'Matndan topilgan hatolik',
+                'footer':'<b>Muallifga hatolik to‘g‘risida habar berish kerakmi?</b><br><span style="font-size: 10px; color: #7d7d7d">(brauzeringiz shu sahifada qoladi)</span>',
+                'comment':'Muallif uchun mulohaza (zaruriyatda)',
+                'TitleForm':'Hatolik haqida habar',
+                'ButtonSend':'Yuborish',
+                'LongText':'Siz juda katta hajmdagi matnni belgiladingiz.',
+                'LongText2':'Qaytadan urinib ko‘ring.',
+                'cancel':'Bekor qilish',
+                'senderror':'Xabar yuborishda xatolik!',
+                'close':'Yopish',
+                'text_ok':'Sizning habaringiz yuborildi.',
+                'text_ok2':'E’tiboringiz uchun rahmat!'
+            }
+            </script>
+<script type='text/javascript' async src='/bitrix/js/altasib.errorsend/error.min.js'></script>
+
+
+
+<script  src="/bitrix/cache/js/s3/main_new/template_7be09fc4dc5466e85cc60e5a032467ce/template_7be09fc4dc5466e85cc60e5a032467ce_v1.js?17926875491283086"></script>
+
+<script>
+var site_lng = 'uz';
+var players = new Array(),
+    blink_timer = new Array(),
+    rotate_timer = new Array(),
+    lang_identifier = 'uz',
+    selected_txt = '',
+    sound_container_clicked = false,
+    sound_container_visible = true,
+    blinking_enable = true,
+    basic_plg_enable = true,
+    pro_container_clicked = false,
+    streamerphp_folder = '/bitrix/components/pixelcraft/gspeech/',
+    narrator_js_folder = '/bitrix/templates/main_new/js/narrator/',
+    translation_tool = 'y',
+    translation_audio_type = 'audio/mpeg',
+    speech_text_length = 250,
+    blink_start_enable_pro = true,
+    createtriggerspeechcount = 0,
+    speechtimeoutfinal = 0,
+    speechtxt = '',
+    userRegistered = "0",
+    gspeech_bcp = ["rgba(0,0,0,0)","rgba(255,255,255,0)","rgba(255,255,255,0)","rgba(255,255,255,0)","rgba(255,255,255,0)"],
+    gspeech_cp = ["#F0F0F0","#3284c7","#fc0000","#0d7300","#ea7d00"],
+    gspeech_bca = ["rgba(0, 0, 0, 0.24)","#3284c7","#ff3333","#0f8901","#ea7d00"],
+    gspeech_ca = ["#ffffff","#ffffff","#ffffff","#ffffff","#ffffff"],
+    gspeech_spop = ["90","80","90","90","90"],
+    gspeech_spoa = ["100","100","100","100","100"],
+    gspeech_animation_time = ["400","400","400","400","400"];
+</script>
+</body>
+</html><!--207b9dd1131b1c6922e05f0b839ae81b-->

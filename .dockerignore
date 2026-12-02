@@ -1,0 +1,12 @@
+.git
+.local
+.venv
+.pytest_cache
+**/__pycache__
+**/.env*.local
+.env
+frontend/node_modules
+frontend/dist*
+frontend/review
+frontend/test-results
+verification

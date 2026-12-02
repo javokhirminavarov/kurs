@@ -1,0 +1,14 @@
+{
+  "key": "cbu-88",
+  "url": "https://www.uzumbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:28.028393+00:00",
+  "status": 200,
+  "final_url": "https://www.uzumbank.uz",
+  "content_type": "text/html",
+  "http_date": "Tue, 01 Dec 2026 14:29:28 GMT",
+  "last_modified": "Fri, 27 Nov 2026 07:20:10 GMT",
+  "retry_after": null,
+  "sha256": "86033d2be2e9bbfaa044056338c656e0850a6dc9283463d413594b4d9e0e77a4",
+  "bytes": 6062,
+  "retrieved_at": "2026-12-01T14:29:28.970421+00:00"
+}

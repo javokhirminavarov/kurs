@@ -1,0 +1,14 @@
+{
+  "key": "rates-42",
+  "url": "https://garantbank.uz/uz/exchange-rates",
+  "retrieval_started_at": "2026-12-01T14:31:52.316387+00:00",
+  "status": 200,
+  "final_url": "https://garantbank.uz/uz/exchange-rates",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:52 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "759a0f650e08e6b2026e1e86e62c5e87309826cd224e8a0f69b0206004bd041e",
+  "bytes": 402487,
+  "retrieved_at": "2026-12-01T14:31:53.014568+00:00"
+}

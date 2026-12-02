@@ -1,0 +1,14 @@
+{
+  "key": "cbu-75",
+  "url": "https://www.infinbank.com",
+  "retrieval_started_at": "2026-12-01T14:29:28.893551+00:00",
+  "status": 200,
+  "final_url": "https://www.infinbank.com/uz/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:29 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "e607594b7573221415ea70eeb05cb7311ae225922da6575b4398c520795f1216",
+  "bytes": 212093,
+  "retrieved_at": "2026-12-01T14:29:29.739841+00:00"
+}

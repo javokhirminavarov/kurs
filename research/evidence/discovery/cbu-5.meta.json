@@ -1,0 +1,14 @@
+{
+  "key": "cbu-5",
+  "url": "https://www.kdb.uz",
+  "retrieval_started_at": "2026-12-01T14:29:29.806254+00:00",
+  "status": 200,
+  "final_url": "https://www.kdb.uz/uz",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:30 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "d2a012b0741b502becd83553c2b897ffdb288a5da03c1329c5137097c0fe515b",
+  "bytes": 75312,
+  "retrieved_at": "2026-12-01T14:29:30.826113+00:00"
+}

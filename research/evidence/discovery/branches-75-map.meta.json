@@ -1,0 +1,14 @@
+{
+  "key": "branches-75-map",
+  "url": "https://www.infinbank.com/uz/branches/",
+  "retrieval_started_at": "2026-12-01T14:31:52.391496+00:00",
+  "status": 200,
+  "final_url": "https://www.infinbank.com/uz/branches/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:52 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "1b56586fef6f890acf1b3730ccc4a804c7e55171910929bcd235ef16c4439c5c",
+  "bytes": 4446,
+  "retrieved_at": "2026-12-01T14:31:52.518058+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "rates-17",
+  "url": "https://www.sqb.uz/uz/individuals/exchange-money/",
+  "retrieval_started_at": "2026-12-01T14:30:27.728084+00:00",
+  "status": 200,
+  "final_url": "https://www.sqb.uz/uz/individuals/exchange-money/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:43 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "f945622f3b02acff3f7c89a2d7f3c35ac55e60ed897667c305f64d1d5e1b583c",
+  "bytes": 146317,
+  "retrieved_at": "2026-12-01T14:30:28.092690+00:00"
+}

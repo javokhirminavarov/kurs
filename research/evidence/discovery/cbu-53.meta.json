@@ -1,0 +1,14 @@
+{
+  "key": "cbu-53",
+  "url": "https://www.asakabank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:16.204971+00:00",
+  "status": 200,
+  "final_url": "https://www.asakabank.uz/uz",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:15 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "6315480603c51b7e9dd04d8f516f8f64844c50861b429e1c95a1a843bde12f15",
+  "bytes": 206298,
+  "retrieved_at": "2026-12-01T14:29:17.208904+00:00"
+}

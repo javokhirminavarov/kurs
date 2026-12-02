@@ -1,0 +1,14 @@
+{
+  "key": "rates-85",
+  "url": "https://www.tengebank.uz/exchange-rates",
+  "retrieval_started_at": "2026-12-01T14:30:31.113191+00:00",
+  "status": 200,
+  "final_url": "https://www.tengebank.uz/exchange-rates",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:31 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "380a47f37389ae3c505e728eea0d187a7b164aea4653ac5d8f1b29c73a706dff",
+  "bytes": 120235,
+  "retrieved_at": "2026-12-01T14:30:31.871890+00:00"
+}

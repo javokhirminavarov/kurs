@@ -1,0 +1,14 @@
+{
+  "key": "rates-69",
+  "url": "https://kapitalbank.uz/personal/exchange-rate",
+  "retrieval_started_at": "2026-12-01T14:30:30.084215+00:00",
+  "status": 200,
+  "final_url": "https://kapitalbank.uz/personal/exchange-rate",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:31 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "95ebbd5c04c77d6a84f68acb5e5d0bbf79151d8f0e70113dc5d7504ec3521e18",
+  "bytes": 518155,
+  "retrieved_at": "2026-12-01T14:30:31.912228+00:00"
+}

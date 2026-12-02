@@ -1,0 +1,14 @@
+{
+  "key": "rates-84",
+  "url": "https://poytaxtbank.uz/uz/services/exchange-rates/",
+  "retrieval_started_at": "2026-12-01T14:34:50.540211+00:00",
+  "status": 200,
+  "final_url": "https://poytaxtbank.uz/uz/services/exchange-rates/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:34:50 GMT",
+  "last_modified": "Tue, 01 Dec 2026 07:48:20 GMT",
+  "retry_after": null,
+  "sha256": "7330f56fc6e239e39c6bab38b82ca0a728adacaae2b72b85270a7056453929bb",
+  "bytes": 224040,
+  "retrieved_at": "2026-12-01T14:34:50.848288+00:00"
+}

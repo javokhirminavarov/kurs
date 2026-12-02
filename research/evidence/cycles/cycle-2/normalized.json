@@ -1,0 +1,2904 @@
+[
+  {
+    "bank_id": "cbu-75",
+    "source_id": "infinbank",
+    "currency": "USD",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "source_time": null,
+    "source_time_precision": null,
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:43.294235+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "12 000.00",
+      "sell": "12 080.00",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "12000.00",
+    "sell_uzs_per_unit": "12080.00",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-75",
+    "source_id": "infinbank",
+    "currency": "EUR",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "source_time": null,
+    "source_time_precision": null,
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:43.294235+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "12 500.00",
+      "sell": "14 000.00",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "12500.00",
+    "sell_uzs_per_unit": "14000.00",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-75",
+    "source_id": "infinbank",
+    "currency": "GBP",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "source_time": null,
+    "source_time_precision": null,
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:43.294235+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "14 500.00",
+      "sell": "16 500.00",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "14500.00",
+    "sell_uzs_per_unit": "16500.00",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-75",
+    "source_id": "infinbank",
+    "currency": "RUB",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "source_time": null,
+    "source_time_precision": null,
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:43.294235+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "90.00",
+      "sell": "150.00",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "90.00",
+    "sell_uzs_per_unit": "150.00",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "quarantine",
+      "issues": [
+        "spread_over_25_percent_review"
+      ]
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-75",
+    "source_id": "infinbank",
+    "currency": "JPY",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "source_time": null,
+    "source_time_precision": null,
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:43.294235+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "50.00",
+      "sell": "100.00",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "50.00",
+    "sell_uzs_per_unit": "100.00",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "quarantine",
+      "issues": [
+        "spread_over_25_percent_review"
+      ]
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-75",
+    "source_id": "infinbank",
+    "currency": "CHF",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "source_time": null,
+    "source_time_precision": null,
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:43.294235+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "13 000.00",
+      "sell": "15 000.00",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "13000.00",
+    "sell_uzs_per_unit": "15000.00",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-81",
+    "source_id": "ofb",
+    "currency": "USD",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://ofb.uz/kursy-valyut",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:44.573656+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "12000",
+      "sell": "12085",
+      "reference": null,
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": "12000",
+    "sell_uzs_per_unit": "12085",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-81",
+    "source_id": "ofb",
+    "currency": "EUR",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://ofb.uz/kursy-valyut",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:44.573656+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "12700",
+      "sell": "13600",
+      "reference": null,
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": "12700",
+    "sell_uzs_per_unit": "13600",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-81",
+    "source_id": "ofb",
+    "currency": "GBP",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://ofb.uz/kursy-valyut",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:44.573656+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "14800",
+      "sell": "18000",
+      "reference": null,
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": "14800",
+    "sell_uzs_per_unit": "18000",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-81",
+    "source_id": "ofb",
+    "currency": "CHF",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://ofb.uz/kursy-valyut",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:44.573656+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "13300",
+      "sell": "16800",
+      "reference": null,
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": "13300",
+    "sell_uzs_per_unit": "16800",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-81",
+    "source_id": "ofb",
+    "currency": "JPY",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://ofb.uz/kursy-valyut",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:44.573656+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "60",
+      "sell": "100",
+      "reference": null,
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": "60",
+    "sell_uzs_per_unit": "100",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "quarantine",
+      "issues": [
+        "spread_over_25_percent_review"
+      ]
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-81",
+    "source_id": "ofb",
+    "currency": "RUB",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://ofb.uz/kursy-valyut",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:44.573656+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "100",
+      "sell": "147",
+      "reference": null,
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": "100",
+    "sell_uzs_per_unit": "147",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "quarantine",
+      "issues": [
+        "spread_over_25_percent_review"
+      ]
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-69",
+    "source_id": "kapitalbank",
+    "currency": "JPY",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "source_time": "2026-12-01T19:30:00",
+    "source_time_precision": "datetime_without_offset",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.749346+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "63",
+      "sell": "83",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "63",
+    "sell_uzs_per_unit": "83",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "source_metadata": {
+      "scale": 0,
+      "exchangeRateType": "CS_EXCHRATETYPE"
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-69",
+    "source_id": "kapitalbank",
+    "currency": "KZT",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "source_time": "2026-12-01T19:30:00",
+    "source_time_precision": "datetime_without_offset",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.749346+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "24",
+      "sell": "27",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "24",
+    "sell_uzs_per_unit": "27",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "source_metadata": {
+      "scale": 2,
+      "exchangeRateType": "CS_EXCHRATETYPE"
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-69",
+    "source_id": "kapitalbank",
+    "currency": "RUB",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "source_time": "2026-12-01T19:30:00",
+    "source_time_precision": "datetime_without_offset",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.749346+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "116",
+      "sell": "142",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "116",
+    "sell_uzs_per_unit": "142",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "source_metadata": {
+      "scale": 2,
+      "exchangeRateType": "CS_EXCHRATETYPE"
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-69",
+    "source_id": "kapitalbank",
+    "currency": "CHF",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "source_time": "2026-12-01T19:30:00",
+    "source_time_precision": "datetime_without_offset",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.749346+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "13720",
+      "sell": "14750",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "13720",
+    "sell_uzs_per_unit": "14750",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "source_metadata": {
+      "scale": 2,
+      "exchangeRateType": "CS_EXCHRATETYPE"
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-69",
+    "source_id": "kapitalbank",
+    "currency": "GBP",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "source_time": "2026-12-01T19:30:00",
+    "source_time_precision": "datetime_without_offset",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.749346+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "15090",
+      "sell": "16220",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "15090",
+    "sell_uzs_per_unit": "16220",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "source_metadata": {
+      "scale": 2,
+      "exchangeRateType": "CS_EXCHRATETYPE"
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-69",
+    "source_id": "kapitalbank",
+    "currency": "USD",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "source_time": "2026-12-01T19:30:00",
+    "source_time_precision": "datetime_without_offset",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.749346+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "11965",
+      "sell": "12055",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "11965",
+    "sell_uzs_per_unit": "12055",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "source_metadata": {
+      "scale": 2,
+      "exchangeRateType": "CS_EXCHRATETYPE"
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-69",
+    "source_id": "kapitalbank",
+    "currency": "EUR",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "source_time": "2026-12-01T19:30:00",
+    "source_time_precision": "datetime_without_offset",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.749346+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": "12580",
+      "sell": "13140",
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": "12580",
+    "sell_uzs_per_unit": "13140",
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "valid",
+      "issues": []
+    },
+    "source_metadata": {
+      "scale": 2,
+      "exchangeRateType": "CS_EXCHRATETYPE"
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": "cbu-69",
+    "source_id": "kapitalbank",
+    "currency": "CNY",
+    "quote_currency": "UZS",
+    "kind": "commercial",
+    "definition": "retail_exchange_office",
+    "applicability": "bank_publication",
+    "source_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "source_time": "2026-12-01T19:30:00",
+    "source_time_precision": "datetime_without_offset",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.749346+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": null,
+      "nominal": null
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "unit_one_inferred_pending_bank_confirmation",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": null,
+    "validation": {
+      "status": "quarantine",
+      "issues": [
+        "no_commercial_sides"
+      ]
+    },
+    "source_metadata": {
+      "scale": 2,
+      "exchangeRateType": "CS_EXCHRATETYPE"
+    },
+    "comparison_approved": false,
+    "expires_at": null
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "USD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "12029.22",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "12029.22",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "EUR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "13119.07",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "13119.07",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "RUB",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "146.16",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "146.16",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "GBP",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "15712.57",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "15712.57",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "JPY",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "75.36",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "75.36",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "AZN",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "7076.01",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "7076.01",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "BDT",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "95.85",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "95.85",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "BHD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "31899.28",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "31899.28",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "BND",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "9316.31",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "9316.31",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "BRL",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "2163.84",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "2163.84",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "BYN",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "3998.68",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "3998.68",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "CAD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "8421.46",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "8421.46",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "CHF",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "14340.99",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "14340.99",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "CNY",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "1808.23",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "1808.23",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "CUP",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "501.22",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "501.22",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "CZK",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "537.31",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "537.31",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "DKK",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "1755.24",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "1755.24",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "DZD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "87.52",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "87.52",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "EGP",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "221.04",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "221.04",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "AFN",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "179.62",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "179.62",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "ARS",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "7.49",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "7.49",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "GEL",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "4646.28",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "4646.28",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "HKD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "1536.04",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "1536.04",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "HUF",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "35.46",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "35.46",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "IDR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "6.54",
+      "nominal": "10"
+    },
+    "effective_nominal": "10",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "0.654",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "ILS",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "3631.57",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "3631.57",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "INR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "130.32",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "130.32",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "IQD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "7.93",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "7.93",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "IRR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "0.06",
+      "nominal": "10"
+    },
+    "effective_nominal": "10",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "0.006",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "ISK",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "95.62",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "95.62",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "JOD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "16966.46",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "16966.46",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "AUD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "7947.71",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "7947.71",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "KGS",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "137.51",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "137.51",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "KHR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "2.94",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "2.94",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "KRW",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "9.05",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "9.05",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "KWD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "38929.51",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "38929.51",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "KZT",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "26.29",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "26.29",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "LAK",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "0.53",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "0.53",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "LBP",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "0.13",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "0.13",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "LYD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "1855.62",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "1855.62",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "MAD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "1193.17",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "1193.17",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "MDL",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "650.40",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "650.40",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "MMK",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "5.73",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "5.73",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "MNT",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "3.33",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "3.33",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "MXN",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "609.95",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "609.95",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "MYR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "2916.17",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "2916.17",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "NOK",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "1222.64",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "1222.64",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "NZD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "6541.49",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "6541.49",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "OMR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "31244.73",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "31244.73",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "PHP",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "188.69",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "188.69",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "PKR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "43.53",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "43.53",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "PLN",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "2931.38",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "2931.38",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "QAR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "3299.93",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "3299.93",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "RON",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "2454.64",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "2454.64",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "RSD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "111.52",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "111.52",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "AMD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "33.37",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "33.37",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "SAR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "3206.08",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "3206.08",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "SDG",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "20.04",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "20.04",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "SEK",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "1167.59",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "1167.59",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "SGD",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "9316.31",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "9316.31",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "SYP",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "98.58",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "98.58",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "THB",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "355.05",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "355.05",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "TJS",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "1299.40",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "1299.40",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "TMT",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "3436.92",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "3436.92",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "TND",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "3930.48",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "3930.48",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "TRY",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "236.74",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "236.74",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "UAH",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "266.75",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "266.75",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "AED",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "3275.22",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "3275.22",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "UYU",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "295.45",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "295.45",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "VES",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "12.97",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "12.97",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "VND",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "4.65",
+      "nominal": "10"
+    },
+    "effective_nominal": "10",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "0.465",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "XDR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "16140.13",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "16140.13",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "YER",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "50.88",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "50.88",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  },
+  {
+    "bank_id": null,
+    "source_id": "cbu",
+    "currency": "ZAR",
+    "quote_currency": "UZS",
+    "kind": "reference",
+    "definition": "cbu_official_reference",
+    "applicability": "UZ",
+    "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+    "source_time": "01.12.2026",
+    "source_time_precision": "effective_date",
+    "source_timezone": null,
+    "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+    "snapshot_id": "2026-12-01T14:39:43.091753+00:00",
+    "original": {
+      "buy": null,
+      "sell": null,
+      "reference": "689.00",
+      "nominal": "1"
+    },
+    "effective_nominal": "1",
+    "nominal_basis": "source_explicit",
+    "buy_uzs_per_unit": null,
+    "sell_uzs_per_unit": null,
+    "reference_uzs_per_unit": "689.00",
+    "validation": {
+      "status": "valid",
+      "issues": []
+    }
+  }
+]

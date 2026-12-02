@@ -1,0 +1,67 @@
+[
+  {
+    "source": "infinbank",
+    "http_status": 200,
+    "retrieved_at": "2026-12-01T14:33:42.617712+00:00",
+    "parsed": 6,
+    "valid": 4,
+    "quarantined": [
+      {
+        "currency": "RUB",
+        "issues": [
+          "spread_over_25_percent_review"
+        ]
+      },
+      {
+        "currency": "JPY",
+        "issues": [
+          "spread_over_25_percent_review"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "ofb",
+    "http_status": 200,
+    "retrieved_at": "2026-12-01T14:33:43.959729+00:00",
+    "parsed": 6,
+    "valid": 4,
+    "quarantined": [
+      {
+        "currency": "JPY",
+        "issues": [
+          "spread_over_25_percent_review"
+        ]
+      },
+      {
+        "currency": "RUB",
+        "issues": [
+          "spread_over_25_percent_review"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "kapitalbank",
+    "http_status": 200,
+    "retrieved_at": "2026-12-01T14:33:45.918728+00:00",
+    "parsed": 8,
+    "valid": 7,
+    "quarantined": [
+      {
+        "currency": "CNY",
+        "issues": [
+          "no_commercial_sides"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "cbu",
+    "http_status": 200,
+    "retrieved_at": "2026-12-01T14:33:46.123623+00:00",
+    "parsed": 74,
+    "valid": 74,
+    "quarantined": []
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "key": "branches-81",
+  "url": "https://ofb.uz/ofislar-va-bankomatlar",
+  "retrieval_started_at": "2026-12-01T14:30:32.635861+00:00",
+  "status": 200,
+  "final_url": "https://ofb.uz/ofislar-va-bankomatlar",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:33 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "5791966697b0247391db2c7b548f98ee15a3e8ef30c4e8866fd29befcd98e672",
+  "bytes": 632839,
+  "retrieved_at": "2026-12-01T14:30:33.937791+00:00"
+}

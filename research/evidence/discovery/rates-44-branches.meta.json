@@ -1,0 +1,14 @@
+{
+  "key": "rates-44-branches",
+  "url": "https://trustbank.uz/uz/services/exchange-rates-in-branches/",
+  "retrieval_started_at": "2026-12-01T14:30:29.731226+00:00",
+  "status": 200,
+  "final_url": "https://trustbank.uz/uz/services/exchange-rates-in-branches/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:29 GMT",
+  "last_modified": "Tue, 01 Dec 2026 07:41:58 GMT",
+  "retry_after": null,
+  "sha256": "cae21aa30208d46ee19a5fdc13597e924110111abe2ef3c1c30e99098af507ae",
+  "bytes": 345472,
+  "retrieved_at": "2026-12-01T14:30:29.943523+00:00"
+}

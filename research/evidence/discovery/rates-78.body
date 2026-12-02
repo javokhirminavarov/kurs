@@ -1,0 +1,72 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+	<meta name="facebook-domain-verification" content="8midtjfzk927d43ideaqdhwx1bih8a" />
+   <meta charset="utf-8"><link href="/f/dist/favicon.ico" rel="icon"><meta content="width=device-width,initial-scale=1" name="viewport"><meta content="#000000" name="theme-color"><link href="/f/dist/favicons/apple-touch-icon.png" rel="apple-touch-icon"><link href="/f/dist/manifest.json" rel="manifest"><link rel="preconnect" href="https://agrobank.uz"><link rel="dns-prefetch" href="https://agrobank.uz"><script>function loadDeferredStyle(e){const t=document.createElement("link");t.rel="stylesheet",t.href=e,document.head.appendChild(t)}window.addEventListener("load",(function(){for(var e=document.querySelectorAll("link[data-defer]"),t=0;t<e.length;t++)loadDeferredStyle(e[t].getAttribute("href"))}))</script><link href="/f/dist/static/css/7.b757af48.chunk.css" rel="stylesheet"><link href="/f/dist/static/css/main.30896578.chunk.css" rel="stylesheet"><title>en</title>
+<meta property="og:title" content="en" />
+<meta name="keywords" content="en" data-rh="true" />
+<meta property="og:url" content="https://agrobank.uz/en" />
+<meta property="og:description" content="&hellip;" />
+<link rel="canonical" href="https://agrobank.uz/en" data-rh="true" />
+<meta name="robots" content="index, follow" />
+<meta property="og:site_name" content="Agrobank" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://agrobank.uz/images/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" /><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","BankOrCreditUnion"],"@id":"https://agrobank.uz/#organization","name":"Joint stock commercial bank \"Agrobank\"","legalName":"Joint stock commercial bank \"Agrobank\"","alternateName":"Agrobank","url":"https://agrobank.uz/","logo":{"@type":"ImageObject","url":"https://agrobank.uz/favicons/android-chrome-512x512.png","width":512,"height":512},"email":"headoffice@agrobank.uz","telephone":"+998 71 203 88 88","address":{"@type":"PostalAddress","streetAddress":"Batir Zakirov street, 2a","addressLocality":"Tashkent","addressCountry":"UZ","postalCode":"100011"},"sameAs":["https://www.facebook.com/agrobank.uzb","https://www.instagram.com/agrobank_uz/","https://t.me/AgrobankChannel","https://www.youtube.com/channel/UCfcKd5Ixx1800abABlBIQBg"]},{"@type":"WebSite","@id":"https://agrobank.uz/#website","url":"https://agrobank.uz/","name":"Agrobank","inLanguage":"en","publisher":{"@id":"https://agrobank.uz/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://agrobank.uz/en/search?query={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://agrobank.uz/en#webpage","url":"https://agrobank.uz/en","inLanguage":"en","isPartOf":{"@id":"https://agrobank.uz/#website"},"about":{"@id":"https://agrobank.uz/#organization"},"name":"en"}]}</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-M7KLS7WX');</script>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M7KLS7WX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+
+<script type="text/javascript" >
+  (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+  m[i].l=1*new Date();
+  for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+  k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+  (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+  ym(91564560, "init", {
+       clickmap:true,
+       trackLinks:true,
+       accurateTrackBounce:true
+  });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/91564560" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+
+
+<body>
+
+
+<div id="root"></div><script>!function(e){function t(t){for(var n,c,f=t[0],d=t[1],u=t[2],i=0,s=[];i<f.length;i++)c=f[i],Object.prototype.hasOwnProperty.call(a,c)&&a[c]&&s.push(a[c][0]),a[c]=0;for(n in d)Object.prototype.hasOwnProperty.call(d,n)&&(e[n]=d[n]);for(l&&l(t);s.length;)s.shift()();return o.push.apply(o,u||[]),r()}function r(){for(var e,t=0;t<o.length;t++){for(var r=o[t],n=!0,c=1;c<r.length;c++){var d=r[c];0!==a[d]&&(n=!1)}n&&(o.splice(t--,1),e=f(f.s=r[0]))}return e}var n={},c={6:0},a={6:0},o=[];function f(t){if(n[t])return n[t].exports;var r=n[t]={i:t,l:!1,exports:{}};return e[t].call(r.exports,r,r.exports,f),r.l=!0,r.exports}f.e=function(e){var t=[];c[e]?t.push(c[e]):0!==c[e]&&{3:1,8:1,10:1,11:1,14:1,15:1,16:1,17:1,19:1,20:1,21:1,22:1,23:1,24:1,25:1,26:1,27:1,28:1,29:1,30:1,31:1,32:1,33:1,34:1,35:1,36:1,37:1,38:1,39:1}[e]&&t.push(c[e]=new Promise((function(t,r){for(var n="static/css/"+({}[e]||e)+"."+{0:"31d6cfe0",1:"31d6cfe0",2:"31d6cfe0",3:"cfd35b4a",4:"31d6cfe0",8:"f43efdc4",9:"31d6cfe0",10:"c45ca5b3",11:"397ba14a",12:"31d6cfe0",13:"31d6cfe0",14:"63cc8700",15:"00fbcf1f",16:"e6110463",17:"1efb2b86",18:"31d6cfe0",19:"8e9c194c",20:"10283c87",21:"25b8fa56",22:"bb066e29",23:"ce72e598",24:"f1cbb22d",25:"d01475f9",26:"b97c184b",27:"e993567b",28:"db794b76",29:"47c5763a",30:"20ebd7ac",31:"a83c1701",32:"dda02a65",33:"76e2c6d9",34:"71a91198",35:"7f85c0cb",36:"6e23e776",37:"b8a004b2",38:"4f742181",39:"433272c8",40:"31d6cfe0",41:"31d6cfe0",42:"31d6cfe0",43:"31d6cfe0"}[e]+".chunk.css",a=f.p+n,o=document.getElementsByTagName("link"),d=0;d<o.length;d++){var u=(l=o[d]).getAttribute("data-href")||l.getAttribute("href");if("stylesheet"===l.rel&&(u===n||u===a))return t()}var i=document.getElementsByTagName("style");for(d=0;d<i.length;d++){var l;if((u=(l=i[d]).getAttribute("data-href"))===n||u===a)return t()}var s=document.createElement("link");s.rel="stylesheet",s.type="text/css",s.onload=t,s.onerror=function(t){var n=t&&t.target&&t.target.src||a,o=new Error("Loading CSS chunk "+e+" failed.\n("+n+")");o.code="CSS_CHUNK_LOAD_FAILED",o.request=n,delete c[e],s.parentNode.removeChild(s),r(o)},s.href=a,document.getElementsByTagName("head")[0].appendChild(s)})).then((function(){c[e]=0})));var r=a[e];if(0!==r)if(r)t.push(r[2]);else{var n=new Promise((function(t,n){r=a[e]=[t,n]}));t.push(r[2]=n);var o,d=document.createElement("script");d.charset="utf-8",d.timeout=120,f.nc&&d.setAttribute("nonce",f.nc),d.src=function(e){return f.p+"static/js/"+({}[e]||e)+"."+{0:"4e37c4ee",1:"2cafd62b",2:"fca7eb90",3:"0a8a2298",4:"9b89b849",8:"3dbacf9d",9:"ed548fc0",10:"292ae97c",11:"9dc6205b",12:"d5f3ff06",13:"93e2976f",14:"25eb4cc0",15:"1689175a",16:"fcbbaf2c",17:"2c3e7679",18:"cfc86c99",19:"e1de7aba",20:"5ff021a4",21:"ad40b009",22:"57ea3dd3",23:"dcfaf379",24:"67665296",25:"f9121aa1",26:"12a665a2",27:"37c02d98",28:"18e78401",29:"80445eac",30:"0212578b",31:"1e845c51",32:"bdd34027",33:"75db0548",34:"25272840",35:"e14460cb",36:"d162e7c2",37:"380e3e77",38:"a56687d7",39:"0ea604de",40:"97558580",41:"3aeaf8db",42:"e32ed2de",43:"e096d4e0"}[e]+".chunk.js"}(e);var u=new Error;o=function(t){d.onerror=d.onload=null,clearTimeout(i);var r=a[e];if(0!==r){if(r){var n=t&&("load"===t.type?"missing":t.type),c=t&&t.target&&t.target.src;u.message="Loading chunk "+e+" failed.\n("+n+": "+c+")",u.name="ChunkLoadError",u.type=n,u.request=c,r[1](u)}a[e]=void 0}};var i=setTimeout((function(){o({type:"timeout",target:d})}),12e4);d.onerror=d.onload=o,document.head.appendChild(d)}return Promise.all(t)},f.m=e,f.c=n,f.d=function(e,t,r){f.o(e,t)||Object.defineProperty(e,t,{enumerable:!0,get:r})},f.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},f.t=function(e,t){if(1&t&&(e=f(e)),8&t)return e;if(4&t&&"object"==typeof e&&e&&e.__esModule)return e;var r=Object.create(null);if(f.r(r),Object.defineProperty(r,"default",{enumerable:!0,value:e}),2&t&&"string"!=typeof e)for(var n in e)f.d(r,n,function(t){return e[t]}.bind(null,n));return r},f.n=function(e){var t=e&&e.__esModule?function(){return e.default}:function(){return e};return f.d(t,"a",t),t},f.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},f.p="/f/dist/",f.oe=function(e){throw console.error(e),e};var d=this.webpackJsonpundefined=this.webpackJsonpundefined||[],u=d.push.bind(d);d.push=t,d=d.slice();for(var i=0;i<d.length;i++)t(d[i]);var l=u;r()}([])</script><script async src="/f/dist/static/js/7.60aca38f.chunk.js"></script><script async src="/f/dist/static/js/main.f0156fa5.chunk.js"></script>
+<script>
+(function () {
+	var loaded = false;
+	var events = ['scroll', 'pointerdown', 'keydown', 'touchstart'];
+
+	function load() {
+		if (loaded) return;
+		loaded = true;
+		events.forEach(function (e) { window.removeEventListener(e, load); });
+		var s = document.createElement('script');
+		s.src = '//code.jivosite.com/widget/zZ8Vo09mU5';
+		s.async = true;
+		document.body.appendChild(s);
+	}
+
+	events.forEach(function (e) { window.addEventListener(e, load, { once: true, passive: true }); });
+	window.addEventListener('load', function () { setTimeout(load, 5000); });
+})();
+</script>
+
+
+<script type="module" src="/dev/firework.js?v=42"></script>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "key": "rates-22",
+  "url": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
+  "retrieval_started_at": "2026-12-01T14:30:27.727083+00:00",
+  "status": 200,
+  "final_url": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:28 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "dd377de660670705b30feff1e471902f45ce35b32a203f089b213315f1b67b10",
+  "bytes": 509642,
+  "retrieved_at": "2026-12-01T14:30:29.449012+00:00"
+}

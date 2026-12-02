@@ -1,0 +1,1040 @@
+
+
+<!DOCTYPE html>
+<html dir="ltr" lang=ru class=ru>
+<head>
+        <title>Ziraat Bank </title>
+
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+        <meta name="description" />
+        <meta name="keywords" />
+    <style>
+        footer .working-hours {
+            display: flex;
+            flex-direction: column;
+            margin-top: 20px;
+        }
+
+            footer .working-hours .title {
+                font-size: 1.6rem;
+                line-height: normal;
+                margin-bottom: 18px;
+                font-weight: 600;
+                color: #ffffff;
+                margin-bottom: 20px;
+            }
+
+            footer .working-hours .hours {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+            }
+
+                footer .working-hours .hours div {
+                    font-size: 14px;
+                    font-weight: 400;
+                    color: #fff;
+                }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5, user-scalable=yes" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <link href="/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+
+    <link rel="stylesheet" href="/lib/ziraat-tmp/assets/css/main.css?v=SQAPs5Ua9x_SnIxtfyiUXS89DAkdtsNC5XFbdWpGv5w" />
+    <link rel="stylesheet" href="/dist/bundle.css?v=r19sX4vgk-CG91heAoiCkXgo5iOw1jcRsvCpLKxAl48" />
+    
+    <script src='https://www.google.com/recaptcha/api.js?render=6LdjXM8pAAAAAGVzu1iJ9ss0aiwJzdCnmBiIv0ll'></script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-135542707-3"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-135542707-3');
+    </script>
+    <script src="//code.jivosite.com/widget/fM1yIsjgis" async></script>
+
+</head>
+<body class="ziraat_uzbekistan sub-page">
+
+    
+<div class="mobile-navigation noindex">
+    <div class="mobile-header">
+        <div class="row mobile-top">
+            <div class="col-sm-7 col-xs-5">
+                <div class="fb-wrapper">
+                    <a href="javascript:;" class="social-login icon-social-user"><span class="sr-only">Sosyal ağ ile giriş</span></a>
+                    <div class="social-connect">
+                        <span>SocialConnect</span>
+                        <ul>
+                            <li>
+                                <a onclick="return OpenSMPopup(this)" href="https://www.facebook.com/sharer/sharer.php?u=##URL##" class="FBlogin social-connect-facebook">
+                                    Facebook <span class="sr-only icon-sm-connected">Bu link Facebook.com için yeni bir sayfa açacaktır</span>
+                                    <span class="icon-sm-facebook"></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a onclick="return OpenSMPopup(this)" href="https://twitter.com/intent/tweet?url=##URL##&original_referer=https://twitter.com/share?url=##URL##" class="Twitterlogin social-connect-twitter">
+                                    Twitter <span class="sr-only">Bu link Twitter.com için yeni bir sayfa açacaktır</span>
+                                    <span class="icon-sm-twitter"></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a onclick="return OpenSMPopup(this)" href="https://www.linkedin.com/sharing/share-offsite/?url=##URL##" class="Linkedinlogin social-connect-linkedin">
+                                    Linkedin <span class="sr-only">Bu link Linkedin.com için yeni bir sayfa açacaktır</span>
+                                    <span class="icon-sm-linkedin"></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <script type="text/javascript">
+                        function OpenSMPopup(element) {
+                            var url = element.href.replace(/##URL##/g, _settings.protocol + _settings.originUrl);
+                            window.open(url, 'targetWindow', 'toolbar=no,location=0,status=no,menubar=no,scrollbars=yes,resizable=yes,width=' + window.outerWidth + ',height=' + window.outerHeight + '');
+                            return false;
+                        }
+                    </script>
+                </div>
+            </div>
+            <div class="col-sm-5 col-xs-7 text-right language">
+                        <a href="/tr" class="langUrl">TR</a>
+                        <a href="/en" class="langUrl">EN</a>
+                        <a href="/uz" class="langUrl">UZ</a>
+
+            </div>
+        </div>
+        <header>
+            <img src="/lib/ziraat-tmp/assets/images/logo-russia.png" alt="Ziraat Bosnia" />
+            <div class="mobile-nav-btn" data-state="false" data-target=".mobile-nav-btn"><span></span><span></span><span></span></div>
+        </header>
+    </div>
+    <div class="mobile-nav-content active">
+        <div class="vertical-align">
+            <div class="vertical-align-middle">
+                <nav class="navigation" aria-label="Menu">
+                    <ul>
+                                <li data-state="false" data-parent="ul">
+                                    <a href="/ru/for-individualsdsa">Физическим лицам</a>
+                                    <div class="sub-navigation-container">
+
+                                            <div class="sub-navigation">
+                                                <div class="row">
+                                                        <div class="col-md-6 col-xs-12">
+                                                            <ul>
+                                                                    <li><a href="/ru/depozits3">Вклады</a></li>
+                                                                    <li><a href="/ru/cardsr">Банковские карты</a></li>
+                                                                    <li><a href="/ru/public-offer-">Публичная оферта </a></li>
+
+                                                            </ul>
+                                                        </div>
+                                                        <div class="col-md-6 col-xs-12">
+                                                            <ul>
+                                                                    <li><a href="/ru/loans">Кредиты</a></li>
+                                                                    <li><a href="/ru/additional-information-about-accounts-of-individuals">Дополнительная информация по счетам физ лиц</a></li>
+                                                                    <li><a href="/ru/money-transfers">Денежные переводы</a></li>
+                                                                    <li><a href="/ru/applications">Заявки</a></li>
+
+                                                            </ul>
+                                                        </div>
+                                                </div>
+                                            </div>
+
+                                    </div>
+                                </li>
+                                <li data-state="false" data-parent="ul">
+                                    <a href="/ru/for-business-entities">Субъектам предпринимательства</a>
+                                    <div class="sub-navigation-container">
+
+                                            <div class="sub-navigation">
+                                                <div class="row">
+                                                        <div class="col-md-6 col-xs-12">
+                                                            <ul>
+                                                                    <li><a href="/ru/credits113">Кредитование</a></li>
+                                                                    <li><a href="/ru/cards123">Пластиковые карты</a></li>
+
+                                                            </ul>
+                                                        </div>
+                                                        <div class="col-md-6 col-xs-12">
+                                                            <ul>
+                                                                    <li><a href="/ru/pos-terminals">Терминалы</a></li>
+                                                                    <li><a href="/ru/ınformation-about-sanctions">Информация по санкциям</a></li>
+                                                                    <li><a href="/ru/on-guarantees-for-the-protection-of-deposits-in-bank-for-business-entities">О гарантиях защиты вкладов в банках</a></li>
+
+                                                            </ul>
+                                                        </div>
+                                                </div>
+                                            </div>
+
+                                    </div>
+                                </li>
+                                <li data-state="false" data-parent="ul">
+                                    <a href="/ru/tenders-and-procurement-notices">Тендеры и объявления</a>
+                                    <div class="sub-navigation-container">
+
+
+                                    </div>
+                                </li>
+                                <li data-state="false" data-parent="ul">
+                                    <a href="/ru/press-centerw">Пресс-центр</a>
+                                    <div class="sub-navigation-container">
+
+                                            <div class="sub-navigation">
+                                                <div class="row">
+                                                        <div class="col-md-6 col-xs-12">
+                                                            <ul>
+                                                                    <li><a href="/ru/news">Новости</a></li>
+                                                                    <li><a href="/ru/mass-media-about-usw">СМИ о нас</a></li>
+
+                                                            </ul>
+                                                        </div>
+                                                        <div class="col-md-6 col-xs-12">
+                                                            <ul>
+                                                                    <li><a href="/ru/photo-galleryq">Галерея</a></li>
+                                                                    <li><a href="/ru/biddings">Тендеры и объявления</a></li>
+                                                                    <li><a href="/ru/faq">FAQ</a></li>
+
+                                                            </ul>
+                                                        </div>
+                                                </div>
+                                            </div>
+
+                                    </div>
+                                </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div class="mobile-nav-bottom">
+            <div class="row">
+                        <div class="col-sm-1 col-xs-1">
+                            <a href="/ru/about-bank2" class="tac">О Банке </a>
+                        </div>
+                        <div class="col-sm-1 col-xs-1">
+                            <a href="/ru/ınnovative-bank" class="tac">Инновационный Банк</a>
+                        </div>
+                        <div class="col-sm-1 col-xs-1">
+                            <a href="/ru/for-finance-institutes" class="tac">Финансовым Институтам</a>
+                        </div>
+                        <div class="col-sm-1 col-xs-1">
+                            <a href="/ru/bank-products-and-tariffs" class="tac">Продукты и Тарифы Банка</a>
+                        </div>
+                        <div class="col-sm-1 col-xs-1">
+                            <a href="/ru/for-consumers" class="tac">Для потребителей</a>
+                        </div>
+                        <div class="col-sm-1 col-xs-1">
+                            <a href="/ru/anticorruption" class="tac">Антикоррупция</a>
+                        </div>
+                        <div class="col-sm-1 col-xs-1">
+                            <a href="/ru/for-investors" class="tac">Инвесторам </a>
+                        </div>
+                        <div class="col-sm-1 col-xs-1">
+                            <a href="/ru/contacts-and-details" class="tac">Контакты</a>
+                        </div>
+            </div>
+        </div>
+        <form class="search-box" data-search="true" action="/ru/search">
+            <input type="text" id="searchTxt" name="searchTxt" placeholder="Поиск" autocomplete="off" maxlength="150" />
+            <a href="javascript:;" class="icon-search search-button">
+                <span class="sr-only">Нажмите здесь для поиска</span>
+            </a>
+            <label class="search-tooltip hide">Пожалуйста, введите не менее 3 символов</label>
+        </form>
+    </div>
+</div>
+
+<header class="header" aria-label="Üst Bilgi ve Navigasyon">
+    <div class="cookie-box" aria-label="Çerez Politikası">
+        <p>
+            Для предоставления Вам наилучшего качества обслуживания на нашем сайте используется политика Cookie. Для подробной информации ознакомьтесь с нашей политикой Cookie и политикой безопасности
+        </p>
+        <a href="javascript:;" class="icon-close">
+            <span class="sr-only">Kapat</span>
+        </a>
+    </div>
+
+    <div class="noindex">
+        <nav class="top-navigation" role="navigation" aria-label="Üst Linkler">
+            <div style="float:left;">
+                <a href="#" style="color:white;" data-dt="ModeForVisuallyImpaired" data-rt="RegularMode">
+                    <i class="icon-search -icon-mag"></i>
+                </a>
+                <a href="#" style="color:white;" id="convertBlack">
+                    <i class="icon-goz"></i>
+                </a>
+                <a href="/ru/virtual-reception" style="color:white;">
+                    Виртуальная и антикоррупционная приемная
+                </a>
+            </div>
+                    <a href="/ru/about-bank2" class="">О Банке </a>
+                    <a href="/ru/ınnovative-bank" class="">Инновационный Банк</a>
+                    <a href="/ru/for-finance-institutes" class="">Финансовым Институтам</a>
+                    <a href="/ru/bank-products-and-tariffs" class="">Продукты и Тарифы Банка</a>
+                    <a href="/ru/for-consumers" class="">Для потребителей</a>
+                    <a href="/ru/anticorruption" class="">Антикоррупция</a>
+                    <a href="/ru/for-investors" class="">Инвесторам </a>
+                    <a href="/ru/contacts-and-details" class="">Контакты</a>
+                    <a href="/tr" class="langUrl">TR</a>
+                    <a href="/en" class="langUrl">EN</a>
+                    <a href="/uz" class="langUrl">UZ</a>
+
+            <div class="internet-branch hidden-lg hidden-md">
+                <a href="javascript:;">Клиент Банк</a>
+                <div class="ib-link">
+                    <a href="https://online.ziraatbank.uz" target="_blank" class="ignoreAlert individual-btn" rel="noopener noreferrer">
+                        Физические лица 
+                    </a>
+                    <a href="https://online.ziraatbank.uz" target="_blank" class="ignoreAlert corporate-btn" rel="noopener noreferrer">
+                        корпоративный
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+    </div>
+
+    <div class="header-box noindex">
+        <div class="logo">
+            <a href="/ru">
+                <img src="/lib/ziraat-tmp/assets/images/logo-russia.png" alt="Ziraat Bosnia" />
+            </a>
+        </div>
+        <div class="header-right">
+            <div class="mobile-nav-btn" data-state="false" data-target=".mobile-nav-btn"><span></span><span></span><span></span></div>
+            <nav class="navigation" aria-label="Menu">
+                <ul>
+                            <li>
+                                <a href="/ru/for-individualsdsa" class="">Физическим лицам</a>
+                                <div class="sub-navigation-container">
+
+                                        <div class="sub-navigation">
+                                            <div class="row">
+                                                    <div class="col-md-6 col-xs-12">
+                                                        <ul>
+                                                                <li><a href="/ru/depozits3">Вклады</a></li>
+                                                                <li><a href="/ru/cardsr">Банковские карты</a></li>
+                                                                <li><a href="/ru/public-offer-">Публичная оферта </a></li>
+
+                                                        </ul>
+                                                    </div>
+                                                    <div class="col-md-6 col-xs-12">
+                                                        <ul>
+                                                                <li><a href="/ru/loans">Кредиты</a></li>
+                                                                <li><a href="/ru/additional-information-about-accounts-of-individuals">Дополнительная информация по счетам физ лиц</a></li>
+                                                                <li><a href="/ru/money-transfers">Денежные переводы</a></li>
+                                                                <li><a href="/ru/applications">Заявки</a></li>
+
+                                                        </ul>
+                                                    </div>
+                                            </div>
+                                        </div>
+
+                                </div>
+                            </li>
+                            <li>
+                                <a href="/ru/for-business-entities" class="">Субъектам предпринимательства</a>
+                                <div class="sub-navigation-container">
+
+                                        <div class="sub-navigation">
+                                            <div class="row">
+                                                    <div class="col-md-6 col-xs-12">
+                                                        <ul>
+                                                                <li><a href="/ru/credits113">Кредитование</a></li>
+                                                                <li><a href="/ru/cards123">Пластиковые карты</a></li>
+
+                                                        </ul>
+                                                    </div>
+                                                    <div class="col-md-6 col-xs-12">
+                                                        <ul>
+                                                                <li><a href="/ru/pos-terminals">Терминалы</a></li>
+                                                                <li><a href="/ru/ınformation-about-sanctions">Информация по санкциям</a></li>
+                                                                <li><a href="/ru/on-guarantees-for-the-protection-of-deposits-in-bank-for-business-entities">О гарантиях защиты вкладов в банках</a></li>
+
+                                                        </ul>
+                                                    </div>
+                                            </div>
+                                        </div>
+
+                                </div>
+                            </li>
+                            <li>
+                                <a href="/ru/tenders-and-procurement-notices" class="">Тендеры и объявления</a>
+                                <div class="sub-navigation-container">
+
+
+                                </div>
+                            </li>
+                            <li>
+                                <a href="/ru/press-centerw" class="">Пресс-центр</a>
+                                <div class="sub-navigation-container">
+
+                                        <div class="sub-navigation">
+                                            <div class="row">
+                                                    <div class="col-md-6 col-xs-12">
+                                                        <ul>
+                                                                <li><a href="/ru/news">Новости</a></li>
+                                                                <li><a href="/ru/mass-media-about-usw">СМИ о нас</a></li>
+
+                                                        </ul>
+                                                    </div>
+                                                    <div class="col-md-6 col-xs-12">
+                                                        <ul>
+                                                                <li><a href="/ru/photo-galleryq">Галерея</a></li>
+                                                                <li><a href="/ru/biddings">Тендеры и объявления</a></li>
+                                                                <li><a href="/ru/faq">FAQ</a></li>
+
+                                                        </ul>
+                                                    </div>
+                                            </div>
+                                        </div>
+
+                                </div>
+                            </li>
+                </ul>
+            </nav>
+
+            <div class="header-config">
+                <div class="search-wrapper">
+                    <a href="javascript:;" class="search-btn icon-search">
+                        <span class="sr-only">
+                            Нажмите здесь для поиска
+                        </span>
+                    </a>
+                    <div class="search-box-wrapper">
+                        <form class="search-box" data-search="true" action="/ru/search">
+                            <input type="text" id="searchTxt" name="searchTxt" maxlength="50" autocomplete="off" placeholder="Поиск">
+                            <label for="searchTxt" class="sr-only">Пожалуйста, введите не менее 3 символов</label>
+                            <label class="search-tooltip hide">Пожалуйста, введите не менее 3 символов</label>
+                        </form>
+                    </div>
+                </div>
+                <div class="internet-branch">
+                    <a href="javascript:;">Клиент Банк</a>
+                    <div class="ib-link">
+                        <a href="https://online.ziraatbank.uz" target="_blank" class="ignoreAlert individual-btn" rel="noopener noreferrer">
+                            Физические лица 
+                        </a>
+                        <a href="https://online.ziraatbank.uz" target="_blank" class="individual-btn">
+                            корпоративный
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="clear"></div>
+    </div>
+</header>
+    
+<div class="body-bg " style="background-image:url('../lib/ziraat-tmp/assets/images/listpage_landing.jpg')"></div>
+<section class="global-container zb-w landing" role="main" aria-label="İçerik" style="padding-bottom: 0px;">
+    <div class="sub-page-title">
+        <a href="javascript:;" class="oval-btn back-btn icon-left-arrow" tabindex="-1" aria-hidden="true"></a>
+        <h1>
+            Курсы валют
+        </h1>
+        <div class="breadcrumb noindex" aria-label="Breadcrumb" role="navigation">
+            <span>
+                <span>
+                    <a href="/ru">Главная страница </a>
+                </span>
+                <span></span>
+                <span>
+                    Курсы валют
+                </span>
+            </span>
+        </div>
+        
+<div class="share-wrap noindex">
+    <a href="javascript:;" class="oval-btn icon-share">
+        <span class="sr-only">Sayfayı Sosyal Ağlarda Paylaş</span>
+    </a>
+    <div class="animate">
+        <div id="animatesub" style="">
+        </div>
+    </div>
+    <div class="share-box">
+        <span>Делиться</span>
+        <div class="pull-right">
+            <a href="javascript:;" class="icon-sm-facebook fbk1" style="display: none;">
+                <span class="sr-only">В фейсбуке</span>
+            </a>
+            <a href="javascript:;" class="icon-sm-twitter twt1" style="display: none;">
+                <span class="sr-only">В твиттере</span>
+            </a>
+            <a href="javascript:;" class="icon-sm-telegram tlg1" style="display: none;">
+                <span class="sr-only">В Telegramda</span>
+            </a>
+            <a href="javascript:;" class="icon-sm-linkedin lnk1" style="display: none;">
+                <span class="sr-only">OnLinkedin</span>
+            </a>
+            <div class="clearfix"></div>
+        </div>
+    </div>
+</div>
+
+
+
+    </div>
+
+    <div class="sub-page-container" id="ContentSection">
+        <div class="row">
+            <div class="sub-page-content col-xs-12">
+                <div class="row">
+                    <div class="col-xs-12">
+                        <p>
+                            <b>Курсы валют</b>
+                        </p>
+
+                        <div class="table -currency-list">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th></th>
+                                        <th>Покупка </th>
+                                        <th>Продажа</th>
+                                        <th>MB Kursi</th>
+                                        <th>ATM Kursi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="currency-list-all"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--sub-page-content end-->
+        </div>
+    </div>
+</section>
+
+
+
+    
+<footer class="section fp-auto-height" id="footer" aria-label="Alt Bilgi">
+    <div class="footer-container noindex">
+        <div class="footer-top">
+            <div class="footer-links visible-xs">
+                <div class="select-box icon-arrow-down">
+                    <select class="default" aria-invalid="false" onchange="redirect_blank(this.value)">
+                        <option value="-1">Зираат Финанс  Групп</option>
+                            <option value="https://www.ziraatbank.com.tr/en/our-bank/about-us/ziraat-finans-group/domestic-subsidiaries">Отечественные компании</option>
+                            <option value="https://www.ziraatbank.com.tr/en/our-bank/about-us/ziraat-finans-group/subsidiaries-abroad-overseas-branches-and-representative-offices">Иностранные дочерние банки</option>
+                            <option value="https://www.ziraatbank.com.tr/en/our-bank/about-us/ziraat-finans-group/subsidiaries-abroad-overseas-branches-and-representative-offices">Зарубежные филиалы и представительства</option>
+                    </select>
+                </div>
+                <div class="select-box icon-arrow-down">
+                    
+    <select class="default" aria-invalid="false" onchange="location = this.value;">
+        <option value="/ru/news">Объявления</option>
+            <option value="/ru/social-insurance-&#x2014;-additional-protection-for-citizens-">Социальное страхование &#x2014; дополнительная защита для граждан!</option>
+            <option value="/ru/uz-qr">UzQR</option>
+            <option value="/ru/tysnews">Институт Yunus Emre принимает оплату за экзамен по турецкому языку. </option>
+            <option value="/ru/turkiyaning-anadolu-universitetida-ta&#x2019;lim-oladigan-o&#x2018;zbekistonlik-talabalar-joriy-yilning-30-martga-qadar-ro-yxatdan-o-tish-to&#x2018;lovlarini-chegirmali-ravishda-bankimizda-amalga-oshirishlari-mumkin-"> В период до 30 марта текущего года студенты из Узбекистана обучающиеся в турецком университете Anadolu, могут оплачивать регистрационный платеж со скидкой в нашем банке.</option>
+            <option value="/ru/starting-from-april-1--2026--the-following-types-of-payments-will-be-made-exclusively-in-cashless-form-using-bank-cards-and-electronic-payment-systems-">С 1 апреля 2026 года следующие виды платежей осуществляются исключительно в безналичной форме &#x2014; с использованием банковских карт и электронных платёжных систем:</option>
+    </select>
+
+                </div>
+                <div class="select-box icon-arrow-down">
+                    
+    <select class="default" aria-invalid="false" onchange="location = this.value;">
+        <option>Полезные Ссылки</option>
+            <option value="/ru/state-symbols">Государственная символика</option>
+            <option value="/ru/anket-yur">Вопросник для юридических лиц</option>
+            <option value="/ru/omonatlarni-kafolatlash-agentligi">Omonatlarni Kafolatlash Agentligi</option>
+            <option value="/ru/privacy-policy">Политика конфиденциальности</option>
+            <option value="/ru/questionnaire-for-individuals">Вопросник для физических лиц</option>
+            <option value="/ru/about-bank">О Банке </option>
+            <option value="/ru/faq">FAQ</option>
+            <option value="/ru/sitemap">Карта сайта</option>
+    </select>
+
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <ul>
+                    <li role="region" aria-labelledby="financegroup" class="zfg-link link-item">
+                        <input type="checkbox" id="css_action_finance" />
+                        <h2 id="financegroup">
+                            <label for="css_action_finance"></label>
+                            <span></span>Зираат Финанс <br /> Групп
+                        </h2>
+                        <ul class="link-list" aria-hidden="true">
+                            <li class="link-list-container">
+                                <ul class="link-list-container-list">
+                                        <li>
+                                            <a href="https://www.ziraatbank.com.tr/en/our-bank/about-us/ziraat-finans-group/domestic-subsidiaries" target="_blank" tabindex="0">Отечественные компании</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.ziraatbank.com.tr/en/our-bank/about-us/ziraat-finans-group/subsidiaries-abroad-overseas-branches-and-representative-offices" target="_blank">Иностранные дочерние банки</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.ziraatbank.com.tr/en/our-bank/about-us/ziraat-finans-group/subsidiaries-abroad-overseas-branches-and-representative-offices" target="_blank">Зарубежные филиалы и представительства</a>
+                                        </li>
+                                </ul>
+                            </li>
+
+
+                        </ul>
+                    </li>
+                    
+    <li role="region" aria-labelledby="announcements" class="link-item">
+        <h2 id="announcements">
+            <a href="/ru/news">Объявления</a>
+            
+            <span>
+                <i class="prev icon-left-arrow"></i>
+                <i class="next icon-right-arrow"></i>
+            </span>
+        </h2>
+        <div class="announcements-box link-list">
+                <div class="item">
+                    <a href="/ru/social-insurance-&#x2014;-additional-protection-for-citizens-">Социальное страхование &#x2014; дополнительная защита для граждан!</a>
+                </div>
+                <div class="item">
+                    <a href="/ru/uz-qr">UzQR</a>
+                </div>
+                <div class="item">
+                    <a href="/ru/tysnews">Институт Yunus Emre принимает оплату за экзамен по турецкому языку. </a>
+                </div>
+                <div class="item">
+                    <a href="/ru/turkiyaning-anadolu-universitetida-ta&#x2019;lim-oladigan-o&#x2018;zbekistonlik-talabalar-joriy-yilning-30-martga-qadar-ro-yxatdan-o-tish-to&#x2018;lovlarini-chegirmali-ravishda-bankimizda-amalga-oshirishlari-mumkin-"> В период до 30 марта текущего года студенты из Узбекистана обучающиеся в турецком университете Anadolu, могут оплачивать регистрационный платеж со скидкой в нашем банке.</a>
+                </div>
+                <div class="item">
+                    <a href="/ru/starting-from-april-1--2026--the-following-types-of-payments-will-be-made-exclusively-in-cashless-form-using-bank-cards-and-electronic-payment-systems-">С 1 апреля 2026 года следующие виды платежей осуществляются исключительно в безналичной форме &#x2014; с использованием банковских карт и электронных платёжных систем:</a>
+                </div>
+        </div>
+    </li>
+
+                    
+    <li role="region" aria-labelledby="valuablelinks" class="link-item">
+        <h2 id="valuablelinks">Полезные Ссылки</h2>
+        <ul class="link-list">
+                <li>
+                    <a href="/ru/about-bank">О Банке </a>
+                </li>
+                <li>
+                    <a href="/ru/questionnaire-for-individuals">Вопросник для физических лиц</a>
+                </li>
+                <li>
+                    <a href="/ru/anket-yur">Вопросник для юридических лиц</a>
+                </li>
+                <li>
+                    <a href="/ru/state-symbols">Государственная символика</a>
+                </li>
+                <li>
+                    <a href="/ru/privacy-policy">Политика конфиденциальности</a>
+                </li>
+                <li>
+                    <a href="/ru/faq">FAQ</a>
+                </li>
+                <li>
+                    <a href="/ru/sitemap">Карта сайта</a>
+                </li>
+                <li>
+                    <a href="/ru/omonatlarni-kafolatlash-agentligi">Omonatlarni Kafolatlash Agentligi</a>
+                </li>
+        </ul>
+    </li>
+
+                </ul>
+                
+<ul>
+    <li role="region" aria-labelledby="contactus" class="link-item">
+        <h2 id="contactus">Свяжитесь с нами</h2>
+        <ul class="link-list">
+            <li>
+                <a href="/ru/contacts-and-details">Контакты и реквизиты</a>
+            </li>
+        </ul>
+            <div class="footer-social">
+                <h2>Подписывайтесь на нас</h2>
+                <div class="sm-box">
+                                        <a href="https://www.linkedin.com/company/ziraat-bank-uzbekistan&#xD;&#xA;" class="icon-sm-linkedin" target="_blank">
+                                            <span class="sr-only"></span>
+                                        </a>
+                                        <a href="https://instagram.com/ziraatbank_uzbekistan?igshid=Zjc2ZTc4Nzk=&#xD;&#xA;" class="icon-sm-instagram socialTelegram" target="_blank">
+                                            <span class="sr-only"></span>
+                                        </a>
+                                        <a href="https://t.me/ziraatbankuzbekistan&#xD;&#xA;" class="icon-sm-telegram" target="_blank">
+                                            <span class="sr-only"></span>
+                                        </a>
+                                        <a href="https://www.facebook.com/ziraatbank.uzbekistan&#xD;&#xA;" class="icon-sm-facebook" target="_blank">
+                                            <span class="sr-only"></span>
+                                        </a>
+                </div>
+            </div>
+            <div class="working-hours">
+                <div class="title">Часы работы контакт-центра</div>
+                <div class="hours">
+                    <div>Пн&#x2013;Пт: 09:00&#x2013;19:00</div>
+                    <div>Сб&#x2013;Вс: 10:00&#x2013;17:00</div>
+                </div>
+            </div>
+    </li>
+</ul>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="row">
+                <div class="col-sm-6">
+                    <h2 class="footer-heading">Оставайтесь в курсе последних событий</h2>
+                    <form id="form2" data-ajax="true" data-ajax-complete="contentCompleted" class="ebullettin-form-ctn" style="display:flex !important;" data-ajax-method="POST" action="/ru/contact/send" method="post">
+                        <div class="input">
+                            <input type="text" class="required only-email" name="txtEmail" placeholder="Введите Ваш E-mail" data-msg="Введите Ваш E-mail" id="txtEmail" autocomplete="off">
+                        </div>
+                        <div>
+                            <div class="map-form-item f-item" style="width: 150px;">
+                                <a href="javascript:;" data-relation-id="form2" data-mailinfo="mailInfo2" data-mail-subject="İletişim Formu" class="btn btn-red SendFormEbulletinFooter">Подписаться</a>
+                            </div>
+                        </div>
+                        <input type="hidden" id="hdnCaptchaToken" name="hdnCaptchaToken" value="" />
+                    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8GR11BnI2R1HocPotzBRNv5eiSeZttUaj3FqcVHZd9dhEkoV6Vy_Y87aIlFZ9k74en5-Dl7nUhPn0qkwhZQ_cgXGKU0PKeBD7YWPTUipjNC_T6RctvXUIJ6dXUDLswT1SC83WWVPDi8IgG5YlC_R8Uw" /></form>
+                    <div id="form2mailInfo" style="display:none;">
+                        <div class="form-result v2">
+                            <div class="icon-ok icon" id="mailIcon"></div>
+
+                            <div class="result-right">
+                                <div class="result-item">
+                                    <span>Ваше уведомление было рассмотрено. Спасибо что проявили интерес к нашему банку.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <h2 class="footer-heading">&nbsp;</h2>
+                    <div class="footer-right">
+                        <div class="customer-communication">
+                            <div class="cc-left">
+                                <i class="icon-musteri-iletisim"></i>
+                                <b>
+                                    99878  <br /> 150 <br /> 43 31
+                                </b>
+                            </div>
+                            <div class="cc-right">
+                                <b>Телефон доверия</b>
+                                <a>www.ziraatbank.uz</a>
+                            </div>
+                        </div>
+                        <div class="customer-communication">
+                            <div class="cc-left">
+                                <i class="icon-musteri-iletisim"></i>
+                                <b>
+                                    78 <br /> 147 <br /> 67 67
+                                </b>
+
+                            </div>
+                            <div class="cc-right">
+                                <b>Call Центр</b>
+                                <a>www.ziraatbank.uz</a>
+                            </div>
+                        </div>
+                        <div class="customer-communication">
+                            <div class="cc-left">
+                                <i class="icon-musteri-iletisim"></i>
+                                <b>
+                                    <br />
+                                    1293
+                                </b>
+
+                            </div>
+                            <div class="cc-right">
+                                <b>Call Центр</b>
+                                <a>www.ziraatbank.uz</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <br />
+            <span>
+                &copy; 2026 - T.C. Ziraat Bankası A.Ş. <br /><span style="font-size:.9em">Адрес: г.Ташкент, проспект Бунёдкор, 15АБВ Время работы: с 9:00 – 13:00 и с 14:00 – 17:00<br/><a href="https://www.ziraatbank.uz/Bankning_Yangi_Litsenziyasi_1.pdf" style="color:white;">Лицензия Центрального Банка Республики Узбекистан № 1 от 25 декабря 2021 года</a></span>
+                <span style="font-size:.8em">
+                    В случае обнаружения несоответствия в информации, представленной на разных языках, необходимо руководствоваться вариантом на государственном языке. При использовании материалов сайта ссылка на сайт https://www.ziraatbank.uz/ обязательна.
+                </span>
+            </span>
+
+        </div>
+    </div>
+</footer>
+
+
+<script>
+    function redirect_blank(url) {
+        var a = document.createElement('a');
+        a.target = "_blank";
+        a.href = url;
+        a.click();
+    }
+</script>
+
+    <script>
+        var _settings = {
+            protocol: 'http://',
+            originUrl: 'ziraatbank.uz',
+            language: 'ru',
+            creditType: 1,
+            currency: 'UZS',
+            translations: {
+                notfound: 'Не было результатов',
+                talebinizalinmistir: 'Ваше сообщение было отправлено успешно',
+                birsorunolustu: 'Была проблема. Пожалуйста, попробуйте снова',
+                talepNumaraniz: 'Ваш номер запроса :'
+            }
+        };
+
+
+
+    </script>
+
+    <script src="/dist/bundle.js?v=1.2"></script>
+
+    <script type="text/html" id="html-row-item">
+        <li style="padding-bottom:0px;">
+            <h2>##sembol##</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4">
+                    <h3>Покупка </h3><span>##alis##</span>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4">
+                    <h3>Продажа</h3><span>##satis##</span>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4">
+                    <h3>ЦБ курс</h3><span>##effectiveBuy##</span>
+                </div>
+            </div>
+        </li>
+    </script>
+    <script type="text/html" id="html-row-item-ex">
+        <li style="padding-bottom:0px;">
+            <h2>##sembol##</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4">
+                    <h3>Покупка </h3><span>##alis##</span>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4">
+                    <h3>Продажа</h3><span>##satis##</span>
+                </div>
+            </div>
+        </li>
+    </script>
+
+    <script type="text/html" id="html-row-item-ex-old">
+        <td>##effectiveSell##</td>
+    </script>
+
+    <script type="text/html" id="html-row-item-atm">
+        <td>##alis##</td>
+        <td>##difference##</td>
+    </script>
+
+    <script type="text/html" id="html-option">
+        <option value="##value">##name</option>
+    </script>
+
+    <script type="text/html" id="html-loanlist">
+        <div class="form-item select-box black col-xs-12">
+            <select id="krediler" data-collection="CreditID">##data</select>
+        </div>
+    </script>
+
+    <script type="text/html" id="html-creditdepositlist">
+        <div class="form-item select-box black col-xs-12 fi-depositlist d-none">
+            <select id="depositlist" data-collection="InitialPaymentID">
+                <option value="0">Dastlabki to'lov</option>
+                ##data
+            </select>
+        </div>
+    </script>
+
+    <script type="text/html" id="html-isstandart">
+        <div class="form-item select-box black col-xs-12">
+            <select id="IsStandart" data-collection="IsStandart">
+                <option value="1">стандарт</option>
+                <option value="0">аннуитет</option>
+            </select>
+        </div>
+    </script>
+    <script type="text/html" id="html-delayedmonth">
+        <div class="form-item select-box black col-xs-12">
+            <select id="DelayedMonth" data-collection="DelayedMonth">
+                <option value="0">Kreditning imtiyozli davri yo'q</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+            </select>
+        </div>
+
+
+    </script>
+    <script type="text/html" id="html-insurance">
+        <div class="form-item col-xs-12">
+            <div class="input-box">
+                <div class="form-sub-item col-xs-6">
+                    <label for="Insurance" title="Sug'urta to'lovi">Sug'urta to'lovi</label>
+                </div>
+                <div class="form-sub-item col-xs-6">
+                    <input type="tel" id="Insurance" data-collection="Insurance" value="" class="money only-number" maxlength="10" autocomplete="off" aria-invalid="false" style="margin-left:-8px" /><i>UZS</i>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/html" id="html-exper">
+        <div class="form-item col-xs-12">
+            <div class="input-box">
+                <div class="form-sub-item col-xs-6">
+                    <label for="Exper" title="Baholash to'lovi">Baholash to'lovi</label>
+                </div>
+                <div class="form-sub-item col-xs-6">
+                    <input type="tel" id="Exper" data-collection="Exper" value="" class="money only-number" maxlength="10" autocomplete="off" aria-invalid="false" style="margin-left:-8px" /><i>UZS</i>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/html" id="html-notary">
+        <div class="form-item col-xs-12">
+            <div class="input-box">
+                <div class="form-sub-item col-xs-6">
+                    <label for="Notary" title="Notarius to'lovi">Notarius to'lovi</label>
+                </div>
+                <div class="form-sub-item col-xs-6">
+                    <input type="tel" id="Notary" data-collection="Notary" value="" class="money only-number" maxlength="10" autocomplete="off" aria-invalid="false" style="margin-left:-8px" /><i>UZS</i>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/html" id="html-amount">
+        <div class="form-item col-xs-12">
+            <div class="input-box">
+                <div class="form-sub-item col-xs-6">
+                    <label for="kredi-tutari" title="Стоимость товара">Стоимость товара</label>
+                </div>
+                <div class="form-sub-item col-xs-6">
+                    <input type="tel" id="kredi-tutari" data-collection="Amount" value="##value" class="money only-number" maxlength="10" autocomplete="off" aria-invalid="false" style="margin-left:-8px" /><i>UZS</i>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/html" id="html-result">
+        <div class="form-item col-xs-12">
+            <div class="input-box">
+                <div class="form-sub-item col-xs-6">
+                    <label>Сумма кредита</label>
+                </div>
+                <div class="form-sub-item col-xs-6">
+                    <input type="tel" id="kredi-sonuc" value="##value" class="money only-number" style="margin-left:-8px" readonly /><i>UZS</i>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/html" id="html-paymentitem">
+        <label><input type="radio" name="paymentlist" value="##value" /> ##name</label>
+    </script>
+
+    <script type="text/html" id="html-payment">
+        <div class="form-item col-xs-12 -payment-f">
+            <div class="input-box">
+                <div class="form-sub-item col-xs-4">
+                    <label>Взнос</label>
+                </div>
+                <div class="form-sub-item col-xs-8">
+                    <div class="-input-list">##data</div>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/html" id="html-month">
+        <div class="form-item sc-box col-xs-12">
+            <div class="row">
+                <div class="col-md-6 col-sm-8 col-xs-12 hidden-xs">
+                    <div class="slider-calculation">
+                        <div class="slider-calculate slider-vade" id="slider-calculate"></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-sm-4 col-xs-12">
+                    <div class="input slider-month">
+                        <i>Месяц</i>
+                        <input type="tel" id="calc-vade" data-collection="Month" maxlength="3" value="##value" class="only-number" autocomplete="off" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/html" id="html-ratio">
+        <div class="form-item col-xs-12">
+            <div class="input-box">
+                <div class="form-sub-item col-xs-6">
+                    <label for="faiz-orani">Процентная ставка</label>
+                </div>
+                <div class="form-sub-item col-xs-6">
+                    <i>%</i><input type="tel" id="faiz-orani" data-collection="Rate" value="##ratio" class="money only-number" maxlength="10" autocomplete="off" aria-invalid="false" />
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/html" id="static">
+
+    </script>
+
+    
+    <script src="https://code.jquery.com/jquery-migrate-3.4.0.min.js" integrity="sha256-mBCu5+bVfYzOqpYyK4jm30ZxAZRomuErKEFJFIyrwvM=" crossorigin="anonymous"></script>
+
+    <script type="text/javascript">
+        $.ajax({
+            url: '/ru/home/socialmediashare',
+            type: 'GET',
+            cache: false,
+            data: {},
+            contentType: 'application/json; charset=utf-8',
+            dataType: "json",
+            success: function(data) {
+                if (data != undefined && data != null && Object.keys(data).length !== 0) {
+                    for (let i = 0; i < data.length; i++) {
+                        if (data[i] == "facebook") {
+                            document.getElementsByClassName("fbk1")[0].style.display = 'block';
+                        } else if (data[i] == "twitter") {
+                            document.getElementsByClassName("twt1")[0].style.display = 'block';
+
+                        } else if (data[i] == "telegram") {
+                            document.getElementsByClassName("tlg1")[0].style.display = 'block';
+
+                        } else if (data[i] == "linkedin") {
+                            document.getElementsByClassName("lnk1")[0].style.display = 'block';
+                        }
+                    }
+                }
+              else {
+                    document.getElementsByClassName("share-wrap")[0].style.display = 'none';
+                    console.log("SocialMedia list blank")
+                }
+            },
+            error: function(request, error) {
+                document.getElementsByClassName("share-wrap")[0].style.display = 'none';
+                console.log("SocialMedia error")
+            }
+        });
+    </script>
+
+</body>
+</html>

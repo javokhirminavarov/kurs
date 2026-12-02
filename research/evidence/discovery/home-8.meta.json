@@ -1,0 +1,14 @@
+{
+  "key": "home-8",
+  "url": "https://www.turonbank.uz/uz/",
+  "retrieval_started_at": "2026-12-01T14:31:51.738345+00:00",
+  "status": 200,
+  "final_url": "https://turonbank.uz/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:52 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "227b34268cc2ef85d0c5bbee01f6c445e89402a30e3085ce8e600238c85e7a80",
+  "bytes": 404,
+  "retrieved_at": "2026-12-01T14:31:52.388496+00:00"
+}

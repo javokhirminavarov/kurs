@@ -1,0 +1,14 @@
+{
+  "key": "rates-37",
+  "url": "https://mkbank.uz/uz/services/exchange-rates/",
+  "retrieval_started_at": "2026-12-01T14:34:50.539218+00:00",
+  "status": 200,
+  "final_url": "https://mkbank.uz/uz/services/exchange-rates/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:34:50 GMT",
+  "last_modified": "Tue, 01 Dec 2026 04:10:07 GMT",
+  "retry_after": null,
+  "sha256": "1fdeb8702cf60900bb4a4e89f578d2a6819d4f790cf501f7e96eb9426cdaaf45",
+  "bytes": 170530,
+  "retrieved_at": "2026-12-01T14:34:50.932287+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "equal": true,
+  "tables": {
+    "users": {
+      "count": 12,
+      "sha256": "52a7b9d4c32c681175b6a3f668e19dd2516a6f8cc7d57fbca2dae3ca054801e8"
+    },
+    "notification_preferences": {
+      "count": 12,
+      "sha256": "192b09125f2c910827c73023e054b8335f85c6919984983e4a465c840336298c"
+    },
+    "alert_rules": {
+      "count": 6,
+      "sha256": "48643ddcfab119a7850911b3774898a85c45d3c0a14a0a4ebe9af2e2804eae95"
+    },
+    "rule_save_receipts": {
+      "count": 9,
+      "sha256": "45938d417b3193f24cace411b2ddc341d60e79480b3280505ddae765102fb8a9"
+    }
+  }
+}

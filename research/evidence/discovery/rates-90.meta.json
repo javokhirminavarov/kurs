@@ -1,0 +1,14 @@
+{
+  "key": "rates-90",
+  "url": "https://www.apexbank.uz/about/exchange-rates/",
+  "retrieval_started_at": "2026-12-01T14:30:29.516013+00:00",
+  "status": 200,
+  "final_url": "https://www.apexbank.uz/about/exchange-rates/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:35 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "c0034927cc52118a79cd1b18a26277b0074caafab281d727b2cafb1eb9e3ca7a",
+  "bytes": 126128,
+  "retrieved_at": "2026-12-01T14:30:30.469597+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "robots-75",
+  "url": "https://www.infinbank.com/robots.txt",
+  "retrieval_started_at": "2026-12-01T14:31:52.523057+00:00",
+  "status": 200,
+  "final_url": "https://www.infinbank.com/robots.txt",
+  "content_type": "text/plain; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:52 GMT",
+  "last_modified": "Mon, 23 Sep 2024 13:27:17 GMT",
+  "retry_after": null,
+  "sha256": "787268aee12931ab9007654927343cfef6600906207f73ccf6a91a038f927864",
+  "bytes": 1706,
+  "retrieved_at": "2026-12-01T14:31:52.657018+00:00"
+}

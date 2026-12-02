@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-critters-container>
+
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-MRJ68QRF');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ETMXHG2Z25"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+    gtag('config', 'G-ETMXHG2Z25');
+  </script>
+
+  <meta charset="utf-8">
+  <title>HAYOTBANK</title>
+  <base href="/">
+  <meta http-equiv="x-ua-compatible" content="IE=edge">
+  <meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="application-name" content="HayotBank">
+  <meta name="description" content="Hayot Bank — цифровой банк, основанный на современных финансовых услугах">
+  <meta name="keywords" content="HayotBank, Хаётбанк, islom, ислам, финансы, цифровой банк, UZCARD, HUMO, карты, счета, депозит, deposit">
+  <meta property="og:site_name" content="HayotBank">
+  <meta property="og:url" content="https://hayotbank.uz">
+  <meta property="og:title" content="HayotBank">
+  <meta property="og:description" content="Цифровой банк, основанный на современных финансовых услугах">
+  <meta property="og:image" content="favicon-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="facebook-domain-verification" content="j2gwjm4hwrip4vfuoyv9ew52phx81v">
+  <link rel="icon" type="image/x-icon" href="/favicon-v2.ico">
+  <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="manifest" href="manifest.json">
+<style>@charset "UTF-8";:root{--blue: #007bff;--indigo: #6610f2;--purple: #6f42c1;--pink: #e83e8c;--red: #dc3545;--orange: #fd7e14;--yellow: #ffc107;--green: #28a745;--teal: #20c997;--cyan: #17a2b8;--white: #fff;--gray: #6c757d;--gray-dark: #343a40;--primary: #007bff;--secondary: #6c757d;--success: #28a745;--info: #17a2b8;--warning: #ffc107;--danger: #dc3545;--light: #f8f9fa;--dark: #343a40;--breakpoint-xs: 0;--breakpoint-sm: 576px;--breakpoint-md: 768px;--breakpoint-lg: 992px;--breakpoint-xl: 1200px;--font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";--font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}*,*:before,*:after{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(0,0,0,0)}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,Liberation Sans,sans-serif,"Apple Color Emoji","Segoe UI Emoji",Segoe UI Symbol,"Noto Color Emoji";font-size:1rem;font-weight:400;line-height:1.5;color:#212529;text-align:left;background-color:#fff}@media print{*,*:before,*:after{text-shadow:none!important;box-shadow:none!important}@page{size:a3}body{min-width:992px!important}}@font-face{font-family:Inter;src:url("./media/Inter-Thin-TXZZGRXP.woff2") format("woff2");font-weight:300}@font-face{font-family:Inter;src:url("./media/Inter-Regular-2BANKAO6.woff2") format("woff2");font-weight:400}@font-face{font-family:Inter;src:url("./media/Inter-Medium-VZ5NG7OL.woff2") format("woff2");font-weight:500}@font-face{font-family:Inter;src:url("./media/Inter-SemiBold-G3VSCC6W.woff2") format("woff2");font-weight:600}@font-face{font-family:Inter;src:url("./media/Inter-Bold-UFYCU36N.woff2") format("woff2");font-weight:700}@font-face{font-family:Inter;src:url("./media/Inter-ExtraBold-DFFH5KK7.woff2") format("woff2");font-weight:800}:root{--hb-primary: #02676C;--hb-primary-color-hover: #01484B;--hb-secondary-color: #FF7733;--hb-secondary-color-hover: #E56221;--hb-description-color: #7A7A7A;--hb-primary-text-color: #212121;--hb-letter-spacing: -.02em;--hb-border-radius: 10px;--hb-border-radius-lg: 20px;--hb-animation-delay: .2s;--hb-input-height: 55px;--hb-body-bg: #F3F2F2;font-size:62.5%}html{height:100vh}*{transition:width .5s}body{font-family:Inter,serif;font-size:1.6rem;height:100%;background-color:var(--hb-body-bg);color:var(--hb-primary-text-color)}*,:after,:before{box-sizing:border-box;font-family:Inter,serif;letter-spacing:var(--hb-letter-spacing)}@media only screen and (max-width: 992px){body{font-size:1.5rem}}
+</style><link rel="stylesheet" href="styles-3UFFFPNK.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles-3UFFFPNK.css"></noscript><link rel="modulepreload" href="chunk-QATMCYTW.js"><link rel="modulepreload" href="chunk-YKMDCCGJ.js"><link rel="modulepreload" href="chunk-6F73NZEE.js"><link rel="modulepreload" href="chunk-X24FHP6F.js"><link rel="modulepreload" href="chunk-H6COUO2A.js"><link rel="modulepreload" href="chunk-T3IVIR33.js"><link rel="modulepreload" href="chunk-5S53XQCE.js"><link rel="modulepreload" href="chunk-BTMHCBTO.js"><link rel="modulepreload" href="chunk-MXRW7BBJ.js"><link rel="modulepreload" href="chunk-XAZLOLJU.js"><link rel="modulepreload" href="chunk-LXS2DZEB.js"><link rel="modulepreload" href="chunk-JLKMHCQS.js"><link rel="modulepreload" href="chunk-FX3WUFHU.js"><link rel="modulepreload" href="chunk-CNTNPSGU.js"><link rel="modulepreload" href="chunk-FIKWDVTQ.js"><link rel="modulepreload" href="chunk-VOOQWQFF.js"><link rel="modulepreload" href="chunk-5KHC2CIB.js"><link rel="modulepreload" href="chunk-AR3URC4N.js"><link rel="modulepreload" href="chunk-YFMYZLKN.js"><link rel="modulepreload" href="chunk-5JR3QANE.js"><link rel="modulepreload" href="chunk-4GA54GX7.js"><link rel="modulepreload" href="chunk-J2UNXZKM.js"><link rel="modulepreload" href="chunk-TPZN7I75.js"><link rel="modulepreload" href="chunk-AAGPMSS4.js"><link rel="modulepreload" href="chunk-HVHCUCBJ.js"><link rel="modulepreload" href="chunk-6Y4N2PRH.js"><link rel="modulepreload" href="chunk-SBTLIDAT.js"><link rel="modulepreload" href="chunk-IGKOKKR6.js"><link rel="modulepreload" href="chunk-Y2Y23RWH.js"><link rel="modulepreload" href="chunk-U5IOTWQ3.js"><link rel="modulepreload" href="chunk-LQNJDELT.js"><link rel="modulepreload" href="chunk-S6E76LES.js"><link rel="modulepreload" href="chunk-BGZDGGFO.js"><link rel="modulepreload" href="chunk-POMABYJH.js"></head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MRJ68QRF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <app-root></app-root>
+
+<script src="polyfills-FFHMD2TL.js" type="module"></script><script src="main-5XUK7ZXL.js" type="module"></script></body>
+
+</html>

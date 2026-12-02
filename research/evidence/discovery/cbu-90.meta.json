@@ -1,0 +1,14 @@
+{
+  "key": "cbu-90",
+  "url": "https://www.apexbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:24.154134+00:00",
+  "status": 200,
+  "final_url": "https://www.apexbank.uz",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:30 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "ff37639f7d80c96e649c34ae3715d313a6fb385a27e8f889697a5445d4e3f08a",
+  "bytes": 154127,
+  "retrieved_at": "2026-12-01T14:29:24.815946+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "branches-79",
+  "url": "https://www.aab.uz/uz/branches/",
+  "retrieval_started_at": "2026-12-01T14:30:32.162435+00:00",
+  "status": 200,
+  "final_url": "https://www.aab.uz/uz/branches/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:32 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "2c1a189ede23df6f5c5ce1f479931bf89190f2670a3424e410d5efcfac1e4268",
+  "bytes": 278551,
+  "retrieved_at": "2026-12-01T14:30:32.895785+00:00"
+}

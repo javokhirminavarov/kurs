@@ -1,0 +1,14 @@
+{
+  "key": "robots-81",
+  "url": "https://ofb.uz/robots.txt",
+  "retrieval_started_at": "2026-12-01T14:31:52.658030+00:00",
+  "status": 200,
+  "final_url": "https://ofb.uz/robots.txt",
+  "content_type": "text/plain; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:52 GMT",
+  "last_modified": "Thu, 23 Apr 2026 07:02:24 GMT",
+  "retry_after": null,
+  "sha256": "0eb79225f57cc461070773fd88f0e52f816f21025f289066f2f3c486b5928cb3",
+  "bytes": 59,
+  "retrieved_at": "2026-12-01T14:31:52.799082+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "cbu-78",
+  "url": "https://www.agrobank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:17.221913+00:00",
+  "status": 200,
+  "final_url": "https://agrobank.uz/uz/person",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:19 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "ca5c582b4141e4f986fceae8e1553734f3ed12b6f3d3d61a9f53d8ed170ee257",
+  "bytes": 10894,
+  "retrieved_at": "2026-12-01T14:29:19.762016+00:00"
+}

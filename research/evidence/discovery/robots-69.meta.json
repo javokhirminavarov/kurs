@@ -1,0 +1,14 @@
+{
+  "key": "robots-69",
+  "url": "https://kapitalbank.uz/robots.txt",
+  "retrieval_started_at": "2026-12-01T14:31:52.800081+00:00",
+  "status": 200,
+  "final_url": "https://kapitalbank.uz/robots.txt",
+  "content_type": "text/plain; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:31:53 GMT",
+  "last_modified": "Tue, 01 Dec 2026 14:31:53 GMT",
+  "retry_after": null,
+  "sha256": "070c5f968ac1550c748eae0e19a9290397ac3534848e184d51153024e048a973",
+  "bytes": 71,
+  "retrieved_at": "2026-12-01T14:31:53.510642+00:00"
+}

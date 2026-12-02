@@ -1,0 +1,14 @@
+{
+  "key": "cbu-96",
+  "url": "https://www.tayanchbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:22.580682+00:00",
+  "status": 200,
+  "final_url": "https://www.tayanchbank.uz/uz",
+  "content_type": "text/html; charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:11 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "d890cdeafe3a3e3d88e8eaae34dd493c92342ed33106dfa32fa180cfb2349d39",
+  "bytes": 278874,
+  "retrieved_at": "2026-12-01T14:29:23.759022+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "rates-48",
+  "url": "https://aloqabank.uz/uz/services/exchange-rates/",
+  "retrieval_started_at": "2026-12-01T14:34:50.540211+00:00",
+  "status": 200,
+  "final_url": "https://aloqabank.uz/uz/services/exchange-rates/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:34:50 GMT",
+  "last_modified": "Tue, 01 Dec 2026 10:00:47 GMT",
+  "retry_after": null,
+  "sha256": "bfc257f7f9609fdd46ecccefdd6d171278d48c182bc28b84b8f59b9d4bfd35b0",
+  "bytes": 225725,
+  "retrieved_at": "2026-12-01T14:34:50.932287+00:00"
+}

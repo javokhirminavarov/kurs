@@ -1,0 +1,14 @@
+{
+  "key": "cbu-10",
+  "url": "https://www.ipakyulibank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:23.285801+00:00",
+  "status": 200,
+  "final_url": "https://ipakyulibank.uz/physical",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:25 GMT",
+  "last_modified": "Tue, 01 Dec 2026 14:24:57 GMT",
+  "retry_after": null,
+  "sha256": "4318b8bc6c869f441aa3a27c6ad21a98e2a85d4fe4eef0a66010b02131ad2409",
+  "bytes": 168919,
+  "retrieved_at": "2026-12-01T14:29:26.019426+00:00"
+}

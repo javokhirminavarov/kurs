@@ -1,0 +1,14 @@
+{
+  "key": "cbu-22",
+  "url": "https://www.nbu.uz",
+  "retrieval_started_at": "2026-12-01T14:29:16.202968+00:00",
+  "status": 200,
+  "final_url": "https://nbu.uz/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:19 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "29b9baefc7d9789f71eb0f73009d6748e721bf79d0b7a37ba34c3257b0e1b0b0",
+  "bytes": 473066,
+  "retrieved_at": "2026-12-01T14:29:20.136954+00:00"
+}

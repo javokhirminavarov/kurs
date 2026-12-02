@@ -1,0 +1,14 @@
+{
+  "key": "cbu-37",
+  "url": "https://www.mikrokreditbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:19.081081+00:00",
+  "status": 200,
+  "final_url": "https://www.mikrokreditbank.uz",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:20 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "3bca07b981bb69c613405daf6b95688fed938fbef22930db39bc54edbdf9c41b",
+  "bytes": 395,
+  "retrieved_at": "2026-12-01T14:29:20.080952+00:00"
+}

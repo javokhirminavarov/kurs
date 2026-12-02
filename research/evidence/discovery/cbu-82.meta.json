@@ -1,0 +1,14 @@
+{
+  "key": "cbu-82",
+  "url": "https://www.madadinvestbank.uz",
+  "retrieval_started_at": "2026-12-01T14:29:20.084952+00:00",
+  "status": 200,
+  "final_url": "https://www.madadinvestbank.uz",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:21 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "36135aec4524a6e00e54326df327b711a898439d959a361e6b157e1c15658afa",
+  "bytes": 68166,
+  "retrieved_at": "2026-12-01T14:29:22.477684+00:00"
+}

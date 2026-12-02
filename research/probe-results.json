@@ -1,0 +1,230 @@
+{
+  "cycles": [
+    {
+      "cycle": "cycle-1",
+      "start": "2026-12-01T14:33:42.398235+00:00",
+      "end": "2026-12-01T14:33:46.123623+00:00",
+      "reports": [
+        {
+          "source": "infinbank",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:33:42.617712+00:00",
+          "parsed": 6,
+          "valid": 4,
+          "quarantined": [
+            {
+              "currency": "RUB",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            },
+            {
+              "currency": "JPY",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            }
+          ]
+        },
+        {
+          "source": "ofb",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:33:43.959729+00:00",
+          "parsed": 6,
+          "valid": 4,
+          "quarantined": [
+            {
+              "currency": "JPY",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            },
+            {
+              "currency": "RUB",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            }
+          ]
+        },
+        {
+          "source": "kapitalbank",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:33:45.918728+00:00",
+          "parsed": 8,
+          "valid": 7,
+          "quarantined": [
+            {
+              "currency": "CNY",
+              "issues": [
+                "no_commercial_sides"
+              ]
+            }
+          ]
+        },
+        {
+          "source": "cbu",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:33:46.123623+00:00",
+          "parsed": 74,
+          "valid": 74,
+          "quarantined": []
+        }
+      ]
+    },
+    {
+      "cycle": "cycle-2",
+      "start": "2026-12-01T14:39:43.091753+00:00",
+      "end": "2026-12-01T14:39:46.981942+00:00",
+      "reports": [
+        {
+          "source": "infinbank",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:39:43.294235+00:00",
+          "parsed": 6,
+          "valid": 4,
+          "quarantined": [
+            {
+              "currency": "RUB",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            },
+            {
+              "currency": "JPY",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            }
+          ]
+        },
+        {
+          "source": "ofb",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:39:44.573656+00:00",
+          "parsed": 6,
+          "valid": 4,
+          "quarantined": [
+            {
+              "currency": "JPY",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            },
+            {
+              "currency": "RUB",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            }
+          ]
+        },
+        {
+          "source": "kapitalbank",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:39:46.749346+00:00",
+          "parsed": 8,
+          "valid": 7,
+          "quarantined": [
+            {
+              "currency": "CNY",
+              "issues": [
+                "no_commercial_sides"
+              ]
+            }
+          ]
+        },
+        {
+          "source": "cbu",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:39:46.981942+00:00",
+          "parsed": 74,
+          "valid": 74,
+          "quarantined": []
+        }
+      ]
+    },
+    {
+      "cycle": "cycle-3",
+      "start": "2026-12-01T14:45:48.234468+00:00",
+      "end": "2026-12-01T14:45:52.389072+00:00",
+      "reports": [
+        {
+          "source": "infinbank",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:45:48.446209+00:00",
+          "parsed": 6,
+          "valid": 4,
+          "quarantined": [
+            {
+              "currency": "RUB",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            },
+            {
+              "currency": "JPY",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            }
+          ]
+        },
+        {
+          "source": "ofb",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:45:50.043491+00:00",
+          "parsed": 6,
+          "valid": 4,
+          "quarantined": [
+            {
+              "currency": "JPY",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            },
+            {
+              "currency": "RUB",
+              "issues": [
+                "spread_over_25_percent_review"
+              ]
+            }
+          ]
+        },
+        {
+          "source": "kapitalbank",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:45:52.150269+00:00",
+          "parsed": 8,
+          "valid": 7,
+          "quarantined": [
+            {
+              "currency": "CNY",
+              "issues": [
+                "no_commercial_sides"
+              ]
+            }
+          ]
+        },
+        {
+          "source": "cbu",
+          "http_status": 200,
+          "retrieved_at": "2026-12-01T14:45:52.389072+00:00",
+          "parsed": 74,
+          "valid": 74,
+          "quarantined": []
+        }
+      ]
+    }
+  ],
+  "capture_hashes_verified": 97,
+  "normalized_observations": 282,
+  "valid_observations": 267,
+  "source_values_and_times_unchanged": {
+    "infinbank": true,
+    "ofb": true,
+    "kapitalbank": true,
+    "cbu": true
+  },
+  "window_seconds": 729.990837
+}

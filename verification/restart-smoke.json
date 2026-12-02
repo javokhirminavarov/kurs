@@ -1,0 +1,11 @@
+{
+  "database": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35228, 64-bit",
+  "ready": {
+    "status": "ready",
+    "migration": "003_snapshot_seals.sql"
+  },
+  "restart_preserved_snapshot": "7cdf2bce-eb7a-48e5-aba1-9275b5544dc7",
+  "observations": 285,
+  "branches": 88,
+  "public_winners": []
+}

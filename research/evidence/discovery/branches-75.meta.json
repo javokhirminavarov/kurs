@@ -1,0 +1,14 @@
+{
+  "key": "branches-75",
+  "url": "https://www.infinbank.com/uz/private/exchange_offices/",
+  "retrieval_started_at": "2026-12-01T14:30:32.105031+00:00",
+  "status": 200,
+  "final_url": "https://www.infinbank.com/uz/private/exchange_offices/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:32 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "ce1983d41cbc0bbc3b1db54211c111a4f66ba73e384fb3dffa3585e038acc7db",
+  "bytes": 75050,
+  "retrieved_at": "2026-12-01T14:30:32.318342+00:00"
+}

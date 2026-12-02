@@ -1,0 +1,14 @@
+{
+  "key": "rates-64",
+  "url": "https://hamkorbank.uz/exchange-rate/",
+  "retrieval_started_at": "2026-12-01T14:30:30.958163+00:00",
+  "status": 200,
+  "final_url": "https://hamkorbank.uz/exchange-rate/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:30:31 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "403575ab2169c70adbe712e71a84e11d4d7be1460dd63eda8cf65eb97db1b429",
+  "bytes": 180235,
+  "retrieved_at": "2026-12-01T14:30:32.120024+00:00"
+}

@@ -1,0 +1,1197 @@
+{
+  "ready": {
+    "status": "ready",
+    "migration": "003_snapshot_seals.sql"
+  },
+  "public": {
+    "snapshot_id": "059e63b6-6f7a-479c-a638-6e3d394ba9ed",
+    "calculated_at": "2026-12-02T07:46:55.124036+00:00",
+    "policy_version": "core-v1",
+    "data_kind": "public",
+    "amount": "100.25",
+    "currency": "USD",
+    "direction": "Sotaman",
+    "winner_description": "Best among eligible covered banks",
+    "offers": [],
+    "best_bank_ids": [],
+    "coverage": {
+      "eligible_banks": 0,
+      "covered_sources": 3,
+      "excluded": [
+        {
+          "source_id": "infinbank",
+          "observation_id": 189,
+          "reasons": [
+            "distribution_ineligible",
+            "expired",
+            "geography_unapproved",
+            "product_unapproved",
+            "unit_unapproved"
+          ],
+          "bank_id": "cbu-75",
+          "bank_name": "Chet el kapitali ishtirokidagi “Invest Finance Bank” aksiyadorlik tijorat banki",
+          "source": {
+            "source_time": null,
+            "source_time_precision": null,
+            "source_timezone": null,
+            "source_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+            "expires_at": "2026-12-01T15:05:48.446209+00:00",
+            "checked_at": "2026-12-01T14:45:48.446209+00:00"
+          }
+        },
+        {
+          "source_id": "kapitalbank",
+          "observation_id": 206,
+          "reasons": [
+            "distribution_ineligible",
+            "effective_timezone_unresolved",
+            "expired",
+            "geography_unapproved",
+            "product_unapproved",
+            "unit_unapproved"
+          ],
+          "bank_id": "cbu-69",
+          "bank_name": "\"Kapitalbank\" aksiyadorlik- tijorat banki",
+          "source": {
+            "source_time": "2026-12-01T19:30:00",
+            "source_time_precision": "datetime_without_offset",
+            "source_timezone": null,
+            "source_url": "https://kapitalbank.uz/personal/exchange-rate",
+            "expires_at": "2026-12-01T15:00:52.150269+00:00",
+            "checked_at": "2026-12-01T14:45:52.150269+00:00"
+          }
+        },
+        {
+          "source_id": "ofb",
+          "observation_id": 195,
+          "reasons": [
+            "distribution_ineligible",
+            "expired",
+            "geography_unapproved",
+            "product_unapproved",
+            "source_date_stale",
+            "unit_unapproved"
+          ],
+          "bank_id": "cbu-81",
+          "bank_name": "\"Orient Finans\" Xususiy aksiyadorlik tijorat banki",
+          "source": {
+            "source_time": "01.12.2026",
+            "source_time_precision": "effective_date",
+            "source_timezone": null,
+            "source_url": "https://ofb.uz/kursy-valyut",
+            "expires_at": "2026-12-01T15:15:50.043491+00:00",
+            "checked_at": "2026-12-01T14:45:50.043491+00:00"
+          }
+        }
+      ]
+    },
+    "freshness": {
+      "checked_at_label": "Source checked at; not bank update time",
+      "next_expiry": null
+    },
+    "snapshot_created_at": "2026-12-02T04:59:24.654113+00:00",
+    "source_health": {
+      "failed_sources": []
+    }
+  },
+  "synthetic": {
+    "snapshot_id": "c8837724-0379-4265-a4c4-11ed65c94e05",
+    "calculated_at": "2026-12-02T07:46:55.188251+00:00",
+    "policy_version": "core-v1",
+    "data_kind": "synthetic",
+    "amount": "100.25",
+    "currency": "USD",
+    "direction": "Sotaman",
+    "winner_description": "Best among eligible covered banks",
+    "offers": [
+      {
+        "bank_id": "synthetic-b",
+        "source_id": "synthetic-b",
+        "observation_id": 287,
+        "rate": "12050",
+        "total_uzs": "1208012.50",
+        "display_total_uzs": "1208012.50",
+        "checked_at": "2026-12-02T07:34:57.208889+00:00",
+        "expires_at": "2026-12-02T07:49:57.208889+00:00",
+        "source_time": null,
+        "source_time_precision": null,
+        "source_timezone": null,
+        "source_url": "https://example.invalid/synthetic-b",
+        "review_flags": [],
+        "age_seconds": 717,
+        "is_best": true,
+        "difference_uzs": "0.00",
+        "display_difference_uzs": "0.00",
+        "bank_name": "SYNTHETIC demonstration bank b"
+      },
+      {
+        "bank_id": "synthetic-c",
+        "source_id": "synthetic-c",
+        "observation_id": 288,
+        "rate": "12050",
+        "total_uzs": "1208012.50",
+        "display_total_uzs": "1208012.50",
+        "checked_at": "2026-12-02T07:34:57.365306+00:00",
+        "expires_at": "2026-12-02T07:49:57.365306+00:00",
+        "source_time": null,
+        "source_time_precision": null,
+        "source_timezone": null,
+        "source_url": "https://example.invalid/synthetic-c",
+        "review_flags": [],
+        "age_seconds": 717,
+        "is_best": true,
+        "difference_uzs": "0.00",
+        "display_difference_uzs": "0.00",
+        "bank_name": "SYNTHETIC demonstration bank c"
+      },
+      {
+        "bank_id": "synthetic-a",
+        "source_id": "synthetic-a",
+        "observation_id": 286,
+        "rate": "12000",
+        "total_uzs": "1203000.00",
+        "display_total_uzs": "1203000.00",
+        "checked_at": "2026-12-02T07:34:57.140187+00:00",
+        "expires_at": "2026-12-02T07:49:57.140187+00:00",
+        "source_time": null,
+        "source_time_precision": null,
+        "source_timezone": null,
+        "source_url": "https://example.invalid/synthetic-a",
+        "review_flags": [],
+        "age_seconds": 718,
+        "is_best": false,
+        "difference_uzs": "5012.50",
+        "display_difference_uzs": "5012.50",
+        "bank_name": "SYNTHETIC demonstration bank a"
+      }
+    ],
+    "best_bank_ids": [
+      "synthetic-b",
+      "synthetic-c"
+    ],
+    "coverage": {
+      "eligible_banks": 3,
+      "covered_sources": 3,
+      "excluded": []
+    },
+    "freshness": {
+      "checked_at_label": "Source checked at; not bank update time",
+      "next_expiry": "2026-12-02T07:49:57.140187+00:00"
+    },
+    "snapshot_created_at": "2026-12-02T07:34:57.422155+00:00",
+    "source_health": {
+      "failed_sources": []
+    }
+  },
+  "currencies": {
+    "snapshot_id": "059e63b6-6f7a-479c-a638-6e3d394ba9ed",
+    "calculated_at": "2026-12-02T07:46:55.357474+00:00",
+    "currencies": [
+      {
+        "currency": "CHF",
+        "Sotaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 194,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 204,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 198,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        },
+        "Sotib olaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 194,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 204,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 198,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "currency": "CNY",
+        "Sotaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "reasons": [
+                "currency_unavailable"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 208,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "side_unavailable",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "reasons": [
+                "currency_unavailable"
+              ]
+            }
+          ]
+        },
+        "Sotib olaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "reasons": [
+                "currency_unavailable"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 208,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "side_unavailable",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "reasons": [
+                "currency_unavailable"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "currency": "EUR",
+        "Sotaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 190,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 207,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 196,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        },
+        "Sotib olaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 190,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 207,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 196,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "currency": "GBP",
+        "Sotaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 191,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 205,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 197,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        },
+        "Sotib olaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 191,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 205,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 197,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "currency": "JPY",
+        "Sotaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 193,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 201,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 199,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        },
+        "Sotib olaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 193,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 201,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 199,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "currency": "KZT",
+        "Sotaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "reasons": [
+                "currency_unavailable"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 202,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "reasons": [
+                "currency_unavailable"
+              ]
+            }
+          ]
+        },
+        "Sotib olaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "reasons": [
+                "currency_unavailable"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 202,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "reasons": [
+                "currency_unavailable"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "currency": "RUB",
+        "Sotaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 192,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 203,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 200,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        },
+        "Sotib olaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 192,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 203,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 200,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "review_hold",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "currency": "USD",
+        "Sotaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 189,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 206,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 195,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        },
+        "Sotib olaman": {
+          "eligible_banks": 0,
+          "covered_sources": 3,
+          "excluded": [
+            {
+              "source_id": "infinbank",
+              "observation_id": 189,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "kapitalbank",
+              "observation_id": 206,
+              "reasons": [
+                "distribution_ineligible",
+                "effective_timezone_unresolved",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "unit_unapproved"
+              ]
+            },
+            {
+              "source_id": "ofb",
+              "observation_id": 195,
+              "reasons": [
+                "distribution_ineligible",
+                "expired",
+                "geography_unapproved",
+                "product_unapproved",
+                "source_date_stale",
+                "unit_unapproved"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sources": {
+    "calculated_at": "2026-12-02T07:46:55.390204+00:00",
+    "sources": [
+      {
+        "id": "cbu",
+        "bank_id": null,
+        "url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+        "kind": "reference",
+        "synthetic": false,
+        "active_policy_id": 4,
+        "last_attempt": "2026-12-02T04:59:23.520189+00:00",
+        "last_http_success": "2026-12-01T14:45:52.389072+00:00",
+        "last_parse_success": "2026-12-01T14:45:52.389072+00:00",
+        "last_rate_change": null,
+        "last_source_time": "01.12.2026",
+        "failure_reason": null,
+        "quarantine_reasons": [],
+        "suspended": false,
+        "next_allowed_at": null,
+        "policy_version": "initial-v1",
+        "decision_reason": "Research evidence; unresolved public/product/unit/scope decisions. CBU reference separate.",
+        "rules": {
+          "kind": "reference",
+          "product": "retail_exchange_office",
+          "geography": "bank_publication",
+          "ttl_seconds": 21600,
+          "distribution": "reference_only",
+          "hold_reviews": true,
+          "poll_seconds": 3600,
+          "calendar_zone": "Asia/Tashkent",
+          "unit_approved": false,
+          "product_approved": false,
+          "geography_approved": false,
+          "calendar_zone_basis": "comparison calendar policy, not verified source timestamp timezone",
+          "require_current_date": false
+        },
+        "checks": 3,
+        "failed_checks": 0,
+        "observed_price_states": 1,
+        "collection_stale": true
+      },
+      {
+        "id": "infinbank",
+        "bank_id": "cbu-75",
+        "url": "https://www.infinbank.com/uz/private/exchange-rates/",
+        "kind": "commercial",
+        "synthetic": false,
+        "active_policy_id": 1,
+        "last_attempt": "2026-12-02T04:59:23.181068+00:00",
+        "last_http_success": "2026-12-01T14:45:48.446209+00:00",
+        "last_parse_success": "2026-12-01T14:45:48.446209+00:00",
+        "last_rate_change": null,
+        "last_source_time": null,
+        "failure_reason": null,
+        "quarantine_reasons": [
+          {
+            "currency": "RUB",
+            "review_flags": [
+              "spread_over_25_percent_review"
+            ],
+            "numeric_issues": []
+          },
+          {
+            "currency": "JPY",
+            "review_flags": [
+              "spread_over_25_percent_review"
+            ],
+            "numeric_issues": []
+          }
+        ],
+        "suspended": false,
+        "next_allowed_at": null,
+        "policy_version": "initial-v1",
+        "decision_reason": "Research evidence; unresolved public/product/unit/scope decisions. CBU reference separate.",
+        "rules": {
+          "kind": "commercial",
+          "product": "retail_exchange_office",
+          "geography": "bank_publication",
+          "ttl_seconds": 1200,
+          "distribution": "research_only",
+          "hold_reviews": true,
+          "poll_seconds": 600,
+          "calendar_zone": "Asia/Tashkent",
+          "unit_approved": false,
+          "product_approved": false,
+          "geography_approved": false,
+          "calendar_zone_basis": "comparison calendar policy, not verified source timestamp timezone",
+          "require_current_date": false
+        },
+        "checks": 3,
+        "failed_checks": 0,
+        "observed_price_states": 1,
+        "collection_stale": true
+      },
+      {
+        "id": "kapitalbank",
+        "bank_id": "cbu-69",
+        "url": "https://kapitalbank.uz/personal/exchange-rate",
+        "kind": "commercial",
+        "synthetic": false,
+        "active_policy_id": 3,
+        "last_attempt": "2026-12-02T04:59:23.428887+00:00",
+        "last_http_success": "2026-12-01T14:45:52.150269+00:00",
+        "last_parse_success": "2026-12-01T14:45:52.150269+00:00",
+        "last_rate_change": null,
+        "last_source_time": "2026-12-01T19:30:00",
+        "failure_reason": null,
+        "quarantine_reasons": [
+          {
+            "currency": "CNY",
+            "review_flags": [
+              "no_available_sides"
+            ],
+            "numeric_issues": []
+          }
+        ],
+        "suspended": false,
+        "next_allowed_at": null,
+        "policy_version": "initial-v1",
+        "decision_reason": "Research evidence; unresolved public/product/unit/scope decisions. CBU reference separate.",
+        "rules": {
+          "kind": "commercial",
+          "product": "retail_exchange_office",
+          "geography": "bank_publication",
+          "ttl_seconds": 900,
+          "distribution": "research_only",
+          "hold_reviews": true,
+          "poll_seconds": 300,
+          "calendar_zone": "Asia/Tashkent",
+          "unit_approved": false,
+          "product_approved": false,
+          "geography_approved": false,
+          "calendar_zone_basis": "comparison calendar policy, not verified source timestamp timezone",
+          "require_current_date": false
+        },
+        "checks": 3,
+        "failed_checks": 0,
+        "observed_price_states": 1,
+        "collection_stale": true
+      },
+      {
+        "id": "ofb",
+        "bank_id": "cbu-81",
+        "url": "https://ofb.uz/kursy-valyut",
+        "kind": "commercial",
+        "synthetic": false,
+        "active_policy_id": 2,
+        "last_attempt": "2026-12-02T04:59:23.326387+00:00",
+        "last_http_success": "2026-12-01T14:45:50.043491+00:00",
+        "last_parse_success": "2026-12-01T14:45:50.043491+00:00",
+        "last_rate_change": null,
+        "last_source_time": "01.12.2026",
+        "failure_reason": null,
+        "quarantine_reasons": [
+          {
+            "currency": "JPY",
+            "review_flags": [
+              "spread_over_25_percent_review"
+            ],
+            "numeric_issues": []
+          },
+          {
+            "currency": "RUB",
+            "review_flags": [
+              "spread_over_25_percent_review"
+            ],
+            "numeric_issues": []
+          }
+        ],
+        "suspended": false,
+        "next_allowed_at": null,
+        "policy_version": "initial-v1",
+        "decision_reason": "Research evidence; unresolved public/product/unit/scope decisions. CBU reference separate.",
+        "rules": {
+          "kind": "commercial",
+          "product": "retail_exchange_office",
+          "geography": "bank_publication",
+          "ttl_seconds": 1800,
+          "distribution": "research_only",
+          "hold_reviews": true,
+          "poll_seconds": 600,
+          "calendar_zone": "Asia/Tashkent",
+          "unit_approved": false,
+          "product_approved": false,
+          "geography_approved": false,
+          "calendar_zone_basis": "comparison calendar policy, not verified source timestamp timezone",
+          "require_current_date": true
+        },
+        "checks": 3,
+        "failed_checks": 0,
+        "observed_price_states": 1,
+        "collection_stale": true
+      },
+      {
+        "id": "synthetic-a",
+        "bank_id": "synthetic-a",
+        "url": "https://example.invalid/synthetic-a",
+        "kind": "commercial",
+        "synthetic": true,
+        "active_policy_id": 13,
+        "last_attempt": "2026-12-02T07:34:57.140187+00:00",
+        "last_http_success": "2026-12-02T07:34:57.140187+00:00",
+        "last_parse_success": "2026-12-02T07:34:57.140187+00:00",
+        "last_rate_change": null,
+        "last_source_time": null,
+        "failure_reason": null,
+        "quarantine_reasons": [],
+        "suspended": false,
+        "next_allowed_at": null,
+        "policy_version": "initial-v1",
+        "decision_reason": "Synthetic demonstration only",
+        "rules": {
+          "kind": "commercial",
+          "product": "retail_exchange_office",
+          "geography": "bank_publication",
+          "ttl_seconds": 900,
+          "distribution": "synthetic_only",
+          "hold_reviews": true,
+          "poll_seconds": 300,
+          "calendar_zone": "Asia/Tashkent",
+          "unit_approved": true,
+          "product_approved": true,
+          "geography_approved": true,
+          "calendar_zone_basis": "comparison calendar policy, not verified source timestamp timezone",
+          "require_current_date": false
+        },
+        "checks": 2,
+        "failed_checks": 0,
+        "observed_price_states": 1,
+        "collection_stale": false
+      },
+      {
+        "id": "synthetic-b",
+        "bank_id": "synthetic-b",
+        "url": "https://example.invalid/synthetic-b",
+        "kind": "commercial",
+        "synthetic": true,
+        "active_policy_id": 14,
+        "last_attempt": "2026-12-02T07:34:57.208889+00:00",
+        "last_http_success": "2026-12-02T07:34:57.208889+00:00",
+        "last_parse_success": "2026-12-02T07:34:57.208889+00:00",
+        "last_rate_change": null,
+        "last_source_time": null,
+        "failure_reason": null,
+        "quarantine_reasons": [],
+        "suspended": false,
+        "next_allowed_at": null,
+        "policy_version": "initial-v1",
+        "decision_reason": "Synthetic demonstration only",
+        "rules": {
+          "kind": "commercial",
+          "product": "retail_exchange_office",
+          "geography": "bank_publication",
+          "ttl_seconds": 900,
+          "distribution": "synthetic_only",
+          "hold_reviews": true,
+          "poll_seconds": 300,
+          "calendar_zone": "Asia/Tashkent",
+          "unit_approved": true,
+          "product_approved": true,
+          "geography_approved": true,
+          "calendar_zone_basis": "comparison calendar policy, not verified source timestamp timezone",
+          "require_current_date": false
+        },
+        "checks": 2,
+        "failed_checks": 0,
+        "observed_price_states": 1,
+        "collection_stale": false
+      },
+      {
+        "id": "synthetic-c",
+        "bank_id": "synthetic-c",
+        "url": "https://example.invalid/synthetic-c",
+        "kind": "commercial",
+        "synthetic": true,
+        "active_policy_id": 15,
+        "last_attempt": "2026-12-02T07:34:57.365306+00:00",
+        "last_http_success": "2026-12-02T07:34:57.365306+00:00",
+        "last_parse_success": "2026-12-02T07:34:57.365306+00:00",
+        "last_rate_change": null,
+        "last_source_time": null,
+        "failure_reason": null,
+        "quarantine_reasons": [],
+        "suspended": false,
+        "next_allowed_at": null,
+        "policy_version": "initial-v1",
+        "decision_reason": "Synthetic demonstration only",
+        "rules": {
+          "kind": "commercial",
+          "product": "retail_exchange_office",
+          "geography": "bank_publication",
+          "ttl_seconds": 900,
+          "distribution": "synthetic_only",
+          "hold_reviews": true,
+          "poll_seconds": 300,
+          "calendar_zone": "Asia/Tashkent",
+          "unit_approved": true,
+          "product_approved": true,
+          "geography_approved": true,
+          "calendar_zone_basis": "comparison calendar policy, not verified source timestamp timezone",
+          "require_current_date": false
+        },
+        "checks": 2,
+        "failed_checks": 0,
+        "observed_price_states": 1,
+        "collection_stale": false
+      }
+    ]
+  },
+  "references": {
+    "kind": "reference",
+    "source": "CBU",
+    "calculated_at": "2026-12-02T07:46:55.431903+00:00",
+    "collection_stale": true,
+    "reference_date_note": "Official effective date, not an intraday bank update; never an executable offer.",
+    "count": 74,
+    "usd": {
+      "buy": null,
+      "kind": "reference",
+      "sell": null,
+      "bank_id": null,
+      "currency": "USD",
+      "original": {
+        "buy": null,
+        "sell": null,
+        "nominal": "1",
+        "reference": "12029.22"
+      },
+      "body_hash": "bcec6f1f3bfa6f5f8e18e61f6c762b9e90de015a6633178a1a8e739863bdb0a7",
+      "data_kind": "real_research",
+      "geography": "UZ",
+      "reference": "12029.22",
+      "source_id": "cbu",
+      "definition": "cbu_official_reference",
+      "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+      "source_time": "01.12.2026",
+      "effective_at": null,
+      "retrieved_at": "2026-12-01T14:45:52.389072+00:00",
+      "review_flags": [],
+      "nominal_basis": "source_explicit",
+      "numeric_valid": true,
+      "numeric_issues": [],
+      "quote_currency": "UZS",
+      "adapter_version": "core-1.0",
+      "source_metadata": {},
+      "source_timezone": null,
+      "effective_nominal": "1",
+      "source_time_precision": "effective_date",
+      "observation_id": 209
+    }
+  },
+  "branches": {
+    "data_kind": "real_research",
+    "count": 88,
+    "unknown_city_count": 34,
+    "all_unverified": true
+  }
+}

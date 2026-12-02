@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta http-equiv="cleartype" content="on"/>
+    <meta name="HandheldFriendly" content="True"/>
+        <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="/local/templates/infinbank/favicon/apple-touch-icon.png"/>
+    <link rel="icon" type="image/png" sizes="32x32" href="/local/templates/infinbank/favicon/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="/local/templates/infinbank/favicon/favicon-16x16.png"/>
+    <link rel="manifest" href="/local/templates/infinbank/favicon/site.webmanifest"/>
+    <link rel="mask-icon" href="/local/templates/infinbank/favicon/safari-pinned-tab.svg" color="#5bbad5"/>
+    <meta name="msapplication-TileColor" content="#da532c"/>
+    <meta name="theme-color" content="#ffffff"/>
+    <meta property="og:image" content="infinbank.com/local/templates/infinbank/i/og-image.jpg"/>
+    <meta property="og:image:width" content="112"/>
+    <meta property="og:image:height" content="167"/>
+    <meta property="og:title" content="InfinBank — Barcha valuta kurslari"/>
+    <meta property="og:url" content="infinbank.com"/>
+        <meta property="og:locale" content="uz_UZ"/>
+		
+    <title>InfinBank — Barcha valuta kurslari</title>
+	
+		<link rel="canonical" href="/uz/private/exchange-rates/" />
+
+	
+    	<link rel="stylesheet" href="/local/templates/infinbank/css/new/plugins/normalize/index.css" type="text/css">
+	<link rel="stylesheet" href="/local/templates/infinbank/css/new/plugins/overlay-scrollbars/index.css" type="text/css">
+	<style>.header__menu-content__sub[data-binded] { display: none; }</style>
+	<script src="/local/templates/infinbank/js/new/plugins/jquery/jquery-3.5.0.min.js" data-skip-moving="true" rel="preload"></script>
+
+																											<!--<script src="/local/templates/infinbank/js/specversion.js" data-skip-moving="true"></script>-->
+		<div data-src="/local/templates/infinbank/js/libs/docx-index.js"></div>
+		<div data-src="/local/templates/infinbank/js/libs/xlsx.core.min.js"></div>
+		<div data-src="/local/templates/infinbank/js/libs/FileSaver.js"></div>
+		<link rel="stylesheet" href="/local/templates/infinbank/css/print.min.css" type="text/css" media="print">
+									
+	<link rel="stylesheet" href="/local/templates/infinbank/css/new/pages/mini-modal.css" type="text/css">
+	<link rel="stylesheet" href="/local/templates/infinbank/css/new/banner/overlay-banner.css" type="text/css">
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="description" content="Barcha valuta kurslari" />
+<script type="text/javascript" data-skip-moving="true">(function(w, d, n) {var cl = "bx-core";var ht = d.documentElement;var htc = ht ? ht.className : undefined;if (htc === undefined || htc.indexOf(cl) !== -1){return;}var ua = n.userAgent;if (/(iPad;)|(iPhone;)/i.test(ua)){cl += " bx-ios";}else if (/Windows/i.test(ua)){cl += ' bx-win';}else if (/Macintosh/i.test(ua)){cl += " bx-mac";}else if (/Linux/i.test(ua) && !/Android/i.test(ua)){cl += " bx-linux";}else if (/Android/i.test(ua)){cl += " bx-android";}cl += (/(ipad|iphone|android|mobile|touch)/i.test(ua) ? " bx-touch" : " bx-no-touch");cl += w.devicePixelRatio && w.devicePixelRatio >= 2? " bx-retina": " bx-no-retina";var ieVersion = -1;if (/AppleWebKit/.test(ua)){cl += " bx-chrome";}else if ((ieVersion = getIeVersion()) > 0){cl += " bx-ie bx-ie" + ieVersion;if (ieVersion > 7 && ieVersion < 10 && !isDoctype()){cl += " bx-quirks";}}else if (/Opera/.test(ua)){cl += " bx-opera";}else if (/Gecko/.test(ua)){cl += " bx-firefox";}ht.className = htc ? htc + " " + cl : cl;function isDoctype(){if (d.compatMode){return d.compatMode == "CSS1Compat";}return d.documentElement && d.documentElement.clientHeight;}function getIeVersion(){if (/Opera/i.test(ua) || /Webkit/i.test(ua) || /Firefox/i.test(ua) || /Chrome/i.test(ua)){return -1;}var rv = -1;if (!!(w.MSStream) && !(w.ActiveXObject) && ("ActiveXObject" in w)){rv = 11;}else if (!!d.documentMode && d.documentMode >= 10){rv = 10;}else if (!!d.documentMode && d.documentMode >= 9){rv = 9;}else if (d.attachEvent && !/Opera/.test(ua)){rv = 8;}if (rv == -1 || rv == 8){var re;if (n.appName == "Microsoft Internet Explorer"){re = new RegExp("MSIE ([0-9]+[\.0-9]*)");if (re.exec(ua) != null){rv = parseFloat(RegExp.$1);}}else if (n.appName == "Netscape"){rv = 11;re = new RegExp("Trident/.*rv:([0-9]+[\.0-9]*)");if (re.exec(ua) != null){rv = parseFloat(RegExp.$1);}}}return rv;}})(window, document, navigator);</script>
+
+
+<link href="/bitrix/js/ui/design-tokens/dist/compatibility.css?1664456189439" type="text/css"  rel="stylesheet" />
+<link href="/bitrix/js/ui/fonts/opensans/ui.font.opensans.css?16644561892555" type="text/css"  rel="stylesheet" />
+<link href="/bitrix/js/main/popup/dist/main.popup.bundle.css?166866231228330" type="text/css"  rel="stylesheet" />
+<link href="/bitrix/js/altasib.errorsend/css/window.css?1664456602540" type="text/css"  rel="stylesheet" />
+<link href="/bitrix/cache/css/uz/infinbank/template_fced08232172f058613aa618a244b3b8/template_fced08232172f058613aa618a244b3b8_v1.css?1796109760327547" type="text/css"  data-template-style="true" rel="stylesheet" />
+
+
+
+
+
+
+
+	
+	
+    <!-- Google Tag Manager -->
+		<!-- End Google Tag Manager -->
+
+	<style>.header__icon-btn.show-header-menu-content { min-width: 24px; }</style>
+	<div data-src="/local/templates/infinbank/js/libs/polyfill.min.js" data-skip-moving="true"></div>
+
+<style>*[data-i2p="df573947901e10dd06226662167746ac"]{background-image: url(/upload/img2picture/100/local/templates/infinbank/css/i/sprite/spritesheet.png.webp);background-position: 3px -293px;width: 45px;height: 40px;}@media (min-width: 0px) {[data-i2p="df573947901e10dd06226662167746ac"]{background-image: url(/upload/img2picture/local/templates/infinbank/css/i/sprite/spritesheet.png.webp);background-position: 3px -293px;width: 45px;height: 40px;}.webp[data-i2p="df573947901e10dd06226662167746ac"]{background-image: url(/upload/img2picture/local/templates/infinbank/css/i/sprite/spritesheet.png.webp);background-position: 3px -293px;width: 45px;height: 40px;}}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NK2C8XJM"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+	
+
+	<script type="text/html" id="js-dynamic-menu--client-menu">
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/private/credits/" class="header__link filter-link">Kreditlar</a>
+			</li>
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/private/cards/infin_smart/" class="header__link filter-link">Smart</a>
+			</li>
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/private/deposit/" class="header__link filter-link">Omonatlar</a>
+			</li>
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/private/cards/" class="header__link filter-link">Kartalar</a>
+			</li>
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/private/instalment-partners/" class="header__link filter-link">Hamkorlar tarmogʻi</a>
+			</li>
+		
+					<li class="header__menu-item subheader-item">
+				<div class="header__select header__link" style="display: block!important;">
+					<div class="header__select__item">
+						<img src="/upload/icons/more.svg" alt="more">
+					</div>
+					<div class="header__select__content">
+																				<a href="/uz/private/exchange-rates/" class="header__select__item filter-link on">
+								<span class="header__select__text">Barcha valyuta kurslari</span>
+							</a>
+																				<a href="/uz/private/denper/" class="header__select__item filter-link">
+								<span class="header__select__text">Pul oʻtkazmalari</span>
+							</a>
+																				<a href="/uz/private/bank_transfers/" class="header__select__item filter-link">
+								<span class="header__select__text">Bank oʻtkazmalari</span>
+							</a>
+																				<a href="/uz/private/services/" class="header__select__item filter-link">
+								<span class="header__select__text">Toʻlovlarni qabul qilish</span>
+							</a>
+																				<a href="/uz/private/tariffs/" class="header__select__item filter-link">
+								<span class="header__select__text">Ofertalar va Tariflar</span>
+							</a>
+																				<a href="/uz/private/deposit_cells/" class="header__select__item filter-link">
+								<span class="header__select__text">Depozit yacheykalar</span>
+							</a>
+																				<a href="/uz/private/exchange_offices/" class="header__select__item filter-link">
+								<span class="header__select__text">Valyuta ayirboshlash shoxobchalari</span>
+							</a>
+																				<a href="/uz/private/gold_bars/" class="header__select__item filter-link">
+								<span class="header__select__text">Oltin quymalar</span>
+							</a>
+											</div>
+				</div>
+			</li>
+			</script>
+
+	<script type="text/html" id="js-dynamic-menu--business-menu">
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/corporate/accounts/" class="header__link filter-link">Hisob raqam ochish</a>
+			</li>
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/corporate/tariffs/" class="header__link filter-link">Tariflar</a>
+			</li>
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/corporate/credits/" class="header__link filter-link">Kreditlash</a>
+			</li>
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/corporate/acquiring/" class="header__link filter-link">Ekvayring</a>
+			</li>
+								<li class="header__menu-item subheader-item">
+				<a href="/uz/corporate/plastic/" class="header__link filter-link">Kartalar</a>
+			</li>
+		
+					<li class="header__menu-item subheader-item">
+				<div class="header__select header__link" style="display: block!important;">
+					<div class="header__select__item">
+						<img src="/upload/icons/more.svg" alt="more">
+					</div>
+					<div class="header__select__content">
+																				<a href="/uz/corporate/deposits/" class="header__select__item filter-link">
+								<span class="header__select__text">Depozitlar</span>
+							</a>
+																				<a href="/uz/corporate/support/" class="header__select__item filter-link">
+								<span class="header__select__text">Tadbirkorlarni qoʻllab quvvatlash</span>
+							</a>
+																				<a href="/uz/corporate/new_tariffs/" class="header__select__item filter-link">
+								<span class="header__select__text">Yangi Tariflar</span>
+							</a>
+																				<a href="/uz/corporate/affairs/" class="header__select__item filter-link">
+								<span class="header__select__text">Korrespondentlik munosabatlari</span>
+							</a>
+																				<a href="/uz/corporate/documentary_operations/" class="header__select__item filter-link">
+								<span class="header__select__text">Hujjatlashtirilgan amaliyotlar</span>
+							</a>
+											</div>
+				</div>
+			</li>
+			</script>
+
+	<script type="text/html" id="js-dynamic-menu--client-hmm"><div class="hmm-sub"><a href="/uz/private/credits/" class="hmm-link filter-link">Kreditlar</a><a href="/uz/private/cards/infin_smart/" class="hmm-link filter-link">Smart</a><a href="/uz/private/deposit/" class="hmm-link filter-link">Omonatlar</a><a href="/uz/private/cards/" class="hmm-link filter-link">Kartalar</a><a href="/uz/private/instalment-partners/" class="hmm-link filter-link">Hamkorlar tarmogʻi</a><a href="/uz/private/exchange-rates/" class="hmm-link filter-link">Barcha valyuta kurslari</a><a href="/uz/private/denper/" class="hmm-link filter-link">Pul oʻtkazmalari</a><a href="/uz/private/bank_transfers/" class="hmm-link filter-link">Bank oʻtkazmalari</a><a href="/uz/private/services/" class="hmm-link filter-link">Toʻlovlarni qabul qilish</a><a href="/uz/private/tariffs/" class="hmm-link filter-link">Ofertalar va Tariflar</a><a href="/uz/private/deposit_cells/" class="hmm-link filter-link">Depozit yacheykalar</a><a href="/uz/private/exchange_offices/" class="hmm-link filter-link">Valyuta ayirboshlash shoxobchalari</a><a href="/uz/private/gold_bars/" class="hmm-link filter-link">Oltin quymalar</a></div></script>
+
+	<script type="text/html" id="js-dynamic-menu--business-hmm"><div class="hmm-sub"><a href="/uz/corporate/accounts/" class="hmm-link filter-link">Hisob raqam ochish</a><a href="/uz/corporate/tariffs/" class="hmm-link filter-link">Tariflar</a><a href="/uz/corporate/credits/" class="hmm-link filter-link">Kreditlash</a><a href="/uz/corporate/acquiring/" class="hmm-link filter-link">Ekvayring</a><a href="/uz/corporate/plastic/" class="hmm-link filter-link">Kartalar</a><a href="/uz/corporate/deposits/" class="hmm-link filter-link">Depozitlar</a><a href="/uz/corporate/support/" class="hmm-link filter-link">Tadbirkorlarni qoʻllab quvvatlash</a><a href="/uz/corporate/new_tariffs/" class="hmm-link filter-link">Yangi Tariflar</a><a href="/uz/corporate/affairs/" class="hmm-link filter-link">Korrespondentlik munosabatlari</a><a href="/uz/corporate/documentary_operations/" class="hmm-link filter-link">Hujjatlashtirilgan amaliyotlar</a></div></script>
+
+	<header class="header hide-printing" id="fixed-header">
+
+		<div class="header__main">
+			<div class="page-wrapper">
+				<nav class="d-f jc-sb h header__main__list">
+
+					<ul class="d-f ai-c h">
+
+						<li class="header__menu-item">
+							<a href="/uz/" class="header__link filter-link">
+																<img src="/upload/icons/full-logo.svg" alt="InFinBank">
+							</a>
+						</li>
+
+						<li class="header__menu-item hamburger-wrapper">
+							<div class="hamburger disable-scroll" data-event="toggleHmm" data-id="hmm-content">
+								<div class="hamburger__line"></div>
+								<div class="hamburger__line"></div>
+								<div class="hamburger__line"></div>
+							</div>
+						</li>
+
+					</ul>
+
+					<ul class="d-f ai-c jc-sb h">
+						<li class="h">
+							<ul class="d-f h header__menu_l">
+
+								<li class="header__menu-item lm-trigger subheader-activator on">
+									<span class="header__link filter-link" id="js-dynamic-menu--client-trigger">Jismoniy shaxslarga</span>
+								</li>
+
+								<li class="header__menu-item lm-trigger subheader-activator">
+									<span class="header__link filter-link" id="js-dynamic-menu--business-trigger">Korporativ mijozlarga</span>
+								</li>
+
+								<li class="header__menu-item lm-trigger">
+									<a class="header__link filter-link header-content-activator d-f ai-c">
+										<span>Yana</span>
+										<span class="img"></span>
+									</a>
+									<div class="header__menu-content" id="hmc-other">
+										<div class="page-wrapper">
+											<article class="d-f jc-sb">
+												<div class="d-f header__menu-inner">
+													<section class="header__menu-content__main">
+														<ul>
+															<!-- selected-link -->
+																																															<li>
+																	<a href="/uz/about/" class="filter-link header-links-activator" data-bind-id="1">Bank haqida</a>
+																</li>
+																																															<li>
+																	<a href="/uz/press/" class="filter-link header-links-activator" data-bind-id="2">Matbuot markazi</a>
+																</li>
+																																															<li>
+																	<a href="/uz/investors/" class="filter-link header-links-activator" data-bind-id="3">Aktsiyador va investorlarga</a>
+																</li>
+																																															<li>
+																	<a href="/uz/interactive/" class="filter-link header-links-activator" data-bind-id="4">Foydali maʼlumot</a>
+																</li>
+																																															<li>
+																	<a href="/uz/work/" class="filter-link header-links-activator" data-bind-id="5">Murojaatlar bilan ishlash</a>
+																</li>
+																																															<li>
+																	<a href="/uz/esg/" class="filter-link header-links-activator" data-bind-id="6">So'rovnomalar</a>
+																</li>
+																																															<li>
+																	<a href="/uz/work/reception" class="filter-link header-links-activator" data-bind-id="7">Boshqaruv Raisining virtual qabulxonasi</a>
+																</li>
+																													</ul>
+													</section>
+
+																											<section class="header__menu-content__sub" data-binded="1">
+															<ul>
+																																	<li>
+																		<a href="/uz/about/history/" class="filter-link">Bank tarixi</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/board/" class="filter-link">Bank Kengashi</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/management/" class="filter-link">Bank Boshqaruvi</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/audit/" class="filter-link">Ichki audit xizmati</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/organizational/" class="filter-link">Bankning tashkiliy tuzilmasi</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/charter/" class="filter-link">Bank ustavi va ichki nizomlari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/licenses/" class="filter-link">Litsenziyalar va sertifikatlar</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/statements/" class="filter-link">Moliyaviy hisobotlar</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/career/" class="filter-link">Bank sohasida martaba</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/awards/" class="filter-link">Bizning mukofotlar</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/about/corruption/" class="filter-link">Korrupsiyaga qarshi kurashish</a>
+																	</li>
+																															</ul>
+														</section>
+																											<section class="header__menu-content__sub" data-binded="2">
+															<ul>
+																																	<li>
+																		<a href="/uz/press/news/" class="filter-link">Yangiliklar va press-relizlar</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/press/financial-literacy/" class="filter-link">Moliyaviy savodxonlik</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/press/about-us/" class="filter-link">Biz haqimizda</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/press/meetings/" class="filter-link">Bank voqealari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/press/media/photo/" class="filter-link">Mediateka</a>
+																	</li>
+																																	<li>
+																		<a href="https://uforum.uz/" class="filter-link">Forum</a>
+																	</li>
+																															</ul>
+														</section>
+																											<section class="header__menu-content__sub" data-binded="3">
+															<ul>
+																																	<li>
+																		<a href="/uz/investors/affillangan/" class="filter-link">Bankning affillangan shaxslari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/audit/" class="filter-link">Auditor xulosalar</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/business/" class="filter-link">Bankning biznes rejasi</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/dividends/" class="filter-link">Dividend siyosati</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/events/" class="filter-link">Oʻtkaziladigan ommaviy tadbirlar</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/emissions/" class="filter-link">Bankning qimmatli qogʻozlar chiqarish boʻyicha prospekt emissiyalari va qarorlari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/decisions/" class="filter-link">Aksiyadorlar umumiy yigilishining karorlari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/facts/" class="filter-link">Muhim faktlar</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/shareholder/" class="filter-link">Aksiyadorlar tuzilmasi</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/information/" class="filter-link">Jamiyat tomonidan sotib olingan aksiyalar xakida maʼlumot</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/stocks/" class="filter-link">Aksiyalarini sotib olish haqida maʻlumot</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/information-dividends/" class="filter-link">Dividendlar toʻgʻrisida maʼlumot</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/investors/ratings/" class="filter-link">Reyting bo'yicha ma'lumotlar</a>
+																	</li>
+																															</ul>
+														</section>
+																											<section class="header__menu-content__sub" data-binded="4">
+															<ul>
+																																	<li>
+																		<a href="/uz/interactive/system/" class="filter-link">Bankning onlayn-tizimlari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/interactive/faq/" class="filter-link">Tez-tez beriladigan savollar (FAQ)</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/interactive/framework/" class="filter-link">Meʼyoriy-huquqiy baza</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/interactive/subscribe/" class="filter-link">Bank materiallariga obuna</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/interactive/symbols/" class="filter-link">Davlat ramzlari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/interactive/terms-of-use/" class="filter-link">Logotipdan foydalanish shartlari</a>
+																	</li>
+																															</ul>
+														</section>
+																											<section class="header__menu-content__sub" data-binded="5">
+															<ul>
+																																	<li>
+																		<a href="/uz/work/regulations/" class="filter-link">Reglament</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/work/schedule/" class="filter-link">Fuqarolarni qabul qilish jadvali</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/work/statistics/" class="filter-link">Fuqarolarning murojaati</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/work/reception/" class="filter-link">Boshqaruv Raisining virtual qabulxonasi</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/work/polls/" class="filter-link">Iste'molchilar so'rovlari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/branches/rating/" class="filter-link">Bank filiallari reytingi</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/work/contact/" class="filter-link">Ishonch telefonlari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/work/corruption/" class="filter-link">Korrupsiya holatlari haqida xabarlar</a>
+																	</li>
+																															</ul>
+														</section>
+																											<section class="header__menu-content__sub" data-binded="6">
+															<ul>
+																																	<li>
+																		<a href="/uz/esg/polls/" class="filter-link">Iste'molchilar so'rovlari</a>
+																	</li>
+																																	<li>
+																		<a href="/uz/esg/poll/" class="filter-link">Bankning barqaror rivojlanishi bo'yicha so'rovlar</a>
+																	</li>
+																															</ul>
+														</section>
+																											<section class="header__menu-content__sub" data-binded="7">
+															<ul>
+																															</ul>
+														</section>
+																									</div>
+											</article>
+										</div>
+									</div>
+								</li>
+
+							</ul>
+						</li>
+						<li class="h">
+							<ul class="d-f h header__menu_r">
+
+								<li class="header__menu-item no-m">
+									<a href="https://finlit.uz/uz/" class="header__link d-f ai-c filter-link no-lm" target="_blank"><!--class="scroll-to" data-scroll-to-el="#map-main"-->
+										<img style="max-width: 100px;" src="/upload/finlit-logotype.svg" alt="finlit.uz">
+									</a>
+								</li>
+
+								<li class="header__menu-item no-m">
+									<a href="https://fondbozori.uz/usx/m/" class="header__link d-f ai-c filter-link no-lm" target="_blank"><!--class="scroll-to" data-scroll-to-el="#map-main"-->
+										<picture><source srcset="/upload/img2picture/upload/uzse.png.webp"  type="image/webp"><img src="/upload/img2picture/upload/uzse.png.webp" alt="fondbozori.uz"></picture>
+										<span>Qimmatli qog'ozlar bozori</span>
+									</a>
+								</li>
+
+								<li class="header__menu-item_m no-p header__d-search">
+									<form action="/uz/search/index.php?" class="header__icon-btn">
+										<img src="/upload/icons/search-black.svg" class="header__d-search__icon_first" id="open-header-search" alt="search">
+										<input type="text" class="header__d-search__input" placeholder="Izlash" name="q">
+										<input type="hidden" name="s">
+										<img src="/upload/icons/close.svg" class="header__d-search__icon" id="close-header-search" alt="close">
+									</form>
+									<div class="header__d-search__overlap"></div>
+								</li>
+
+								<li class="header__menu-item_m lr">
+									<div class="header__icon-btn show-header-menu-content">
+										<img src="/upload/icons/glass.svg" alt="glass">
+									</div>
+
+									<div class="header-menu-content">
+										<div class="hmc__wrap">
+											<div class="d-f ai-c">
+												<div class="hmc__item reset-fs service-blinde-link__letter">A</div>
+												<div class="hmc__item increase-fs service-blinde-link__arrowUp">
+													<svg id="icon-arrow-down" viewBox="0 0 1792 1792" width="18" height="18">
+														<path d="M1395 1184q0 13-10 23l-50 50q-10 10-23 10t-23-10L896 864l-393 393q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l466-466q10-10 23-10t23 10l466 466q10 10 10 23z" fill="white"></path>
+													</svg>
+												</div>
+												<div class="hmc__item decrease-fs service-blinde-link__arrowDown">
+													<svg id="icon-arrow-down" viewBox="0 0 1792 1792" width="18" height="18">
+														<path d="M1395 736q0 13-10 23l-466 466q-10 10-23 10t-23-10L407 759q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l393 393 393-393q10-10 23-10t23 10l50 50q10 10 10 23z" fill="white"></path>
+													</svg>
+												</div>
+												<div class="hmc__item hide-img d-f fw-w js-sb service-blinde-link__brick">
+													<span class="hide-img__item"></span>
+													<span class="hide-img__item"></span>
+													<span class="hide-img__item"></span>
+													<span class="hide-img__item"></span>
+												</div>
+												<div class="hmc__item voice-on service-blinde-link__ml" data-title="Ovoz berishni oʻchirish" title="Ovoz berishni yoqish" onclick="window.location.href='?VOICE=Y'"></div>
+												<div class="hmc__item grayscale-filter service-blinde-link__ml spec-ver-sprite spec-ver-black"></div>
+												<div class="hmc__item show-links service-blinde-link__ml spec-ver-sprite spec-ver-yellow"></div>
+												<div class="hmc__item cancel-filters service-blinde-link__ml spec-ver-sprite spec-ver-normal ver-original"></div>
+											</div>
+										</div>
+									</div>
+								</li>
+
+							</ul>
+						</li>
+					</ul>
+
+					<ul class="d-f ai-c jc-sb h">
+						<li class="header__menu-item">
+							<div class="header__select">
+								<div class="header__select__item">
+									<div class="header__select__icon" style="background-image:url(/upload/flags/uzs.svg);"></div>
+									<span class="header__select__text">UZ</span>
+									<img class="header__select__arrow" src="/upload/icons/arrow-down.svg" alt="arrow">
+								</div>
+								<div class="header__select__content">
+									<a class="header__select__item" href="/ru/private/exchange-rates/">
+										<div class="header__select__icon" style="background-image:url(/upload/flags/rub.svg);"></div>
+										<span class="header__select__text">RU</span>
+									</a>
+									<a class="header__select__item" href="/en/private/exchange-rates/">
+										<div class="header__select__icon" style="background-image:url(/upload/flags/gbp.svg);"></div>
+										<span class="header__select__text">EN</span>
+									</a>
+								</div>
+							</div>
+						</li>
+					</ul>
+
+				</nav>
+			</div>
+		</div>
+
+		<div class="line">
+			<div class="line__mover"></div>
+		</div>
+
+		<div class="header__sub">
+			<div class="page-wrapper">
+				<nav class="d-f jc-sb h l1">
+
+					<ul class="d-f h header__menu_l" id="js-dynamic--submenu">
+
+																				<li class="header__menu-item subheader-item">
+								<a href="/uz/private/credits/" class="header__link filter-link">Kreditlar</a>
+							</li>
+																				<li class="header__menu-item subheader-item">
+								<a href="/uz/private/cards/infin_smart/" class="header__link filter-link">Smart</a>
+							</li>
+																				<li class="header__menu-item subheader-item">
+								<a href="/uz/private/deposit/" class="header__link filter-link">Omonatlar</a>
+							</li>
+																				<li class="header__menu-item subheader-item">
+								<a href="/uz/private/cards/" class="header__link filter-link">Kartalar</a>
+							</li>
+																				<li class="header__menu-item subheader-item">
+								<a href="/uz/private/instalment-partners/" class="header__link filter-link">Hamkorlar tarmogʻi</a>
+							</li>
+						
+													<li class="header__menu-item subheader-item">
+								<div class="header__select header__link" style="display: block!important;">
+									<div class="header__select__item">
+										<img src="/upload/icons/more.svg" alt="more">
+									</div>
+									<div class="header__select__content">
+																																<a href="/uz/private/exchange-rates/" class="header__select__item filter-link on">
+												<span class="header__select__text">Barcha valyuta kurslari</span>
+											</a>
+																																<a href="/uz/private/denper/" class="header__select__item filter-link">
+												<span class="header__select__text">Pul oʻtkazmalari</span>
+											</a>
+																																<a href="/uz/private/bank_transfers/" class="header__select__item filter-link">
+												<span class="header__select__text">Bank oʻtkazmalari</span>
+											</a>
+																																<a href="/uz/private/services/" class="header__select__item filter-link">
+												<span class="header__select__text">Toʻlovlarni qabul qilish</span>
+											</a>
+																																<a href="/uz/private/tariffs/" class="header__select__item filter-link">
+												<span class="header__select__text">Ofertalar va Tariflar</span>
+											</a>
+																																<a href="/uz/private/deposit_cells/" class="header__select__item filter-link">
+												<span class="header__select__text">Depozit yacheykalar</span>
+											</a>
+																																<a href="/uz/private/exchange_offices/" class="header__select__item filter-link">
+												<span class="header__select__text">Valyuta ayirboshlash shoxobchalari</span>
+											</a>
+																																<a href="/uz/private/gold_bars/" class="header__select__item filter-link">
+												<span class="header__select__text">Oltin quymalar</span>
+											</a>
+																			</div>
+								</div>
+							</li>
+						
+					</ul>
+
+					<ul class="d-f ai-c h header__menu_r">
+
+
+						<li class="header__menu-item no-m">
+							<a href="/uz/work/reception" class="header__link d-f ai-c filter-link no-lm" style="padding-top: 0">
+								<div data-i2p="df573947901e10dd06226662167746ac"  style=""></div>
+								<span>Murojaat yozish</span>
+							</a>
+						</li>
+
+						<li class="header__menu-item no call-contact">
+							<a class="icon-btn">
+								<img src="/upload/icons/phone.svg" alt="phone">
+							</a>
+
+							<div class="contact-tel__content">
+								<div class="contact-tel__item">
+									<span class="icon-btn">
+										<img src="/upload/icons/phone.svg" alt="phone">
+									</span>
+
+									<div class="contact-tel__inner">
+										<div class="contact-tel__title">
+											<p class="js-dynamic--phone-number">+(998 71) 202 50 60</p>
+										</div>
+										<div class="contact-tel__subtitle">
+											<p id="contact-tel__text-private">Mijozlarga uzluksiz xizmat<br/>ko'rsatish xizmati</p>
+											<p id="contact-tel__text-corporate">Call center biznes uchun</p>
+										</div>
+									</div>
+								</div>
+
+								<div class="contact-tel__item">
+									<span class="icon-btn">
+										<img src="/upload/icons/phone.svg" alt="phone">
+									</span>
+
+									<div class="contact-tel__inner">
+										<div class="contact-tel__title">
+											<p>1214</p>
+										</div>
+										<div class="contact-tel__subtitle">
+											<p>Qisqa raqam</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+
+<!--						<li class="header__menu-item no call-contact">-->
+<!--							<a class="icon-btn">-->
+<!--								<img src="/upload/icons/phone.svg">-->
+<!--							</a>-->
+<!---->
+<!--							<div class="contact-tel__content">-->
+<!--								<div class="contact-tel__inner">-->
+<!--									<div class="contact-tel__title">-->
+<!--										<p class="js-dynamic--phone-number">+(998 71) 202 50 60</p>-->
+<!--									</div>-->
+<!--									<div class="contact-tel__subtitle">-->
+<!--										<p>--><!--</p>-->
+<!--									</div>-->
+<!--								</div>-->
+<!--							</div>-->
+<!--						</li>-->
+
+						<li class="header__menu-item no-m">
+							<a href="/uz/branches/" class="header__link d-f ai-c filter-link no-lm" style="padding-top: 0"><!--class="scroll-to" data-scroll-to-el="#map-main"-->
+								<div class="header__menu-item__icon"></div>
+								<span>Ofislar va bankomatlar</span>
+							</a>
+						</li>
+
+						<li class="header__menu-item no h">
+							<div class="header__menu-list h">
+								<div class="header__menu-list-trigger h">
+									<picture><source srcset="/upload/img2picture/upload/icons/banking.png.webp"  type="image/webp"><img src="/upload/img2picture/upload/icons/banking.png.webp" class="header__menu-list-trigger__icon" alt="Shaxsiy kabinet"></picture>
+									<span class="header__menu-list-trigger__text">Shaxsiy kabinet</span>
+								</div>
+
+								<ul class="header__menu-list_hover">
+									<li class="header__menu-list__item">
+										<a href="/uz/interactive/system/infinonline/" class="header__menu-link filter-link">
+											<span class="header__menu-link__text">Jismoniy shaxslarga</span>
+											<img src="/upload/icons/user-cabinet.svg" class="header__menu-link__icon" alt="Jismoniy shaxslarga">
+										</a>
+									</li>
+									<li class="header__menu-list__item">
+										<a href="https://online.infinbank.com/" target="_blank" class="header__menu-link filter-link">
+											<span class="header__menu-link__text">Korporativ mijozlarga</span>
+											<img src="/upload/icons/user-cabinet.svg" class="header__menu-link__icon" alt="Korporativ mijozlarga">
+										</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+
+					</ul>
+
+				</nav>
+			</div>
+		</div>
+
+		<div class="header-mob-menu" id="hmm-content">
+			<div class="custom-scroll">
+				<div class="hmm-wrap">
+					<div class="page-wrapper">
+
+						<div class="hmm__langs d-f ai-c">
+							<a href="/uz/private/exchange-rates/" class="hmm__lang d-f ai-c">
+								<div class="hmm__lang__flag" style="background-image:url(/upload/flags/uzs.svg);"></div>
+								<div class="hmm__lang__text">UZ</div>
+							</a>
+
+							<a href="/ru/private/exchange-rates/" class="hmm__lang d-f ai-c">
+								<div class="hmm__lang__flag" style="background-image:url(/upload/flags/rub.svg);"></div>
+								<div class="hmm__lang__text">RU</div>
+							</a>
+
+							<a href="/en/private/exchange-rates/" class="hmm__lang d-f ai-c">
+								<div class="hmm__lang__flag" style="background-image:url(/upload/flags/gbp.svg);"></div>
+								<div class="hmm__lang__text">EN</div>
+							</a>
+						</div>
+
+					</div>
+
+					<div class="hmm__line"></div>
+
+					<div class="page-wrapper">
+						<div class="search">
+							<div class="search-wrap d-f ai-c h">
+								<div class="search__icon">
+									<img src="/upload/icons/search.svg"  alt="search">
+								</div>
+								<form action="/uz/search/index.php?" class="search__input w h">
+									<input type="text" placeholder="Izlash" class="w h" name="q">
+									<input type="hidden" name="s">
+								</form>
+							</div>
+						</div>
+					</div>
+
+					<div class="hmm__line"></div>
+
+					<div class="hmm-main">
+
+						<div class="page-wrapper hmm-main__head-wrap">
+							<div class="hmm-main__head d-f jc-sb ai-c" id="hmm-menu-trigger">
+								<div class="hmm-main__head__text" id="js-dynamic-menu--hmm-selected-text">Jismoniy shaxslarga</div>
+								<div class="hmm-main__head__icon">
+									<img src="/upload/icons/arrow-down.svg" alt="arrow">
+								</div>
+							</div>
+						</div>
+
+						<div class="hmm__line_md"></div>
+
+						<div class="page-wrapper">
+							<a href="/uz/corporate/" class="hmm-main__link filter-link">Korporativ mijozlarga</a><a href="/uz/about/" class="hmm-main__link filter-link">Bank haqida</a><a href="/uz/press/" class="hmm-main__link filter-link">Matbuot markazi</a><a href="/uz/investors/" class="hmm-main__link filter-link">Aktsiyador va investorlarga</a><a href="/uz/interactive/" class="hmm-main__link filter-link">Foydali maʼlumot</a><a href="/uz/work/" class="hmm-main__link filter-link">Murojaatlar bilan ishlash</a><a href="/uz/esg/" class="hmm-main__link filter-link">So'rovnomalar</a>						</div>
+					</div>
+
+					<div class="page-wrapper" id="js-dynamic-menu--hmm-submenu">
+						<div class="hmm-sub">
+															<a href="/uz/private/credits/" class="hmm-link filter-link">Kreditlar</a>
+															<a href="/uz/private/cards/infin_smart/" class="hmm-link filter-link">Smart</a>
+															<a href="/uz/private/deposit/" class="hmm-link filter-link">Omonatlar</a>
+															<a href="/uz/private/cards/" class="hmm-link filter-link">Kartalar</a>
+															<a href="/uz/private/instalment-partners/" class="hmm-link filter-link">Hamkorlar tarmogʻi</a>
+															<a href="/uz/private/exchange-rates/" class="hmm-link filter-link">Barcha valyuta kurslari</a>
+															<a href="/uz/private/denper/" class="hmm-link filter-link">Pul oʻtkazmalari</a>
+															<a href="/uz/private/bank_transfers/" class="hmm-link filter-link">Bank oʻtkazmalari</a>
+															<a href="/uz/private/services/" class="hmm-link filter-link">Toʻlovlarni qabul qilish</a>
+															<a href="/uz/private/tariffs/" class="hmm-link filter-link">Ofertalar va Tariflar</a>
+															<a href="/uz/private/deposit_cells/" class="hmm-link filter-link">Depozit yacheykalar</a>
+															<a href="/uz/private/exchange_offices/" class="hmm-link filter-link">Valyuta ayirboshlash shoxobchalari</a>
+															<a href="/uz/private/gold_bars/" class="hmm-link filter-link">Oltin quymalar</a>
+													</div>
+					</div>
+
+					<div class="hmm__line"></div>
+
+					<div class="page-wrapper">
+						<div>
+							<h4 class="hmm-link_secondary">Shaxsiy kabinet</h4>
+							<!-- <img src="/upload/icons/arrow-right-alt.svg"> -->
+							<ul class="hmm-list">
+								<li class="hmm-list__item">
+									<a href="https://infinbank.go.link/MAIN_SCREEN?adj_t=1nq4roi6" target="_blank" class="hmm-list__item__link filter-link">
+										<span>Jismoniy shaxslarga</span>
+										<img src="/upload/icons/user-cabinet.svg" alt="Jismoniy shaxslarga">
+									</a>
+								</li>
+								<li class="hmm-list__item">
+									<a href="https://online.infinbank.com/" target="_blank" class="hmm-list__item__link filter-link">
+										<span>Korporativ mijozlarga</span>
+										<img src="/upload/icons/user-cabinet.svg" alt="Jismoniy shaxslarga">
+									</a>
+								</li>
+							</ul>
+						</div>
+
+						<div class="hmm-sm d-f ai-c">
+							<a href="tel:998712025060" class="hmm-sm__link no js-dynamic--phone-number">
+								<img src="/upload/icons/phone.svg" alt="phone">
+							</a>
+
+							<a href="https://www.facebook.com/InFinBank/" target="_blank" class="hmm-sm__link">
+								<img src="/upload/sm-icons/facebook.svg" alt="facebook">
+							</a>
+
+							<a href="https://t.me/Infin_bank_bot" target="_blank" class="hmm-sm__link">
+								<img src="/upload/sm-icons/message.svg" alt="message">
+							</a>
+
+							<a href="https://www.instagram.com/investfinancebank/" target="_blank" class="hmm-sm__link">
+								<img src="/upload/sm-icons/instagram.svg" alt="instagram">
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="header__main_mob">
+			<div class="page-wrapper">
+				<div class="custom-scroll">
+					<div class="d-f jc-sb">
+																												<a href="/uz/private/" class="header__link_mob filter-link on" id="js-dynamic-menu--hmm-sub-trigger-client">Jismoniy shaxslarga</a>
+																																			<a href="/uz/corporate/" class="header__link_mob filter-link" id="js-dynamic-menu--hmm-sub-trigger-business">Korporativ mijozlarga</a>
+																																			<a href="/uz/about/" class="header__link_mob filter-link">Bank haqida</a>
+																																			<a href="/uz/press/" class="header__link_mob filter-link">Matbuot markazi</a>
+																																			<a href="/uz/investors/" class="header__link_mob filter-link">Aktsiyador va investorlarga</a>
+																																			<a href="/uz/interactive/" class="header__link_mob filter-link">Foydali maʼlumot</a>
+																																			<a href="/uz/work/" class="header__link_mob filter-link">Murojaatlar bilan ishlash</a>
+																																			<a href="/uz/esg/" class="header__link_mob filter-link">So'rovnomalar</a>
+																			<a href="/uz/branches/" class="header__link_mob filter-link">Ofislar va bankomatlar</a>
+						<a href="https://fondbozori.uz/usx/m/" target="_blank" class="header__link_mob filter-link">Qimmatli qog'ozlar bozori</a>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</header>
+
+<main class="page-main-content" style="margin-top:52px;">
+        <div class="inner-top inner-top--color">
+			<picture><source srcset="/upload/img2picture/640/local/templates/infinbank/i/Exchange_rates_2855_D1_85527.png.webp" media="(min-width: 0px) and (max-width: 575px)" type="image/webp"><source srcset="/upload/img2picture/920/local/templates/infinbank/i/Exchange_rates_2855_D1_85527.png.webp" media="(min-width: 576px) and (max-width: 767px)" type="image/webp"><source srcset="/upload/img2picture/1280/local/templates/infinbank/i/Exchange_rates_2855_D1_85527.png.webp" media="(min-width: 768px) and (max-width: 991px)" type="image/webp"><source srcset="/upload/img2picture/1600/local/templates/infinbank/i/Exchange_rates_2855_D1_85527.png.webp" media="(min-width: 992px) and (max-width: 1199px)" type="image/webp"><source srcset="/upload/img2picture/1920/local/templates/infinbank/i/Exchange_rates_2855_D1_85527.png.webp" media="(min-width: 1200px) and (max-width: 99999px)" type="image/webp"><source srcset="/upload/img2picture/local/templates/infinbank/i/Exchange_rates_2855х527.png.webp"  type="image/webp"><img class="inner-top__img" alt="Barcha valuta kurslari" src="/upload/img2picture/local/templates/infinbank/i/Exchange_rates_2855х527.png.webp"/></picture>
+            <div class="inner-top-title g-container">
+                <h1 class="inner-top-title__text line-bottom">Barcha valuta kurslari</h1>
+            </div>
+        </div>
+    <div class="g-container">
+    		            <ul class="bc-list dlist">
+				<li class="bc-list__item" id="bx_breadcrumb_0" itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb" itemref="bx_breadcrumb_1">
+					<a href="/uz/private/" class="bc-list__link dlink" title="Jismoniy shaxslarga" itemprop="url">
+						<span itemprop="title">Jismoniy shaxslarga</span>
+					</a>
+				</li>
+				<li class="bc-list__item" id="bx_breadcrumb_1" itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb">
+					<a href="/uz/private/exchange-rates/" class="bc-list__link dlink" title="Barcha valuta kurslari" itemprop="url">
+						<span itemprop="title">Barcha valuta kurslari</span>
+					</a>
+				</li></ul>    </div>
+            <div class="main-wrap g-container">
+                        <aside class="aside">
+            <h3 class="line-bottom line-bottom--width aside-title">Jismoniy shaxslarga</h3>
+                
+<ul class="dlist aside-list">
+
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/credits/" class="aside-list__link dlink">Kreditlar</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/cards/infin_smart/" class="aside-list__link dlink">Smart</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/deposit/" class="aside-list__link dlink">Omonatlar</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/cards/" class="aside-list__link dlink">Kartalar</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/instalment-partners/" class="aside-list__link dlink">Hamkorlar tarmogʻi</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item active"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/exchange-rates/" class="aside-list__link dlink active">Barcha valyuta kurslari</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/denper/" class="aside-list__link dlink">Pul oʻtkazmalari</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/bank_transfers/" class="aside-list__link dlink">Bank oʻtkazmalari</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/services/" class="aside-list__link dlink">Toʻlovlarni qabul qilish</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/tariffs/" class="aside-list__link dlink">Ofertalar va Tariflar</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/deposit_cells/" class="aside-list__link dlink">Depozit yacheykalar</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/exchange_offices/" class="aside-list__link dlink">Valyuta ayirboshlash shoxobchalari</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li class="aside-list__item"><span class="aside-list__icon"><svg width="14" height="14" fill="#953594"><use xlink:href="#icon-arrow-right"></use></svg></span><a href="/uz/private/gold_bars/" class="aside-list__link dlink">Oltin quymalar</a></li>
+			
+		
+	
+	
+
+</ul>
+            </aside>
+                        <article class="inner-page page-deposit">
+    
+<style>
+
+.my--bg-white {
+	background-color: #FFFFFF!important;
+}
+
+.my--bg-silver {
+	background-color: #ECF0F3!important;
+}
+
+@font-face{font-family:'RobotoSlab-Medium';src:url(/fonts/RobotoSlab/RobotoSlab-Medium.eot) format("embedded-opentype"),url(/fonts/RobotoSlab/RobotoSlab-Medium.woff) format("woff"),url(/fonts/RobotoSlab/RobotoSlab-Medium.ttf) format("truetype")}@font-face{font-family:'SFProDisplay-Medium';src:url(/fonts/SFProDisplay/SFProDisplay-Medium.eot) format("embedded-opentype"),url(/fonts/SFProDisplay/SFProDisplay-Medium.woff) format("woff"),url(/fonts/SFProDisplay/SFProDisplay-Medium.ttf) format("truetype")}.rates-table{display:inline-block;overflow:auto;border-radius:42px;max-width:100%;margin-top:24px}.rates-table table{text-align:left;border-collapse:collapse;margin-bottom:0!important}.rates-table tbody tr:first-child{height:60px}.rates-table thead tr{-webkit-box-shadow:0 0 17px rgba(0,0,0,.15);box-shadow:0 0 17px rgba(0,0,0,.15)}.rates-table thead tr th{font-size:16px!important}.rates-table thead tr th:not(.rates-subtitle){font-family:"SFProDisplay-Medium"!important}.rates-table td,.rates-table th{padding:14px 18px!important;border:0;background-color:transparent!important;font-family:"Roboto"!important;border-radius:none!important}.rates-table td.pt-0{padding-top:0!important}.rates-table td.pr--32{padding-right:32px!important}.rates-table tr .rates-subtitle{width:120px;font-size:16px;color:#10295a!important;font-weight:700!important;padding-left:35px!important;padding-right:35px!important}.rates-table tr td:not(.rates-subtitle),.rates-table tr th:not(.rates-subtitle){color:#000!important;white-space:nowrap}.rates-table tr td:not(.rates-subtitle){font-family:"RobotoSlab-Regular"!important}.rates-table tr td:last-child,.rates-table tr th:last-child{padding-right:45px!important}.rates-row--bg{background-color:#f3f4f9}.rates-flag{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center}.rates-flag>.text{text-transform:uppercase}.rates-flag>.icon{display:inline-block;margin-right:8px}
+
+</style>
+
+<div class="rates-table">
+	<table>
+		<thead>
+			<tr class="rates-row--bg">
+				<th class="rates-subtitle">Valyuta</th>
+				<th></th>
+				<th>
+					<div class="rates-flag">
+						<img src="/upload/flags/rounded/usd.svg" class="icon">
+						<span class="text">USD</span>
+					</div>
+				</th>
+				<th>
+					<div class="rates-flag">
+						<img src="/upload/flags/rounded/eur.svg" class="icon">
+						<span class="text">EUR</span>
+					</div>
+				</th>
+				<th>
+					<div class="rates-flag">
+						<img src="/upload/flags/rounded/gbp.svg" class="icon">
+						<span class="text">GBP</span>
+					</div>
+				</th>
+				<th style="min-width: 86px">
+					<div class="rates-flag">
+						<img src="/upload/flags/rounded/rub.svg" width="28" class="icon">
+						<span class="text">RUB</span>
+					</div>
+				</th>
+				<th>
+					<div class="rates-flag">
+						<img src="/upload/flags/rounded/jpy.svg" class="icon">
+						<span class="text">JPY</span>
+					</div>
+				</th>
+				<th>
+					<div class="rates-flag">
+						<img src="/upload/flags/rounded/chf.svg" class="icon">
+						<span class="text">CHF</span>
+					</div>
+				</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td class="rates-subtitle">MB kurs</td>
+				<td></td>
+				<td>12 029.22</td><td>13 119.07</td><td>15 712.57</td><td>146.16</td><td>75.36</td><td>14 340.99</td>			</tr>
+			<tr class="rates-row--bg">
+				<td class="rates-subtitle" rowspan="2">Ayrboshlash shoxobchasi</td>
+				<td class="pr--32">Olish</td>
+				<td>12 000.00</td><td>12 500.00</td><td>14 500.00</td><td>90.00</td><td>50.00</td><td>13 000.00</td>			</tr>
+			<tr class="rates-row--bg">
+				<td class="pt-0 pr--32">Sotish</td>
+				<td class="pt-0">12 080.00</td><td class="pt-0">14 000.00</td><td class="pt-0">16 500.00</td><td class="pt-0">150.00</td><td class="pt-0">100.00</td><td class="pt-0">15 000.00</td>			</tr>
+			<tr>
+				<td class="rates-subtitle" rowspan="2">Ilova</td>
+				<td class="pr--32">Olish</td>
+				<td>12 020.00</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>			</tr>
+			<tr>
+				<td class="pt-0 pr--32">Sotish</td>
+				<td class="pt-0">12 040.00</td><td class="pt-0">-</td><td class="pt-0">-</td><td class="pt-0">-</td><td class="pt-0">-</td><td class="pt-0">-</td>			</tr>
+			<tr class="rates-row--bg">
+				<td class="rates-subtitle" rowspan="2">Bankomat</td>
+				<td class="pr--32">Olish</td>
+				<td>11 600.00</td><td>10 000.00</td><td>-</td><td>-</td><td>-</td><td>-</td>			</tr>
+			<tr class="rates-row--bg">
+				<td class="pt-0 pr--32">Sotish</td>
+				<td class="pt-0">12 080.00</td><td class="pt-0">-</td><td class="pt-0">-</td><td class="pt-0">-</td><td class="pt-0">-</td><td class="pt-0">-</td>			</tr>
+			<!--<tr>
+				<td class="rates-subtitle" rowspan="2">Sergeli, Uchtepa, Toshkent, Buxoro, Xorazm, Qashkadaryo, Samarkand va Navoiy viloyat filiallari uchun</td>
+				<td class="pr--32">Olish</td>
+				<td>11 310.00</td>
+				<td>-</td>
+				<td>-</td>
+				<td>-</td>
+				<td>-</td>
+				<td>-</td>
+			</tr>
+			<tr>
+				<td class="pt-0 pr--32">Sotish</td>
+				<td>11 360.00</td>
+				<td>-</td>
+				<td>-</td>
+				<td>-</td>
+				<td>-</td>
+				<td>-</td>
+			</tr>-->
+		</tbody>
+	</table>
+</div>
+
+<!--<p><GetMessage("EXCAHNGE_SPEC_ACTUALLY")?></p>-->
+</article>
+    </div>
+</main>
+
+<style>
+.tickers-link a {
+    font-family: "SFProText-Medium";
+    color: #1c76ea;
+    letter-spacing: -.24px;
+    -webkit-transition: 150ms linear;
+    -o-transition: 150ms linear;
+    transition: 150ms linear;
+}
+.__private{
+
+</style>
+<footer class="footer navigation-autoscroll hide-printing">
+
+
+		<div class="contact">
+			<div class="line"></div>
+			<div class="page-wrapper">
+				<div class="d-f ai-c jc-sb contact-wrapper">
+					<a href="tel:998712025060" class="contact-tel d-f ai-c js-dynamic--phone-number">
+						<div class="contact-tel__icon">
+							<img src="/upload/icons/phone.svg" alt="Tel Icon">
+						</div>
+						<div class="contact-tel__content">
+							<div class="contact-tel__title">
+								<p class="js-dynamic--phone-number">+(998 71) 202 50 60</p>
+							</div>
+							<div class="contact-tel__subtitle">
+								<p id="contact-tel-footer__text-private">Mijozlarga uzluksiz xizmat<br/>ko'rsatish xizmati</p>
+								<p id="contact-tel-footer__text-corporate">Call center biznes uchun</p>
+							</div>
+						</div>
+					</a>
+
+					<a href="tel:1214" class="contact-tel d-f ai-c" id="ib-footer-short-phone--client" >
+						<div class="contact-tel__icon">
+							<img src="/upload/icons/phone.svg" alt="Tel Icon">
+						</div>
+						<div class="contact-tel__content">
+							<div class="contact-tel__title">
+								<p>1214</p>
+							</div>
+							<div class="contact-tel__subtitle">
+								<p>Qisqa raqam</p>
+							</div>
+						</div>
+					</a>
+
+					<a href="mailto:info@infinbank.com" class="contact-tel d-f ai-c">
+						<div class="contact-tel__icon">
+							<img src="/upload/icons/mail_icon.svg" alt="phone">
+						</div>
+						<div class="contact-tel__content">
+							<div class="contact-tel__title">
+								<p>info@infinbank.com</p>
+							</div>
+						</div>
+					</a>
+
+					<div class="contact-sm">
+						<nav>
+							<ul class="d-f">
+								<li class="contact-sm__link">
+									<a href="https://www.instagram.com/investfinancebank/" rel="nofollow" target="_blank">
+										<span class="contact-sm__link__bg instagram-bg"></span>
+										<img src="/upload/sm-icons/instagram-colorless.svg" alt="Instagram">
+									</a>
+								</li>
+
+								<li class="contact-sm__link">
+									<a href="https://www.facebook.com/InFinBank/" rel="nofollow" target="_blank">
+										<span class="contact-sm__link__bg facebook-bg"></span>
+										<img src="/upload/sm-icons/facebook-colorless.svg" alt="Facebook">
+									</a>
+								</li>
+
+								<li class="contact-sm__link">
+									<a href="https://t.me/Infin_bank_bot" rel="nofollow" target="_blank">
+										<span class="contact-sm__link__bg telegram-bg"></span>
+										<img src="/upload/sm-icons/message-colorless.svg" alt="Telegram">
+									</a>
+								</li>
+
+								<li class="contact-sm__link">
+									<a href="https://www.youtube.com/channel/UCPdvGYQZrHxdg1pPrNKgWdg/featured" rel="nofollow" target="_blank">
+										<span class="contact-sm__link__bg youtube-bg"></span>
+										<img src="/upload/sm-icons/youtube-colorless.svg" alt="Youtube">
+									</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+				</div>
+			</div>
+			<div class="line"></div>
+		</div>
+
+	
+		<div class="page-wrapper">
+			<div class="divider" style="background-color:transparent;"></div>
+		</div>
+
+		<div class="footer__content">
+			<div class="page-wrapper">
+				<article class="footer__content-group">
+					<section class="footer__logo d-f ai-c">
+						<img src="/upload/icons/full-logo.svg" alt="InFinBank">
+
+						<div class="tickers-link" style="padding-top: 6px">
+							<span style="font-size: 21px; margin: 0 12px">|</span>
+
+							<a href="/uz/sitemap/" class="filter-link">Sayt xaritasi va navigatsiya</a>
+						</div>
+					</section>
+
+					<section class="d-f footer__content-inner">
+						<div class="footer__content__main">
+							<p class="footer__content__text mb">© 2007—2026 “Invest Finance Bank” aksiyadorlik jamiyati</p>
+							<p class="footer__content__text mb1">Bank litsenziyasi - 2023-yil 15-aprel 75-sonli litsenziya.</p>
+						</div>
+
+						<div class="footer__content__sub">
+							<p class="footer__content__text">Ushbu veb-sayt materiallaridan foydalanganda manba koʻrsatilishi shart</p>
+						</div>
+					</section>
+
+					<section class="d-f jc-sb footer__content-inner">
+						<div class="footer__content__info w1">
+							<p>Bank boshqa saytlarga yoʻnaltiriladigan havolalarning ishonchliligi, ularda joylangan reklamalar va ulardagi maʼlumotlardan foydalanish ortidan yuzaga keladigan oqibatlar uchun javobgar hisoblanmaydi.</p>
+						</div>
+
+						<div class="footer__content__info w2">
+							<p>Hurmatli saytimiz mehmonlari, boshqa tillarda taqdim qilingan maʼlumotlar mos kelmagan hollarda davlat tilidagi versiyadan foydalanish talab etiladi.</p>
+						</div>
+
+						<div class="footer__content__more d-f" id="ib-mob-footer--client">
+							<div class="footer__content__more-content">
+								<h2 class="footer__content__more-title">InfinBANK mobil ilovasi</h2>
+								<div class="btn-wrapper">
+									<a href="#" onclick='openLinkFooter(event)' class="btn primary" rel="nofollow">Yuklash</a>
+								</div>
+															</div>
+
+							<div class="footer__content__more-image">
+								<picture><source srcset="/upload/img2picture/upload/carousel/mobile-app-uz.png.webp"  type="image/webp"><img src="/upload/img2picture/upload/carousel/mobile-app-uz.png.webp" alt="InfinBANK Onlayn 2.0"></picture>
+							</div>
+						</div>
+
+						<div class="footer__content__more d-f" id="ib-mob-footer--business" style="display:none">
+							<div class="footer__content__more-content">
+								<h2 class="footer__content__more-title">Tadbirkorlik uchun “Mobile-banking”</h2>
+								<div class="btn-wrapper">
+									<a href="/uz/interactive/system/mbank/" class="btn primary" target="_blank">Yuklash</a>
+								</div>
+							</div>
+
+							<div class="footer__content__more-image">
+								<picture><source srcset="/upload/img2picture/upload/carousel/mobile-app-uz.png.webp"  type="image/webp"><img src="/upload/img2picture/upload/carousel/mobile-app-uz.png.webp" alt="Tadbirkorlik uchun “Mobile-banking”"></picture>
+							</div>
+						</div>
+					</section>
+				</article>
+			</div>
+		</div>
+
+	</footer>
+
+	<div class="fixed-modal" id="impaired-voice-modal">
+		<div class="page-wrapper lr">
+			<a title="Закрыть" class="fixed-modal__close">×</a>
+			<p class="fixed-modal__title">Saytda ovoz joʻrligidan foydalanish boʻyicha yoʻriqnoma</p>
+			<p class="fixed-modal__text">Hurmatli foydalanuvchilar! Saytda ovoz joʻrligidan foydalanish imkoniyati mavjud. Ushbu funktsiyadan foydalanish uchun ovozli rejimga oʻtish zarur, keyin kerakli matnni belgilab, hosil boʻlgan <span class="fixed-modal__icon"></span> belgini bosish lozim. <br><i><sup>*</sup> Saytdagi ovoz joʻrligi funktsiyasi Windows Vista va undan oldingi versiyadagi operatsion tizimlarda ishlamaydi.</i></i></p>
+		</div>
+	</div>
+
+	<div class="mini-modal" id="js-mini-modal">
+		<div class="mini-modal__wrapper d-f jc-c ai-c">
+			<div class="mini-modal__content"></div>
+		</div>
+	</div>
+
+	<div class="mini-modal" id="js-modal">
+		<div class="mini-modal__wrapper modal__internet-bank-wrapper d-f jc-c ai-c">
+			<div class="mini-modal__content modal__internet-bank">
+				<a title="Yopish" class="fixed-modal__close">×</a>
+	
+				<p class="fixed-modal__title">
+					"Интернет-Банкинг" хизматинг қайси версиясидан фойдаланмоқчисиз?				</p>
+	
+				<div class="modal__internet-bank__btn">
+					<a href="https://infinonline.uz:8443/" rel="nofollow" target="_blank" class="btn secondary filter-link">
+						Эски "Интернет-банкинг" версияси					</a>
+					<a href="https://dbop.infinbank.com:9443/" rel="nofollow" target="_blank" class="btn primary filter-link">
+						Янги "Интернет-банкинг" версияси					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	
+	<!--tooltip:Ushbu valyutani tanlab boʻlmaydi-->
+	<!--voice:<div id="voice-play"></div>-->
+
+
+<noscript>
+<img height="1" width="1" 
+src="https://www.facebook.com/tr?id=869857603707442&ev=PageView
+&noscript=1" alt="facebook"/>
+</noscript>
+<script src="/local/templates/infinbank/js/new/utils.js" data-skip-moving="true"></script>
+<script src="/local/templates/infinbank/js/new/plugins/overlay-scrollbars/overlay-scrollbars.js" data-skip-moving="true"></script>
+<script src="/local/templates/infinbank/js/new/impaired/impaired.js" data-skip-moving="true"></script>
+<script src="/local/templates/infinbank/js/new/header/header.js" data-skip-moving="true"></script>
+	<div data-src="/local/templates/infinbank/js/jquery.cookie.min.js" data-skip-moving="true"></div>
+	<script src="/local/templates/infinbank/js/chart.min.js" data-skip-moving="true"></script>
+	<div data-src="/local/templates/infinbank/js/bootstrap.min.js" data-skip-moving="true"></div>
+	<div data-src="/local/templates/infinbank/js/owl.carousel.min.js" data-skip-moving="true"></div>
+	<script src="/local/templates/infinbank/js/TweenMax.min.js" data-skip-moving="true"></script>
+	<div data-src="/local/templates/infinbank/js/vendor.js" data-skip-moving="true"></div>
+	<div data-src="/local/templates/infinbank/js/main.js" data-skip-moving="true"></div>
+	<script src="/local/templates/infinbank/js/new/dynamic-menu-in-other-pages.js" data-skip-moving="true"></script>
+		<div data-src="/local/templates/infinbank/js/new/components/overlay-banner.js" data-skip-moving="true"></div>
+<div data-src="/local/templates/infinbank/js/new/components/internet-bank-modal.js" data-skip-moving="true"></div>
+
+<script src="/local/templates/infinbank/js/new/loader.js" data-skip-moving="true"></script>
+<div id="loadedScripts"></div>
+
+
+<script type="text/javascript">if(!window.BX)window.BX={};if(!window.BX.message)window.BX.message=function(mess){if(typeof mess==='object'){for(let i in mess) {BX.message[i]=mess[i];} return true;}};</script>
+<script type="text/javascript">(window.BX||top.BX).message({'JS_CORE_LOADING':'Загрузка...','JS_CORE_NO_DATA':'- Нет данных -','JS_CORE_WINDOW_CLOSE':'Закрыть','JS_CORE_WINDOW_EXPAND':'Развернуть','JS_CORE_WINDOW_NARROW':'Свернуть в окно','JS_CORE_WINDOW_SAVE':'Сохранить','JS_CORE_WINDOW_CANCEL':'Отменить','JS_CORE_WINDOW_CONTINUE':'Продолжить','JS_CORE_H':'ч','JS_CORE_M':'м','JS_CORE_S':'с','JSADM_AI_HIDE_EXTRA':'Скрыть лишние','JSADM_AI_ALL_NOTIF':'Показать все','JSADM_AUTH_REQ':'Требуется авторизация!','JS_CORE_WINDOW_AUTH':'Войти','JS_CORE_IMAGE_FULL':'Полный размер'});</script><script type="text/javascript" src="/bitrix/js/main/core/core.js?1666096101488362"></script><script>BX.setJSList(['/bitrix/js/main/core/core_ajax.js','/bitrix/js/main/core/core_promise.js','/bitrix/js/main/polyfill/promise/js/promise.js','/bitrix/js/main/loadext/loadext.js','/bitrix/js/main/loadext/extension.js','/bitrix/js/main/polyfill/promise/js/promise.js','/bitrix/js/main/polyfill/find/js/find.js','/bitrix/js/main/polyfill/includes/js/includes.js','/bitrix/js/main/polyfill/matches/js/matches.js','/bitrix/js/ui/polyfill/closest/js/closest.js','/bitrix/js/main/polyfill/fill/main.polyfill.fill.js','/bitrix/js/main/polyfill/find/js/find.js','/bitrix/js/main/polyfill/matches/js/matches.js','/bitrix/js/main/polyfill/core/dist/polyfill.bundle.js','/bitrix/js/main/core/core.js','/bitrix/js/main/polyfill/intersectionobserver/js/intersectionobserver.js','/bitrix/js/main/lazyload/dist/lazyload.bundle.js','/bitrix/js/main/polyfill/core/dist/polyfill.bundle.js','/bitrix/js/main/parambag/dist/parambag.bundle.js']);
+BX.setCSSList(['/bitrix/js/main/lazyload/dist/lazyload.bundle.css','/bitrix/js/main/parambag/dist/parambag.bundle.css']);</script>
+<script type="text/javascript">(window.BX||top.BX).message({'LANGUAGE_ID':'ru','FORMAT_DATE':'DD.MM.YYYY','FORMAT_DATETIME':'DD.MM.YYYY HH:MI:SS','COOKIE_PREFIX':'BITRIX_SM','SERVER_TZ_OFFSET':'18000','UTF_MODE':'Y','SITE_ID':'uz','SITE_DIR':'/uz/','USER_ID':'','SERVER_TIME':'1796135622','USER_TZ_OFFSET':'0','USER_TZ_AUTO':'Y','bitrix_sessid':'7ba35fc39ded29c00104cf5b4881d0f9'});</script><script type="text/javascript" src="/bitrix/js/main/popup/dist/main.popup.bundle.js?1668662312115184"></script>
+<script type="text/javascript">BX.setCSSList(['/local/templates/infinbank/css/new/reset.css','/local/templates/infinbank/css/new/grid/layer.css','/local/templates/infinbank/css/new/grid/flex.css','/local/templates/infinbank/css/new/grid/other.css','/local/templates/infinbank/css/new/header/index.css','/local/templates/infinbank/css/new/btn/index.css','/local/templates/infinbank/css/new/contact/index.css','/local/templates/infinbank/css/new/footer/mobile-app-widget.css','/local/templates/infinbank/css/new/footer/index.css','/local/templates/infinbank/css/new/other.css','/local/templates/infinbank/css/new/scroll/index.css','/local/templates/infinbank/css/owl.carousel.min.css','/local/templates/infinbank/css/ie-only.css','/local/templates/infinbank/css/bootstrap.min.css','/local/templates/infinbank/css/solution.css','/local/templates/infinbank/css/content_responsive.css','/local/templates/infinbank/styles.css']);</script>
+<script type="text/javascript">
+var ALXerrorSendMessages={
+        'head':'Найденная Вами ошибка в тексте',
+        'footer':'<b>Послать сообщение об ошибке автору?</b><br/><span style="font-size:10px;color:#7d7d7d">(ваш браузер останется на той же странице)</span>',
+        'comment':'Комментарий для автора (необязательно)',
+        'TitleForm':'Сообщение об ошибке',
+        'ButtonSend':'Отправить',
+        'LongText':'Вы выбрали слишком большой объем текста.',
+        'LongText2':'Попробуйте ещё раз.',
+        'cancel':'Отмена',
+        'senderror':'Ошибка отправки сообщения!',
+        'close':'Закрыть',
+        'text_ok':'Ваше сообщение отправлено.',
+        'text_ok2':'Спасибо за внимание!'
+}
+</script>
+<script type='text/javascript' async src='/bitrix/js/altasib.errorsend/error.js'></script>
+
+
+
+<script type="text/javascript">var _ba = _ba || []; _ba.push(["aid", "3a0f27ae48665cc6d36bc215fc6a2712"]); _ba.push(["host", "www.infinbank.com"]); (function() {var ba = document.createElement("script"); ba.type = "text/javascript"; ba.async = true;ba.src = (document.location.protocol == "https:" ? "https://" : "http://") + "bitrix.info/ba.js";var s = document.getElementsByTagName("script")[0];s.parentNode.insertBefore(ba, s);})();</script>
+
+
+<script rel="preload">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-NK2C8XJM');</script>
+<script>
+	window.onerror = function(e) {
+		console.log('%c---ERROR---', 'color:red;font-size:18px;');
+		console.log(e);
+	};
+</script>
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '869857603707442'); 
+fbq('track', 'PageView');
+</script>
+<script>
+	function openLinkFooter(event) {
+		event.preventDefault();
+		const userAgent = navigator.userAgent.toLowerCase();
+		if (/mobile/i.test(userAgent)) {
+			window.location = 'https://myinfin.page.link/websiteApp/';
+		} else {
+			const id = "uz";
+			window.location = `/${id}/interactive/system/infinonline/`;
+		}
+	}
+</script>
+<script type="text/javascript" src="/bitrix/js/twim.recaptchafree/script.js?15862532654300"></script>
+<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?onload=onloadRecaptchafree&render=explicit&hl=ru"></script>
+</body>
+</html>   

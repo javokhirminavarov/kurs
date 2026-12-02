@@ -1,0 +1,14 @@
+{
+  "key": "cbu-registry",
+  "url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+  "retrieval_started_at": "2026-12-01T14:28:19.912304+00:00",
+  "status": 200,
+  "final_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:28:20 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "4054c644ad5ce8a77b94346cb9bc2229a276fd95d3780e8c4964dae254c96b05",
+  "bytes": 267843,
+  "retrieved_at": "2026-12-01T14:28:20.811934+00:00"
+}

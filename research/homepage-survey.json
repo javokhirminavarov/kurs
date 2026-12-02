@@ -1,0 +1,1848 @@
+[
+  {
+    "bank_id": "cbu-22",
+    "official_name": "“O‘zbekiston Respublikasi Tashqi iqtisodiy faoliyat milliy banki” aksiyadorlik jamiyati",
+    "license_raw": "22, 15.02.2020",
+    "website": "https://www.nbu.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/nbu/",
+    "inspection": {
+      "key": "cbu-22",
+      "url": "https://www.nbu.uz",
+      "retrieval_started_at": "2026-12-01T14:29:16.202968+00:00",
+      "status": 200,
+      "final_url": "https://nbu.uz/",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:19 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "29b9baefc7d9789f71eb0f73009d6748e721bf79d0b7a37ba34c3257b0e1b0b0",
+      "bytes": 473066,
+      "retrieved_at": "2026-12-01T14:29:20.136954+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Valyutalar kursi",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        },
+        {
+          "text": "Valyuta operatsiyalari",
+          "href": "/kichik-biznes/valyuta-operatsiyalari"
+        },
+        {
+          "text": "Ofis va bankomatlar",
+          "href": "/bank-haqida/bank-tarmogi"
+        },
+        {
+          "text": "Ofislar va bankomatlar",
+          "href": "/bank-haqida/bank-tarmogi"
+        },
+        {
+          "text": "USD Sotib olish: 12 010 ▲ Sotish: 12 080 ▼",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        },
+        {
+          "text": "EUR Sotib olish: 13 030 ▲ Sotish: 13 220 ▼",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        },
+        {
+          "text": "GBP Sotib olish: 15 510 ▲ Sotish: 15 960 ▼",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        },
+        {
+          "text": "CHF Sotib olish: 14 140 ▲ Sotish: 14 590 ▼",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        },
+        {
+          "text": "CNY Sotib olish: 1 650 ▲ Sotish: 1 865 ▼",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        },
+        {
+          "text": "JPY Sotib olish: 65 ▲ Sotish: 80 ▼",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        },
+        {
+          "text": "RUB Sotib olish: 115 ▲ Sotish: 150 ▼",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        },
+        {
+          "text": "KZT Sotib olish: 16 ▲ Sotish: 27 ▼",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        },
+        {
+          "text": "Barcha valyutalarni ko'ring",
+          "href": "/jismoniy-shaxslar-valyutalar-kursi"
+        }
+      ],
+      "rate_fragments": [
+        "tlar Hamma uchun Oltin omonat Talab qilib olinguncha Barchasi mumkin Maqsad sari Imkoniyat Yevro Talab qilib olinguncha USD Hamma uchun USD uchun NBU’dan oltin quymalar Kumush omonat Omonatlarni himoya qilish kafolatlari Kartalar Bepul Premial Sayohatchiga UzCard/HUMO Visa Visa Champion Mastercard Ish haqi Apple Pay Garmin Pay Pul oʻtkazmalari Valyutalar kursi Eskrou hisobvarag‘i Tariflar Aksiyalar Milliy mobil ilovasi Ko'p beriladigan savollar Kichik biznes uchun Joriy hisob Kreditlar Kreditlar \"Kelajakka qadam\" kreditlari Davlat dasturlari Xorijiy kredit liniyalari Ekvayring Savdo ekvayringi Internet ekvayring QR-to'lovlar Valyuta operatsiyalari Internet banking Kartalar Visa Business Mastercard Business UzCard/HUMO korporativ kartasi Ish haqi kartalari Depozitlar Tariflar Hamkorlik xizmatlari Biznes uchun sanoat yechimlari Cash-pooling Ish haqi loyihalari Egasizlantirilgan metall hisobvaraqlari Aksiyalar Korporativ mijozlar uchun Joriy hisob Savdo homiyligi Faktoring Akkreditiv Kartalar Visa Business UzCard/HUMO korporativ kartasi Mastercard Business Ish haqi loyihasi Internet banking Diling operatsiyalari Anderrayting Karyera Karyera Bank haqida Sayt bo‘yicha qidiring Qidirish Foydali havolalar Ko",
+        " Oltin omonat Talab qilib olinguncha Barchasi mumkin Maqsad sari Imkoniyat Yevro Talab qilib olinguncha USD Hamma uchun USD uchun NBU’dan oltin quymalar Kumush omonat Omonatlarni himoya qilish kafolatlari Kartalar Bepul Premial Sayohatchiga UzCard/HUMO Visa Visa Champion Mastercard Ish haqi Apple Pay Garmin Pay Pul oʻtkazmalari Valyutalar kursi Eskrou hisobvarag‘i Tariflar Aksiyalar Milliy mobil ilovasi Ko'p beriladigan savollar Kichik biznes uchun Joriy hisob Kreditlar Kreditlar \"Kelajakka qadam\" kreditlari Davlat dasturlari Xorijiy kredit liniyalari Ekvayring Savdo ekvayringi Internet ekvayring QR-to'lovlar Valyuta operatsiyalari Internet banking Kartalar Visa Business Mastercard Business UzCard/HUMO korporativ kartasi Ish haqi kartalari Depozitlar Tariflar Hamkorlik xizmatlari Biznes uchun sanoat yechimlari Cash-pooling Ish haqi loyihalari Egasizlantirilgan metall hisobvaraqlari Aksiyalar Korporativ mijozlar uchun Joriy hisob Savdo homiyligi Faktoring Akkreditiv Kartalar Visa Business UzCard/HUMO korporativ kartasi Mastercard Business Ish haqi loyihasi Internet banking Diling operatsiyalari Anderrayting Karyera Karyera Bank haqida Sayt bo‘yicha qidiring Qidirish Foydali havolalar Ko'p beriladigan s",
+        "da Ko'proq Jismoniy shaxslarga Kichik biznes uchun Korporativ mijozlar uchun Karyera Bank haqida Ofislar va bankomatlar USD Sotib olish: 12 010 ▲ Sotish: 12 080 ▼ EUR Sotib olish: 13 030 ▲ Sotish: 13 220 ▼ GBP Sotib olish: 15 510 ▲ Sotish: 15 960 ▼ CHF Sotib olish: 14 140 ▲ Sotish: 14 590 ▼ CNY Sotib olish: 1 650 ▲ Sotish: 1 865 ▼ JPY Sotib olish: 65 ▲ Sotish: 80 ▼ RUB Sotib olish: 115 ▲ Sotish: 150 ▼ KZT Sotib olish: 16 ▲ Sotish: 27 ▼ Ko‘rinishi Oddiy versiya Oq-qora versiya Ovozni yoqish Shrift hajmi Masshtab 100% O'zbek Русский English Kreditlar Ipotеka Avtokredit Mikroqarz Ta’lim krеditi Overdraft National Green Barcha kreditlar Omonatlar Hamma uchun Oltin omonat Talab qilib olinguncha Barchasi mumkin Maqsad sari Imkoniyat Yevro Hamma uchun USD Talab qilib olinguncha USD NBU’dan oltin quymalar Kumush omonat Omonatlarni himoya qilish kafolatlari Barcha omonatlar Kartalar Bepul Premial Sayohatchiga UzCard/HUMO Visa Visa Champion Mastercard Apple Pay Garmin Pay Ish haqi Barcha kartalar Pul oʻtkazmalari Valyutalar kursi Yana Eskrou hisobvarag‘i Tariflar Aksiyalar Milliy mobil ilovasi Ko'p beriladigan savollar Ko'proq... Ko‘rinishi Oddiy versiya Oq-qora versiya Ovozni yoqish Shrift hajmi Masshtab 100% ",
+        "o'proq Jismoniy shaxslarga Kichik biznes uchun Korporativ mijozlar uchun Karyera Bank haqida Ofislar va bankomatlar USD Sotib olish: 12 010 ▲ Sotish: 12 080 ▼ EUR Sotib olish: 13 030 ▲ Sotish: 13 220 ▼ GBP Sotib olish: 15 510 ▲ Sotish: 15 960 ▼ CHF Sotib olish: 14 140 ▲ Sotish: 14 590 ▼ CNY Sotib olish: 1 650 ▲ Sotish: 1 865 ▼ JPY Sotib olish: 65 ▲ Sotish: 80 ▼ RUB Sotib olish: 115 ▲ Sotish: 150 ▼ KZT Sotib olish: 16 ▲ Sotish: 27 ▼ Ko‘rinishi Oddiy versiya Oq-qora versiya Ovozni yoqish Shrift hajmi Masshtab 100% O'zbek Русский English Kreditlar Ipotеka Avtokredit Mikroqarz Ta’lim krеditi Overdraft National Green Barcha kreditlar Omonatlar Hamma uchun Oltin omonat Talab qilib olinguncha Barchasi mumkin Maqsad sari Imkoniyat Yevro Hamma uchun USD Talab qilib olinguncha USD NBU’dan oltin quymalar Kumush omonat Omonatlarni himoya qilish kafolatlari Barcha omonatlar Kartalar Bepul Premial Sayohatchiga UzCard/HUMO Visa Visa Champion Mastercard Apple Pay Garmin Pay Ish haqi Barcha kartalar Pul oʻtkazmalari Valyutalar kursi Yana Eskrou hisobvarag‘i Tariflar Aksiyalar Milliy mobil ilovasi Ko'p beriladigan savollar Ko'proq... Ko‘rinishi Oddiy versiya Oq-qora versiya Ovozni yoqish Shrift hajmi Masshtab 100% O'zb",
+        "hun Korporativ mijozlar uchun Karyera Bank haqida Ofislar va bankomatlar USD Sotib olish: 12 010 ▲ Sotish: 12 080 ▼ EUR Sotib olish: 13 030 ▲ Sotish: 13 220 ▼ GBP Sotib olish: 15 510 ▲ Sotish: 15 960 ▼ CHF Sotib olish: 14 140 ▲ Sotish: 14 590 ▼ CNY Sotib olish: 1 650 ▲ Sotish: 1 865 ▼ JPY Sotib olish: 65 ▲ Sotish: 80 ▼ RUB Sotib olish: 115 ▲ Sotish: 150 ▼ KZT Sotib olish: 16 ▲ Sotish: 27 ▼ Ko‘rinishi Oddiy versiya Oq-qora versiya Ovozni yoqish Shrift hajmi Masshtab 100% O'zbek Русский English Kreditlar Ipotеka Avtokredit Mikroqarz Ta’lim krеditi Overdraft National Green Barcha kreditlar Omonatlar Hamma uchun Oltin omonat Talab qilib olinguncha Barchasi mumkin Maqsad sari Imkoniyat Yevro Hamma uchun USD Talab qilib olinguncha USD NBU’dan oltin quymalar Kumush omonat Omonatlarni himoya qilish kafolatlari Barcha omonatlar Kartalar Bepul Premial Sayohatchiga UzCard/HUMO Visa Visa Champion Mastercard Apple Pay Garmin Pay Ish haqi Barcha kartalar Pul oʻtkazmalari Valyutalar kursi Yana Eskrou hisobvarag‘i Tariflar Aksiyalar Milliy mobil ilovasi Ko'p beriladigan savollar Ko'proq... Ko‘rinishi Oddiy versiya Oq-qora versiya Ovozni yoqish Shrift hajmi Masshtab 100% O'zbek Русский English Onlayn-bank Jismoniy sha"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-25",
+    "official_name": "\"O‘zbekiston Respublikasi aksiyadorlik tijorat Xalqbanki\"",
+    "license_raw": "25, 21.10.1993",
+    "website": "https://www.xb.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/xb/",
+    "inspection": {
+      "key": "cbu-25",
+      "url": "https://www.xb.uz",
+      "retrieval_started_at": "2026-12-01T14:29:16.203969+00:00",
+      "status": 200,
+      "final_url": "https://www.xb.uz",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:17 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "8a7987a21315094aa209902326764adbd03645bc0284a8ef479a9a78045afde0",
+      "bytes": 179691,
+      "retrieved_at": "2026-12-01T14:29:17.245913+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Filiallar",
+          "href": "/page/static/map"
+        },
+        {
+          "text": "Barchasi",
+          "href": "/page/valyuta-ayirboshlash"
+        }
+      ],
+      "rate_fragments": [
+        "t summasi 0 so`m 100 so`m Muddati 0 oy 100 oy Oylik to’lov 0 so`m Batafsil Yangiliklar Valyuta kurslari Barchasi Sotish Sotib olish Online konverter Sotish Sotib olish UZS 1 USD = 0 UZS UZS 0 UZS = 1 UZS Bank kartalari Batafsil Xalqaro pul o’tkazmalari Batafsil Filiallar Bankomatlar Все регионы Ma’lumotlar yuklanmoqda 0 % Bank bilan bog’lanish Murojaat yuborish info@xb.uz Ilovani yuklab olish uchun QR-kodni skaner qiling Bank bilan bog’lanish Murojaat yuborish info@xb.uz Ilovani yuklab oling",
+        "oy 100 oy Oylik to’lov 0 so`m Batafsil Yangiliklar Valyuta kurslari Barchasi Sotish Sotib olish Online konverter Sotish Sotib olish UZS 1 USD = 0 UZS UZS 0 UZS = 1 UZS Bank kartalari Batafsil Xalqaro pul o’tkazmalari Batafsil Filiallar Bankomatlar Все регионы Ma’lumotlar yuklanmoqda 0 % Bank bilan bog’lanish Murojaat yuborish info@xb.uz Ilovani yuklab olish uchun QR-kodni skaner qiling Bank bilan bog’lanish Murojaat yuborish info@xb.uz Ilovani yuklab oling",
+        "’lov 0 so`m Batafsil Yangiliklar Valyuta kurslari Barchasi Sotish Sotib olish Online konverter Sotish Sotib olish UZS 1 USD = 0 UZS UZS 0 UZS = 1 UZS Bank kartalari Batafsil Xalqaro pul o’tkazmalari Batafsil Filiallar Bankomatlar Все регионы Ma’lumotlar yuklanmoqda 0 % Bank bilan bog’lanish Murojaat yuborish info@xb.uz Ilovani yuklab olish uchun QR-kodni skaner qiling Bank bilan bog’lanish Murojaat yuborish info@xb.uz Ilovani yuklab oling"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-53",
+    "official_name": "\"Asaka\" aksiyadorlik jamiyati",
+    "license_raw": "53, 18.01.1996",
+    "website": "https://www.asakabank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/asakabank/",
+    "inspection": {
+      "key": "cbu-53",
+      "url": "https://www.asakabank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:16.204971+00:00",
+      "status": 200,
+      "final_url": "https://www.asakabank.uz/uz",
+      "content_type": "text/html;charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:15 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "6315480603c51b7e9dd04d8f516f8f64844c50861b429e1c95a1a843bde12f15",
+      "bytes": 206298,
+      "retrieved_at": "2026-12-01T14:29:17.208904+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-17",
+    "official_name": "\"O‘zbekiston sanoat-qurilish banki\" aksiyadorlik tijorat banki",
+    "license_raw": "17, 25.06.1991",
+    "website": "https://www.sqb.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/sqb/",
+    "inspection": {
+      "key": "cbu-17",
+      "url": "https://www.sqb.uz",
+      "retrieval_started_at": "2026-12-01T14:29:16.205962+00:00",
+      "status": 200,
+      "final_url": "https://www.sqb.uz/uz/individuals/",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:32 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "935b1afb2c55b16ba002a4ff8dd6f7cb3a5bd30083d69badcbb846409d89c24d",
+      "bytes": 175359,
+      "retrieved_at": "2026-12-01T14:29:17.904437+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Valyuta almaştiriş",
+          "href": "/uz/individuals/exchange-money/"
+        },
+        {
+          "text": "Boğlaniş",
+          "href": "/uz/contacts/"
+        },
+        {
+          "text": "Ofislar va bankomatlar",
+          "href": "/uz/filials/"
+        },
+        {
+          "text": "Bankomatlar va infokiosklar",
+          "href": "/uz/business/installation-of-atms/"
+        },
+        {
+          "text": "«Qulay Valyuta» jamğarma depoziti",
+          "href": "/uz/business/deposits/qulay-valyuta-uz/"
+        },
+        {
+          "text": "Valyuta amaliyotlari",
+          "href": "/uz/transaction-banking/"
+        },
+        {
+          "text": "Ofislar",
+          "href": "/uz/filials/"
+        },
+        {
+          "text": "Yaqin bankomatni topiş",
+          "href": "https://sqb.uz/uz/filials/"
+        },
+        {
+          "text": "Barça kurslar",
+          "href": "/uz/individuals/exchange-money/"
+        },
+        {
+          "text": "Xarita oçiş",
+          "href": "/uz/filials/"
+        },
+        {
+          "text": "",
+          "href": "/filials/"
+        },
+        {
+          "text": "Valyutalar kursi",
+          "href": "/uz/individuals/exchange-money/"
+        },
+        {
+          "text": "Atamalar luğati",
+          "href": "/uz/terms_directory/"
+        },
+        {
+          "text": "Saytdan foydalanış şartlari va qoidalari",
+          "href": "/uz/terms-and-condition/"
+        },
+        {
+          "text": "Barça aloqalar",
+          "href": "/uz/contacts/"
+        }
+      ],
+      "rate_fragments": [
+        "lar Mikro va kiçik biznes Örta va yirik biznes Yana Jismoniy şaxslar Premium Omonatlar Omonatlar Optimal (UZS) Optimal (USD) Barqaror sarmoya (UZS) Barqaror sarmoya (USD) Imkoniyat-1 Imkoniyat-2 \"Kafolat-3\" Siz uçun foydali Omonatni qanday tanlaş Nega pullarni uyda saqlaş foydali emas? Omonat va depozit örtasidagi farq nima? Omonatlarni kafolatlaş va uning muhim jihatlari Omonatlarni himoya qiliş kafolatlari Kreditlar Kreditlar «Istiqlol» mikroqarzi «Mahalla işbilarmoni» mikroqarzi «Mahalla tadbirkori» mikrokrediti «MikroMadad» mikroqarzi «Yoş tadbirkor» krediti «Agrokömakçi» krediti «Oila va yoşlar tadbirkori» krediti «Mikrokredit» «Restrukturizatsiya» mahsuloti «Yangiça» iste’mol krediti «Ta’lim» krediti Qarzni yangi qarz oluvçiga ötkaziş xizmati «Mahalla» mikroqarzi «Bir kontur — bir mahsulot» mikroqarzi \"Yangiça OVERDRAFT\" Green komfort Siz uçun foydali Kredit qarzini internetsiz va bankka bormasdan söndiriş usuli Tezkor qarz olişning beş usuli SQB Mobile ilovasida onlayn kredit oliş imkoniyatini oşiriş uçun nima qiliş kerak Avtokreditlar Avtokreditlar \"Uzavto-Imkon” avtokrediti «Avto imkon» avtokrediti JAC-Avto imkon krediti Ipoteka Ipoteka \"Hamkor ipoteka\" krediti \"Mulk-uluşdor\" krediti Balansda",
+        " Yana Jismoniy şaxslar Premium Omonatlar Omonatlar Optimal (UZS) Optimal (USD) Barqaror sarmoya (UZS) Barqaror sarmoya (USD) Imkoniyat-1 Imkoniyat-2 \"Kafolat-3\" Siz uçun foydali Omonatni qanday tanlaş Nega pullarni uyda saqlaş foydali emas? Omonat va depozit örtasidagi farq nima? Omonatlarni kafolatlaş va uning muhim jihatlari Omonatlarni himoya qiliş kafolatlari Kreditlar Kreditlar «Istiqlol» mikroqarzi «Mahalla işbilarmoni» mikroqarzi «Mahalla tadbirkori» mikrokrediti «MikroMadad» mikroqarzi «Yoş tadbirkor» krediti «Agrokömakçi» krediti «Oila va yoşlar tadbirkori» krediti «Mikrokredit» «Restrukturizatsiya» mahsuloti «Yangiça» iste’mol krediti «Ta’lim» krediti Qarzni yangi qarz oluvçiga ötkaziş xizmati «Mahalla» mikroqarzi «Bir kontur — bir mahsulot» mikroqarzi \"Yangiça OVERDRAFT\" Green komfort Siz uçun foydali Kredit qarzini internetsiz va bankka bormasdan söndiriş usuli Tezkor qarz olişning beş usuli SQB Mobile ilovasida onlayn kredit oliş imkoniyatini oşiriş uçun nima qiliş kerak Avtokreditlar Avtokreditlar \"Uzavto-Imkon” avtokrediti «Avto imkon» avtokrediti JAC-Avto imkon krediti Ipoteka Ipoteka \"Hamkor ipoteka\" krediti \"Mulk-uluşdor\" krediti Balansdagi turar-joy ipoteka krediti Chimgan Residence",
+        "jozlar guruhi. EMAIL Murojaat jönatiş 1180 Ofislar Premium Premium Omonatlar Omonatlar Omonatlar Optimal (UZS) Optimal (USD) Barqaror sarmoya (UZS) Barqaror sarmoya (USD) Imkoniyat-1 Imkoniyat-2 \"Kafolat-3\" Siz uçun foydali Omonatni qanday tanlaş Nega pullarni uyda saqlaş foydali emas? Omonat va depozit örtasidagi farq nima? Omonatlarni kafolatlaş va uning muhim jihatlari Omonatlarni himoya qiliş kafolatlari Kreditlar Kreditlar Kreditlar «Istiqlol» mikroqarzi «Mahalla işbilarmoni» mikroqarzi «Mahalla tadbirkori» mikrokrediti «MikroMadad» mikroqarzi «Yoş tadbirkor» krediti «Agrokömakçi» krediti «Oila va yoşlar tadbirkori» krediti «Mikrokredit» «Restrukturizatsiya» mahsuloti «Yangiça» iste’mol krediti «Ta’lim» krediti Qarzni yangi qarz oluvçiga ötkaziş xizmati «Mahalla» mikroqarzi «Bir kontur — bir mahsulot» mikroqarzi \"Yangiça OVERDRAFT\" Green komfort Siz uçun foydali Kredit qarzini internetsiz va bankka bormasdan söndiriş usuli Tezkor qarz olişning beş usuli SQB Mobile ilovasida onlayn kredit oliş imkoniyatini oşiriş uçun nima qiliş kerak Avtokreditlar Avtokreditlar Avtokreditlar \"Uzavto-Imkon” avtokrediti «Avto imkon» avtokrediti JAC-Avto imkon krediti Ipoteka Ipoteka Ipoteka \"Hamkor ipoteka\" krediti",
+        "slar Premium Premium Omonatlar Omonatlar Omonatlar Optimal (UZS) Optimal (USD) Barqaror sarmoya (UZS) Barqaror sarmoya (USD) Imkoniyat-1 Imkoniyat-2 \"Kafolat-3\" Siz uçun foydali Omonatni qanday tanlaş Nega pullarni uyda saqlaş foydali emas? Omonat va depozit örtasidagi farq nima? Omonatlarni kafolatlaş va uning muhim jihatlari Omonatlarni himoya qiliş kafolatlari Kreditlar Kreditlar Kreditlar «Istiqlol» mikroqarzi «Mahalla işbilarmoni» mikroqarzi «Mahalla tadbirkori» mikrokrediti «MikroMadad» mikroqarzi «Yoş tadbirkor» krediti «Agrokömakçi» krediti «Oila va yoşlar tadbirkori» krediti «Mikrokredit» «Restrukturizatsiya» mahsuloti «Yangiça» iste’mol krediti «Ta’lim» krediti Qarzni yangi qarz oluvçiga ötkaziş xizmati «Mahalla» mikroqarzi «Bir kontur — bir mahsulot» mikroqarzi \"Yangiça OVERDRAFT\" Green komfort Siz uçun foydali Kredit qarzini internetsiz va bankka bormasdan söndiriş usuli Tezkor qarz olişning beş usuli SQB Mobile ilovasida onlayn kredit oliş imkoniyatini oşiriş uçun nima qiliş kerak Avtokreditlar Avtokreditlar Avtokreditlar \"Uzavto-Imkon” avtokrediti «Avto imkon» avtokrediti JAC-Avto imkon krediti Ipoteka Ipoteka Ipoteka \"Hamkor ipoteka\" krediti \"Mulk-uluşdor\" krediti Balansdagi turar-joy i"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-78",
+    "official_name": "\"Agrobank\" aksiyadorlik tijorat banki",
+    "license_raw": "78, 30.04.2009",
+    "website": "https://www.agrobank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/agrobank/",
+    "inspection": {
+      "key": "cbu-78",
+      "url": "https://www.agrobank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:17.221913+00:00",
+      "status": 200,
+      "final_url": "https://agrobank.uz/uz/person",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:19 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "ca5c582b4141e4f986fceae8e1553734f3ed12b6f3d3d61a9f53d8ed170ee257",
+      "bytes": 10894,
+      "retrieved_at": "2026-12-01T14:29:19.762016+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-77",
+    "official_name": "\"Biznesni rivojlantirish banki\" aksiyadorlik tijorat banki",
+    "license_raw": "77, 30.04.2009",
+    "website": "https://brb.uz/",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/brb/",
+    "inspection": {
+      "key": "cbu-77",
+      "url": "https://brb.uz/",
+      "retrieval_started_at": "2026-12-01T14:29:17.270912+00:00",
+      "status": 200,
+      "final_url": "https://brb.uz/",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:19 GMT",
+      "last_modified": "Tue, 01 Dec 2026 12:57:46 GMT",
+      "retry_after": null,
+      "sha256": "32943b1ca3f0a0fc85a89895bc482b52b0473a1fdd04c3cf45b8b52d5c0f444a",
+      "bytes": 300598,
+      "retrieved_at": "2026-12-01T14:29:19.026074+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "",
+          "href": "/bank-ofislari-va-bankomatlar"
+        },
+        {
+          "text": "Valyutalar kursi",
+          "href": "/valyutalar-kursi"
+        },
+        {
+          "text": "Bank ofislari va ATMlar Pul yechish, yuborish va qabul qilish sizga yaqin manzilda",
+          "href": "/bank-ofislari-va-bankomatlar"
+        },
+        {
+          "text": "Telegramda bormiz Yangiliklar, valyutalar kursi, aksiyalar",
+          "href": "https://t.me/brb_uzb"
+        }
+      ],
+      "rate_fragments": [
+        "eka Uy-joyga 16,99% dan Onlayn Mikroqarz 100 mln so’m kartangizda Valyutalar kursi Jismoniy shaxs Yuridik shaxs Valyuta Sotib olish Sotish Xizmatlar Bank haqida Bank ofislari va ATMlar Pul yechish, yuborish va qabul qilish sizga yaqin manzilda Qayta aloqa Rekvizitlar, qo’llab-quvvatlash va maslahat Telegramda bormiz Yangiliklar, valyutalar kursi, aksiyalar Rahbariyat Bank boshqaruvi, kuzatuv kengashi, bosh direktorlar Aksiyadorlar va investorlar uchun Operatsion va moliyaviy ko'rsatkichlar, asosiy faktlar va BRB hisoboti bo'yicha ma'lumot Bo'sh ish o'rinlari Bo‘sh ish o‘rniga ariza topshiring va jamoamizga qo‘shiling BRB PLUS — 2-mavsum, yangi sovrinlar! BRB ilovasida bank xizmatlaridan foydalaning, ball to‘plang va har oy iPhone 17 Pro hamda pul mukofotlari yutish imkoniyatiga ega bo‘ling! Aksiya muddati 2027-yil 30-aprelgacha davom etadi Yuklab olish Yangiliklar Yangiliklar Fransiya taraqqiyot agentligi bilan ayollar tadbirkorligi uçun 30 mln yevrolik bitim imzolandi BRB va FTA ayollar tadbirkorligi uçun 30 mln yevrolik kredit liniyasi böyiça bitim imzoladi 30.11.2026 • 3 min E'lon Bank logotipi aks ettirilgan poligrafiya mahsulotlarni xarid qiliş EʼLON 30.11.2026 • 1 min Yangiliklar Jamğariş madani"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-8",
+    "official_name": "\"Turonbank\" aksiyadorlik tijorat banki",
+    "license_raw": "8, 31.12.1990",
+    "website": "https://www.turonbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/turonbank/",
+    "inspection": {
+      "key": "cbu-8",
+      "url": "https://www.turonbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:17.959445+00:00",
+      "status": 200,
+      "final_url": "https://www.turonbank.uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:19 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "227b34268cc2ef85d0c5bbee01f6c445e89402a30e3085ce8e600238c85e7a80",
+      "bytes": 404,
+      "retrieved_at": "2026-12-01T14:29:19.259089+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-37",
+    "official_name": "\"Mikrokreditbank\"aksiyadorlik tijorat-banki",
+    "license_raw": "37, 13.05.2006",
+    "website": "https://www.mikrokreditbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/mkb/",
+    "inspection": {
+      "key": "cbu-37",
+      "url": "https://www.mikrokreditbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:19.081081+00:00",
+      "status": 200,
+      "final_url": "https://www.mikrokreditbank.uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:20 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "3bca07b981bb69c613405daf6b95688fed938fbef22930db39bc54edbdf9c41b",
+      "bytes": 395,
+      "retrieved_at": "2026-12-01T14:29:20.080952+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-48",
+    "official_name": "Aksiyadorlik tijorat \"Aloqabank\"",
+    "license_raw": "48, 22.03.1995",
+    "website": "https://www.aloqabank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/goss/aloqabank/",
+    "inspection": {
+      "key": "cbu-48",
+      "url": "https://www.aloqabank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:19.263090+00:00",
+      "status": 200,
+      "final_url": "https://www.aloqabank.uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:20 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "5840d2bb2b8d73244faceb8f75134688c9f346f6b731bf953b89312f7a4f5574",
+      "bytes": 404,
+      "retrieved_at": "2026-12-01T14:29:20.865335+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-83",
+    "official_name": "\"AVO bank\" aksiyadorlik tijorat banki",
+    "license_raw": "83, 28.02.2025",
+    "website": "https://avobank.uz/ru",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/avobank/",
+    "inspection": {
+      "key": "cbu-83",
+      "url": "https://avobank.uz/ru",
+      "retrieval_started_at": "2026-12-01T14:29:19.771016+00:00",
+      "status": 200,
+      "final_url": "https://avobank.uz/ru",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:21 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "2386110ecc3cbd06051cc115e2ca47eeabb23868a1377b44945aaee6839d0966",
+      "bytes": 1263116,
+      "retrieved_at": "2026-12-01T14:29:22.508692+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Создать обращение",
+          "href": "/ru/contacts#invocation-feedback"
+        },
+        {
+          "text": "Бесконтактные \nплатежи",
+          "href": "/ru/apple-pay"
+        },
+        {
+          "text": "Контакты",
+          "href": "/ru/contacts"
+        },
+        {
+          "text": "Виртуальная приёмная",
+          "href": "/ru/contacts#invocation-feedback"
+        }
+      ],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-82",
+    "official_name": "\"Madad Invest Bank\" aksiyadorlik tijorat banki",
+    "license_raw": "82, 02.03.2024",
+    "website": "https://www.madadinvestbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/madad-invest-bank-aksiyadorlik-jamiyati/",
+    "inspection": {
+      "key": "cbu-82",
+      "url": "https://www.madadinvestbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:20.084952+00:00",
+      "status": 200,
+      "final_url": "https://www.madadinvestbank.uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:21 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "36135aec4524a6e00e54326df327b711a898439d959a361e6b157e1c15658afa",
+      "bytes": 68166,
+      "retrieved_at": "2026-12-01T14:29:22.477684+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Bank tomonidan o'tkazilgan ochiq tanlovlar va kimoshdi savdolari",
+          "href": "https://www.madadinvestbank.uz/page/otkrytye-konkursy-i-aukciony"
+        },
+        {
+          "text": "Barcha Valyutalar",
+          "href": "/currency"
+        }
+      ],
+      "rate_fragments": [
+        "tomobil uchun avtokreditlar • 600 000 000 so'mgacha • 60 oygacha • yillik 27.9% dan Batafsil tanishish Valyutalar kursi USD Sotib olish 11 970.00 Sotish 12 080.00 EUR Sotib olish 12 350.00 Sotish 13 450.00 RUB Sotib olish 90.00 Sotish 148.00 Barcha Valyutalar Omonatlar Kreditlar Bank kartalari Pul o'tkazmalari Milliy va xorij valyutasidagi omonatlar Omonat my capital USD Talab qilib olinguncha AQSH dollarida Omonat “Omonat my capital USD” Yillik foiz qiymati: 6 % Sana: 13 Boshlang'ich qiymat: 100 USD Omonat “Talab qilib olinguncha” Yillik foiz qiymati: 0 % Sana: Talab qilib olinguncha Boshlang'ich qiymat: Cheklanmagan Omonot nomi va turi: \"Talab qilib olinguncha\" Valyuta turi: O'zbekiston Respublikasimilliy valyutasi - so'm.<... Omonat Talab qilib olinguncha 0 % Kredit kalkulyatori Kredit kalkulyatori Eng kam miqdori 5 000 000 Kredit foizi 18 Kredit muddati 12 Hisoblash To'lov raqami Kredit balansi Asosiy qarz Foiz Asosiy qarzni qaytarish Kredit balansi: 0 0 0 Mobil ilova Madad Invest Bank Masofaviy bank xizmatlari yanada yaqinroq \"MADAD INVEST BANK” ATB\no'z mijozlariga qulaylik yaratish maqsadida, bankning mobil versiyalar uchun mo'ljallangan  ilovasini ishlab chiqdi.\nUshbu dastur orqali foydalanuvch",
+        "bil uchun avtokreditlar • 600 000 000 so'mgacha • 60 oygacha • yillik 27.9% dan Batafsil tanishish Valyutalar kursi USD Sotib olish 11 970.00 Sotish 12 080.00 EUR Sotib olish 12 350.00 Sotish 13 450.00 RUB Sotib olish 90.00 Sotish 148.00 Barcha Valyutalar Omonatlar Kreditlar Bank kartalari Pul o'tkazmalari Milliy va xorij valyutasidagi omonatlar Omonat my capital USD Talab qilib olinguncha AQSH dollarida Omonat “Omonat my capital USD” Yillik foiz qiymati: 6 % Sana: 13 Boshlang'ich qiymat: 100 USD Omonat “Talab qilib olinguncha” Yillik foiz qiymati: 0 % Sana: Talab qilib olinguncha Boshlang'ich qiymat: Cheklanmagan Omonot nomi va turi: \"Talab qilib olinguncha\" Valyuta turi: O'zbekiston Respublikasimilliy valyutasi - so'm.<... Omonat Talab qilib olinguncha 0 % Kredit kalkulyatori Kredit kalkulyatori Eng kam miqdori 5 000 000 Kredit foizi 18 Kredit muddati 12 Hisoblash To'lov raqami Kredit balansi Asosiy qarz Foiz Asosiy qarzni qaytarish Kredit balansi: 0 0 0 Mobil ilova Madad Invest Bank Masofaviy bank xizmatlari yanada yaqinroq \"MADAD INVEST BANK” ATB\no'z mijozlariga qulaylik yaratish maqsadida, bankning mobil versiyalar uchun mo'ljallangan  ilovasini ishlab chiqdi.\nUshbu dastur orqali foydalanuvchi ba",
+        "acha • 60 oygacha • yillik 27.9% dan Batafsil tanishish Valyutalar kursi USD Sotib olish 11 970.00 Sotish 12 080.00 EUR Sotib olish 12 350.00 Sotish 13 450.00 RUB Sotib olish 90.00 Sotish 148.00 Barcha Valyutalar Omonatlar Kreditlar Bank kartalari Pul o'tkazmalari Milliy va xorij valyutasidagi omonatlar Omonat my capital USD Talab qilib olinguncha AQSH dollarida Omonat “Omonat my capital USD” Yillik foiz qiymati: 6 % Sana: 13 Boshlang'ich qiymat: 100 USD Omonat “Talab qilib olinguncha” Yillik foiz qiymati: 0 % Sana: Talab qilib olinguncha Boshlang'ich qiymat: Cheklanmagan Omonot nomi va turi: \"Talab qilib olinguncha\" Valyuta turi: O'zbekiston Respublikasimilliy valyutasi - so'm.<... Omonat Talab qilib olinguncha 0 % Kredit kalkulyatori Kredit kalkulyatori Eng kam miqdori 5 000 000 Kredit foizi 18 Kredit muddati 12 Hisoblash To'lov raqami Kredit balansi Asosiy qarz Foiz Asosiy qarzni qaytarish Kredit balansi: 0 0 0 Mobil ilova Madad Invest Bank Masofaviy bank xizmatlari yanada yaqinroq \"MADAD INVEST BANK” ATB\no'z mijozlariga qulaylik yaratish maqsadida, bankning mobil versiyalar uchun mo'ljallangan  ilovasini ishlab chiqdi.\nUshbu dastur orqali foydalanuvchi bank xizmatlaridan tezkor va qulay tarzda foy",
+        "il tanishish Valyutalar kursi USD Sotib olish 11 970.00 Sotish 12 080.00 EUR Sotib olish 12 350.00 Sotish 13 450.00 RUB Sotib olish 90.00 Sotish 148.00 Barcha Valyutalar Omonatlar Kreditlar Bank kartalari Pul o'tkazmalari Milliy va xorij valyutasidagi omonatlar Omonat my capital USD Talab qilib olinguncha AQSH dollarida Omonat “Omonat my capital USD” Yillik foiz qiymati: 6 % Sana: 13 Boshlang'ich qiymat: 100 USD Omonat “Talab qilib olinguncha” Yillik foiz qiymati: 0 % Sana: Talab qilib olinguncha Boshlang'ich qiymat: Cheklanmagan Omonot nomi va turi: \"Talab qilib olinguncha\" Valyuta turi: O'zbekiston Respublikasimilliy valyutasi - so'm.<... Omonat Talab qilib olinguncha 0 % Kredit kalkulyatori Kredit kalkulyatori Eng kam miqdori 5 000 000 Kredit foizi 18 Kredit muddati 12 Hisoblash To'lov raqami Kredit balansi Asosiy qarz Foiz Asosiy qarzni qaytarish Kredit balansi: 0 0 0 Mobil ilova Madad Invest Bank Masofaviy bank xizmatlari yanada yaqinroq \"MADAD INVEST BANK” ATB\no'z mijozlariga qulaylik yaratish maqsadida, bankning mobil versiyalar uchun mo'ljallangan  ilovasini ishlab chiqdi.\nUshbu dastur orqali foydalanuvchi bank xizmatlaridan tezkor va qulay tarzda foydalanishi mumkin.\nDasturning tashqi interfe",
+        "alyutalar Omonatlar Kreditlar Bank kartalari Pul o'tkazmalari Milliy va xorij valyutasidagi omonatlar Omonat my capital USD Talab qilib olinguncha AQSH dollarida Omonat “Omonat my capital USD” Yillik foiz qiymati: 6 % Sana: 13 Boshlang'ich qiymat: 100 USD Omonat “Talab qilib olinguncha” Yillik foiz qiymati: 0 % Sana: Talab qilib olinguncha Boshlang'ich qiymat: Cheklanmagan Omonot nomi va turi: \"Talab qilib olinguncha\" Valyuta turi: O'zbekiston Respublikasimilliy valyutasi - so'm.<... Omonat Talab qilib olinguncha 0 % Kredit kalkulyatori Kredit kalkulyatori Eng kam miqdori 5 000 000 Kredit foizi 18 Kredit muddati 12 Hisoblash To'lov raqami Kredit balansi Asosiy qarz Foiz Asosiy qarzni qaytarish Kredit balansi: 0 0 0 Mobil ilova Madad Invest Bank Masofaviy bank xizmatlari yanada yaqinroq \"MADAD INVEST BANK” ATB\no'z mijozlariga qulaylik yaratish maqsadida, bankning mobil versiyalar uchun mo'ljallangan  ilovasini ishlab chiqdi.\nUshbu dastur orqali foydalanuvchi bank xizmatlaridan tezkor va qulay tarzda foydalanishi mumkin.\nDasturning tashqi interfeysi sodda va tushunarli qilib yaratilgan. Ilovaning dizayni bank dizayniga hamohang tarzda ishlangan. Bank yangiliklari E'lonlar Barcha yangiliklar 02.07.25 “Ma"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-71",
+    "official_name": "“ABB Davr Bank” Aksiyadorlik jamiyati",
+    "license_raw": "71, 18.11.2026",
+    "website": "https://www.abbdavr-bank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/davr-bank/",
+    "inspection": {
+      "key": "cbu-71",
+      "url": "https://www.abbdavr-bank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:20.210957+00:00",
+      "status": 200,
+      "final_url": "https://www.abbdavr-bank.uz/uz",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:23 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "5c1869e89b74abce75151932e988e75ec3538367097a0db3b657b66bf21d6ac2",
+      "bytes": 388793,
+      "retrieved_at": "2026-12-01T14:29:23.663024+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Filiallar",
+          "href": "/uz/map"
+        },
+        {
+          "text": "Jismoniy shaxslarning valyuta amaliyotlarini amalga oshirish uchun «Davr bank» XATB filiallarining 2026-yil 29–31-avgust kunlaridagi ish tartibi 27-avgust, 2026",
+          "href": "/uz/news/schedule-of-davr-bank"
+        },
+        {
+          "text": "Köproq valyutalar",
+          "href": "/uz/exchange-rate"
+        },
+        {
+          "text": "Bank bölimlari ABB DAVR'ning eng yaqin filiallari va bankomatlarini toping",
+          "href": "/uz/map"
+        },
+        {
+          "text": "Valyuta kursi",
+          "href": "/uz/exchange-rate"
+        },
+        {
+          "text": "Bankomatlar",
+          "href": "/uz/map"
+        }
+      ],
+      "rate_fragments": [
+        "liklar Bank faoliyati va yangiliklaridan xabardor böling Xizmatlar Valyuta kursi Valyuta Markaziy bank Sotiş Sotib oliş USD 12 004,48 12 060 11 950 CHF 14 252,02 15 150 13 150 JPY 75,58 77 0 GBP 15 721,07 15 900 13 900 EUR 13 155,71 13 250 12 450 Köproq valyutalar Xorijiy valyutalarning ayirboşlaş kurslari töğrisidagi ma'lumotlar ma'lumot uçun bölib, kun davomida özgarişi mumkin. Kurslar böyiça aniq ma'lumotni internet-bankdan olişingiz mumkin. Filiallar röyxati havola orqali mavjud. Bank bölimlari ABB DAVR'ning eng yaqin filiallari va bankomatlarini toping Tölovlar va ötkazmalar Muntazam xizmatlar uçun tölang va mablağlarni tez va xavfsiz ötkazing Qöllab-quvvatlaş Har qanday savolingizga telefon yoki onlayn-çat orqali javob beramiz Bank haqida ABB DAVR jamoasiga qöşiling! Iste'dodli va intiluvçan mutaxassislarni mamlakatning yetakçi banklaridan birida karyera qurişga taklif qilamiz Bizning Korporativ etika kodeksimiz Kodeks bank faoliyati standartlari va kasbiy xulq-atvor tamoyillarini belgilaydi Rivojlaniş strategiyasi ABB DAVR tarixi IOS va Android uçun DAVR Mobile 2.0 mobil ilovasi Yangi takomillaştirilgan ilova har qanday operatsiyalarni bir zumda amalga oşiriş imkonini beradi! App Store Google P"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-81",
+    "official_name": "\"Orient Finans\" Xususiy aksiyadorlik tijorat banki",
+    "license_raw": "81, 25.12.2021",
+    "website": "https://www.ofb.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/orientfinansbank/",
+    "inspection": {
+      "key": "cbu-81",
+      "url": "https://www.ofb.uz",
+      "retrieval_started_at": "2026-12-01T14:29:20.872335+00:00",
+      "status": 200,
+      "final_url": "https://www.ofb.uz",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:23 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "87562412f30fc5b43d3edf3fb8b410dc85de256e5385d0dfec6697b4dd3d56a1",
+      "bytes": 819187,
+      "retrieved_at": "2026-12-01T14:29:24.067134+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Valyuta kursi",
+          "href": "https://ofb.uz/kursy-valyut"
+        },
+        {
+          "text": "Valyuta kartalar",
+          "href": "Valyuta kartalar"
+        },
+        {
+          "text": "Valyuta kurslari",
+          "href": "/biznes/valyuta-operatsiyalari-biznes-uchun"
+        },
+        {
+          "text": "Rekvizitlar",
+          "href": "/bank-haqida/bosh-ofis-va-filiallarning-rekvizitlari"
+        },
+        {
+          "text": "Filiallar va bankomatlar",
+          "href": "/ofislar-va-bankomatlar"
+        },
+        {
+          "text": "Boshqa valyutalar kurslari",
+          "href": "/kursy-valyut"
+        },
+        {
+          "text": "Barcha manzillar",
+          "href": "/ofislar-va-bankomatlar"
+        },
+        {
+          "text": "Boshqa valyutalar kurslari",
+          "href": "/biznes/valyuta-operatsiyalari-biznes-uchun"
+        },
+        {
+          "text": "Boshqa valyutalar kurslari",
+          "href": "/ofb-mobil-ilovasi/ofb-mobil-ilovasidagi-valyuta-operatsiyalari"
+        },
+        {
+          "text": "Filiallar raqamlari",
+          "href": "/filiallar-raqamlari"
+        }
+      ],
+      "rate_fragments": [
+        "il ilovada Bankomatlarda Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 01.12.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD Доллар США 12000 12085 €1 EUR Евро 12700 13600 ₽1 RUB Российский рубль 100 147 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida Biznes uchun valyuta kurslari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 18.11.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 12 016,57 12 089,37 €1 EUR Euro 13 105,95 13 250,26 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida OFB mobil ilovasidagi valyuta operatsiyalari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 01.12.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 12010 12070 €1 EUR Euro 12830 13480 ₽1 RUB Russian Ruble 100 147 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida OFB mobil ilovasidagi ",
+        "da Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 01.12.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD Доллар США 12000 12085 €1 EUR Евро 12700 13600 ₽1 RUB Российский рубль 100 147 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida Biznes uchun valyuta kurslari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 18.11.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 12 016,57 12 089,37 €1 EUR Euro 13 105,95 13 250,26 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida OFB mobil ilovasidagi valyuta operatsiyalari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 01.12.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 12010 12070 €1 EUR Euro 12830 13480 ₽1 RUB Russian Ruble 100 147 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida OFB mobil ilovasidagi valyuta operatsiyalari",
+        "s uchun valyuta kurslari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 18.11.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 12 016,57 12 089,37 €1 EUR Euro 13 105,95 13 250,26 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida OFB mobil ilovasidagi valyuta operatsiyalari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 01.12.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 12010 12070 €1 EUR Euro 12830 13480 ₽1 RUB Russian Ruble 100 147 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida OFB mobil ilovasidagi valyuta operatsiyalari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 11500 12200 Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida Yuklab olish uchun QR kodni skanerlang 4.4 O‘rtacha reyting 400 000+ marta yuklab olingan OFB mobil il",
+        "ri Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 18.11.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 12 016,57 12 089,37 €1 EUR Euro 13 105,95 13 250,26 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida OFB mobil ilovasidagi valyuta operatsiyalari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 01.12.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 12010 12070 €1 EUR Euro 12830 13480 ₽1 RUB Russian Ruble 100 147 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida OFB mobil ilovasidagi valyuta operatsiyalari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 11500 12200 Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida Yuklab olish uchun QR kodni skanerlang 4.4 O‘rtacha reyting 400 000+ marta yuklab olingan OFB mobil ilovasi: Kerakli barcha ",
+        "i valyuta operatsiyalari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang 01.12.2026 Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 12010 12070 €1 EUR Euro 12830 13480 ₽1 RUB Russian Ruble 100 147 Boshqa valyutalar kurslari Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida OFB mobil ilovasidagi valyuta operatsiyalari Amaldagi kurs bo‘yicha ayirboshlash summasini hisoblang Sotmoqchiman Olaman Valyuta Sotib olish Sotish $1 USD US dollar 11500 12200 Sizga yaqin joyda valyuta ayirboshlash Xaritadagi bank bo'limlari va bankomatlar Barcha manzillar Onlayn valyuta ayirboshlash OFB mobil ilovasida Yuklab olish uchun QR kodni skanerlang 4.4 O‘rtacha reyting 400 000+ marta yuklab olingan OFB mobil ilovasi: Kerakli barcha xizmatlar bitta ilovada Kartalar, pul o‘tkazmalari, omonatlar va kreditlar — 24/7 sizning nazoratingizda Biz ijtimoiy tarmoqlarda OFB ning Telegram , Instagram , Facebook rasmiy sahifalariga  obuna bo‘ling 30 ноябр 2026 1 daqiqa OFBda World Savings Day 27 ноябр 2026 1 daqiqa 28 va 29 noyabr kunlari Bank bo‘limlarining ish jadvali 23 ноябр 2026 1 daqiqa Omonat mahsulotlari qato"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-84",
+    "official_name": "\"Poytaxt bank\" aksiyadorlik jamiyati",
+    "license_raw": "84, 25.12.2021",
+    "website": "https://www.poytaxtbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/poytaxtbank/",
+    "inspection": {
+      "key": "cbu-84",
+      "url": "https://www.poytaxtbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:22.503687+00:00",
+      "status": 200,
+      "final_url": "https://www.poytaxtbank.uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:23 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "e0a73c11d2405249a5c0061422c85c399f92bc1adec29417b9dc076cf090a038",
+      "bytes": 838,
+      "retrieved_at": "2026-12-01T14:29:23.279800+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-96",
+    "official_name": "\"Tayanch mikromoliya banki\" aksiyadorlik jamiyati",
+    "license_raw": "96, 17.06.2026",
+    "website": "https://www.tayanchbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/ao/tayanch-mikromoliya-banki-aksiyadorlik-jamiyati/",
+    "inspection": {
+      "key": "cbu-96",
+      "url": "https://www.tayanchbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:22.580682+00:00",
+      "status": 200,
+      "final_url": "https://www.tayanchbank.uz/uz",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:30:11 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "d890cdeafe3a3e3d88e8eaae34dd493c92342ed33106dfa32fa180cfb2349d39",
+      "bytes": 278874,
+      "retrieved_at": "2026-12-01T14:29:23.759022+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Batafsil",
+          "href": "/uz/private/credits/oila-tayanchi#creditTerms"
+        },
+        {
+          "text": "Boshqa valyutalar",
+          "href": "/uz/exchange-rates"
+        },
+        {
+          "text": "Valyuta ayirboshlash Tayanch mobil ilovasida va bank kassasida",
+          "href": "/uz/news/valyuta-ayirboshlash-tayanch-mobil-ilovasida-va-bank-kassasida"
+        },
+        {
+          "text": "Batafsil",
+          "href": "/uz/news/valyuta-ayirboshlash-tayanch-mobil-ilovasida-va-bank-kassasida"
+        },
+        {
+          "text": "Bankka murojaatlar",
+          "href": "/uz/about/contacts"
+        },
+        {
+          "text": "Filiallar",
+          "href": "/uz/about/offices"
+        }
+      ],
+      "rate_fragments": [
+        " qulay karta, komissiyasiz o‘tkazmalar, xaridlar uchun keshbek va boshqa bonuslar Kursni bilib, hisoblang Valyuta kursi Sotib olish Sotish MB kursi USD AQSH dollari 11 980 12 080 12 029 EUR Yevro 13 000 13 500 13 119 Sotib olish Sotish MB kursi USD AQSH dollari 11 980 12 080 12 029 Sotib olish Sotish MB kursi EUR Yevro 13 000 13 500 13 119 Kurs sanasi 01/12/2026, 09:00 Boshqa valyutalar Kalkulyator Beraman Valyuta USD Olaman Valyuta UZS Mobil ilova Ko‘rish tayanch Barcha kerakli xizmatlar\nbitta ilovada iOS va Android uchun ilovani yuklab oling Ko‘rish Yangiliklarni kuzatib boring Barchasini ko‘rish Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYANCH MIKROMOLIYA BANKI OGOHLANTIRADI:  Sizni buzib kirishmadi... Siz o‘zingiz eshikni ochib berdingiz! 26.10.2026 Batafsil Valyuta ayirboshlash Tayanch mobil ilovasida va bank kassasida 12.10.2026 Batafsil Tayanch mobil ilovasi: to‘lovlarni istalgan joyda va istalgan vaqtda amalga oshiring 09.10.2026 Batafsil TAYANCH MIKROMOLIYA BANKI Termizda yangi bank xizmatlari markazini ishga tushirdi 01.10.2026 Batafsil Uzcard kartasini Tayanch mobil ilovasida onlayn buyurtma qiling — tez, qulay va bepul 01.10.2026 Batafsil Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYA",
+        "‘tkazmalar, xaridlar uchun keshbek va boshqa bonuslar Kursni bilib, hisoblang Valyuta kursi Sotib olish Sotish MB kursi USD AQSH dollari 11 980 12 080 12 029 EUR Yevro 13 000 13 500 13 119 Sotib olish Sotish MB kursi USD AQSH dollari 11 980 12 080 12 029 Sotib olish Sotish MB kursi EUR Yevro 13 000 13 500 13 119 Kurs sanasi 01/12/2026, 09:00 Boshqa valyutalar Kalkulyator Beraman Valyuta USD Olaman Valyuta UZS Mobil ilova Ko‘rish tayanch Barcha kerakli xizmatlar\nbitta ilovada iOS va Android uchun ilovani yuklab oling Ko‘rish Yangiliklarni kuzatib boring Barchasini ko‘rish Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYANCH MIKROMOLIYA BANKI OGOHLANTIRADI:  Sizni buzib kirishmadi... Siz o‘zingiz eshikni ochib berdingiz! 26.10.2026 Batafsil Valyuta ayirboshlash Tayanch mobil ilovasida va bank kassasida 12.10.2026 Batafsil Tayanch mobil ilovasi: to‘lovlarni istalgan joyda va istalgan vaqtda amalga oshiring 09.10.2026 Batafsil TAYANCH MIKROMOLIYA BANKI Termizda yangi bank xizmatlari markazini ishga tushirdi 01.10.2026 Batafsil Uzcard kartasini Tayanch mobil ilovasida onlayn buyurtma qiling — tez, qulay va bepul 01.10.2026 Batafsil Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYANCH MIKROMOLIYA BANKI OGOHLA",
+        "isoblang Valyuta kursi Sotib olish Sotish MB kursi USD AQSH dollari 11 980 12 080 12 029 EUR Yevro 13 000 13 500 13 119 Sotib olish Sotish MB kursi USD AQSH dollari 11 980 12 080 12 029 Sotib olish Sotish MB kursi EUR Yevro 13 000 13 500 13 119 Kurs sanasi 01/12/2026, 09:00 Boshqa valyutalar Kalkulyator Beraman Valyuta USD Olaman Valyuta UZS Mobil ilova Ko‘rish tayanch Barcha kerakli xizmatlar\nbitta ilovada iOS va Android uchun ilovani yuklab oling Ko‘rish Yangiliklarni kuzatib boring Barchasini ko‘rish Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYANCH MIKROMOLIYA BANKI OGOHLANTIRADI:  Sizni buzib kirishmadi... Siz o‘zingiz eshikni ochib berdingiz! 26.10.2026 Batafsil Valyuta ayirboshlash Tayanch mobil ilovasida va bank kassasida 12.10.2026 Batafsil Tayanch mobil ilovasi: to‘lovlarni istalgan joyda va istalgan vaqtda amalga oshiring 09.10.2026 Batafsil TAYANCH MIKROMOLIYA BANKI Termizda yangi bank xizmatlari markazini ishga tushirdi 01.10.2026 Batafsil Uzcard kartasini Tayanch mobil ilovasida onlayn buyurtma qiling — tez, qulay va bepul 01.10.2026 Batafsil Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYANCH MIKROMOLIYA BANKI OGOHLANTIRADI:  Sizni buzib kirishmadi... Siz o‘zingiz eshikni ochib berdin",
+        " olish Sotish MB kursi USD AQSH dollari 11 980 12 080 12 029 EUR Yevro 13 000 13 500 13 119 Sotib olish Sotish MB kursi USD AQSH dollari 11 980 12 080 12 029 Sotib olish Sotish MB kursi EUR Yevro 13 000 13 500 13 119 Kurs sanasi 01/12/2026, 09:00 Boshqa valyutalar Kalkulyator Beraman Valyuta USD Olaman Valyuta UZS Mobil ilova Ko‘rish tayanch Barcha kerakli xizmatlar\nbitta ilovada iOS va Android uchun ilovani yuklab oling Ko‘rish Yangiliklarni kuzatib boring Barchasini ko‘rish Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYANCH MIKROMOLIYA BANKI OGOHLANTIRADI:  Sizni buzib kirishmadi... Siz o‘zingiz eshikni ochib berdingiz! 26.10.2026 Batafsil Valyuta ayirboshlash Tayanch mobil ilovasida va bank kassasida 12.10.2026 Batafsil Tayanch mobil ilovasi: to‘lovlarni istalgan joyda va istalgan vaqtda amalga oshiring 09.10.2026 Batafsil TAYANCH MIKROMOLIYA BANKI Termizda yangi bank xizmatlari markazini ishga tushirdi 01.10.2026 Batafsil Uzcard kartasini Tayanch mobil ilovasida onlayn buyurtma qiling — tez, qulay va bepul 01.10.2026 Batafsil Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYANCH MIKROMOLIYA BANKI OGOHLANTIRADI:  Sizni buzib kirishmadi... Siz o‘zingiz eshikni ochib berdingiz! 26.10.2026 Batafsil Val",
+        "i 11 980 12 080 12 029 EUR Yevro 13 000 13 500 13 119 Sotib olish Sotish MB kursi USD AQSH dollari 11 980 12 080 12 029 Sotib olish Sotish MB kursi EUR Yevro 13 000 13 500 13 119 Kurs sanasi 01/12/2026, 09:00 Boshqa valyutalar Kalkulyator Beraman Valyuta USD Olaman Valyuta UZS Mobil ilova Ko‘rish tayanch Barcha kerakli xizmatlar\nbitta ilovada iOS va Android uchun ilovani yuklab oling Ko‘rish Yangiliklarni kuzatib boring Barchasini ko‘rish Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYANCH MIKROMOLIYA BANKI OGOHLANTIRADI:  Sizni buzib kirishmadi... Siz o‘zingiz eshikni ochib berdingiz! 26.10.2026 Batafsil Valyuta ayirboshlash Tayanch mobil ilovasida va bank kassasida 12.10.2026 Batafsil Tayanch mobil ilovasi: to‘lovlarni istalgan joyda va istalgan vaqtda amalga oshiring 09.10.2026 Batafsil TAYANCH MIKROMOLIYA BANKI Termizda yangi bank xizmatlari markazini ishga tushirdi 01.10.2026 Batafsil Uzcard kartasini Tayanch mobil ilovasida onlayn buyurtma qiling — tez, qulay va bepul 01.10.2026 Batafsil Biz bir yoshga to’ldik! 06.11.2026 Batafsil TAYANCH MIKROMOLIYA BANKI OGOHLANTIRADI:  Sizni buzib kirishmadi... Siz o‘zingiz eshikni ochib berdingiz! 26.10.2026 Batafsil Valyuta ayirboshlash Tayanch mobil ilovas"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-10",
+    "official_name": "\"Ipak Yo‘li\" aksiyadorlik innovatsiya tijorat banki",
+    "license_raw": "10, 25.12.2021",
+    "website": "https://www.ipakyulibank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/ipakyulibank/",
+    "inspection": {
+      "key": "cbu-10",
+      "url": "https://www.ipakyulibank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:23.285801+00:00",
+      "status": 200,
+      "final_url": "https://ipakyulibank.uz/physical",
+      "content_type": "text/html;charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:25 GMT",
+      "last_modified": "Tue, 01 Dec 2026 14:24:57 GMT",
+      "retry_after": null,
+      "sha256": "4318b8bc6c869f441aa3a27c6ad21a98e2a85d4fe4eef0a66010b02131ad2409",
+      "bytes": 168919,
+      "retrieved_at": "2026-12-01T14:29:26.019426+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "$ Xarid 11 985 Sotuv 12 065",
+          "href": "/physical/valyuta-ayirboshlash"
+        },
+        {
+          "text": "Batafsil",
+          "href": "/blog/business/muvaffaqiyatli-valyuta-operatsiyalari"
+        },
+        {
+          "text": "Filiallar",
+          "href": "/offices"
+        },
+        {
+          "text": "Rekvizitlar va filiallar",
+          "href": "/bank-haqida/contacts/rekvizitlar"
+        },
+        {
+          "text": "Bank bilan aloqa",
+          "href": "/bank-haqida/contacts"
+        },
+        {
+          "text": "📥  Boshqaruv Raisining virtual qabulxonasi",
+          "href": "/bank-haqida/contacts/virtual-qabulxona"
+        },
+        {
+          "text": "Korrupsiyaga qarshi kurashish virtual qabulxonasi",
+          "href": "/about/contacts/corruption-report"
+        },
+        {
+          "text": "Tranzit hisobraqamlari",
+          "href": "/bank-haqida/contacts/tranzit-hisobraqamlari"
+        }
+      ],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-68",
+    "official_name": "Aksiyadorlik tijorat banki \"Universal bank\"",
+    "license_raw": "68, 25.12.2021",
+    "website": "https://www.universalbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/universalbank/",
+    "inspection": {
+      "key": "cbu-68",
+      "url": "https://www.universalbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:23.714025+00:00",
+      "status": 200,
+      "final_url": "https://universalbank.uz/",
+      "content_type": "text/html;charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:24 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "b780140d7f45ea37196cd30b5f3b366cc77edef5529664d55dd6cf5a29e1df1d",
+      "bytes": 177749,
+      "retrieved_at": "2026-12-01T14:29:24.855946+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Filiallar va bankomatlar",
+          "href": "/branches"
+        }
+      ],
+      "rate_fragments": [
+        "lbank – Современный банк для физических и юридических лиц Omonatlar tarifi Foiz stavkasi 4.5% Muddat oxiridagi summa 10 USD Omonat bo'yicha daromad +0 USD Batafsil Omonat ochish Universalbank Telegram-kanaliga obuna bo'ling Universalbank Mobil ilovasini yuklab oling! Murojaatlar statistikasi Universalbank o'z mijozlari fikrini hurmat qiladi! Sizning fikringiz biz uchun muhim! Murojaat yuborish Jismoniy shaxslar Kartalar Omonatlar Yangiliklar Pul o'tkazmalari Kredit Filiallar va bankomatlar Yuridik shaxslar © 2025 ATB «Universal bank» №68-sonli litsenziya 25.12.2021. \n Barcha huquqlar himoyalangan. Sayt materiallaridan foydalanilganda www.universalbank.uz veb-sayt manziliga havola ko'rsatilishi shart. Sayt yaratish:",
+        "зических и юридических лиц Omonatlar tarifi Foiz stavkasi 4.5% Muddat oxiridagi summa 10 USD Omonat bo'yicha daromad +0 USD Batafsil Omonat ochish Universalbank Telegram-kanaliga obuna bo'ling Universalbank Mobil ilovasini yuklab oling! Murojaatlar statistikasi Universalbank o'z mijozlari fikrini hurmat qiladi! Sizning fikringiz biz uchun muhim! Murojaat yuborish Jismoniy shaxslar Kartalar Omonatlar Yangiliklar Pul o'tkazmalari Kredit Filiallar va bankomatlar Yuridik shaxslar © 2025 ATB «Universal bank» №68-sonli litsenziya 25.12.2021. \n Barcha huquqlar himoyalangan. Sayt materiallaridan foydalanilganda www.universalbank.uz veb-sayt manziliga havola ko'rsatilishi shart. Sayt yaratish:"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-89",
+    "official_name": "\"Open bank\" aksiyadorlik tijorat banki",
+    "license_raw": "89, 15.09.2025",
+    "website": "https://www.openbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/open-bank/",
+    "inspection": {
+      "key": "cbu-89",
+      "url": "https://www.openbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:23.802028+00:00",
+      "status": 200,
+      "final_url": "https://openbank.uz/",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:24 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "e0709eede49f9f363be54b980305cb5e5c232c0a8ba0d6c563ff091c6af67215",
+      "bytes": 226119,
+      "retrieved_at": "2026-12-01T14:29:24.940947+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-90",
+    "official_name": "“APEX BANK” aksiyadorlik tijorat banki",
+    "license_raw": "90, 24.04.2025",
+    "website": "https://www.apexbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/apexbank/",
+    "inspection": {
+      "key": "cbu-90",
+      "url": "https://www.apexbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:24.154134+00:00",
+      "status": 200,
+      "final_url": "https://www.apexbank.uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:30 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "ff37639f7d80c96e649c34ae3715d313a6fb385a27e8f889697a5445d4e3f08a",
+      "bytes": 154127,
+      "retrieved_at": "2026-12-01T14:29:24.815946+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Filiallar",
+          "href": "/about/offices/"
+        },
+        {
+          "text": "Omonatlar Milliy va xorijiy valyutada Batafsil ma'lumot olish Batafsil ma'lumot olish",
+          "href": "/customer/deposit/"
+        },
+        {
+          "text": "Barcha valyutalar",
+          "href": "/about/exchange-rates/"
+        },
+        {
+          "text": "Valyuta operatsiyalari",
+          "href": "/business/exchange-services/"
+        },
+        {
+          "text": "Matbuot markazi",
+          "href": "/about/press-center/contacts/"
+        },
+        {
+          "text": "Valyuta kurslari",
+          "href": "/about/exchange-rates/"
+        }
+      ],
+      "rate_fragments": [
+        "%t% da Yangilangan SOTUV OFISLARIDA YURIDIK SHAXSLAR UCHUN BANKOMATLARDA MOBIL ILOVADA Men sotaman UZS Men sotib olaman USD EUR RUB USD %d% soat %t% da Yangilangan Barcha valyutalar Yangiliklar Barcha yangiliklarga 2026-yil dekabr oyining dam olish kunlarida APEX BANK savdo ofislarining ish jadvali Xabarnomalar Savdo ofislarining ish jadvali Dekabr oyining dam olish kunlari 01.12.2026 14:29 APEX BANK KPMG muvofiqlik tizimini baholashdan muvaffaqiyatli o‘tdi Xabarnomalar KPMG muvofiqlik tizimi 30.11.2026 16:00 APEX BANK va DBS Bank (Singapur): strategik hamkorlik istiqbollari Xabarnomalar APEX BANK DBS Bank (Singapur) 30.11.2026 09:38 APEX BANK 100 mlrd so‘mlik ilk korporativ obligatsiyalarini sotib olish uchun buyurtmalar qabul qilishni boshladi Obligatsiyalar Bondlar Kuponlar 20.11.2026 15:26 APEX BANK ISO 37001:2025 «Korrupsiyaga qarshi kurashish menejmenti tizimlari» xalqaro sertifikatiga ega bo‘ldi ISO 37001:2025 Korrupsiyaga qarshi kurash Sertifikat CERT 20.11.2026 10:02 \"PRIME + (UZS) \" va \"PRIME (USD) \" omonatlarini rasmiylashtirishni to‘xtatish hamda \"PRIME + UZS\" va \"PRIME + USD\" omonatlarini yangi shartlar bilan qayta tiklash to‘g‘risida Xabarnomalar 09.11.2026 16:27 Kontaktlar Biz doim yoni",
+        "langan SOTUV OFISLARIDA YURIDIK SHAXSLAR UCHUN BANKOMATLARDA MOBIL ILOVADA Men sotaman UZS Men sotib olaman USD EUR RUB USD %d% soat %t% da Yangilangan Barcha valyutalar Yangiliklar Barcha yangiliklarga 2026-yil dekabr oyining dam olish kunlarida APEX BANK savdo ofislarining ish jadvali Xabarnomalar Savdo ofislarining ish jadvali Dekabr oyining dam olish kunlari 01.12.2026 14:29 APEX BANK KPMG muvofiqlik tizimini baholashdan muvaffaqiyatli o‘tdi Xabarnomalar KPMG muvofiqlik tizimi 30.11.2026 16:00 APEX BANK va DBS Bank (Singapur): strategik hamkorlik istiqbollari Xabarnomalar APEX BANK DBS Bank (Singapur) 30.11.2026 09:38 APEX BANK 100 mlrd so‘mlik ilk korporativ obligatsiyalarini sotib olish uchun buyurtmalar qabul qilishni boshladi Obligatsiyalar Bondlar Kuponlar 20.11.2026 15:26 APEX BANK ISO 37001:2025 «Korrupsiyaga qarshi kurashish menejmenti tizimlari» xalqaro sertifikatiga ega bo‘ldi ISO 37001:2025 Korrupsiyaga qarshi kurash Sertifikat CERT 20.11.2026 10:02 \"PRIME + (UZS) \" va \"PRIME (USD) \" omonatlarini rasmiylashtirishni to‘xtatish hamda \"PRIME + UZS\" va \"PRIME + USD\" omonatlarini yangi shartlar bilan qayta tiklash to‘g‘risida Xabarnomalar 09.11.2026 16:27 Kontaktlar Biz doim yoningizda, o‘zi",
+        "atiga ega bo‘ldi ISO 37001:2025 Korrupsiyaga qarshi kurash Sertifikat CERT 20.11.2026 10:02 \"PRIME + (UZS) \" va \"PRIME (USD) \" omonatlarini rasmiylashtirishni to‘xtatish hamda \"PRIME + UZS\" va \"PRIME + USD\" omonatlarini yangi shartlar bilan qayta tiklash to‘g‘risida Xabarnomalar 09.11.2026 16:27 Kontaktlar Biz doim yoningizda, o‘zingizga qulay bo‘lgan tarzda biz bilan bog‘laning Telefon orqali doim aloqadamiz Aloqa markazi 1881 Xatlar uchun info@apexbank.uz Moliyaviy institutlar uchun FI@apexbank.uz Manzil 100060, Toshkent shahri, Mirobod tumani, Sodiq Azimov ko'chasi, 77 Obuna uchun rahmat! Siz APEXBANK yangiliklariga muvaffaqiyatli obuna bo'ldingiz Aloqa markazi 1881 info@apexbank.uz APEX BANK ijtimoiy tarmoqlarda Zaif ko‘ruvchilar uchun Moliyaviy savodxonlik bo‘yicha ta’lim veb-sayti Finlit.uz © \"APEX BANK\" AJ 2026 Litsenziya №90 24.04.2025 dan Sayt materiallaridan foydalanishda veb-saytga havola majburiy O'ZINGIZ UCHUN O'ZINGIZ UCHUN Kartalar Omonatlar Ipoteka va kreditlar Avtokreditlar Depozit qutilari Plastik kartalarning oltin raqamlari Oltin quymalari Pul o'tkazmalari BIZNES UCHUN BIZNES UCHUN Biznes uchun mahsulotlar Hisob-kitob va kassa xizmatlari Masofaviy bank xizmati Valyuta operatsiyalar",
+        "026 10:02 \"PRIME + (UZS) \" va \"PRIME (USD) \" omonatlarini rasmiylashtirishni to‘xtatish hamda \"PRIME + UZS\" va \"PRIME + USD\" omonatlarini yangi shartlar bilan qayta tiklash to‘g‘risida Xabarnomalar 09.11.2026 16:27 Kontaktlar Biz doim yoningizda, o‘zingizga qulay bo‘lgan tarzda biz bilan bog‘laning Telefon orqali doim aloqadamiz Aloqa markazi 1881 Xatlar uchun info@apexbank.uz Moliyaviy institutlar uchun FI@apexbank.uz Manzil 100060, Toshkent shahri, Mirobod tumani, Sodiq Azimov ko'chasi, 77 Obuna uchun rahmat! Siz APEXBANK yangiliklariga muvaffaqiyatli obuna bo'ldingiz Aloqa markazi 1881 info@apexbank.uz APEX BANK ijtimoiy tarmoqlarda Zaif ko‘ruvchilar uchun Moliyaviy savodxonlik bo‘yicha ta’lim veb-sayti Finlit.uz © \"APEX BANK\" AJ 2026 Litsenziya №90 24.04.2025 dan Sayt materiallaridan foydalanishda veb-saytga havola majburiy O'ZINGIZ UCHUN O'ZINGIZ UCHUN Kartalar Omonatlar Ipoteka va kreditlar Avtokreditlar Depozit qutilari Plastik kartalarning oltin raqamlari Oltin quymalari Pul o'tkazmalari BIZNES UCHUN BIZNES UCHUN Biznes uchun mahsulotlar Hisob-kitob va kassa xizmatlari Masofaviy bank xizmati Valyuta operatsiyalari Depozitlar Kreditlar Ish haqi loyihasi Savdo ekvayringi Korporativ kartalar PREM"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-44",
+    "official_name": "\"Trastbank\" xususiy aksiyadorlik banki",
+    "license_raw": "44, 25.12.2021",
+    "website": "https://www.trastbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/trast-bank/",
+    "inspection": {
+      "key": "cbu-44",
+      "url": "https://www.trastbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:24.855030+00:00",
+      "status": 200,
+      "final_url": "https://trustbank.uz/uz/",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:26 GMT",
+      "last_modified": "Tue, 01 Dec 2026 14:26:46 GMT",
+      "retry_after": null,
+      "sha256": "d03b7217502076dbbbbbe297e1a0ef6630c16ac5b063e82601395351fc9afdd4",
+      "bytes": 472963,
+      "retrieved_at": "2026-12-01T14:29:26.522583+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Bog‘lanish",
+          "href": "/uz/contacts/"
+        },
+        {
+          "text": "Valyuta kurslari",
+          "href": "/uz/services/exchange-rates/"
+        },
+        {
+          "text": "Bank xizmatlari ofislarida valyuta kurslari",
+          "href": "/uz/services/exchange-rates-in-branches/"
+        },
+        {
+          "text": "Valyutani tartibga solish va nazorat qilish",
+          "href": "/uz/documents/2552/"
+        },
+        {
+          "text": "Bog‘lanish",
+          "href": "/uz/contacts/index.php"
+        },
+        {
+          "text": "Ishonch telefonlari",
+          "href": "/uz/contacts/helpline/"
+        },
+        {
+          "text": "Mahalla bankiri",
+          "href": "/uz/contacts/neighborhood-banker/"
+        },
+        {
+          "text": "Valyuta ayirboshlash operatsiyalari",
+          "href": "/uz/private/currency-exchange-transactions/"
+        },
+        {
+          "text": "VISA Electron – Exchange tariflari",
+          "href": "/uz/private/tariffs/visa-electron-exchange/"
+        },
+        {
+          "text": "Visa Classic - Exchange tariflari",
+          "href": "/uz/private/tariffs/visa-classic-exchange/"
+        },
+        {
+          "text": "MasterCard Standard - Exchange tariflari",
+          "href": "/uz/private/tariffs/mastercard-standart-exchange/"
+        },
+        {
+          "text": "Valyuta tarif rejasi",
+          "href": "/uz/corporate/tariffs/currency/"
+        },
+        {
+          "text": "\"UzEX\" (valyuta) tarif rejasi",
+          "href": "/uz/corporate/tariffs/uzex-corrency/"
+        },
+        {
+          "text": "Raqamli filiali uchun tariflar",
+          "href": "/uz/corporate/tariffs/digital-branch/"
+        },
+        {
+          "text": "Trastbank sizga yaqin",
+          "href": "/uz/branches/"
+        },
+        {
+          "text": "Murojaatlar tahlili bo‘yicha filiallar reytingi",
+          "href": "/uz/services/citizens/rating-score/"
+        },
+        {
+          "text": "Aloqali ma'lumot",
+          "href": "/uz/contacts/"
+        },
+        {
+          "text": "Bank xizmatlari ofislarida",
+          "href": "/uz/services/exchange-rates-in-branches/"
+        },
+        {
+          "text": "MB kursi",
+          "href": "#"
+        },
+        {
+          "text": "Pul o‘tkazmasini xaritadan tanlash",
+          "href": "/uz/branches/"
+        },
+        {
+          "text": "Bank xizmatlari ofislari",
+          "href": "/uz/branches/pdf/?sid=2870"
+        },
+        {
+          "text": "Bank xizmatlari markazlari",
+          "href": "/uz/branches/pdf/?sid=2875"
+        },
+        {
+          "text": "Pul o‘tkazmalari shaxobchalari",
+          "href": "/uz/branches/pdf/?sid=2871"
+        },
+        {
+          "text": "Chakana amaliyot kassalari",
+          "href": "/uz/branches/pdf/?sid=2872"
+        },
+        {
+          "text": "Valyuta terminallari",
+          "href": "/uz/branches/pdf/?sid=2874"
+        },
+        {
+          "text": "Bankomatlar",
+          "href": "/uz/branches/pdf/?sid=2985"
+        },
+        {
+          "text": "Ayirboshlash shaxobchalari",
+          "href": "/uz/branches/pdf/?sid=3111"
+        },
+        {
+          "text": "Bank xizmatlari ofislari  (14)",
+          "href": "/uz/branches/branches/"
+        },
+        {
+          "text": "Bank xizmatlari markazlari (119)",
+          "href": "/uz/branches/mini-banks/"
+        },
+        {
+          "text": "Pul o‘tkazmalari shaxobchalari (88)",
+          "href": "/uz/branches/money-transfers/"
+        },
+        {
+          "text": "Chakana amaliyot kassalari (148)",
+          "href": "/uz/branches/savings-banks/"
+        },
+        {
+          "text": "Valyuta terminallari   (19)",
+          "href": "/uz/branches/currency-terminals/"
+        },
+        {
+          "text": "Bankomatlar (653)",
+          "href": "/uz/branches/cash-machine/"
+        },
+        {
+          "text": "Ayirboshlash shaxobchalari (28)",
+          "href": "/uz/branches/exchange-offices/"
+        },
+        {
+          "text": "",
+          "href": "#contact_item"
+        }
+      ],
+      "rate_fragments": [
+        "ni qabul qiladi. Shuningdek, valyutani ayirboshlash imkonini ham beradi. Valyutalar kurslari Bank xizmatlari ofislarida Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Valyuta Sotib olish Sotish MB kursi USD 11990 12080 12029.22 EUR 12750 13200 13119.07 GBP 15400 16050 15712.57 JPY 50 100 75.36 CHF 14050 14650 14340.99 RUB 90 151 146.16 CNY 1650 1970 1808.23 Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Valyuta Sotib olish Sotish MB kursi USD 11990 12080 12029.22 Valyuta Sotib olish Sotish MB kursi EUR 12750 13200 13119.07 Valyuta Sotib olish Sotish MB kursi GBP 15400 16050 15712.57 Valyuta Sotib olish Sotish MB kursi JPY 50 100 75.36 Valyuta Sotib olish Sotish MB kursi CHF 14050 14650 14340.99 Valyuta Sotib olish Sotish MB kursi RUB 90 151 146.16 Valyuta Sotib olish Sotish MB kursi CNY 1650 1970 1808.23 Konverter Konverter Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Sotish Sotib olish MB kursi Sotishim lozim UZS UZS USD EUR GBP JPY CHF RUB CNY Sotib olishim lozim USD UZS USD EUR GBP JPY CHF RUB CNY ... Valyutalar kurslari Bankimiz mijoziga aylaning! \"Trastbank\"ning",
+        "zmatlari ofislarida Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Valyuta Sotib olish Sotish MB kursi USD 11990 12080 12029.22 EUR 12750 13200 13119.07 GBP 15400 16050 15712.57 JPY 50 100 75.36 CHF 14050 14650 14340.99 RUB 90 151 146.16 CNY 1650 1970 1808.23 Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Valyuta Sotib olish Sotish MB kursi USD 11990 12080 12029.22 Valyuta Sotib olish Sotish MB kursi EUR 12750 13200 13119.07 Valyuta Sotib olish Sotish MB kursi GBP 15400 16050 15712.57 Valyuta Sotib olish Sotish MB kursi JPY 50 100 75.36 Valyuta Sotib olish Sotish MB kursi CHF 14050 14650 14340.99 Valyuta Sotib olish Sotish MB kursi RUB 90 151 146.16 Valyuta Sotib olish Sotish MB kursi CNY 1650 1970 1808.23 Konverter Konverter Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Sotish Sotib olish MB kursi Sotishim lozim UZS UZS USD EUR GBP JPY CHF RUB CNY Sotib olishim lozim USD UZS USD EUR GBP JPY CHF RUB CNY ... Valyutalar kurslari Bankimiz mijoziga aylaning! \"Trastbank\"ning kobeyj kartalari bilan moliyaviy qulayliklarga ega bo‘ling! \"Trastbank\"ning \"VISA-Humo\" va \"UzCard-",
+        "ish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Valyuta Sotib olish Sotish MB kursi USD 11990 12080 12029.22 EUR 12750 13200 13119.07 GBP 15400 16050 15712.57 JPY 50 100 75.36 CHF 14050 14650 14340.99 RUB 90 151 146.16 CNY 1650 1970 1808.23 Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Valyuta Sotib olish Sotish MB kursi USD 11990 12080 12029.22 Valyuta Sotib olish Sotish MB kursi EUR 12750 13200 13119.07 Valyuta Sotib olish Sotish MB kursi GBP 15400 16050 15712.57 Valyuta Sotib olish Sotish MB kursi JPY 50 100 75.36 Valyuta Sotib olish Sotish MB kursi CHF 14050 14650 14340.99 Valyuta Sotib olish Sotish MB kursi RUB 90 151 146.16 Valyuta Sotib olish Sotish MB kursi CNY 1650 1970 1808.23 Konverter Konverter Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Sotish Sotib olish MB kursi Sotishim lozim UZS UZS USD EUR GBP JPY CHF RUB CNY Sotib olishim lozim USD UZS USD EUR GBP JPY CHF RUB CNY ... Valyutalar kurslari Bankimiz mijoziga aylaning! \"Trastbank\"ning kobeyj kartalari bilan moliyaviy qulayliklarga ega bo‘ling! \"Trastbank\"ning \"VISA-Humo\" va \"UzCard-MasterCard\" kobeyjing kartal",
+        "200 13119.07 GBP 15400 16050 15712.57 JPY 50 100 75.36 CHF 14050 14650 14340.99 RUB 90 151 146.16 CNY 1650 1970 1808.23 Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Valyuta Sotib olish Sotish MB kursi USD 11990 12080 12029.22 Valyuta Sotib olish Sotish MB kursi EUR 12750 13200 13119.07 Valyuta Sotib olish Sotish MB kursi GBP 15400 16050 15712.57 Valyuta Sotib olish Sotish MB kursi JPY 50 100 75.36 Valyuta Sotib olish Sotish MB kursi CHF 14050 14650 14340.99 Valyuta Sotib olish Sotish MB kursi RUB 90 151 146.16 Valyuta Sotib olish Sotish MB kursi CNY 1650 1970 1808.23 Konverter Konverter Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Sotish Sotib olish MB kursi Sotishim lozim UZS UZS USD EUR GBP JPY CHF RUB CNY Sotib olishim lozim USD UZS USD EUR GBP JPY CHF RUB CNY ... Valyutalar kurslari Bankimiz mijoziga aylaning! \"Trastbank\"ning kobeyj kartalari bilan moliyaviy qulayliklarga ega bo‘ling! \"Trastbank\"ning \"VISA-Humo\" va \"UzCard-MasterCard\" kobeyjing kartalari oʻzida bir nechta toʻlov tizimlarini birlashtirgan boʻlib, ulardan nafaqat mamlakatimizda, balki xorijda ham foydalanishingiz mumkin. Iste’mol krediti «U",
+        "Y 1650 1970 1808.23 Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Valyuta Sotib olish Sotish MB kursi USD 11990 12080 12029.22 Valyuta Sotib olish Sotish MB kursi EUR 12750 13200 13119.07 Valyuta Sotib olish Sotish MB kursi GBP 15400 16050 15712.57 Valyuta Sotib olish Sotish MB kursi JPY 50 100 75.36 Valyuta Sotib olish Sotish MB kursi CHF 14050 14650 14340.99 Valyuta Sotib olish Sotish MB kursi RUB 90 151 146.16 Valyuta Sotib olish Sotish MB kursi CNY 1650 1970 1808.23 Konverter Konverter Sotib olish/Sotish - 01.12.2026 09:00 dan ma’lumotlar MB kursi - 01.12.2026 dan ma’lumotlar Sotish Sotib olish MB kursi Sotishim lozim UZS UZS USD EUR GBP JPY CHF RUB CNY Sotib olishim lozim USD UZS USD EUR GBP JPY CHF RUB CNY ... Valyutalar kurslari Bankimiz mijoziga aylaning! \"Trastbank\"ning kobeyj kartalari bilan moliyaviy qulayliklarga ega bo‘ling! \"Trastbank\"ning \"VISA-Humo\" va \"UzCard-MasterCard\" kobeyjing kartalari oʻzida bir nechta toʻlov tizimlarini birlashtirgan boʻlib, ulardan nafaqat mamlakatimizda, balki xorijda ham foydalanishingiz mumkin. Iste’mol krediti «Universal» Jismoniy shaxslarning iste’mol ehtiyojlarini qondirish uchun “Universal” iste’mol krediti "
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-70",
+    "official_name": "\"Octobank\" aksiyadorlik jamiyati",
+    "license_raw": "70, 23.09.2023",
+    "website": "https://www.octobank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/octobank/",
+    "inspection": {
+      "key": "cbu-70",
+      "url": "https://www.octobank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:24.869951+00:00",
+      "status": 200,
+      "final_url": "https://octobank.uz/",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:27 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "62d2276af4a852374cfd5c15bb13500e71b83aa136f005247e93d4063c119f7c",
+      "bytes": 216096,
+      "retrieved_at": "2026-12-01T14:29:27.571499+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Valyuta kurslari va oltin quymalari narxi",
+          "href": "https://octobank.uz/jismoniy-shaxslarga/oltin-quymalar"
+        },
+        {
+          "text": "Valyutalar kursi",
+          "href": "/interaktiv-xizmatlar/kurs-valyut"
+        },
+        {
+          "text": "Octobank bankomatlari va kartomatlar",
+          "href": "https://octobank.uz/jismoniy-shaxslarga/octobank-bankomatlari"
+        },
+        {
+          "text": "Xorijiy valyutadagi operatsiyalar",
+          "href": "/biznes-uchun/xorijiy-valyutadagi-operatsiyalar"
+        },
+        {
+          "text": "Eng yaqin bankomatni topish",
+          "href": "/jismoniy-shaxslarga/octobank-bankomatlari"
+        },
+        {
+          "text": "Bo‘linmadagi valyutalar kursi",
+          "href": "https://octobank.uz/jismoniy-shaxslarga/kurs-v-otdelenii"
+        },
+        {
+          "text": "Mobil ilovadagi valyutalar kursi",
+          "href": "https://octobank.uz/kurs-valyut-v-mobilnom-prilozhenii"
+        },
+        {
+          "text": "Bankomatlardagi valyutalar kursi",
+          "href": "https://octobank.uz/jismoniy-shaxslarga/bankomatlardagi-valyutalar-kursi"
+        },
+        {
+          "text": "02.11.2026 Bankomatlar tarmog‘ida texnik ishlarning amalga oshirilishi Oʻqish",
+          "href": "/bank-haqida/xabarnomalar/provedenie-texniceskix-rabot-v-seti-bankomatov"
+        },
+        {
+          "text": "valyuta ayirboshlash",
+          "href": "#"
+        }
+      ],
+      "rate_fragments": [
+        "adagi valyutalar kursi Mobil ilovadagi valyutalar kursi Bankomatlardagi valyutalar kursi 01.12.2026 Xarid qilish Sotish USD 11 975 12 030 EUR 12 930 13 235 GBP 15 450 15 900 JPY 40 115 RUB 80 148 CHF 12 000 17 500 Valyuta kalkulyatori Sotishni istayman UZS USD EUR GBP JPY RUB CHF Qabul qilaman UZS USD EUR GBP JPY RUB CHF Octobank bilan chat Savol tug‘ildimi? Onlayn maslahat oling — Telegram orqali tez va qulay. Qoʻllash xizmatiga murojaat qilish Barcha aktual ma’lumotlar bitta klikda Octobank bilan bog‘lanish uchun rekvizitlar, manzillar va boshqa ma’lumotlar. Yoningizdamiz Bizning tajribamiz Bank Oʻzbekiston bozorida 20 yildan ortiq faoliyat yurutadi. Kafolatlar Bank O‘zbekiston Respublikasi Fuqarolarning banklardagi omonatlarini kafolatlash jamg‘armasining a’zosi hisoblanadi Boshqarish qulayligi Octo-Mobile mobil banki orqali tizimga kirish va boshqarish yanada qulayroq Elektron tijorat Ekvayring zamonaviy dunyoda biznes muvaffaqiyatiga erishishning ajralmas qismidir. Texnik yordam IT texnologiyalarining jadal rivojlanish davrida, biz imkon qadar tezroq texnik yordam koʻrsatamiz Octobank yangiliklar 01.12.2026 Octobank va EKA hamkorlik toʻgʻrisida kelishuv imzoladi Oʻqish 27.11.2026 Google Pay Octob",
+        " EUR 12 930 13 235 GBP 15 450 15 900 JPY 40 115 RUB 80 148 CHF 12 000 17 500 Valyuta kalkulyatori Sotishni istayman UZS USD EUR GBP JPY RUB CHF Qabul qilaman UZS USD EUR GBP JPY RUB CHF Octobank bilan chat Savol tug‘ildimi? Onlayn maslahat oling — Telegram orqali tez va qulay. Qoʻllash xizmatiga murojaat qilish Barcha aktual ma’lumotlar bitta klikda Octobank bilan bog‘lanish uchun rekvizitlar, manzillar va boshqa ma’lumotlar. Yoningizdamiz Bizning tajribamiz Bank Oʻzbekiston bozorida 20 yildan ortiq faoliyat yurutadi. Kafolatlar Bank O‘zbekiston Respublikasi Fuqarolarning banklardagi omonatlarini kafolatlash jamg‘armasining a’zosi hisoblanadi Boshqarish qulayligi Octo-Mobile mobil banki orqali tizimga kirish va boshqarish yanada qulayroq Elektron tijorat Ekvayring zamonaviy dunyoda biznes muvaffaqiyatiga erishishning ajralmas qismidir. Texnik yordam IT texnologiyalarining jadal rivojlanish davrida, biz imkon qadar tezroq texnik yordam koʻrsatamiz Octobank yangiliklar 01.12.2026 Octobank va EKA hamkorlik toʻgʻrisida kelishuv imzoladi Oʻqish 27.11.2026 Google Pay Octobank mijozlari uchun Visa va Mastercard kartalari bilan foydalanish imkoniyatiga ega bo‘ldi Oʻqish 27.11.2026 Doʻstingizdan kelgan fayl ha",
+        "0 115 RUB 80 148 CHF 12 000 17 500 Valyuta kalkulyatori Sotishni istayman UZS USD EUR GBP JPY RUB CHF Qabul qilaman UZS USD EUR GBP JPY RUB CHF Octobank bilan chat Savol tug‘ildimi? Onlayn maslahat oling — Telegram orqali tez va qulay. Qoʻllash xizmatiga murojaat qilish Barcha aktual ma’lumotlar bitta klikda Octobank bilan bog‘lanish uchun rekvizitlar, manzillar va boshqa ma’lumotlar. Yoningizdamiz Bizning tajribamiz Bank Oʻzbekiston bozorida 20 yildan ortiq faoliyat yurutadi. Kafolatlar Bank O‘zbekiston Respublikasi Fuqarolarning banklardagi omonatlarini kafolatlash jamg‘armasining a’zosi hisoblanadi Boshqarish qulayligi Octo-Mobile mobil banki orqali tizimga kirish va boshqarish yanada qulayroq Elektron tijorat Ekvayring zamonaviy dunyoda biznes muvaffaqiyatiga erishishning ajralmas qismidir. Texnik yordam IT texnologiyalarining jadal rivojlanish davrida, biz imkon qadar tezroq texnik yordam koʻrsatamiz Octobank yangiliklar 01.12.2026 Octobank va EKA hamkorlik toʻgʻrisida kelishuv imzoladi Oʻqish 27.11.2026 Google Pay Octobank mijozlari uchun Visa va Mastercard kartalari bilan foydalanish imkoniyatiga ega bo‘ldi Oʻqish 27.11.2026 Doʻstingizdan kelgan fayl ham xavfli bo‘lishi mumkin! ⚠️ Oʻqish Xabarn"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-69",
+    "official_name": "\"Kapitalbank\" aksiyadorlik- tijorat banki",
+    "license_raw": "69, 25.12.2021",
+    "website": "https://www.kapitalbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/kapital-bank/",
+    "inspection": {
+      "key": "cbu-69",
+      "url": "https://www.kapitalbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:24.973949+00:00",
+      "status": 200,
+      "final_url": "https://kapitalbank.uz/",
+      "content_type": "text/html;charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:27 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "8f1f4f9c89775eb347c41dd7a0e439b37b10a8b71e19bec2e0353798506d38ce",
+      "bytes": 588904,
+      "retrieved_at": "2026-12-01T14:29:28.851387+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Отделения",
+          "href": "/branches?tab=branch"
+        },
+        {
+          "text": "Банкоматы",
+          "href": "/branches?tab=atm"
+        },
+        {
+          "text": "Курс валют",
+          "href": "/personal/exchange-rate"
+        },
+        {
+          "text": "Приказы и правовые документы",
+          "href": "/documents/prikazy-i-pravovye-dokumenty"
+        },
+        {
+          "text": "Контакты",
+          "href": "/about/kontakty"
+        }
+      ],
+      "rate_fragments": [
+        "кредиту быстро и без лишних сложностей Погасить кредит Выгодный курс обмена В филиалах В приложении В банкоматах Продам USD Куплю UZS Обновлено: 30.11.2026 В филиалах В приложении В банкоматах Погашение кредита Валюта Покупка Продажа USD 11 970 12 060 EUR 12 580 13 130 RUB 117 142 GBP 15 080 16 220 CHF 13 780 14 820 JPY 63 83 KZT 24 27 Обновлено: 30.11.2026 Международные денежные переводы Быстрый и удобный способ отправить деньги за границу. Переводите средства близким, оплачивайте услуги и поддерживайте родных в любой стране Узнать больше Преимущества быть нашим клиентом Поддержка 24/7 Круглосуточная помощь в чате, по телефону и в онлайн-каналах банка в любое удобное время Пополнение без карты Пополнение счета в банкоматах без карты, только с телефоном Переводы по миру в приложении Выбирайте валюту и страну назначения за пару касаний Погашение кредита онлайн Погашайте кредит удобным для вас способом. На сайте или в мобильном приложении Стать клиентом Дополнительные возможности Ипотека Кредит «Комфортный дом» на приобретение квартиры или дома Депозитарные ячейки Безопасное хранение ваших документов и ценностей в банковских ячейках Инклюзивный банк Наш банк стремится обеспечить равные возможности для в",
+        "и В банкоматах Продам USD Куплю UZS Обновлено: 30.11.2026 В филиалах В приложении В банкоматах Погашение кредита Валюта Покупка Продажа USD 11 970 12 060 EUR 12 580 13 130 RUB 117 142 GBP 15 080 16 220 CHF 13 780 14 820 JPY 63 83 KZT 24 27 Обновлено: 30.11.2026 Международные денежные переводы Быстрый и удобный способ отправить деньги за границу. Переводите средства близким, оплачивайте услуги и поддерживайте родных в любой стране Узнать больше Преимущества быть нашим клиентом Поддержка 24/7 Круглосуточная помощь в чате, по телефону и в онлайн-каналах банка в любое удобное время Пополнение без карты Пополнение счета в банкоматах без карты, только с телефоном Переводы по миру в приложении Выбирайте валюту и страну назначения за пару касаний Погашение кредита онлайн Погашайте кредит удобным для вас способом. На сайте или в мобильном приложении Стать клиентом Дополнительные возможности Ипотека Кредит «Комфортный дом» на приобретение квартиры или дома Депозитарные ячейки Безопасное хранение ваших документов и ценностей в банковских ячейках Инклюзивный банк Наш банк стремится обеспечить равные возможности для всех клиентов Золотые слитки Приобретайте стабильность Моментальные карты VISA Получите моментальну",
+        "родам USD Куплю UZS Обновлено: 30.11.2026 В филиалах В приложении В банкоматах Погашение кредита Валюта Покупка Продажа USD 11 970 12 060 EUR 12 580 13 130 RUB 117 142 GBP 15 080 16 220 CHF 13 780 14 820 JPY 63 83 KZT 24 27 Обновлено: 30.11.2026 Международные денежные переводы Быстрый и удобный способ отправить деньги за границу. Переводите средства близким, оплачивайте услуги и поддерживайте родных в любой стране Узнать больше Преимущества быть нашим клиентом Поддержка 24/7 Круглосуточная помощь в чате, по телефону и в онлайн-каналах банка в любое удобное время Пополнение без карты Пополнение счета в банкоматах без карты, только с телефоном Переводы по миру в приложении Выбирайте валюту и страну назначения за пару касаний Погашение кредита онлайн Погашайте кредит удобным для вас способом. На сайте или в мобильном приложении Стать клиентом Дополнительные возможности Ипотека Кредит «Комфортный дом» на приобретение квартиры или дома Депозитарные ячейки Безопасное хранение ваших документов и ценностей в банковских ячейках Инклюзивный банк Наш банк стремится обеспечить равные возможности для всех клиентов Золотые слитки Приобретайте стабильность Моментальные карты VISA Получите моментальную пластиковую ка"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-79",
+    "official_name": "Aksiyadorlik tijorat banki \"ASIA ALLIANCE BANK\"",
+    "license_raw": "79, 25.12.2021",
+    "website": "https://www.aab.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/asia-alliance-bank/",
+    "inspection": {
+      "key": "cbu-79",
+      "url": "https://www.aab.uz",
+      "retrieval_started_at": "2026-12-01T14:29:26.043425+00:00",
+      "status": 200,
+      "final_url": "https://www.aab.uz/uz/",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:27 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "83b7fdb63befc2d9003cd8929bccc44c2f691376e537154e28cf58ad9a190b0d",
+      "bytes": 461123,
+      "retrieved_at": "2026-12-01T14:29:27.263887+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Mintaqaviy bank xizmatlari ofislari va Bank xizmatlari markazlari",
+          "href": "/uz/branches/"
+        },
+        {
+          "text": "Aloqa",
+          "href": "/uz/contacts/"
+        },
+        {
+          "text": "Barcha aloqalar",
+          "href": "/uz/contacts/"
+        },
+        {
+          "text": "Ofislar va bankomatlar",
+          "href": "/uz/branches/"
+        },
+        {
+          "text": "Valyuta-ayirboshlash amaliyotlari",
+          "href": "/uz/private/currency-operations/"
+        },
+        {
+          "text": "Ofislar va bankomatlar",
+          "href": "/uz/contacts/branches/"
+        },
+        {
+          "text": "Milliy valyutadagi kartalar",
+          "href": "/uz/private/plastic-cards/list/national/"
+        },
+        {
+          "text": "Valyuta amaliyotlari",
+          "href": "/uz/corporate/currency/"
+        },
+        {
+          "text": "Pul va valyuta bozoridagi amaliyotlar",
+          "href": "/uz/financial-organizations/moneystream/"
+        },
+        {
+          "text": "Iste'molchilar huquqlarini himoya qilish",
+          "href": "/uz/contacts/consumer-protection/"
+        },
+        {
+          "text": "Ishonch telefoni",
+          "href": "/uz/contacts/helpline/"
+        },
+        {
+          "text": "Biz «Xaritadamiz»",
+          "href": "/uz/contacts/branches/"
+        },
+        {
+          "text": "Xaritada ko'rish",
+          "href": "/uz/contacts/branches/"
+        },
+        {
+          "text": "#NEWS 5 ноября 2026 Noyabr oyi dam olish kunlari uchun valyuta ayirboshlash shaxobchalarining ish vaqti",
+          "href": "/uz/press_center/news/noyabr-oyi-dam-olish-kunlari-uchun-valyuta-ayirboshlash-shaxobchalarining-ish-vaqti-/"
+        },
+        {
+          "text": "Biz xaritada",
+          "href": "/uz/contacts/branches/"
+        }
+      ],
+      "rate_fragments": [
+        " manzillari xaritada. Xaritada ko'rish Valyuta kurslari Konverter Ayirboshlash shoxobchasida Bankomatda Ilovada Valyuta Sotib olish Sotish MB kursi USD = 11980 12030 12029.22 EUR = 13000 13250 13119.07 RUB = 120 148 146.16 GBP = 15360 16040 15712.57 CHF = 13990 14620 14340.99 JPY = 66 77 75.36 Valyuta Sotib olish Sotish MB kursi USD = 11800 12200 12029.22 Valyuta Sotib olish Sotish MB kursi USD = 11980 12030 12029.22 EUR = 13000 13250 13119.07 RUB = 120 148 146.16 GBP = 15360 16040 15712.57 CHF = 13990 14620 14340.99 Valyuta kurslari Ayirboshlash shoxobchasida Bankomatda Ilovada Sotib olish Sotish USD USD EUR RUB GBP CHF JPY UZS USD EUR RUB GBP CHF JPY HIDE HIDE Покупка Продажа HIDE Покупка Продажа Alliance Pay Oson moliyaviy boshqaruv uchun yangilangan ilova Visa Direct Butun dunyo bo‘ylab bir zumda pul o‘tkazmalari. Yaqinlaringizga, do‘stlaringizga va hamkorlaringizga Visa kartalariga atigi bir necha bosish orqali, 150 dan ortiq mamlakatga, dam olish va bayram kunlarisiz, pul yuboring va qabul qiling. Onlayn mikroqarz Bankka bormasdan, o‘z maqsadlaringizni o‘z vaqtida moliyaviy qo‘llab-quvvatlash orqali amalga oshiring. Mikrozaym O‘zbekiston Respublikasi fuqarosi bo‘lgan, 21 yoshga to‘lgan va 60 yos",
+        "da ko'rish Valyuta kurslari Konverter Ayirboshlash shoxobchasida Bankomatda Ilovada Valyuta Sotib olish Sotish MB kursi USD = 11980 12030 12029.22 EUR = 13000 13250 13119.07 RUB = 120 148 146.16 GBP = 15360 16040 15712.57 CHF = 13990 14620 14340.99 JPY = 66 77 75.36 Valyuta Sotib olish Sotish MB kursi USD = 11800 12200 12029.22 Valyuta Sotib olish Sotish MB kursi USD = 11980 12030 12029.22 EUR = 13000 13250 13119.07 RUB = 120 148 146.16 GBP = 15360 16040 15712.57 CHF = 13990 14620 14340.99 Valyuta kurslari Ayirboshlash shoxobchasida Bankomatda Ilovada Sotib olish Sotish USD USD EUR RUB GBP CHF JPY UZS USD EUR RUB GBP CHF JPY HIDE HIDE Покупка Продажа HIDE Покупка Продажа Alliance Pay Oson moliyaviy boshqaruv uchun yangilangan ilova Visa Direct Butun dunyo bo‘ylab bir zumda pul o‘tkazmalari. Yaqinlaringizga, do‘stlaringizga va hamkorlaringizga Visa kartalariga atigi bir necha bosish orqali, 150 dan ortiq mamlakatga, dam olish va bayram kunlarisiz, pul yuboring va qabul qiling. Onlayn mikroqarz Bankka bormasdan, o‘z maqsadlaringizni o‘z vaqtida moliyaviy qo‘llab-quvvatlash orqali amalga oshiring. Mikrozaym O‘zbekiston Respublikasi fuqarosi bo‘lgan, 21 yoshga to‘lgan va 60 yoshdan oshmagan, oylik ish haq",
+        "000 13250 13119.07 RUB = 120 148 146.16 GBP = 15360 16040 15712.57 CHF = 13990 14620 14340.99 JPY = 66 77 75.36 Valyuta Sotib olish Sotish MB kursi USD = 11800 12200 12029.22 Valyuta Sotib olish Sotish MB kursi USD = 11980 12030 12029.22 EUR = 13000 13250 13119.07 RUB = 120 148 146.16 GBP = 15360 16040 15712.57 CHF = 13990 14620 14340.99 Valyuta kurslari Ayirboshlash shoxobchasida Bankomatda Ilovada Sotib olish Sotish USD USD EUR RUB GBP CHF JPY UZS USD EUR RUB GBP CHF JPY HIDE HIDE Покупка Продажа HIDE Покупка Продажа Alliance Pay Oson moliyaviy boshqaruv uchun yangilangan ilova Visa Direct Butun dunyo bo‘ylab bir zumda pul o‘tkazmalari. Yaqinlaringizga, do‘stlaringizga va hamkorlaringizga Visa kartalariga atigi bir necha bosish orqali, 150 dan ortiq mamlakatga, dam olish va bayram kunlarisiz, pul yuboring va qabul qiling. Onlayn mikroqarz Bankka bormasdan, o‘z maqsadlaringizni o‘z vaqtida moliyaviy qo‘llab-quvvatlash orqali amalga oshiring. Mikrozaym O‘zbekiston Respublikasi fuqarosi bo‘lgan, 21 yoshga to‘lgan va 60 yoshdan oshmagan, oylik ish haqi yoki pensiya to‘lovi Asia Alliance Bankda ochilgan so‘m plastik karta hisobiga tushadigan jismoniy shaxslarga taqdim etiladi. Metall hisobi Smartfoningiz",
+        " 148 146.16 GBP = 15360 16040 15712.57 CHF = 13990 14620 14340.99 JPY = 66 77 75.36 Valyuta Sotib olish Sotish MB kursi USD = 11800 12200 12029.22 Valyuta Sotib olish Sotish MB kursi USD = 11980 12030 12029.22 EUR = 13000 13250 13119.07 RUB = 120 148 146.16 GBP = 15360 16040 15712.57 CHF = 13990 14620 14340.99 Valyuta kurslari Ayirboshlash shoxobchasida Bankomatda Ilovada Sotib olish Sotish USD USD EUR RUB GBP CHF JPY UZS USD EUR RUB GBP CHF JPY HIDE HIDE Покупка Продажа HIDE Покупка Продажа Alliance Pay Oson moliyaviy boshqaruv uchun yangilangan ilova Visa Direct Butun dunyo bo‘ylab bir zumda pul o‘tkazmalari. Yaqinlaringizga, do‘stlaringizga va hamkorlaringizga Visa kartalariga atigi bir necha bosish orqali, 150 dan ortiq mamlakatga, dam olish va bayram kunlarisiz, pul yuboring va qabul qiling. Onlayn mikroqarz Bankka bormasdan, o‘z maqsadlaringizni o‘z vaqtida moliyaviy qo‘llab-quvvatlash orqali amalga oshiring. Mikrozaym O‘zbekiston Respublikasi fuqarosi bo‘lgan, 21 yoshga to‘lgan va 60 yoshdan oshmagan, oylik ish haqi yoki pensiya to‘lovi Asia Alliance Bankda ochilgan so‘m plastik karta hisobiga tushadigan jismoniy shaxslarga taqdim etiladi. Metall hisobi Smartfoningizda qimmatbaho metallar \"Meni",
+        ".57 CHF = 13990 14620 14340.99 JPY = 66 77 75.36 Valyuta Sotib olish Sotish MB kursi USD = 11800 12200 12029.22 Valyuta Sotib olish Sotish MB kursi USD = 11980 12030 12029.22 EUR = 13000 13250 13119.07 RUB = 120 148 146.16 GBP = 15360 16040 15712.57 CHF = 13990 14620 14340.99 Valyuta kurslari Ayirboshlash shoxobchasida Bankomatda Ilovada Sotib olish Sotish USD USD EUR RUB GBP CHF JPY UZS USD EUR RUB GBP CHF JPY HIDE HIDE Покупка Продажа HIDE Покупка Продажа Alliance Pay Oson moliyaviy boshqaruv uchun yangilangan ilova Visa Direct Butun dunyo bo‘ylab bir zumda pul o‘tkazmalari. Yaqinlaringizga, do‘stlaringizga va hamkorlaringizga Visa kartalariga atigi bir necha bosish orqali, 150 dan ortiq mamlakatga, dam olish va bayram kunlarisiz, pul yuboring va qabul qiling. Onlayn mikroqarz Bankka bormasdan, o‘z maqsadlaringizni o‘z vaqtida moliyaviy qo‘llab-quvvatlash orqali amalga oshiring. Mikrozaym O‘zbekiston Respublikasi fuqarosi bo‘lgan, 21 yoshga to‘lgan va 60 yoshdan oshmagan, oylik ish haqi yoki pensiya to‘lovi Asia Alliance Bankda ochilgan so‘m plastik karta hisobiga tushadigan jismoniy shaxslarga taqdim etiladi. Metall hisobi Smartfoningizda qimmatbaho metallar \"Mening bankim\" bo‘limida elektron metal"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-42",
+    "official_name": "“Garant bank” aksiyadorlik jamiyati",
+    "license_raw": "42, 16.07.2022",
+    "website": "https://www.garantbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/garantbank/",
+    "inspection": {
+      "key": "cbu-42",
+      "url": "https://www.garantbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:26.641588+00:00",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "status": null,
+      "retrieved_at": "2026-12-01T14:29:48.626920+00:00"
+    },
+    "discovery": {}
+  },
+  {
+    "bank_id": "cbu-87",
+    "official_name": "\"ANOR BANK\" aksiyadorlik jamiyati",
+    "license_raw": "87, 15.09.2025",
+    "website": "https://www.anorbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/anorbank/",
+    "inspection": {
+      "key": "cbu-87",
+      "url": "https://www.anorbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:27.359808+00:00",
+      "status": 200,
+      "final_url": "https://www.anorbank.uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:27 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "d889f5036d06698b699c94a1b1b4274bc9729064e50667e633056f54b38e87d2",
+      "bytes": 662944,
+      "retrieved_at": "2026-12-01T14:29:27.974601+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Адреса Офисов",
+          "href": "/about/contacts/"
+        },
+        {
+          "text": "Курс валют",
+          "href": "/about/exchange-rates/"
+        },
+        {
+          "text": "Банкоматы",
+          "href": "/about/contacts/?filter=atm#branches-map"
+        },
+        {
+          "text": "Обмен валют",
+          "href": "/currency-exchange/"
+        },
+        {
+          "text": "Валютные операции",
+          "href": "/business/settlement-service/currency-operations/"
+        },
+        {
+          "text": "Контакты",
+          "href": "/about/contacts/"
+        },
+        {
+          "text": "Курсы валют",
+          "href": "/about/exchange-rates/"
+        },
+        {
+          "text": "Подробнее",
+          "href": "https://anorbank.uz/about/press-center/novosti/novyy-servis-obmena-valyuty-v-prilozhenii-anorex/"
+        },
+        {
+          "text": "Все курсы валют",
+          "href": "/about/exchange-rates/"
+        },
+        {
+          "text": "Нормативно-правовые документы",
+          "href": "/about/consumer-protection/normativno-pravovye-dokumenty/"
+        },
+        {
+          "text": "Обращение Председателя Правления АО «ANORBANK» к сотрудникам и клиентам банка",
+          "href": "/about/consumer-protection/obrashchenie-predsedatelya-pravleniya-ao-anorbank-k-sotrudnikam-i-klientam-banka/"
+        }
+      ],
+      "rate_fragments": [
+        " установленном банком Доступен физическим лицам с пройденной удалённой идентификацией Перейти в приложение Курс валют $ Покупка 11 970,00 Продажа 12 040,00 Курс ЦБ 12 029,22 € Покупка 12 920,00 Продажа 13 390,00 Курс ЦБ 13 119,07 ₽ Покупка 40,00 Продажа 150,00 Курс ЦБ 146,16 Все курсы валют Антикоррупция Комплаенс-контроль Нормативно-правовые документы Обращение в службу комплаенса Анкета по противодействию коррупции Обращение Председателя Правления АО «ANORBANK» к сотрудникам и клиентам банка Отчётность О банке Пресс-центр Вакансии Курсы валют Контакты FAQ Опросник Адреса Офисов Банкоматы Anor Bank Anor Rassrochka Частным лицам Партнеры Карты Платежи Вклады Кредиты Международные переводы Тарифы Акции Новости Мобильное приложение Бизнесу Расчетное обслуживание Тарифы Эквайринг Карты Кредиты Депозиты Валютные операции Партнерская программа Интернет-банк Документы Новости О банке Цифровой банк Миссия и ценности Стратегия развития Документы Порядок приема граждан Структура банка Руководство Акционерам и инвесторам Пресс-центр Контакты Реквизиты банка Банки-корреспонденты Вакансии Курсы валют Контакты 1290 +998 55 503-00-00 +998 55 503-11-11 info@anorbank.uz Телефон доверия +998 71 231-27-70 Юридический а",
+        "нной удалённой идентификацией Перейти в приложение Курс валют $ Покупка 11 970,00 Продажа 12 040,00 Курс ЦБ 12 029,22 € Покупка 12 920,00 Продажа 13 390,00 Курс ЦБ 13 119,07 ₽ Покупка 40,00 Продажа 150,00 Курс ЦБ 146,16 Все курсы валют Антикоррупция Комплаенс-контроль Нормативно-правовые документы Обращение в службу комплаенса Анкета по противодействию коррупции Обращение Председателя Правления АО «ANORBANK» к сотрудникам и клиентам банка Отчётность О банке Пресс-центр Вакансии Курсы валют Контакты FAQ Опросник Адреса Офисов Банкоматы Anor Bank Anor Rassrochka Частным лицам Партнеры Карты Платежи Вклады Кредиты Международные переводы Тарифы Акции Новости Мобильное приложение Бизнесу Расчетное обслуживание Тарифы Эквайринг Карты Кредиты Депозиты Валютные операции Партнерская программа Интернет-банк Документы Новости О банке Цифровой банк Миссия и ценности Стратегия развития Документы Порядок приема граждан Структура банка Руководство Акционерам и инвесторам Пресс-центр Контакты Реквизиты банка Банки-корреспонденты Вакансии Курсы валют Контакты 1290 +998 55 503-00-00 +998 55 503-11-11 info@anorbank.uz Телефон доверия +998 71 231-27-70 Юридический адрес: 100047, г.Ташкент, Яшнабадский район, ул.Шахрисабз",
+        "валют $ Покупка 11 970,00 Продажа 12 040,00 Курс ЦБ 12 029,22 € Покупка 12 920,00 Продажа 13 390,00 Курс ЦБ 13 119,07 ₽ Покупка 40,00 Продажа 150,00 Курс ЦБ 146,16 Все курсы валют Антикоррупция Комплаенс-контроль Нормативно-правовые документы Обращение в службу комплаенса Анкета по противодействию коррупции Обращение Председателя Правления АО «ANORBANK» к сотрудникам и клиентам банка Отчётность О банке Пресс-центр Вакансии Курсы валют Контакты FAQ Опросник Адреса Офисов Банкоматы Anor Bank Anor Rassrochka Частным лицам Партнеры Карты Платежи Вклады Кредиты Международные переводы Тарифы Акции Новости Мобильное приложение Бизнесу Расчетное обслуживание Тарифы Эквайринг Карты Кредиты Депозиты Валютные операции Партнерская программа Интернет-банк Документы Новости О банке Цифровой банк Миссия и ценности Стратегия развития Документы Порядок приема граждан Структура банка Руководство Акционерам и инвесторам Пресс-центр Контакты Реквизиты банка Банки-корреспонденты Вакансии Курсы валют Контакты 1290 +998 55 503-00-00 +998 55 503-11-11 info@anorbank.uz Телефон доверия +998 71 231-27-70 Юридический адрес: 100047, г.Ташкент, Яшнабадский район, ул.Шахрисабз, дом 85 Центральный банк Республики Узбекистан — основн"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-86",
+    "official_name": "\"TBC Bank\" aksiyadorlik tijorat banki",
+    "license_raw": "86, 17.03.2022",
+    "website": "https://www.tbcbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/tbcbank/",
+    "inspection": {
+      "key": "cbu-86",
+      "url": "https://www.tbcbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:27.618276+00:00",
+      "status": 200,
+      "final_url": "https://tbcbank.uz/",
+      "content_type": "text/html;charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:28 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "0bd17cd73d14f3047481373719e77129ac68f0ce87a188aa5c3db014a890869b",
+      "bytes": 433184,
+      "retrieved_at": "2026-12-01T14:29:28.685137+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Valyuta ayirboshlash kursi",
+          "href": "/currencies/"
+        },
+        {
+          "text": "Hammasini ko’rish",
+          "href": "/currencies/"
+        },
+        {
+          "text": "Valyuta kursi",
+          "href": "/currencies/"
+        },
+        {
+          "text": "Dollar kursi",
+          "href": "/currencies/usd/"
+        },
+        {
+          "text": "Yevro kursi",
+          "href": "/currencies/eur/"
+        },
+        {
+          "text": "Yordam kerak",
+          "href": "/contact/"
+        },
+        {
+          "text": "Kontaktlar",
+          "href": "/contact/"
+        }
+      ],
+      "rate_fragments": [
+        "i olishi mumkin TBC Omonat TBC Bankda omonatdan qancha daromad olish mumkinligini hisoblab ko‘ring Agar 100 000 000 UZS USD bilan muddatli omonat ochsangiz, 3 oydan 6 18% 13 17% 24 16% keyin omonatingizda bo‘ladi Batafsil *To'ldirilmagan holatda omonatning muddat oxiridagi taxminiy summasi. Aniq summani TBC Bank Uzbekistan ilovasida omonat ochganingizda ko'rasiz Endi iPhone sizning TBC kartangizga aylanadi Batafsil Shartlar amal qiladi. TBC Biznes Biznesingiz uchun onlayn yechim Batafsil Hisobraqamni 3 daqiqada ochasiz ERI va ortiqcha hujjatlar kerak emas Dunyoning istalgan joyida ishlatasiz Internet bo'lsa kifoya Istalgan vaqt to'lov qilish mumkin Hatto dam olish kunlari va bayramlarda — hisob-kitob raqamlariga Biznes rivoji uchun onlayn kreditlar Ma’lumotnoma va kafillik kerak emas Pul haqida foydali maqolalar blogga o‘tish TBC Biznes tadbirkorlarga moliyani tartibga solishga qanday yordam beradi Moliya Salom Card Visa’ga o‘tmoqda. Nimalar o‘zgaradi va kartani qanday yangilash kerak. Moliya TBC Salom O‘zingiz uchun ishlaysizmi? Unda o‘zini o‘zi band qilish sizga mos keladi Moliya Xorijiy saytlardagi xaridlardan qanday qilib keshbek olish mumkin Moliya TBC Salom TBC Bankdagi valyutalar kursi Menda bo",
+        "y qilib keshbek olish mumkin Moliya TBC Salom TBC Bankdagi valyutalar kursi Menda bor Sotib olmoqchiman Summasi Valyuta USD USD EUR RUB Summasi Valyuta UZS EUR RUB UZS Valyutalar kursi Dollar · USD 12017.7 Evro · EUR 13179.81 Rubil · RUB 146.39 Hammasini ko’rish Boshqa loyihalarimiz «Ikkinchi» nafas ekomurali Undagi bo‘yoqlar ifloslangan havoni kislorodga aylantiradi Batafsil TBC Ornaments Raqamlashtirilgan naqshlarning to‘liq katalogi Batafsil TBC nuqtalari xaritasi Bank mahsulotlari haqidagi savollaringizga javob beramiz Город Ташкент Андижанская область Бухарская область Город Ташкент Джизакская область Кашкадарьинская область Навоинская область Наманганская область Республика Каракалпакстан Самаркандская область Сурхандарьинская область Сырдарьинская область Ташкентская область Ферганская область Хорезмская область Kartalar TBC Salom TBC Virtual TBC Visa Virtual TBC Osmon kredit kartasi TBC UZCARD-UnionPay kartasi Biznes uchun xizmatlar Hisobraqam ochish To‘lovlar va o‘tkazmalar Yagona QR kod Biznes uchun kredit TBC Biznes obunalari Ish haqi loyihasi Biznes uchun garovli kredit YaTT uchun biznes karta Kreditlar va omonatlar Istalgan maqsad uchun kredit Avtokredit Omonatlar To'lovlar va pul o'tkazm",
+        "lib keshbek olish mumkin Moliya TBC Salom TBC Bankdagi valyutalar kursi Menda bor Sotib olmoqchiman Summasi Valyuta USD USD EUR RUB Summasi Valyuta UZS EUR RUB UZS Valyutalar kursi Dollar · USD 12017.7 Evro · EUR 13179.81 Rubil · RUB 146.39 Hammasini ko’rish Boshqa loyihalarimiz «Ikkinchi» nafas ekomurali Undagi bo‘yoqlar ifloslangan havoni kislorodga aylantiradi Batafsil TBC Ornaments Raqamlashtirilgan naqshlarning to‘liq katalogi Batafsil TBC nuqtalari xaritasi Bank mahsulotlari haqidagi savollaringizga javob beramiz Город Ташкент Андижанская область Бухарская область Город Ташкент Джизакская область Кашкадарьинская область Навоинская область Наманганская область Республика Каракалпакстан Самаркандская область Сурхандарьинская область Сырдарьинская область Ташкентская область Ферганская область Хорезмская область Kartalar TBC Salom TBC Virtual TBC Visa Virtual TBC Osmon kredit kartasi TBC UZCARD-UnionPay kartasi Biznes uchun xizmatlar Hisobraqam ochish To‘lovlar va o‘tkazmalar Yagona QR kod Biznes uchun kredit TBC Biznes obunalari Ish haqi loyihasi Biznes uchun garovli kredit YaTT uchun biznes karta Kreditlar va omonatlar Istalgan maqsad uchun kredit Avtokredit Omonatlar To'lovlar va pul o'tkazmalar",
+        "i Menda bor Sotib olmoqchiman Summasi Valyuta USD USD EUR RUB Summasi Valyuta UZS EUR RUB UZS Valyutalar kursi Dollar · USD 12017.7 Evro · EUR 13179.81 Rubil · RUB 146.39 Hammasini ko’rish Boshqa loyihalarimiz «Ikkinchi» nafas ekomurali Undagi bo‘yoqlar ifloslangan havoni kislorodga aylantiradi Batafsil TBC Ornaments Raqamlashtirilgan naqshlarning to‘liq katalogi Batafsil TBC nuqtalari xaritasi Bank mahsulotlari haqidagi savollaringizga javob beramiz Город Ташкент Андижанская область Бухарская область Город Ташкент Джизакская область Кашкадарьинская область Навоинская область Наманганская область Республика Каракалпакстан Самаркандская область Сурхандарьинская область Сырдарьинская область Ташкентская область Ферганская область Хорезмская область Kartalar TBC Salom TBC Virtual TBC Visa Virtual TBC Osmon kredit kartasi TBC UZCARD-UnionPay kartasi Biznes uchun xizmatlar Hisobraqam ochish To‘lovlar va o‘tkazmalar Yagona QR kod Biznes uchun kredit TBC Biznes obunalari Ish haqi loyihasi Biznes uchun garovli kredit YaTT uchun biznes karta Kreditlar va omonatlar Istalgan maqsad uchun kredit Avtokredit Omonatlar To'lovlar va pul o'tkazmalari Apple Pay Google Pay Pul o'tkazmalari Xalqaro o'tkazmalar To'lovlar "
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-88",
+    "official_name": "\"UZUM BANK\" aksiyadorlik jamiyati",
+    "license_raw": "88, 20.01.2026",
+    "website": "https://www.uzumbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/uzumbank/",
+    "inspection": {
+      "key": "cbu-88",
+      "url": "https://www.uzumbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:28.028393+00:00",
+      "status": 200,
+      "final_url": "https://www.uzumbank.uz",
+      "content_type": "text/html",
+      "http_date": "Tue, 01 Dec 2026 14:29:28 GMT",
+      "last_modified": "Fri, 27 Nov 2026 07:20:10 GMT",
+      "retry_after": null,
+      "sha256": "86033d2be2e9bbfaa044056338c656e0850a6dc9283463d413594b4d9e0e77a4",
+      "bytes": 6062,
+      "retrieved_at": "2026-12-01T14:29:28.970421+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-91",
+    "official_name": "\"HAYOT BANK\" aksiyadorlik jamiyati",
+    "license_raw": "91, 08.01.1900",
+    "website": "https://www.hayotbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/chb/hayot-bank-aksiyadorlik-jamiyati/",
+    "inspection": {
+      "key": "cbu-91",
+      "url": "https://www.hayotbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:28.718705+00:00",
+      "status": 200,
+      "final_url": "https://hayotbank.uz/",
+      "content_type": "text/html",
+      "http_date": "Tue, 01 Dec 2026 14:29:30 GMT",
+      "last_modified": "Tue, 01 Dec 2026 10:01:13 GMT",
+      "retry_after": null,
+      "sha256": "63282a760e22a92791d5c1e4c8715e85a9871f0f1e3525e83fbc71492be6588f",
+      "bytes": 7868,
+      "retrieved_at": "2026-12-01T14:29:30.038330+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-75",
+    "official_name": "Chet el kapitali ishtirokidagi “Invest Finance Bank” aksiyadorlik tijorat banki",
+    "license_raw": "75, 21.12.2025",
+    "website": "https://www.infinbank.com",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/infinbank/",
+    "inspection": {
+      "key": "cbu-75",
+      "url": "https://www.infinbank.com",
+      "retrieval_started_at": "2026-12-01T14:29:28.893551+00:00",
+      "status": 200,
+      "final_url": "https://www.infinbank.com/uz/",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:29 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "e607594b7573221415ea70eeb05cb7311ae225922da6575b4398c520795f1216",
+      "bytes": 212093,
+      "retrieved_at": "2026-12-01T14:29:29.739841+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Logotipdan foydalanish shartlari",
+          "href": "/uz/interactive/terms-of-use/"
+        },
+        {
+          "text": "Bank filiallari reytingi",
+          "href": "/uz/branches/rating/"
+        },
+        {
+          "text": "Ishonch telefonlari",
+          "href": "/uz/work/contact/"
+        },
+        {
+          "text": "Barcha valyuta kurslari",
+          "href": "/uz/private/exchange-rates/"
+        },
+        {
+          "text": "Valyuta ayirboshlash shoxobchalari",
+          "href": "/uz/private/exchange_offices/"
+        },
+        {
+          "text": "Ofislar va bankomatlar",
+          "href": "/uz/branches/"
+        },
+        {
+          "text": "Valyuta ayrboshlash shoxobchalari",
+          "href": "/uz/private/exchange_offices/"
+        },
+        {
+          "text": "Barcha kurslar",
+          "href": "/uz/private/exchange-rates/"
+        }
+      ],
+      "rate_fragments": [
+        "oʻnggi yangiliklardan xabardor boʻling! Telegram-botimizdan foydalaning! BOT-ga oʻtish Ayrboshlash shoxobchasida sotish USD = 12 000.00 +40.00 EUR = 12 500.00 -500.00 GBP = 14 500.00 -500.00 RUB = 90.00 -10.00 Valyuta ayrboshlash shoxobchalari Barcha kurslar Ommabop mahsulotlar InfinBLACK kartasi foydali shartlarda 100 mln Kredit limiti 60 oy Limitdan foydalanish 25.55% dan Foiz stavkasi Batafsil Tariflar jismoniy shaxslar uchun Hisob-kitob va kassa xizmati Kartalarni chiqarish Omonatlar ochish Saqlash qutilarini ijaraga berish va boshqa ko‘plab xizmatlar Ommabop mahsulotlar Depozitar mahsulotlar Vaqtincha boʻsh boʻlgan mablagʻlar uchun qoʻshimcha daromad olishga imkoniyat beradigan depozitar hisobvaraqlarni ochish. Batafsil Hujjatga oid amaliyotlar Xalqaro savdoda tan olingan toʻlov instrumenti. Avtokreditga aksiya GM Chevrolet Onix — yillik 0% / Chevrolet Tracker — yillik 0% / Chevrolet Damas — yillik 18,5% gacha / Chevrolet Labo — yillik 18,5% gacha / Valyutalar konverteri USD EUR GBP RUB JPY CHF Berasiz: UZS USD EUR GBP RUB JPY CHF Olasiz: Ayirboshlash shoxobchalaridagi kurs Ayirboshlash shoxobchalaridagi kurs Ilovadagi kurs MB kurs Sanaga nisbatan dolzarb maʼlumotlar 01.12.2026 Shaxsiy kabinetda ",
+        "racker — yillik 0% / Chevrolet Damas — yillik 18,5% gacha / Chevrolet Labo — yillik 18,5% gacha / Valyutalar konverteri USD EUR GBP RUB JPY CHF Berasiz: UZS USD EUR GBP RUB JPY CHF Olasiz: Ayirboshlash shoxobchalaridagi kurs Ayirboshlash shoxobchalaridagi kurs Ilovadagi kurs MB kurs Sanaga nisbatan dolzarb maʼlumotlar 01.12.2026 Shaxsiy kabinetda ayirboshlash Xaritaning ustiga tugmani bosib faollashtiring Ofislar va bankomatlar Ofislar Bank xizmatlari markazlari Bosh ofis Toshkent shahri, Mustaqillik bosh koʻchasi, 17 B - uy. Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Sergeli filiali Toshkent shahar, Sergeli tumani 3-daxa, Sugʻdiyona koʻchasi, 3 Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Uchtepa filiali Toshkent shahar, Uchtepa tumani, Shirin koʻchasi, 1A Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Zangiota filiali Toshkent viloyati, Zangiota tumani, Eshonguzar qoʻrgʻoni, Mustaqillik koʻchasi, 2 Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Amaliyot boshqarmasi 100000, Toshkent shahar, Mirzo Ulugbek tumani, Mustaqillik bosh koʻchasi,17B-uy Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Andijon viloyat filiali Andijon viloyati",
+        "— yillik 18,5% gacha / Chevrolet Labo — yillik 18,5% gacha / Valyutalar konverteri USD EUR GBP RUB JPY CHF Berasiz: UZS USD EUR GBP RUB JPY CHF Olasiz: Ayirboshlash shoxobchalaridagi kurs Ayirboshlash shoxobchalaridagi kurs Ilovadagi kurs MB kurs Sanaga nisbatan dolzarb maʼlumotlar 01.12.2026 Shaxsiy kabinetda ayirboshlash Xaritaning ustiga tugmani bosib faollashtiring Ofislar va bankomatlar Ofislar Bank xizmatlari markazlari Bosh ofis Toshkent shahri, Mustaqillik bosh koʻchasi, 17 B - uy. Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Sergeli filiali Toshkent shahar, Sergeli tumani 3-daxa, Sugʻdiyona koʻchasi, 3 Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Uchtepa filiali Toshkent shahar, Uchtepa tumani, Shirin koʻchasi, 1A Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Zangiota filiali Toshkent viloyati, Zangiota tumani, Eshonguzar qoʻrgʻoni, Mustaqillik koʻchasi, 2 Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Amaliyot boshqarmasi 100000, Toshkent shahar, Mirzo Ulugbek tumani, Mustaqillik bosh koʻchasi,17B-uy Ish vaqti 09:00 - 17:00 Dam olish kunlari Shanba, Yakshanba Andijon viloyat filiali Andijon viloyati, Andijon shahri, Istiqlol koʻchasi, "
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-64",
+    "official_name": "Chet el kapitali ishtirokidagi \"Hamkorbank\" aksiyadorlik tijorat banki",
+    "license_raw": "64, 31.08.1991",
+    "website": "https://www.hamkorbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/hamkorbank/",
+    "inspection": {
+      "key": "cbu-64",
+      "url": "https://www.hamkorbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:28.979740+00:00",
+      "status": 200,
+      "final_url": "https://hamkorbank.uz/",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:30 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "7c17610ce60e98a77d0f53297ce61e9abd9b67aa658fef28d04d6fd57e6d08fe",
+      "bytes": 1032017,
+      "retrieved_at": "2026-12-01T14:29:31.838880+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Правление банка",
+          "href": "/about-bank/bank-board/"
+        },
+        {
+          "text": "Отправить резюме",
+          "href": "/resume/"
+        },
+        {
+          "text": "Отделения и банкоматы",
+          "href": "/filials/"
+        },
+        {
+          "text": "Вклады в офисах",
+          "href": "/physical/deposits/?type=deposit_offline"
+        },
+        {
+          "text": "Курс валют",
+          "href": "/exchange-rate/"
+        },
+        {
+          "text": "Валютно-обменные пункты",
+          "href": "/physical/currency-exchange-offices/"
+        },
+        {
+          "text": "Открыть карту",
+          "href": "/filials/"
+        },
+        {
+          "text": "Связаться с поддержкой",
+          "href": "/contact/"
+        },
+        {
+          "text": "Курсы валют",
+          "href": "/exchange-rate/"
+        },
+        {
+          "text": "Обратная связь",
+          "href": "/contact/"
+        }
+      ],
+      "rate_fragments": [
+        "Auto CHERY SPECIAL Auto JAC Auto UzAuto Motors ASAKA MOTORS Автокредит Auto light Ипотека Ипотека Все ипотечные кредиты Покупка жилья Ремонт жилья Вклады Вклады Онлайн вклады Вклады в офисах Курс валют Еще Продукты и услуги Apple Pay Visa Direct / Visa Alias Денежные переводы Мобильный банкинг Депозитные ячейки Золотые слитки и сувенирные монеты Валютно-обменные пункты Полезно Как погасить кредит в Hamkorbank Махаллинские банкиры Транзитный счёт Тарифы и документы Генеральные тарифы на оказания услуг физическим лицам Публичная оферта Нормативные документы Акции Акция «Oson yutuq» от UZCARD Безопасность клиентов Опасность APK-файлов Мошенники действуют под видом сотрудников банка Осторожно: мошенники используют дипфейки! Учитесь и проверяйте с FINLIT.UZ Финансовая грамотность — самая сильная защита Все посты Онлайн-заявки Онлайн-заявки Встречайте Apple Pay! Ваш iPhone — это ваша карта Hamkorbank Apple Pay — простой, безопасный и конфиденциальный способ пользоваться картой Hamkorbank на ваших устройствах Apple Подробнее Онлайн-кредит от 23% Еще выгоднее, чем раньше Оформить заявку Автокредит Для автомобиля вашей мечты Оформить Микрокредит Plus Кредит до 300 млн сумов для больших целей Оформить Все креди"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-5",
+    "official_name": "\"KDB Bank O‘zbekiston\" aksiyadorlik jamiyati",
+    "license_raw": "5, 21.10.2017",
+    "website": "https://www.kdb.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/kdb/",
+    "inspection": {
+      "key": "cbu-5",
+      "url": "https://www.kdb.uz",
+      "retrieval_started_at": "2026-12-01T14:29:29.806254+00:00",
+      "status": 200,
+      "final_url": "https://www.kdb.uz/uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:30 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "d2a012b0741b502becd83553c2b897ffdb288a5da03c1329c5137097c0fe515b",
+      "bytes": 75312,
+      "retrieved_at": "2026-12-01T14:29:30.826113+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Valyuta Ayirboshlash",
+          "href": "//www.kdb.uz/uz/corporates/treasury"
+        },
+        {
+          "text": "Valyuta Ayirboshlash Shaxobchalari",
+          "href": "//www.kdb.uz/uz/individuals/exchange-office"
+        },
+        {
+          "text": "Valyuta Kurslari",
+          "href": "//www.kdb.uz/uz/interactive-services/exchange-rates"
+        },
+        {
+          "text": "Filiallar",
+          "href": "//www.kdb.uz/uz/about-us/branches"
+        },
+        {
+          "text": "Bog'lanish",
+          "href": "//www.kdb.uz/uz/about-us/contact-us"
+        },
+        {
+          "text": "USD | UZS 12029.22 11970/12085 EUR | UZS 13119.07 12800/13600",
+          "href": "//www.kdb.uz/uz/interactive-services/exchange-rates"
+        },
+        {
+          "text": "Visa Classic Exchange Visa Classic Exchange, to’lov kartalarining barcha xususiyatlarini o’zida mujassam qilgan.Karta to’lovlar amalga oshirish Davomi",
+          "href": "//www.kdb.uz/uz/individuals/international-cards/visa-classic-exchange"
+        },
+        {
+          "text": "Visa Gold Euro Exchange Visa Gold Euro Exchange turdagi kartalar nufuzli hisoblanib, karta egasi Visa xalqaro tizimidagi barcha qo’shimcha xizmat va chegirmalardan Davomi",
+          "href": "//www.kdb.uz/uz/individuals/international-cards/visa-gold-euro-exchange"
+        }
+      ],
+      "rate_fragments": [
+        "itsenziya va Sertifikatlar Mukofotlar Reytinglar Korrespondent Banklar Bo'sh Ish O'rinlari Bog'lanish Virtual Qabulxona USD | UZS 12029.22 11970/12085 EUR | UZS 13119.07 12800/13600 Internet Banking iDBA Moliyangizni Hoziroq Avtomatlashtiring! Davomi Ishonchli xalqaro premium kartalar DAVOMI Global biznesdagi savdoni moliyalashtirish DAVOMI Barqaror biznes uchun kreditlar DAVOMI KDB ni Tanlang! Biznesni Rivojlantirish Barqarorlik Ko'rsatkichlarimiz Yangiliklar 3 E'lonlar 3 Tadbirlar 3 Komplayens 3 Internet aloqasida ehtimoliy uzilişlar haqida xabarnoma 26.11.2026 Davomi “KDB Bank O‘zbekiston”ning kredit reytingi “BB+” darajasiga oshirildi Davomi “KDB Bank Özbekiston” AJ Boşqaruvi tarkibida özgariş Davomi Rejalaştirilgan texnik işlar 30.11.2026 Davomi Birlaşgan Arab Amirliklari dirhamidagi (AED) tölov topşiriqnomalarini ijro etiş tartibidagi vaqtinçalik özgariş töğrisida. 27.11.2026 Davomi Rejalaştirilgan texnik işlar 27.11.2026 Davomi Aksiyadorlarning 2026-yildagi yillik umumiy yig‘ilishi «KDB Bank O‘zbekiston» AJ Kuzatuv kengashi 2026-yil 30-iyun kuni soat 11:00 da O‘zbekiston, Toshkent shahri, Buxoro ko‘chasi, 3-uy manzilida joylashgan «KDB Bank O‘zbekiston» AJ 4-qavatdagi majlislar zalida 2026 MY u"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-1",
+    "official_name": "\"Ziraat Bank Uzbekistan\" aksiyadorlik jamiyati",
+    "license_raw": "1, 13.05.1993",
+    "website": "https://www.utbk.com",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/ziraatbank/",
+    "inspection": {
+      "key": "cbu-1",
+      "url": "https://www.utbk.com",
+      "retrieval_started_at": "2026-12-01T14:29:30.043321+00:00",
+      "status": 200,
+      "final_url": "https://www.utbk.com",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:31 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "c386cefb88c0b31b0eddee0380e90aaa66ab7d263262a1e04c12996267d3a7b8",
+      "bytes": 1387,
+      "retrieved_at": "2026-12-01T14:29:31.412256+00:00"
+    },
+    "discovery": {
+      "links": [],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-95",
+    "official_name": "\"SODEROT\" Bank aksiyadorlik jamiyati",
+    "license_raw": "95, 08.01.1900",
+    "website": "https://www.saderatbank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/saderatbank/",
+    "inspection": {
+      "key": "cbu-95",
+      "url": "https://www.saderatbank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:30.859400+00:00",
+      "status": 200,
+      "final_url": "https://saderatbank.uz/",
+      "content_type": "text/html; charset=utf-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:31 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:48:05 GMT",
+      "retry_after": null,
+      "sha256": "6b6e8873621b9dd22e1bcfcc419d6c220ae1761ad4000c2035b17deb26d1ccd3",
+      "bytes": 192067,
+      "retrieved_at": "2026-12-01T14:29:31.706548+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Xalqaro valyutadagi kreditlar",
+          "href": "/xalqaro-valyutadagi-kreditlar"
+        },
+        {
+          "text": "contact@saderatbank.uz",
+          "href": "mailto:contact@saderatbank.uz"
+        },
+        {
+          "text": "",
+          "href": "mailto:contact@saderatbank.uz"
+        },
+        {
+          "text": "Ofis va bankomatlar",
+          "href": "/aloqa-uchun"
+        }
+      ],
+      "rate_fragments": [
+        "это поле обязательно для заполнения Дата: * Отправить Спасибо! Форма отправлена Valyuta kurslari Yangilandi: 07.07.2026 USD 11 980.00 +10 Sotib olish 12 080.00 +10 Sotish EUR 12 500.00 Sotib olish 15 000.00 Sotish Xalqaro to'lovlar, jismoniy shaxslar uchun xorijiy valyutadagi xizmatlar Mijoz hisob raqamidan Electron shaklda Eronga pul o`tkazish Batafsil Avtokredit — oson va oddiy! Ishlab chiqaruvchi va rasmiy dilerlardan avtomobil sotib olish va sug'urta to'lovlarini to'lash uchun kredit. Batafsil O‘z uyingiz sari ilk qadamni bugun tashlang! Bankimiz jismoniy shaxslar uchun uy-joy sotib olish yoki rekonstruksiya qilish maqsadida, birlamchi va ikkilamchi bozordan foydalanish imkonini beruvchi ipoteka kreditini taqdim etadi Batafsil UZCARD va HUMO plastik karta Foydalanish muddati: 5 yil Karta ochish uchun bank komissiyasi: 56 000 so'm Batafsi Sizning omonatlaringiz kafolatlangan! Muddati: cheklanmagan Yillik foizi: 0% Batafsil Eng yaxshi takliflarimiz 4 yilga kredit Aholiga ko'proq imtiyoz yaratish maqsadida \"Saderat\" bankida 2021 yildan boshlab 4 yil muddatga avtokreditlar berish amaliyoti yo'lga qo'yildi. Batafsil Depozit plastik karta Avtokredit olish to'g'risida onlayn yoki bank filialida dastlabki",
+        "но для заполнения Дата: * Отправить Спасибо! Форма отправлена Valyuta kurslari Yangilandi: 07.07.2026 USD 11 980.00 +10 Sotib olish 12 080.00 +10 Sotish EUR 12 500.00 Sotib olish 15 000.00 Sotish Xalqaro to'lovlar, jismoniy shaxslar uchun xorijiy valyutadagi xizmatlar Mijoz hisob raqamidan Electron shaklda Eronga pul o`tkazish Batafsil Avtokredit — oson va oddiy! Ishlab chiqaruvchi va rasmiy dilerlardan avtomobil sotib olish va sug'urta to'lovlarini to'lash uchun kredit. Batafsil O‘z uyingiz sari ilk qadamni bugun tashlang! Bankimiz jismoniy shaxslar uchun uy-joy sotib olish yoki rekonstruksiya qilish maqsadida, birlamchi va ikkilamchi bozordan foydalanish imkonini beruvchi ipoteka kreditini taqdim etadi Batafsil UZCARD va HUMO plastik karta Foydalanish muddati: 5 yil Karta ochish uchun bank komissiyasi: 56 000 so'm Batafsi Sizning omonatlaringiz kafolatlangan! Muddati: cheklanmagan Yillik foizi: 0% Batafsil Eng yaxshi takliflarimiz 4 yilga kredit Aholiga ko'proq imtiyoz yaratish maqsadida \"Saderat\" bankida 2021 yildan boshlab 4 yil muddatga avtokreditlar berish amaliyoti yo'lga qo'yildi. Batafsil Depozit plastik karta Avtokredit olish to'g'risida onlayn yoki bank filialida dastlabki qaror qabul qilin",
+        "рма отправлена Valyuta kurslari Yangilandi: 07.07.2026 USD 11 980.00 +10 Sotib olish 12 080.00 +10 Sotish EUR 12 500.00 Sotib olish 15 000.00 Sotish Xalqaro to'lovlar, jismoniy shaxslar uchun xorijiy valyutadagi xizmatlar Mijoz hisob raqamidan Electron shaklda Eronga pul o`tkazish Batafsil Avtokredit — oson va oddiy! Ishlab chiqaruvchi va rasmiy dilerlardan avtomobil sotib olish va sug'urta to'lovlarini to'lash uchun kredit. Batafsil O‘z uyingiz sari ilk qadamni bugun tashlang! Bankimiz jismoniy shaxslar uchun uy-joy sotib olish yoki rekonstruksiya qilish maqsadida, birlamchi va ikkilamchi bozordan foydalanish imkonini beruvchi ipoteka kreditini taqdim etadi Batafsil UZCARD va HUMO plastik karta Foydalanish muddati: 5 yil Karta ochish uchun bank komissiyasi: 56 000 so'm Batafsi Sizning omonatlaringiz kafolatlangan! Muddati: cheklanmagan Yillik foizi: 0% Batafsil Eng yaxshi takliflarimiz 4 yilga kredit Aholiga ko'proq imtiyoz yaratish maqsadida \"Saderat\" bankida 2021 yildan boshlab 4 yil muddatga avtokreditlar berish amaliyoti yo'lga qo'yildi. Batafsil Depozit plastik karta Avtokredit olish to'g'risida onlayn yoki bank filialida dastlabki qaror qabul qiling Avtokreditlar Bankimizda fuqarolar uchun avto",
+        "isoblash Hisob-kitoblar faqat ma'lumot uchun. Yakuniy summa individual hisoblanadi. × Valyuta konvertori Miqdor UZS UZS USD EUR UZS UZS USD EUR Konvertatsiya qilish Amaldagi valyuta kurslari USD Sotib olish 11 980.00 +10 Sotish 12 080.00 +10 MB kursi 12,029.22 EUR Sotib olish 12 500.00 Sotish 15 000.00 MB kursi 13,119.07 Barcha valyuta kurslarini ko'rish Moliyaviy maslahatlar Barcha yangiliklar 25.05.2021 Oddiy qoidalarga amal qilsangiz, millioner bo‘lishingiz mumkin! O‘z daromadingizga qarab yashang. Agar bu qoidani buzsangiz, hayotingizda muvozanatni yo‘qotasiz. Siz topmagan pulingizni sarflaysiz, aslida esa uni har qanday vaqtda yo‘qotishingiz mumkin! Ehtiyojlaringizni aniq biling. 25.05.2021 Avtokreditning afzalliklari Avtomobilni qisqa muddatda sotib olish imkoniyati. Agar avtomobil uchun yetarli pulingiz bo‘lmasa yoki jamg‘arishga imkoningiz yo‘q bo‘lsa, avtokredit yordam beradi. Kredit yordamida tezda avtomobil sotib olib, shaxsiy xarajatlaringizni kamaytiring. 24.05.2021 \"Keshbek\" nima oddiy tilda? \"Keshbek\" so‘zining ma'nosini tushunishning eng oson yo‘li uning tarjimasiga qarashdir. \"Keshbek\" ikki inglizcha so‘zdan iborat: \"cash\" (pul) va \"back\" (orqaga qaytish). Ya'ni, keshbek - bu har qand",
+        "itoblar faqat ma'lumot uchun. Yakuniy summa individual hisoblanadi. × Valyuta konvertori Miqdor UZS UZS USD EUR UZS UZS USD EUR Konvertatsiya qilish Amaldagi valyuta kurslari USD Sotib olish 11 980.00 +10 Sotish 12 080.00 +10 MB kursi 12,029.22 EUR Sotib olish 12 500.00 Sotish 15 000.00 MB kursi 13,119.07 Barcha valyuta kurslarini ko'rish Moliyaviy maslahatlar Barcha yangiliklar 25.05.2021 Oddiy qoidalarga amal qilsangiz, millioner bo‘lishingiz mumkin! O‘z daromadingizga qarab yashang. Agar bu qoidani buzsangiz, hayotingizda muvozanatni yo‘qotasiz. Siz topmagan pulingizni sarflaysiz, aslida esa uni har qanday vaqtda yo‘qotishingiz mumkin! Ehtiyojlaringizni aniq biling. 25.05.2021 Avtokreditning afzalliklari Avtomobilni qisqa muddatda sotib olish imkoniyati. Agar avtomobil uchun yetarli pulingiz bo‘lmasa yoki jamg‘arishga imkoningiz yo‘q bo‘lsa, avtokredit yordam beradi. Kredit yordamida tezda avtomobil sotib olib, shaxsiy xarajatlaringizni kamaytiring. 24.05.2021 \"Keshbek\" nima oddiy tilda? \"Keshbek\" so‘zining ma'nosini tushunishning eng oson yo‘li uning tarjimasiga qarashdir. \"Keshbek\" ikki inglizcha so‘zdan iborat: \"cash\" (pul) va \"back\" (orqaga qaytish). Ya'ni, keshbek - bu har qanday xarid uchun p"
+      ]
+    }
+  },
+  {
+    "bank_id": "cbu-85",
+    "official_name": "\"Tenge Bank\" aksiyadorlik tijorat banki",
+    "license_raw": "85, 12.05.2026",
+    "website": "https://www.tengebank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/tenge/",
+    "inspection": {
+      "key": "cbu-85",
+      "url": "https://www.tengebank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:31.416270+00:00",
+      "status": 200,
+      "final_url": "https://www.tengebank.uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:32 GMT",
+      "last_modified": null,
+      "retry_after": null,
+      "sha256": "1ef027f946ee28e250bb42277751e51f161382a416cc59be76a4e1111250f782",
+      "bytes": 137168,
+      "retrieved_at": "2026-12-01T14:29:32.479540+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Xorijiy valyutada omonat",
+          "href": "https://www.tengebank.uz/deposit/vklad-v-inostrannoj-valyute"
+        },
+        {
+          "text": "Bankomatlar",
+          "href": "https://www.tengebank.uz/map/atm"
+        },
+        {
+          "text": "Bo'limlar",
+          "href": "https://www.tengebank.uz/map/branch"
+        },
+        {
+          "text": "Barcha kurslar",
+          "href": "https://www.tengebank.uz/exchange-rates"
+        },
+        {
+          "text": "Batafsil",
+          "href": "https://tengebank.uz/deposit/vklad-v-inostrannoj-valyute"
+        },
+        {
+          "text": "",
+          "href": "https://tengebank.uz/deposit/vklad-v-inostrannoj-valyute"
+        }
+      ],
+      "rate_fragments": []
+    }
+  },
+  {
+    "bank_id": "cbu-74",
+    "official_name": "\"Ipoteka-bank\" aksiyadorlik tijorat ipoteka banki",
+    "license_raw": "74, 30.04.2005",
+    "website": "https://www.ipotekabank.uz",
+    "cbu_detail_url": "https://cbu.uz/uz/credit-organizations/banks/head-offices/inb/ipoteka-bank-aksiyadorlik-tijorat-ipoteka-banki/",
+    "inspection": {
+      "key": "cbu-74",
+      "url": "https://www.ipotekabank.uz",
+      "retrieval_started_at": "2026-12-01T14:29:31.761719+00:00",
+      "status": 200,
+      "final_url": "https://www.ipotekabank.uz",
+      "content_type": "text/html; charset=UTF-8",
+      "http_date": "Tue, 01 Dec 2026 14:29:35 GMT",
+      "last_modified": "Tue, 01 Dec 2026 14:29:35 GMT",
+      "retry_after": null,
+      "sha256": "31b4f0cdc52c562a8d216193dbc52300bf39f8209cddc16cbbdb89cfe932a20b",
+      "bytes": 248329,
+      "retrieved_at": "2026-12-01T14:29:35.564498+00:00"
+    },
+    "discovery": {
+      "links": [
+        {
+          "text": "Barcha kontaktlar",
+          "href": "/contacts/"
+        },
+        {
+          "text": "Filiallar",
+          "href": "/about/branches/"
+        },
+        {
+          "text": "Bank rekvizitlari",
+          "href": "/contacts/requisites/"
+        },
+        {
+          "text": "Valyuta ayirboshlash kurslari",
+          "href": "/services/currency/"
+        },
+        {
+          "text": "Filialga onlayn yozilish",
+          "href": "/services/online-appointment/"
+        },
+        {
+          "text": "Valyuta ayirboshlash",
+          "href": "/services/currency/"
+        },
+        {
+          "text": "Tadbirkorlik subyektlari uchun xorijiy valyutada depozit (USD)",
+          "href": "/business/deposites/yuridik-shaxslar-uchun-depozit/"
+        },
+        {
+          "text": "Tadbirkorlik subyektlari uchun xorijiy valyutada depozit (EURO)",
+          "href": "/business/deposites/yuridik-shaxslar-uchun-depozit-euro/"
+        },
+        {
+          "text": "Tadbirkorlik subyektlari uchun milliy valyutada depozit",
+          "href": "/business/deposites/yuridik-shaxslar-uchun-depozit-nat/"
+        },
+        {
+          "text": "Filiallar va mini-banklar",
+          "href": "/about/branches/"
+        },
+        {
+          "text": "Kontaktlar",
+          "href": "#contactModal"
+        },
+        {
+          "text": "Xizmat ko‘rsatish nuqtalari",
+          "href": "/about/branches/"
+        },
+        {
+          "text": "Valyuta kursi",
+          "href": "/services/currency/"
+        },
+        {
+          "text": "Valyuta kurslari Qulay ayirboshlash uchun",
+          "href": "/services/currency/"
+        },
+        {
+          "text": "Bo‘limlar va bankomatlar Barchasi xaritada - sizga yaqin joylashgan ofislar va bankomatlar",
+          "href": "/about/branches/"
+        },
+        {
+          "text": "Hisoblash",
+          "href": "/services/currency/"
+        },
+        {
+          "text": "Dollar kursi",
+          "href": "/services/currency/usd-uzs/"
+        },
+        {
+          "text": "Yevro kursi",
+          "href": "/services/currency/eur-uzs/"
+        },
+        {
+          "text": "Bosh ofis",
+          "href": "/contacts/"
+        },
+        {
+          "text": "Axborot va bank brendi xizmati",
+          "href": "/contacts/press/"
+        }
+      ],
+      "rate_fragments": [
+        "depoziti \"Prime - 365\" onlayn depoziti “Prime - 180” depoziti Tadbirkorlik subyektlari uchun xorijiy valyutada depozit (USD) Tadbirkorlik subyektlari uchun xorijiy valyutada depozit (EURO) Tadbirkorlik subyektlari uchun milliy valyutada depozit Ekvayring Tashqi savdo Bank kafolatlari Korporativ mijozlarga To'lov xizmatlari To'lov xizmatlari Korporativ biznes uchun tashqi iqtisodiy faoliyat Hisob-kitob-kassa xizmatlari Har qanday turdagi biznes uchun ekvayring Korporativ bank kartalari Korrespondent banklar Shartnomalar va shakllar Kredit mahsulotlari Kredit mahsulotlari Investitsion kredit Aylanma mablag‘larni to‘ldirish uchun kredit Ko‘chmas mulklar qurilishini loyihaviy moliyalashtirish Eksport va pre-eksport moliyalashtirish Jozibador avtokredit Korporativ mijozlar uchun modulli kredit G'aznachilik xizmatlari G'aznachilik xizmatlari Hisobvaraq xizmatlari To'lov xizmatlari Korporativ biznes uchun tashqi iqtisodiy faoliyat Hisob-kitob-kassa xizmatlari Har qanday turdagi biznes uchun ekvayring Korporativ bank kartalari Korrespondent banklar Shartnomalar va shakllar Raqamli xizmatlar Kredit mahsulotlari Investitsion kredit Aylanma mablag‘larni to‘ldirish uchun kredit Ko‘chmas mulklar qurilishini loyiha",
+        "islar va bankomatlar Murojaat qoldirish Bank haqida Valyuta ayirboshlash kurslari: Yangilandi: 19:22, 1.12.2026 Valyuta Sotib olish Sotish uchun USD 11970 12065 EUR 12500 13550 Sahifadagi ma’lumot kechikish bilan o‘zgarishi mumkin, ayirboshlash vaqtida aniq kursni ilovada, shaxsiy kabinetda yoki bank ofisida tekshiring. Hisoblash Ipoteka Mobile ilovasini yuklab oling va bankka bormasdan turib moliyangizni boshqaring Oylik maosh, o‘tkazmalar, kreditlar va Ipoteka bank OTP Group’ning boshqa xizmatlari doimo qo‘l ostingizda Ipoteka Mobile ilovasini yuklab oling Bank haqida Ipoteka-bank raqamlarda Bank faoliyatining asosiy ko‘rsatkichlari.\n2026-yil 30-iyun holatiga ko‘ra Moliyaviy hisobotning xalqaro standartlari (MHXS) asosidagi ma’lumotlar. OTP Group ulushi — 90,38% (2023) Yevropaning yirik bank guruhlaridan birining tarkibiga kiramiz. 145 mln dollar sof foyda (2024) Barqaror o‘sish va kuchli natijalarni namoyish etyapmiz 90+ filial va xizmat nuqtalari Har bir mijozga yaqinmiz 4300+ xodimlar Yuqori xizmat standartini ta’minlaydigan professionallar jamoasi 3,8 mlrd dollar aktivlar (2024) Ishonchli miqyos va barqaror kapital 2,7 mlrd dollar kredit portfeli (2024) Mamlakatda biznes va iqtisodiyot rivojlani",
+        "jaat qoldirish Bank haqida Valyuta ayirboshlash kurslari: Yangilandi: 19:22, 1.12.2026 Valyuta Sotib olish Sotish uchun USD 11970 12065 EUR 12500 13550 Sahifadagi ma’lumot kechikish bilan o‘zgarishi mumkin, ayirboshlash vaqtida aniq kursni ilovada, shaxsiy kabinetda yoki bank ofisida tekshiring. Hisoblash Ipoteka Mobile ilovasini yuklab oling va bankka bormasdan turib moliyangizni boshqaring Oylik maosh, o‘tkazmalar, kreditlar va Ipoteka bank OTP Group’ning boshqa xizmatlari doimo qo‘l ostingizda Ipoteka Mobile ilovasini yuklab oling Bank haqida Ipoteka-bank raqamlarda Bank faoliyatining asosiy ko‘rsatkichlari.\n2026-yil 30-iyun holatiga ko‘ra Moliyaviy hisobotning xalqaro standartlari (MHXS) asosidagi ma’lumotlar. OTP Group ulushi — 90,38% (2023) Yevropaning yirik bank guruhlaridan birining tarkibiga kiramiz. 145 mln dollar sof foyda (2024) Barqaror o‘sish va kuchli natijalarni namoyish etyapmiz 90+ filial va xizmat nuqtalari Har bir mijozga yaqinmiz 4300+ xodimlar Yuqori xizmat standartini ta’minlaydigan professionallar jamoasi 3,8 mlrd dollar aktivlar (2024) Ishonchli miqyos va barqaror kapital 2,7 mlrd dollar kredit portfeli (2024) Mamlakatda biznes va iqtisodiyot rivojlanishini moliyalashtiramiz I"
+      ]
+    }
+  }
+]

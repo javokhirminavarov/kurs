@@ -1,0 +1,9 @@
+{
+  "connected_excludes_demo_store": true,
+  "connected_excludes_demo_quotes": true,
+  "connected_excludes_test_secret": true,
+  "connected_excludes_test_server": true,
+  "demo_excludes_account_endpoints": true,
+  "demo_html_excludes_sdk": true,
+  "connected_excludes_local_storage": true
+}

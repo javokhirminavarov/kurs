@@ -1,0 +1,14 @@
+{
+  "key": "cbu-17",
+  "url": "https://www.sqb.uz",
+  "retrieval_started_at": "2026-12-01T14:29:16.205962+00:00",
+  "status": 200,
+  "final_url": "https://www.sqb.uz/uz/individuals/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:32 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "935b1afb2c55b16ba002a4ff8dd6f7cb3a5bd30083d69badcbb846409d89c24d",
+  "bytes": 175359,
+  "retrieved_at": "2026-12-01T14:29:17.904437+00:00"
+}

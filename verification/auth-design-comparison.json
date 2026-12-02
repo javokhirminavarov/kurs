@@ -1,0 +1,102 @@
+{
+  "demo": [
+    {
+      "name": "desktop-1440-alert-creation.png",
+      "identical": true
+    },
+    {
+      "name": "desktop-1440-bank-detail.png",
+      "identical": true
+    },
+    {
+      "name": "desktop-1440-bildirishnomalar.png",
+      "identical": true
+    },
+    {
+      "name": "desktop-1440-branch-detail.png",
+      "identical": true
+    },
+    {
+      "name": "desktop-1440-kurslar.png",
+      "identical": true
+    },
+    {
+      "name": "desktop-1440-xarita.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-360-alert-creation.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-360-bank-detail.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-360-bildirishnomalar-full.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-360-bildirishnomalar.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-360-branch-detail.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-360-kurslar-full.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-360-kurslar.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-360-xarita-full.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-360-xarita.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-390-alert-creation.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-390-bank-detail.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-390-bildirishnomalar-full.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-390-bildirishnomalar.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-390-branch-detail.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-390-kurslar-full.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-390-kurslar.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-390-xarita-full.png",
+      "identical": true
+    },
+    {
+      "name": "mobile-390-xarita.png",
+      "identical": true
+    }
+  ],
+  "matched": 24,
+  "total": 24
+}

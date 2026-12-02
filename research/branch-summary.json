@@ -1,0 +1,86 @@
+{
+  "records_by_bank": {
+    "cbu-69": 90,
+    "cbu-81": 26,
+    "cbu-75": 34
+  },
+  "ofb_api_pagination": {
+    "current_page": 1,
+    "from": 1,
+    "last_page": 1,
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "page": null,
+        "active": false
+      },
+      {
+        "url": "https://ofb.uz/api/collections/locations/entries?filter%5Bsite%5D=uz&limit=2000&page=1",
+        "label": "1",
+        "page": 1,
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "page": null,
+        "active": false
+      }
+    ],
+    "path": "https://ofb.uz/api/collections/locations/entries",
+    "per_page": 2000,
+    "to": 476,
+    "total": 476
+  },
+  "kapital_cities": {
+    "Ташкент": 28,
+    "Фергана": 1,
+    "Ургенч": 4,
+    "Андижан": 3,
+    "Наманган": 5,
+    "Нукус": 3,
+    "Бухара": 5,
+    "Кунград": 1,
+    "Гулистан": 1,
+    "Алмалык": 1,
+    "Самарканд": 6,
+    "Джаркурган": 1,
+    "Чиракчи": 1,
+    "Ангор": 1,
+    "Касан": 1,
+    "Риштан": 1,
+    "Нурафшан": 1,
+    "Шахрисабз": 1,
+    "Хазарасп": 1,
+    "Бекабад": 1,
+    "Коканд": 2,
+    "Китаб": 1,
+    "Гузар": 1,
+    "Карши": 3,
+    "Чирчик": 1,
+    "Ангрен": 1,
+    "Маргилан": 1,
+    "Ургут": 1,
+    "Хива": 1,
+    "Чиназ": 1,
+    "Беруний": 1,
+    "Термез": 1,
+    "Кува": 1,
+    "Турткуль": 1,
+    "Каттакурган": 1,
+    "Джизак": 1,
+    "Шурчи": 1,
+    "Денау": 1,
+    "Мангит": 1,
+    "Навои": 1
+  },
+  "ofb_categories": {
+    "Bankomatlar": 284,
+    "unknown": 166,
+    "Mini-banklar": 1,
+    "BXO": 16,
+    "BXM": 9
+  },
+  "coordinate_failures": []
+}

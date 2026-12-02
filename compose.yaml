@@ -1,0 +1,19 @@
+name: kurs-local
+services:
+  db:
+    image: postgres:17.11
+    environment:
+      POSTGRES_USER: kurs
+      POSTGRES_PASSWORD: kurs_local
+      POSTGRES_DB: kurs
+    ports:
+      - "127.0.0.1:56432:5432"
+    volumes:
+      - kurs_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kurs -d kurs"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  kurs_pg:

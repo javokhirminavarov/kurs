@@ -1,0 +1,14 @@
+{
+  "key": "rates-68",
+  "url": "https://universalbank.uz/currency",
+  "retrieval_started_at": "2026-12-01T14:37:44.348553+00:00",
+  "status": 200,
+  "final_url": "https://universalbank.uz/currency",
+  "content_type": "text/html;charset=utf-8",
+  "http_date": "Tue, 01 Dec 2026 14:37:44 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "e14509029962ef867533e94d7fa3e569532fb1b9411820286c168f0c590c40fe",
+  "bytes": 169255,
+  "retrieved_at": "2026-12-01T14:37:44.800466+00:00"
+}

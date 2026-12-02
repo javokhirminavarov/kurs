@@ -1,0 +1,14 @@
+{
+  "key": "cbu-79",
+  "url": "https://www.aab.uz",
+  "retrieval_started_at": "2026-12-01T14:29:26.043425+00:00",
+  "status": 200,
+  "final_url": "https://www.aab.uz/uz/",
+  "content_type": "text/html; charset=UTF-8",
+  "http_date": "Tue, 01 Dec 2026 14:29:27 GMT",
+  "last_modified": null,
+  "retry_after": null,
+  "sha256": "83b7fdb63befc2d9003cd8929bccc44c2f691376e537154e28cf58ad9a190b0d",
+  "bytes": 461123,
+  "retrieved_at": "2026-12-01T14:29:27.263887+00:00"
+}
