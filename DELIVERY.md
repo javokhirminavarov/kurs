@@ -13,14 +13,34 @@ messages, or Odat files were changed. Delivery and live collection remain disabl
 - API alone owns migration pre-deploy. Worker checks exact schema versions/checksums,
   including a fresh database, waits with observable bounded retries and fails closed.
 - Actual Docker image smoke harness and isolated PostgreSQL Actions workflow added.
-  Local Docker daemon is unavailable; CI runtime verification is required before
-  promoting the corrections to `main`.
+  Local Docker daemon is unavailable; the actual image was built and smoke-tested
+  successfully in GitHub Actions before final handover.
 
 Local regression: full 169-test backend run plus 21 final focused hosted/schema
 checks (171 distinct backend tests), 29 original research tests, 33 frontend unit
 tests and 12 authentication/onboarding browser tests passed. TypeScript and
 standalone/connected builds passed. No frontend source or approved design assets
-changed. Actual Docker CI results are recorded below after completion.
+changed.
+
+Actual Docker runtime: **passed** on commit `77891a8` in
+[Actions run 47062533859](https://github.com/javokhirminavarov/kurs/actions/runs/47062533859).
+The built image includes package/SQL/frontend assets, runs non-root, binds port 8765,
+returns readiness 503 before migration and 200 after, serves same-origin assets/API,
+blocks research/synthetic requests and snapshot-ID bypasses, and fails closed for
+unconfigured authentication/webhook. Worker failed clearly before migrations, then
+waited and resumed after the API migration command, recording a disabled heartbeat.
+The migration ledger was unchanged by the worker. Application restart preserved
+PostgreSQL state. Zero delivery attempts, real Telegram requests or live bank
+collection occurred; application containers had no Internet route.
+
+The first CI attempt exposed an overly broad label-formatter assertion and Git
+newline conversion of captured HTTP evidence. The assertion now checks fixture IDs;
+`.gitattributes` preserves `.body` bytes. All 97 committed captures match their
+original SHA-256 and byte counts; the 32 restored bodies differ from the old Git
+blobs only in line endings. No evidence metadata, approvals or frontend design was
+changed. The final CI regression covers 171 backend + 29 research tests, alongside
+frontend unit/type/build checks. The Actions `docker-smoke-log` artifact retains
+actual image/runtime evidence.
 
 [Deployment/startup, compatibility and recovery instructions](DEPLOYMENT.md) include
 confirmed repository config paths/start commands and the newly documented Railway
