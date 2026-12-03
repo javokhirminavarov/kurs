@@ -32,6 +32,12 @@ tests, typechecking and both frontend builds. The first release `64cb281` was
 also verified before deployment; `122ab32` adds a process deadline for database
 outages and graceful-stop coverage without changing parsers or the schema.
 
+The subsequent main-branch handover run exposed a pre-existing Docker smoke-test
+race: `pg_isready` accepted the temporary initialization server before the test
+database existed. The test setup now waits for a successful TCP query to the
+intended disposable database. This changes only CI setup, not application code
+or the pinned production release. No local database or container was started.
+
 Verified release deployments:
 
 | Service | Deployment | Revision |

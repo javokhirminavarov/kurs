@@ -53,13 +53,17 @@ try:
            '-e', 'POSTGRES_DB=kurs_container_test', '-v', VOLUME + ':' + POSTGRES_VOLUME_PATH,
            POSTGRES_IMAGE)
     for _ in range(60):
-        if docker('exec', DB, 'pg_isready', '-U', 'smoke', '-d', 'kurs_container_test', check=False, capture=True).returncode == 0:
+        # The image's temporary initialization server accepts Unix sockets before
+        # POSTGRES_DB exists. Require the final TCP server and a real database query.
+        ready = docker('exec', '-e', 'PGPASSWORD=isolated-test-password', DB,
+                       'psql', '-h', '127.0.0.1', '-U', 'smoke', '-d', 'kurs_container_test',
+                       '-Atc', 'SHOW server_version_num', check=False, capture=True)
+        if ready.returncode == 0:
+            version = ready.stdout.strip()
             break
         time.sleep(1)
     else:
         raise RuntimeError('isolated PostgreSQL did not start')
-    version = docker('exec', DB, 'psql', '-U', 'smoke', '-d', 'kurs_container_test',
-                     '-Atc', 'SHOW server_version_num', capture=True).stdout.strip()
     assert int(version) // 10000 == POSTGRES_MAJOR, version
     print(f'PostgreSQL server_version_num={version}', flush=True)
     docker('run', '-d', '--name', API, '--network-alias', 'api', *app_args(), '-e', 'PORT=8765', IMAGE)
