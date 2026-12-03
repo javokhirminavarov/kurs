@@ -91,8 +91,14 @@ def compare(currency, direction, amount, *, mode="public", snapshot_id=None, dsn
     # determined by the frozen snapshot and decimal calculation above.
     with connect(dsn) as conn:
         names = {r["id"]: r["name"] for r in conn.execute("SELECT id,name FROM banks").fetchall()}
-        failed = conn.execute("SELECT id FROM sources WHERE synthetic=%s AND failure_reason IS NOT NULL ORDER BY id", (mode == "synthetic",)).fetchall()
+        failed = conn.execute("SELECT id,failure_reason,suspended,last_attempt,last_parse_success FROM sources WHERE synthetic=%s AND (failure_reason IS NOT NULL OR suspended) ORDER BY id", (mode == "synthetic",)).fetchall()
     result["source_health"] = {"failed_sources": [r["id"] for r in failed if not public_only or r['id'] in snapshot['source_policies']]}
+    if result['source_health']['failed_sources']:
+        from .status import failure_summary
+        result['source_health']['failure_details'] = [dict(source_id=r['id'],
+            reason=failure_summary(r['failure_reason'], r['suspended']),
+            attempted_at=jsonable(r['last_attempt']), last_success_at=jsonable(r['last_parse_success']))
+            for r in failed if r['id'] in result['source_health']['failed_sources']]
     for offer in result["offers"]:
         offer["bank_name"] = names[offer["bank_id"]]
     for excluded in result["coverage"]["excluded"]:

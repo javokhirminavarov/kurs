@@ -1,8 +1,24 @@
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
+import re
 
 from .db import connect
 from .domain import jsonable, utcnow
+
+
+def failure_summary(reason, suspended=False):
+    """Public diagnostic code only, never raw exceptions or connection details."""
+    reason = reason or ''
+    http = re.search(r'HTTP\s+(\d{3})', reason, re.I)
+    if http:
+        return 'HTTP ' + http[1]
+    for code in ('ConnectTimeout', 'ReadTimeout', 'ConnectError', 'ReadError',
+                 'SchemaError', 'JSONDecodeError', 'SSLError'):
+        if code in reason:
+            return code
+    if 'challenge' in reason.lower():
+        return 'access_challenge'
+    return 'collection_held' if suspended else 'collection_failed'
 
 
 def public_policy(rules):

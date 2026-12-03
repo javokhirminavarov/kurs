@@ -12,6 +12,17 @@ from kurs.bank_adapters import CATALOG
 from kurs.daily import daily_policy, next_check, run
 from kurs.domain import calculate, exclusion_reasons
 
+
+@pytest.mark.parametrize('raw,expected', [
+    ('ValueError: HTTP 403', 'HTTP 403'),
+    ('ValueError: ConnectTimeout: private connection detail', 'ConnectTimeout'),
+    ('SchemaError: private response detail', 'SchemaError'),
+    ('unknown private detail', 'collection_failed'),
+])
+def test_public_failure_summary_does_not_expose_raw_errors(raw, expected):
+    from kurs.status import failure_summary
+    assert failure_summary(raw) == expected
+
 EVIDENCE = Path(__file__).resolve().parents[1] / 'research/evidence/daily-review'
 NOW = datetime(2026, 12, 3, 12, tzinfo=timezone.utc)
 # Independently transcribed from the official cash tables/feeds at capture.
