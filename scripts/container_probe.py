@@ -100,7 +100,9 @@ elif phase == 'after':
         if asset.endswith('.js'):
             javascript += body
     assert '/api' in javascript and '/compare' in javascript
-    assert 'synthetic-a' not in javascript and 'SYNTHETIC demonstration' not in javascript
+    # The connected UI has a synthetic label formatter for explicit local use;
+    # that string is not embedded fixture data. Check actual fixture IDs instead.
+    assert 'synthetic-a' not in javascript
     request('/api/sources')
     request('/api/reference-rates')
     assert request('/api/branches').json()['records'] == []

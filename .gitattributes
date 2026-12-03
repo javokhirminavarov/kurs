@@ -1,0 +1,2 @@
+# Captured HTTP evidence is checksummed byte-for-byte, including line endings.
+*.body -text

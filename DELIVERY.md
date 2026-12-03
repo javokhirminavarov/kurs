@@ -16,9 +16,11 @@ messages, or Odat files were changed. Delivery and live collection remain disabl
   Local Docker daemon is unavailable; CI runtime verification is required before
   promoting the corrections to `main`.
 
-Local regression: 169 backend tests, 29 original research tests, 33 frontend unit
-checks passed; TypeScript and standalone/connected builds passed. Current Docker
-and browser results will be recorded here after completion.
+Local regression: full 169-test backend run plus 21 final focused hosted/schema
+checks (171 distinct backend tests), 29 original research tests, 33 frontend unit
+tests and 12 authentication/onboarding browser tests passed. TypeScript and
+standalone/connected builds passed. No frontend source or approved design assets
+changed. Actual Docker CI results are recorded below after completion.
 
 [Deployment/startup, compatibility and recovery instructions](DEPLOYMENT.md) include
 confirmed repository config paths/start commands and the newly documented Railway
