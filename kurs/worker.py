@@ -16,7 +16,7 @@ from .config import database_url
 from .db import connect, jb, require_schema, SchemaNotReady
 from .domain import instant, utcnow
 from .evaluation import (digest_payload, evaluate, preference_fingerprint, snapshot_for,
-                         threshold_payload, comparison, matches)
+                         threshold_payload, comparison, matches, publication_ready)
 from .messaging import DeliveryConfig
 from .transport import FakeTransport, SendResult, TelegramTransport
 
@@ -44,14 +44,7 @@ def wait_for_schema(dsn, stop, timeout=120, interval=5):
 def cancel(conn, event_id, reason):
     conn.execute("UPDATE notification_events SET status='cancelled',reason=%s WHERE id=%s AND status='pending'", (reason,event_id))
     conn.execute("UPDATE notification_outbox SET status='cancelled',last_reason=%s WHERE id=%s AND status IN ('pending','retry','claimed')", (reason,event_id))
-    # Preview-only expiry cannot consume a one-time alert. A renewed fresh
-    # opportunity may create a replacement; an actual attempted send never does.
-    if reason in ('event_expired','quote_no_longer_eligible'):
-        conn.execute('''UPDATE alert_rules r SET armed=true FROM notification_events e
-            WHERE e.id=%s AND e.rule_id=r.id AND e.rule_version=r.evaluation_version
-            AND NOT r.recurring AND r.completed_at IS NULL AND e.status='cancelled'
-            AND EXISTS (SELECT 1 FROM delivery_attempts a WHERE a.event_id=e.id AND a.outcome='dry_run')
-            AND NOT EXISTS (SELECT 1 FROM delivery_attempts a WHERE a.event_id=e.id AND a.outcome <> 'dry_run')''', (event_id,))
+    # Cancellation never silently re-arms a saved rule, including preview latches.
 
 
 def enqueue(conn, *, user_id, kind, key, payload, now, expiry, mode, available=None,
@@ -63,8 +56,23 @@ def enqueue(conn, *, user_id, kind, key, payload, now, expiry, mode, available=N
         VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING RETURNING id''',
         (eid,user_id,kind,key,rule['id'] if rule else None,rule['evaluation_version'] if rule else None,
          local_date,fingerprint,mode,jb(payload),now,expiry,'skipped' if skip else 'pending',skip)).fetchone()
+    if not row and kind == 'digest' and not skip:
+        # An explicit preference edit may schedule a never-attempted skipped
+        # digest today. Reuse its unique row and retain the skip evidence.
+        # Canceled previews, real attempts and uncertainty never qualify.
+        row = conn.execute('''UPDATE notification_events e SET status='pending',reason=NULL,
+            payload=%s::jsonb || jsonb_build_object('previous_skip',
+                jsonb_build_object('reason',e.reason,'created_at',e.created_at)),
+            created_at=%s,expires_at=%s,preference_fingerprint=%s
+            WHERE e.user_id=%s AND e.kind='digest' AND e.local_date=%s
+              AND e.status='skipped' AND e.data_mode=%s
+              AND e.reason IN ('catchup_window_passed','no_eligible_commercial_quotes','fresh_publication_unavailable')
+              AND e.preference_fingerprint IS DISTINCT FROM %s
+              AND NOT EXISTS (SELECT 1 FROM notification_outbox o WHERE o.id=e.id)
+              AND NOT EXISTS (SELECT 1 FROM delivery_attempts a WHERE a.event_id=e.id)
+            RETURNING e.id''', (jb(payload),now,expiry,fingerprint,user_id,local_date,mode,fingerprint)).fetchone()
     if row and not skip:
-        conn.execute("INSERT INTO notification_outbox(id,status,available_at) VALUES (%s,'pending',%s)", (eid,available or now))
+        conn.execute("INSERT INTO notification_outbox(id,status,available_at) VALUES (%s,'pending',%s)", (row['id'],available or now))
     return row
 
 
@@ -104,10 +112,16 @@ class Worker:
     def schedule(self):
         require_schema(self.dsn)
         now, c = self.clock(), self.config
+        # Disabled transport must not consume digest dates or latch new rules.
+        # Existing durable events are still suppressed/recovered by tick().
+        if c.mode == 'disabled':
+            return
         with connect(self.dsn) as conn, conn.transaction():
             if not conn.execute('SELECT pg_try_advisory_xact_lock(700006) AS acquired').fetchone()['acquired']:
                 return
             snap = snapshot_for(conn, self.dsn, self.data_mode)
+            if not publication_ready(snap, now, self.data_mode):
+                snap = None
             # No historical crossing replay. Only the current published snapshot is evaluated.
             prefs = conn.execute('SELECT * FROM notification_preferences ORDER BY user_id FOR UPDATE').fetchall()
             for p in prefs:
@@ -143,7 +157,13 @@ class Worker:
                 if age < 0:
                     continue
                 payload, expiry = digest_payload(p,snap,now,c,self.data_mode)
-                skip = 'catchup_window_passed' if age > c.catchup_seconds else 'no_eligible_commercial_quotes' if not expiry else None
+                # Leave the date unconsumed while collection/publication is in
+                # progress. Retry at the next tick, bounded by today's catch-up.
+                if not expiry and age < c.catchup_seconds:
+                    continue
+                skip = ('fresh_publication_unavailable' if not snap else 'no_eligible_commercial_quotes') if not expiry else None
+                if age >= c.catchup_seconds:
+                    skip = skip or 'catchup_window_passed'
                 enqueue(conn,user_id=p['user_id'],kind='digest',key=f"digest:{p['user_id']}:{local.date()}",
                     payload=payload,now=now,expiry=min(expiry or now, due+timedelta(seconds=c.catchup_seconds),now+timedelta(seconds=c.max_event_age)),
                     mode=self.data_mode,local_date=local.date(),fingerprint=preference_fingerprint(p),skip=skip)

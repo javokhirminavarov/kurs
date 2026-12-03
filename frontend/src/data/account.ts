@@ -4,6 +4,7 @@ export function deliveryText(delivery: Delivery): string {
   if (delivery.status === 'bot_unreachable') return 'Bot bloklangan yoki xabar qabul qila olmaydi. Telegramda botni qayta oching.';
   if (delivery.status === 'setup_required') return 'Bot orqali xabar olishni sozlash kerak. Botni ochib Start tugmasini bosing. Bu obunalarni yoqmaydi.';
   if (delivery.status === 'available' && delivery.mode === 'live') return 'Xabar yetkazish mavjud. Faqat saqlangan, yoqilgan tanlovlar bo‘yicha.';
+  if (delivery.mode === 'live') return 'Sozlamalar saqlangan. Yetkazish xizmati vaqtincha tayyor emas; holatni qayta tekshiring.';
   return delivery.mode === 'dry_run' ? 'Sozlamalar saqlangan. Sinov rejimi: Telegramga xabar yuborilmaydi.' : 'Sozlamalar saqlangan; xabar yetkazish hali ishga tushirilmagan.';
 }
 export function botEntry(value: string | null | undefined): string | null {

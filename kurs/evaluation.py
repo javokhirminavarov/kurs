@@ -1,5 +1,5 @@
 """Shared-policy evaluation and Uzbek plain-text message construction."""
-from datetime import datetime
+from datetime import datetime, time, timedelta, timezone
 from decimal import Decimal
 from zoneinfo import ZoneInfo
 
@@ -27,8 +27,30 @@ def snapshot_for(conn, dsn, mode):
 def comparison(snap, currency, direction, now, mode):
     if not snap:
         return {'offers': [], 'coverage': {'excluded': []}}
-    return calculate(snap['observations'], snap['source_policies'], snapshot_id=snap['id'],
+    observations = snap['observations']
+    if mode == 'public':
+        # Daily quote validity includes collection grace; notification freshness
+        # after 09:00 nevertheless requires this collection's observations.
+        boundary = collection_boundary(now)
+        observations = [q for q in observations if
+                        not snap['source_policies'][q['source_id']].get('freshness_schedule')
+                        or instant(q['retrieved_at']) >= boundary]
+    return calculate(observations, snap['source_policies'], snapshot_id=snap['id'],
                      now=now, currency=currency, direction=direction, amount='1', mode=mode)
+
+
+def collection_boundary(now):
+    zone = ZoneInfo('Asia/Tashkent')
+    local = now.astimezone(zone)
+    boundary = datetime.combine(local.date(), time(9), zone)
+    if local < boundary:
+        boundary -= timedelta(days=1)
+    return boundary.astimezone(timezone.utc)
+
+
+def publication_ready(snap, now, mode):
+    return bool(snap and (mode != 'public' or
+                         collection_boundary(now) <= instant(snap['created_at']) <= now))
 
 
 def matches(rule, offer):
@@ -94,6 +116,10 @@ def preference_fingerprint(p):
 
 def digest_payload(p, snap, now, config, mode):
     lines = [('SINTETIK SINOV · ' if mode == 'synthetic' else '') + 'Kurs · kunlik xulosa']
+    if snap:
+        lines.append(f"Ma’lumotlar to‘plami: {stamp(snap['created_at'], p['timezone'])} ({p['timezone']}).")
+        if instant(snap['created_at']).astimezone(ZoneInfo(p['timezone'])).date() < now.astimezone(ZoneInfo(p['timezone'])).date():
+            lines.append('Oldingi kundagi tekshirilgan ma’lumotlar; bugungi yangilanish hali e’lon qilinmagan.')
     evidence, expiries = [], []
     for currency in p['digest_currencies']:
         lines.append(currency)

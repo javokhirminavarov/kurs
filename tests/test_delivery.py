@@ -217,10 +217,51 @@ def test_timezone_dst_scheduling(dsn,zone,at,time):
 def test_no_bank_quotes_skip_and_partial_policy(dsn):
     clock,_,_,w,fake=setup(dsn,pref={'daily_enabled':True,'conditional_enabled':False})
     w.tick()
-    assert rows(dsn,'notification_events')[0]['reason']=='no_eligible_commercial_quotes'
+    assert not rows(dsn,'notification_events')
+    clock.advance(7200); w.tick()
+    assert rows(dsn,'notification_events')[0]['reason']=='fresh_publication_unavailable'
     clock.advance(); quotes(dsn,clock); w.tick(); assert not fake.calls
-    clock.advance(86400); quotes(dsn,clock,sell=None,sources=('a',)); w.tick()
+    clock.now=NOW+timedelta(days=1); quotes(dsn,clock,sell=None,sources=('a',)); w.tick()
     assert len(fake.calls)==1 and 'Qamrov qisman' in fake.calls[0][1]
+
+
+def test_summary_waits_for_daily_publication_then_delivers_once(dsn, monkeypatch):
+    from kurs.evaluation import publication_ready
+    clock,_,_,w,fake=setup(dsn,pref={'daily_enabled':True,'conditional_enabled':False})
+    monkeypatch.setattr('kurs.worker.publication_ready', lambda snap,now,mode: publication_ready(snap,now,'public'))
+    clock.now=NOW-timedelta(minutes=1)
+    quotes(dsn,clock)
+    clock.now=NOW
+    w.tick(); clock.advance(60); w.tick()
+    assert not rows(dsn,'notification_events') and not fake.calls
+    clock.advance(8*60); quotes(dsn,clock); w.tick(); w.tick()
+    assert len(fake.calls)==1
+    assert rows(dsn,'notification_events')[0]['status']=='delivered'
+
+
+def test_skipped_digest_needs_explicit_edit_and_never_duplicates(dsn):
+    clock,client,_,w,fake=setup(dsn,pref={'daily_enabled':True,'conditional_enabled':False})
+    clock.advance(3*3600); quotes(dsn,clock); w.tick()
+    original=rows(dsn,'notification_events')[0]
+    assert original['reason']=='catchup_window_passed'
+    w.tick(); assert not fake.calls
+    client.put('/notifications/preferences',json=PREF | {'daily_enabled':True,'delivery_time':'12:00'})
+    w.tick(); w.tick()
+    event=rows(dsn,'notification_events')[0]
+    assert event['id']==original['id'] and event['payload']['previous_skip']['reason']=='catchup_window_passed'
+    assert len(fake.calls)==1 and len(rows(dsn,'notification_events'))==1
+    client.put('/notifications/preferences',json=PREF | {'daily_enabled':True,'delivery_time':'12:01'})
+    clock.advance(60); w.tick()
+    assert len(fake.calls)==1
+
+
+def test_disabled_does_not_consume_digest_or_rule(dsn):
+    clock,_,_,w,fake=setup(dsn,mode='disabled',pref={'daily_enabled':True})
+    quotes(dsn,clock); w.tick(); clock.advance(601); w.tick()
+    assert not rows(dsn,'notification_events')
+    assert rows(dsn,'alert_rules')[0]['armed']
+    w.config=CFG; w.tick()
+    assert len(fake.calls)==2
 
 
 def test_webhook_secret_dedup_ownership_and_blocking(dsn):
@@ -299,7 +340,11 @@ def test_disabled_and_dry_run_zero_requests_no_consumption(dsn,mode):
     clock,_,_,w,fake=setup(dsn,mode=mode)
     quotes(dsn,clock); w.tick()
     assert not fake.calls
-    assert rows(dsn,'notification_events')[0]['status']=='pending'
+    if mode == 'disabled':
+        assert not rows(dsn,'notification_events')
+        assert rows(dsn,'alert_rules')[0]['armed']
+    else:
+        assert rows(dsn,'notification_events')[0]['status']=='pending'
     assert rows(dsn,'alert_rules')[0]['completed_at'] is None
     if mode=='dry_run':
         assert rows(dsn,'delivery_attempts')[0]['outcome']=='dry_run'
@@ -309,11 +354,11 @@ def test_disabled_and_dry_run_zero_requests_no_consumption(dsn,mode):
 
 
 def test_obsolete_snapshot_and_max_age_suppress_pending(dsn):
-    clock,_,_,w,fake=setup(dsn,mode='disabled')
+    clock,_,_,w,fake=setup(dsn,mode='dry_run')
     quotes(dsn,clock); w.tick()
     clock.advance(); quotes(dsn,clock,buy='11900'); w.config=CFG; w.tick()
     assert not fake.calls and rows(dsn,'notification_events')[0]['status']=='cancelled'
-    clock.advance(); quotes(dsn,clock); w.config=replace(CFG,mode='disabled'); w.tick()
+    clock.advance(); quotes(dsn,clock); w.config=replace(CFG,mode='dry_run'); w.tick()
     clock.advance(601); w.config=CFG; w.tick()
     assert not fake.calls and all(e['status']=='cancelled' for e in rows(dsn,'notification_events'))
 
@@ -354,17 +399,22 @@ def test_two_separate_processes_claim_once(dsn):
     assert sum(c is not None for c in claims)==1
 
 
-def test_dry_run_expiry_does_not_consume_one_time(dsn):
-    clock,_,_,w,fake=setup(dsn,mode='dry_run')
+def test_dry_run_expiry_preserves_latch_until_explicit_resume(dsn):
+    clock,client,r,w,fake=setup(dsn,mode='dry_run')
     quotes(dsn,clock); w.tick()
     clock.advance(901); w.tick()
-    assert rows(dsn,'alert_rules')[0]['armed'] and rows(dsn,'alert_rules')[0]['completed_at'] is None
+    assert not rows(dsn,'alert_rules')[0]['armed']
+    assert rows(dsn,'alert_rules')[0]['completed_at'] is None
     clock.advance(); quotes(dsn,clock); w.config=CFG; w.tick()
+    assert not fake.calls
+    client.put('/notifications/rules/'+r['id'],json=RULE | {'target':'12000','paused':True})
+    client.put('/notifications/rules/'+r['id'],json=RULE | {'target':'12000','paused':False})
+    w.tick()
     assert len(fake.calls)==1 and rows(dsn,'alert_rules')[0]['completed_at']
 
 
 def test_policy_revocation_cancels_pending(dsn):
-    clock,_,_,w,fake=setup(dsn,mode='disabled')
+    clock,_,_,w,fake=setup(dsn,mode='dry_run')
     quotes(dsn,clock); w.tick()
     with connect(dsn) as conn, conn.transaction():
         policy=conn.execute("SELECT * FROM source_policies WHERE source_id='synthetic-a'").fetchone()
@@ -400,7 +450,7 @@ def test_enqueue_rollback_and_ack_idempotence(dsn):
 
 
 def test_status_and_blocked_pending(dsn):
-    clock,client,_,w,fake=setup(dsn,mode='disabled')
+    clock,client,_,w,fake=setup(dsn,mode='dry_run')
     assert client.get('/auth/me').json()['delivery']['status']=='not_activated'
     quotes(dsn,clock); w.tick(); clock.advance(); start(dsn,clock,uid=9,blocked=True)
     w.tick()
