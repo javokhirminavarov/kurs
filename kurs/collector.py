@@ -155,6 +155,10 @@ def main():
     if stop.is_set():
         return
     initialize(args.pilot,args.sources,args.cycles,args.max_seconds)
+    with connect() as c:
+        persisted = c.execute('SELECT deadline FROM collection_pilots WHERE id=%s', (args.pilot,)).fetchone()['deadline']
+    # A later database outage must not turn a bounded job into an idle daemon.
+    wall_end = time.monotonic() + max(0, (persisted-utcnow()).total_seconds())
     while not stop.is_set():
         try:
             state = tick(args.pilot,stop=stop)
@@ -162,7 +166,11 @@ def main():
                 print(json.dumps(report(args.pilot),default=str)); return
         except Exception:
             LOG.error('collector_tick_failed')
-        stop.wait(5)
+        remaining = wall_end-time.monotonic()
+        if remaining <= 0:
+            LOG.error('collector_deadline_reached')
+            return
+        stop.wait(min(5,remaining))
     LOG.info('collector_stopped')
 
 

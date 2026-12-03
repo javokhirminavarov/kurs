@@ -123,3 +123,32 @@ def test_allowlist_and_immutable_budget(dsn):
     with pytest.raises(ValueError): initialize('x',['synthetic-a'],2,100,dsn=dsn)
     initialize('x',['cbu'],2,4500,dsn=dsn)
     with pytest.raises(ValueError): initialize('x',['cbu'],3,4500,dsn=dsn)
+
+
+def test_shutdown_stops_before_next_source_and_publishes(dsn,monkeypatch):
+    now,calls,kw=harness(dsn,monkeypatch)
+    stop=threading.Event()
+    original=kw['ingest_fn']
+    def collect(*a,**k):
+        result=original(*a,**k)
+        stop.set()
+        return result
+    tick('pilot',**(kw|dict(ingest_fn=collect,stop=stop)))
+    assert calls==['cbu']
+    assert len(references(dsn,clock=lambda:now[0])['rates'])==74
+
+
+def test_process_deadline_even_when_ticks_fail(dsn,monkeypatch):
+    import kurs.collector as module
+    monkeypatch.setenv('KURS_DATABASE_URL',dsn)
+    monkeypatch.setenv('KURS_ALLOW_LIVE','1')
+    monkeypatch.setenv('KURS_DELIVERY_MODE','disabled')
+    monkeypatch.setattr(module.signal,'signal',lambda *_: None)
+    monkeypatch.setattr('sys.argv',['collector','--pilot','outage','--sources','cbu','--max-seconds','1'])
+    ticks=[]
+    def unavailable(*a,**k):
+        ticks.append(1)
+        raise RuntimeError('database outage')
+    monkeypatch.setattr(module,'tick',unavailable)
+    module.main()
+    assert 1 <= len(ticks) <= 2
