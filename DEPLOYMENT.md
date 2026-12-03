@@ -1,5 +1,19 @@
 # KursXabar deployment preparation
 
+## Current production state (3 December 2026)
+
+The historical preparation/pilot sections below are superseded by
+[DAILY_COLLECTION.md](DAILY_COLLECTION.md) and [NOTIFICATIONS.md](NOTIFICATIONS.md).
+Web/API and notification worker run `bb0799f` with live delivery for explicit opt-ins,
+one replica each; both retain `KURS_ALLOW_LIVE=0`. The existing shared bot credential
+is referenced by the worker. No secret rotation, webhook replacement or new service.
+Daily rate collection stays `0 4 * * *` UTC; weekly branches stay `0 3 * * 1`.
+Those services were not redeployed by the notification release. Schema readiness
+is `008_branch_refresh.sql`; this release adds no migration. The API remains the
+sole migration owner. CI run 47109169834 passed all five existing jobs before rollout.
+The disabled-delivery requirements below describe earlier tasks, not the authorized
+notification activation. Current behavior and delivery evidence: NOTIFICATIONS.md.
+
 ## Fresh collection milestone (3 December 2026)
 
 The project now has deployed PostgreSQL, Web, notification worker and a dedicated

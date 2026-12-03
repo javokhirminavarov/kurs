@@ -14,7 +14,9 @@ prevent duplicate requests on restart. A failed bank does not block the others.
 Legacy frequent-collection CLI commands are retired.
 
 Only the collector uses `KURS_ALLOW_LIVE=1`; web and notification worker retain
-`KURS_ALLOW_LIVE=0`. **Telegram delivery stays disabled everywhere.** No local
+`KURS_ALLOW_LIVE=0`. Web and worker notification delivery is now **live** for
+explicit opt-ins; collector delivery remains disabled. See [NOTIFICATIONS.md](NOTIFICATIONS.md).
+No local
 services, production test fixtures, additional services or infrastructure.
 
 Owner authorization replaces prototype publication holds. Product, unit and scope

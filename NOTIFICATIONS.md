@@ -125,4 +125,30 @@ separate evidence. Never retry uncertain sends for verification.
 Focused local timing/domain checks: 27 passed. Frontend: 36 passed; connected build
 passed. Required PG17/PG18, image and map checks run in the existing isolated
 .github/workflows/verify.yml workflow. No local services or production fixtures.
-Final revision, CI and activation/delivery evidence follow after rollout.
+## Production activation evidence
+
+- Deployed revision: `bb0799ffc697d635dc90493e667f83b215f08f86`.
+- [CI run 47109169834](https://github.com/javokhirminavarov/kurs/actions/runs/47109169834):
+  all five jobs passed (map, PG17/PG18 regression, PG17/PG18 Docker image).
+- Web deployment `5a52dcd9-2abe-47a7-89ee-770bdd9c2634` and worker deployment
+  `66c31256-28be-412a-bc05-3417d787062d` succeeded around 12:51 UTC on 3 December.
+  One running replica each, no pending rollout or service issues. The previous
+  disabled worker recorded stopped at 12:51:07 UTC; the new live heartbeat is fresh.
+- Public `/api/ready` returned ready with migration `008_branch_refresh.sql`.
+  Authenticated delivery status is available/live with available bot capability.
+  Post-rollout getMe/getWebhookInfo again confirmed the expected bot and webhook,
+  zero pending updates and no last error. Worker now references the existing shared
+  bot token; no credential was exposed or replaced.
+- Collector and branch deployments/schedules were unchanged. No local services,
+  broadcast, fixtures, source-policy writes or automatic preference changes.
+- Owner account matched the Telegram ID supplied in this conversation. At the
+  12:56 UTC read-only check, both opt-ins remained enabled; USD, 09:00 Asia/Tashkent,
+  any-bank USD buy >= 12000 recurring rule were unchanged. The rule remained latched.
+  Current eligible USD buy evidence included 12030, checked at 11:46:58 UTC.
+- **Real-message verification pending owner action:** zero outbound attempts and
+  zero delivered messages. Today's digest remains its original never-attempted
+  skipped row. The owner was asked to save 18:00 Asia/Tashkent for the summary check
+  and pause/resume the existing rule once. No operator reset or re-arm was done.
+  Once those actions are saved, verify normal-pipeline Telegram message IDs against
+  attempt, outbox and event records. Owner confirmation of arrival is still pending.
+  Restoring 09:00 afterwards is an owner-controlled Mini App action.
