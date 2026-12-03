@@ -33,22 +33,31 @@ CITY_NAMES = {
     'Chirchiq': ['chirchiq', 'чирчик'], 'Angren': ['angren', 'ангрен'],
     'Olmaliq': ['olmaliq', 'алмалык'], 'Shahrisabz': ['shahrisabz', 'шахрисабз', 'shaxrisabz'],
     'Marg‘ilon': ['маргилан', "marg'ilon", 'marg‘ilon'], 'Xiva': ['хива', 'xiva'],
+    'Qo‘ng‘irot': ['кунград', "qo'ng'irot"], 'Jarqo‘rg‘on': ['джаркурган', "jarqo'rg'on"],
+    'Chiroqchi': ['чиракчи', 'chiroqchi'], 'Angor': ['ангор', 'angor'], 'Koson': ['касан', 'koson'],
+    'Rishton': ['риштан', 'rishton'], 'Nurafshon': ['нурафшан', 'nurafshon'],
+    'Hazorasp': ['хазарасп', 'hazorasp'], 'Bekobod': ['бекабад', 'bekobod'],
+    'Kitob': ['китаб', 'kitob'], 'G‘uzor': ['гузар', "g'uzor"], 'Urgut': ['ургут', 'urgut'],
+    'Chinoz': ['чиназ', 'chinoz'], 'Beruniy': ['беруний', 'beruniy'], 'Quva': ['кува', 'quva'],
+    'To‘rtko‘l': ['турткуль', "to'rtko'l"], 'Kattaqo‘rg‘on': ['каттакурган', "kattaqo'rg'on"],
+    'Sho‘rchi': ['шурчи', "sho'rchi"], 'Denov': ['денау', 'denov'], 'Mang‘it': ['мангит', "mang'it"],
 }
 
 
 def city_name(value, address=''):
     value = str(value or '').strip()
-    candidate = value.casefold()
+    candidate = value.casefold().replace('’', "'")
     for name, aliases in CITY_NAMES.items():
-        if any(candidate == a or candidate in (f'город {a}', f'{a} shahri', f'{a} sh.', f'г. {a}', f'{a} shahar') for a in aliases):
+        if any(candidate == a or candidate in (f'город {a}', f'{a} shahri', f'{a} sh', f'{a} sh.', f'г. {a}', f'{a} shahar') for a in aliases):
             return name
-    if value:
-        return value  # Do not turn a region into its capital.
     # Only explicit city address phrases; never match a street named after a city.
+    location = (value + ', ' + address).casefold().replace('’', "'")
     for name, aliases in CITY_NAMES.items():
         for alias in aliases:
-            if re.search(r'(?:\bг\.?\s*|город\s+)' + re.escape(alias) + r'\b|\b' + re.escape(alias) + r'\s+(?:sh\.|shahri|shahar)', address.casefold()):
+            if re.search(r'(?:\bг\.?\s*|город\s+)' + re.escape(alias) + r'\b|\b' + re.escape(alias) + r'\s+(?:sh[.,\s]|shahri|shahar|шаҳри)', location):
                 return name
+    if value and not re.search(r'viloyat|вилоят|област|respublik|республик', candidate):
+        return value
     return None
 
 
@@ -71,7 +80,7 @@ def record(name, address, *, id=None, city=None, region=None, lat=None, lon=None
     if re.search(r'bankomat|банкомат|\batm\b', name, re.I):
         kind = 'atm'
     return dict(source_branch_id=str(id) if id is not None else None, name=name, address=address,
-                city_id=city_name(city, address), region=region, branch_type=kind,
+                city_id=city_name(city, address), region=region or (city if city and re.search(r'viloyat|вилоят|област|respublik', city, re.I) else None), branch_type=kind,
                 published_coordinates=coordinates(lat, lon), phone=phone or None,
                 ordinary_weekly_hours=hours, fx_service_evidence=dict(published=fx, basis='official_directory'),
                 holiday_exceptions=None, opening_status=None, stock=None, verified_branch_quote=None,

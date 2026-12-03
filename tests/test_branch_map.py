@@ -41,6 +41,9 @@ def test_coordinate_order_missing_values_and_deduplication():
     assert city_name('Ташкент') == city_name('Tashkent') == 'Toshkent'
     assert city_name(None, 'Navoiy ko‘chasi 3') is None
     assert city_name(None, 'Toshkent shahri, Navoiy ko‘chasi 3') == 'Toshkent'
+    assert city_name('Toshkent sh, Sergeli tumani') == 'Toshkent'
+    assert city_name('Samarqand viloyati', 'Samarqand sh., 3-uy') == 'Samarqand'
+    assert city_name('Toshkent viloyati', 'Chirchiq sh., 4-uy') == 'Chirchiq'
 
 
 def test_public_filters_and_failed_refresh_preserves_records(dsn):
