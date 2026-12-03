@@ -145,10 +145,19 @@ passed. Required PG17/PG18, image and map checks run in the existing isolated
   12:56 UTC read-only check, both opt-ins remained enabled; USD, 09:00 Asia/Tashkent,
   any-bank USD buy >= 12000 recurring rule were unchanged. The rule remained latched.
   Current eligible USD buy evidence included 12030, checked at 11:46:58 UTC.
-- **Real-message verification pending owner action:** zero outbound attempts and
-  zero delivered messages. Today's digest remains its original never-attempted
-  skipped row. The owner was asked to save 18:00 Asia/Tashkent for the summary check
-  and pause/resume the existing rule once. No operator reset or re-arm was done.
-  Once those actions are saved, verify normal-pipeline Telegram message IDs against
-  attempt, outbox and event records. Owner confirmation of arrival is still pending.
-  Restoring 09:00 afterwards is an owner-controlled Mini App action.
+- **Real-message verification passed through the normal live worker.** The owner
+  explicitly saved 18:15 Asia/Tashkent and USD/EUR/RUB/GBP, then paused/resumed the
+  existing recurring USD buy >= 12000 rule. No operator reset or re-arm was done.
+- Threshold event `aab35a99-ef10-493e-bbc8-24a730ad3515`, rule version 2: eligible
+  matched rate 12030, Telegram message ID **5**, acknowledged at **18:13:04 Tashkent**
+  (13:13:04.985340 UTC). Event, outbox and attempt all record delivered.
+- Digest event `453580bc-3cdb-4d1d-991b-37ee51dd2636`: Telegram message ID **6**,
+  acknowledged at **18:15:07 Tashkent** (13:15:07.940079 UTC). Event, outbox and attempt
+  all record delivered. The original same-day skipped row was reused after the
+  owner's explicit preference edit; its skip reason/time remain in previous_skip.
+- Both use public snapshot `6f1a2d5b-6c6c-4038-b95a-14bace0cc116`. Read-only inspection
+  after delivery confirmed exactly one event, one attempt and one acknowledgment
+  per kind, with matching message IDs across attempts/outbox. No retry or duplicate.
+- Telegram API delivery is confirmed; the owner also confirmed **both arrived**.
+  The saved summary schedule is 18:15. Restoring 09:00 is an owner-controlled
+  Mini App action; activation and verification do not overwrite saved preferences.
