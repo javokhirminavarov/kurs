@@ -24,6 +24,19 @@
 .account-bar, .settings-save { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 18px 0; flex-wrap: wrap; }
 .digest-currencies { border: 0; padding: 0; margin: 20px 0; display: flex; flex-wrap: wrap; gap: 14px; }
 .digest-currencies legend { margin-bottom: 12px; font-weight: 600; }
+.real-branches-layout{display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);gap:24px;align-items:start}
+.real-branches-layout .branch-list{max-height:660px;overflow:auto}
+.real-map-panel{min-width:0;position:sticky;top:20px}
+.real-map-wrap{position:relative;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:#edf3f1}
+.real-map{height:590px;width:100%}
+.map-status{position:absolute;top:12px;left:12px;right:50px;padding:12px;background:#fff;box-shadow:0 3px 15px #14263d15;border-radius:8px;z-index:2;font-size:13px;color:var(--navy)}
+.map-list-hint{font-size:12px;line-height:1.6;color:var(--muted);padding:10px 2px}
+.fx-only{display:flex;align-items:center;gap:8px;font-size:13px;margin:0 0 12px}.fx-only input{accent-color:var(--green);width:17px;height:17px}
+.nearby-button{min-height:44px}.real-branches-layout .branch-row{width:100%;text-align:left}.real-branches-layout .branch-row>span{min-width:0;overflow-wrap:anywhere}
+.branch-actions{display:flex;flex-wrap:wrap;gap:12px}.branch-actions a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;min-height:44px}
+.branch-rate a{font-size:13px;color:var(--green)}
+.real-map .maplibregl-ctrl-attrib{font-size:10px;max-width:100%;line-height:16px}.real-map .maplibregl-ctrl-attrib a{color:#14263d}
+@media(max-width:700px){.real-branches-layout{display:block}.real-branches-layout.view-map .branch-list{display:none}.real-branches-layout.view-list .real-map-panel{display:none}.real-map{height:440px}.real-branches-layout .branch-list{max-height:none}.real-map-panel{position:relative;top:0}.real-branches-layout .branch-row{gap:10px}.real-branches-layout .branch-row>svg{flex-shrink:0}.real-map .maplibregl-ctrl-attrib{max-width:275px}.map-filters select{min-width:0;max-width:100%}.fx-only{line-height:1.5}}
 .digest-currencies label { display: flex; flex-direction: row; align-items: center; gap: 7px; }
 .digest-currencies input { width: 17px; height: 17px; accent-color: #087f64; }
 .rule-fields { border: 0; padding: 0; margin: 0; min-width: 0; }

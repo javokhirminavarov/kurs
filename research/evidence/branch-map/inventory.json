@@ -1,0 +1,176 @@
+[
+  {
+    "bank_id": "cbu-87",
+    "name": "Anorbank",
+    "directory_url": "https://www.anorbank.uz/about/contacts/",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-22",
+    "name": "O‘zbekiston Milliy banki",
+    "directory_url": "https://www.nbu.uz/bank-haqida/bank-tarmogi",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-53",
+    "name": "Asakabank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-75",
+    "name": "Infinbank",
+    "directory_url": "https://www.infinbank.com/uz/private/exchange_offices/",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-77",
+    "name": "BRB",
+    "directory_url": "https://brb.uz/bank-ofislari-va-bankomatlar",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-91",
+    "name": "Hayot Bank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-68",
+    "name": "Universal bank",
+    "directory_url": "https://www.universalbank.uz/branches",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-44",
+    "name": "Trastbank",
+    "directory_url": "https://trustbank.uz/uz/branches/",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-79",
+    "name": "Asia Alliance Bank",
+    "directory_url": "https://www.aab.uz/uz/branches/",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-89",
+    "name": "Openbank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-78",
+    "name": "Agrobank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-10",
+    "name": "Ipak Yuli Bank",
+    "directory_url": "https://www.ipakyulibank.uz/offices",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-81",
+    "name": "Orient Finans Bank",
+    "directory_url": "https://ofb.uz/api/collections/locations/entries?filter[site]=uz&fields=id,title,coords,location_type,slug,excerpt_bard,default_option,parent,point_type,phone,city,street,house,metro,work_day_first,work_day_last,work_day_start,work_day_end,work_aday_start,work_aday_end,client_category,code_cbu,branch_internal_number,transfer_time,website,processing_center&limit=2000",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-85",
+    "name": "Tenge Bank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-37",
+    "name": "MKBank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-42",
+    "name": "Garant bank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-70",
+    "name": "Octobank",
+    "directory_url": "https://www.octobank.uz/bank-haqida/xabarnomalar/provedenie-texniceskix-rabot-v-seti-bankomatov",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-48",
+    "name": "Aloqabank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-69",
+    "name": "Kapitalbank",
+    "directory_url": "https://kapitalbank.uz/branches?tab=branch",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-25",
+    "name": "Xalq Banki",
+    "directory_url": "https://www.xb.uz/page/static/map",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-74",
+    "name": "Ipoteka bank",
+    "directory_url": "https://www.ipotekabank.uz/about/branches/",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-1",
+    "name": "Ziraat Bank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-84",
+    "name": "Poytaxt bank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-90",
+    "name": "APEXBANK",
+    "directory_url": "https://www.apexbank.uz/about/offices/",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-17",
+    "name": "O‘zsanoatqurilishbank",
+    "directory_url": "https://www.sqb.uz/uz/filials/",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-8",
+    "name": "Turon bank",
+    "directory_url": null,
+    "status": "directory_not_yet_resolved"
+  },
+  {
+    "bank_id": "cbu-5",
+    "name": "KDB Bank Uzbekiston",
+    "directory_url": "https://www.kdb.uz/uz/individuals/exchange-office",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-64",
+    "name": "Hamkorbank",
+    "directory_url": "https://hamkorbank.uz/filials/",
+    "status": "discovered"
+  },
+  {
+    "bank_id": "cbu-71",
+    "name": "Davr bank",
+    "directory_url": "https://www.abbdavr-bank.uz/uz/map",
+    "status": "discovered"
+  }
+]

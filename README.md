@@ -110,6 +110,8 @@ Per-source session advisory locks serialize collectors across processes. A stabl
 
 ## Branch evidence
 
+**Current connected map:** see [published branch map and refresh operations](research/BRANCH_MAP.md). Official staffed-office records are now published automatically from supported directories; the historical research importer and its original candidate records below remain available for replay. Branch publication does not change rate-source approvals. Runtime and the separate weekly refresh are on Railway.
+
 The importer loads 88 research candidates: 28 Kapital Tashkent, 26 OFB office-category candidates and 34 Infin offices. Kapital/OFB preserve source UUIDs. Infin has no published stable IDs: local IDs derive from exact name/address, with an explicit reconciliation flag if those fields change; row numbers are not identities. Unknown Infin cities remain unknown and are not guessed from address text.
 
 Published coordinates are separate from location review, FX service evidence, ordinary weekly schedules and holiday exceptions. All location candidates need review. OFB category conflicts, ambiguous additional hours and replacement characters in captured text are flagged. Infin has no invented coordinates or branch phones. Unknown holidays, opening status, stock and branch-specific quotes remain null. City aliases `Tashkent`, `Toshkent`, `Ташкент` match the curated Kapital group; other source city strings remain available as exact manual filters. Reimport is idempotent and creates immutable revisions only when evidence changes.

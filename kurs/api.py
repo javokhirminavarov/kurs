@@ -108,11 +108,8 @@ def create_app(dsn=None, auth_config=None, delivery_config=None, *, exposure="pu
 
     @app.get("/branches")
     def branches(city: str | None = None, bank: str | None = None):
-        # There is no reviewed branch-publication workflow yet. Never infer
-        # approval from a source policy or a candidate's payload fields.
-        if public_only:
-            return {"data_kind": "public", "records": []}
-        return {"data_kind": "real_research", "records": list_branches(dsn, city, bank)}
+        return {"data_kind": "public" if public_only else "real_research",
+                "records": list_branches(dsn, city, bank, public_only=public_only)}
 
     def report():
         return pilot_report(dsn)

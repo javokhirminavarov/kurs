@@ -1,0 +1,8 @@
+{
+  "bank_id": "cbu-87-feed",
+  "url": "https://www.anorbank.uz/api/locations.php?lang=ru",
+  "retrieved_at": "2026-12-03T12:06:13.510476+00:00",
+  "status": 200,
+  "final_url": "https://www.anorbank.uz/api/locations.php?lang=ru",
+  "sha256": "97ac5319f6dffbb5a5a025eae5f6d31967c4af347a168bda2be19318e7299f99"
+}

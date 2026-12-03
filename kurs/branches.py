@@ -68,10 +68,17 @@ def import_branches(dsn=None):
     return count
 
 
-def list_branches(dsn=None, city=None, bank=None):
+def list_branches(dsn=None, city=None, bank=None, *, public_only=False):
+    from .branch_directories import city_name
+    normalized_city = city_name(city) if public_only else city_key(city)
     with connect(dsn) as conn:
         rows = conn.execute("""SELECT b.id,b.bank_id,k.name AS bank_name,b.source_branch_id,b.identity_basis,b.city_id,r.payload
                              FROM branches b JOIN banks k ON k.id=b.bank_id JOIN branch_revisions r ON r.id=b.current_revision_id
                              WHERE (%s::text IS NULL OR b.city_id=%s) AND (%s::text IS NULL OR b.bank_id=%s)
-                             ORDER BY b.bank_id,b.id""", (city, city_key(city), bank, bank)).fetchall()
-    return [({k: v for k, v in r.items() if k != "payload"} | r["payload"]) for r in rows]
+                             AND (NOT %s OR r.payload->>'public_distribution'='official_directory')
+                             ORDER BY b.bank_id,b.id""", (city, normalized_city, bank, bank, public_only)).fetchall()
+    result = [({k: v for k, v in r.items() if k != "payload"} | r["payload"]) for r in rows]
+    if public_only:
+        for r in result:
+            r['provenance'] = {k: r['provenance'][k] for k in ('source_url', 'retrieved_at')}
+    return result

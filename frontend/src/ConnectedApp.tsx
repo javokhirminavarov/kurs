@@ -7,7 +7,8 @@ import { useAccount } from './useAccount';
 import { BackendSource } from './data/backend';
 import { formatDecimal as number, normalizeAmount } from './data/decimal';
 import { useRemote } from './data/useRemote';
-import { publishedHours } from './data/branchHours';
+import ConnectedBranches from './ConnectedBranches';
+import RealBranchDetails from './RealBranchDetails';
 import type { ApiMode, BranchRecord, Direction, SourceFacts as SourceInfo } from './data/types';
 
 const configuredMode = import.meta.env.VITE_API_MODE || 'public';
@@ -49,7 +50,6 @@ export default function ConnectedApp() {
   });
   const reference = useRemote('references', signal => source.references(signal));
   const branchCatalog = useRemote('branch-catalog', signal => source.branches(undefined, undefined, signal), { enabled: screen === 'map' });
-  const branchData = useRemote(`branches:${city}:${bankFilter}`, signal => source.branches(city === 'all' ? undefined : city, bankFilter === 'all' ? undefined : bankFilter, signal), { enabled: screen === 'map' });
   const result = comparison.data;
   const winners = result?.offers.filter(o => o.is_best) ?? [];
   const matches = (name: string) => name.toLocaleLowerCase().includes(query.trim().toLocaleLowerCase());
@@ -57,12 +57,7 @@ export default function ConnectedApp() {
   const excluded = result?.coverage.excluded.filter(o => matches(o.bank_name || o.source_id)) ?? [];
   const selectedOffer = result?.offers.find(o => o.bank_id === bankDetail?.id);
   const selectedExcluded = result?.coverage.excluded.find(o => o.bank_id === bankDetail?.id);
-  const branchRecords = branchData.data?.records ?? [];
-  const catalog = branchCatalog.data?.records ?? [];
-  const cities = [...new Set(catalog.map(b => b.city_id).filter((c): c is string => !!c))].sort();
-  const branchBanks = [...new Map(catalog.map(b => [b.bank_id, b.bank_name])).entries()];
   const navigate = (next: typeof screen) => { setScreen(next); window.scrollTo({ top: 0, behavior: 'instant' }); };
-  const clearFilters = () => { setCity('Toshkent'); setBankFilter('all'); };
   const refresh = () => { comparison.refresh(); currencyData.refresh(); reference.refresh(); };
   const navItems = [{ id: 'rates', title: t.rates, icon: ArrowDownUp }, { id: 'map', title: t.map, icon: MapPin }, { id: 'alerts', title: t.alerts, icon: Bell }] as const;
   return <>
@@ -87,21 +82,11 @@ export default function ConnectedApp() {
         </section></div>
         <section className="reference-section"><div><Landmark size={21}/><h2>{t.cbu}</h2></div><div className="reference-values">{reference.data?.rates.filter(r => ['USD', 'EUR', 'RUB', currency].includes(r.currency)).map(r => <p key={r.currency}><span>{r.currency}</span><strong>{r.reference ? number(r.reference) : '—'}</strong><small>so‘m</small></p>)}</div><p>{t.reference} {source.apiMode === 'synthetic' ? 'Sintetik rejimda haqiqiy CBU ma’lumoti qo‘shilmaydi.' : reference.error ? 'CBU ma’lumoti olinmadi.' : reference.loading ? t.loading : !reference.data?.rates.length ? 'CBU ma’lumoti mavjud emas.' : `${reference.data.collection_stale ? 'Olingan ma’lumot eskirgan. ' : ''}Amal qilish sanasi: ${reference.data.rates[0].source_time || unknown}. Olingan: ${stamp(reference.data.rates[0].retrieved_at)} (Toshkent).`}</p></section>
       </>}
-      {screen === 'map' && <>
-        <div className="page-heading"><p className="eyebrow">{t.map}</p><h1>{t.mapTitle}</h1><p>Manbalardagi filial nomzodlari. Joylashuv va valyuta ayirboshlash xizmati tasdiqlanmagan.</p></div>
-        <div className="map-filters"><label>{t.city}<select value={city} onChange={e => setCity(e.target.value)}><option value="all">Barcha shaharlar · noma’lum ham</option><option>Toshkent</option>{cities.filter(c => c !== 'tashkent').map(c => <option key={c}>{c}</option>)}</select></label><label>{t.bank}<select value={bankFilter} onChange={e => setBankFilter(e.target.value)}><option value="all">{t.allBanks}</option>{bankFilter !== 'all' && !branchBanks.some(([id]) => id === bankFilter) && <option value={bankFilter}>{bankFilter}</option>}{branchBanks.map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></label><button className="text-button clear-filters" onClick={clearFilters}><RotateCcw size={16}/>{t.clearFilters}</button></div>
-        <div className="simulation-note"><Info size={18}/><p>Xarita hozircha mavjud emas. {source.apiMode === 'synthetic' ? 'Sintetik banklar uchun haqiqiy filiallar qo‘shilmaydi.' : 'Quyida mahalliy tadqiqot ro‘yxati keltirilgan.'}</p></div>
-        {branchCatalog.error && <p className="delivery-note">Filtrlar ro‘yxati olinmadi. <button className="text-button" onClick={branchCatalog.refresh}>{t.retry}</button></p>}
-        <div className="connected-branches"><section className="branch-list panel" aria-label={t.branches}><div className="branch-list-heading"><h2>{t.branches}</h2><span className="count">{branchData.loading ? '…' : branchRecords.length}</span></div>{branchData.loading || branchData.error ? <State loading={branchData.loading} error={branchData.error} retry={branchData.refresh}/> : branchRecords.map(branch => <button key={branch.id} className="branch-row" onClick={() => setBranchDetail(branch)}><Mark bank={bankMark(branch.bank_id, branch.bank_name)}/><span><strong>{branch.bank_name}</strong><span>{branch.name}</span><small>{branch.address}</small><small className="hours-line"><Clock3 size={13}/>Tekshiruv kutilmoqda · {branch.city_id || 'Shahar noma’lum'}</small></span><ChevronRight size={17}/></button>)}{!branchData.loading && !branchData.error && !branchRecords.length && <div className="empty-state"><MapPin/><h3>{t.noBranches}</h3><p>{t.noBranchesHelp}</p><button className="text-button" onClick={clearFilters}>{t.clearFilters}</button></div>}</section></div>
-      </>}
+      {screen === 'map' && <ConnectedBranches records={branchCatalog.data?.records ?? []} loading={branchCatalog.loading} error={branchCatalog.error} refresh={branchCatalog.refresh} city={city} setCity={setCity} bank={bankFilter} setBank={setBankFilter} selectedId={branchDetail?.id ?? null} onSelect={setBranchDetail}/>}
       {screen === 'alerts' && <ConnectedNotifications account={account}/>}
       <footer className="app-footer">{account.session?.delivery.status === 'available' && account.session.delivery.mode === 'live' ? 'Xabar yetkazish mavjud · Saqlangan tanlovlar bo‘yicha' : 'Kunlik tekshiruv · Xabar yetkazish faol emas'}<span>{label}</span></footer>
     </main>
     {bankDetail && <Dialog returnFocus={lastTrigger} title={t.details} onClose={() => setBankDetail(null)}><div className="detail-bank"><Mark bank={bankMark(bankDetail.id, bankDetail.name)}/><div><h3>{bankDetail.name}</h3><p>{currency} · {t[direction]}</p></div></div><div className="detail-total"><span>{direction === 'sell' ? t.receive : t.pay}</span><strong>{selectedOffer ? number(selectedOffer.display_total_uzs) + ' so‘m' : '—'}</strong></div>{selectedOffer ? <><div className="quote-pair"><div><span>{direction === 'sell' ? t.bankBuys : t.bankSells}</span><strong>{number(selectedOffer.rate)} <small>so‘m</small></strong></div></div><SourceFacts offer={selectedOffer}/></> : <><p className="section-description">Bu kurs hozirgi eng qulay kurslar reytingiga kiritilmaydi.</p>{selectedExcluded?.source && <SourceFacts offer={selectedExcluded.source}/>}</>}<button className="primary-button full-width" onClick={() => { setBankFilter(bankDetail.id); setCity('all'); setBankDetail(null); navigate('map'); }}><MapPin size={18}/>{t.branchesAction}</button></Dialog>}
-    {branchDetail && <Dialog returnFocus={lastTrigger} title={t.branchDetail} onClose={() => setBranchDetail(null)}><RealBranchDetails branch={branchDetail}/></Dialog>}
+    {branchDetail && <Dialog returnFocus={lastTrigger} title={t.branchDetail} onClose={() => setBranchDetail(null)}><RealBranchDetails branch={branchDetail} currency={currency} direction={direction} offer={result?.offers.find(o => o.bank_id === branchDetail.bank_id)}/></Dialog>}
   </>;
 }
-function RealBranchDetails({ branch }: { branch: BranchRecord }) {
-  return <><div className="detail-bank"><Mark bank={bankMark(branch.bank_id, branch.bank_name)}/><div><h3>{branch.bank_name}</h3><p>{branch.name}</p></div></div><p className="delivery-note">Tekshiruv kutilmoqda. {branch.location_review_status === 'coordinates_missing' ? 'Koordinatalar noma’lum.' : 'Joylashuv tasdiqlanmagan.'} Valyuta xizmati, mavjud valyutalar va zaxira tasdiqlanmagan.</p><div className="branch-rate"><span>{t.bankRate}</span><strong>Filialga xos kurs noma’lum</strong><p>{t.branchRateNote}</p></div><dl className="branch-facts"><div><dt><MapPin size={18}/>{t.address}</dt><dd>{branch.address || unknown}<br/>{branch.city_id || 'Shahar noma’lum'}</dd></div><div><dt><Clock3 size={18}/>{t.hours}</dt><dd>{publishedHours(branch.ordinary_weekly_hours) ? <>{publishedHours(branch.ordinary_weekly_hours)}<br/>Manbada e’lon qilingan; tekshirilmagan.</> : t.unknownHours}<br/>Hozir ochiqligi va bayram jadvali noma’lum.</dd></div><div><dt><Phone size={18}/>{t.phone}</dt><dd>{branch.phone || unknown}</dd></div></dl><div className="source-info"><p>Olingan: {stamp(branch.provenance.retrieved_at)} (Toshkent)</p><a href={branch.provenance.source_url} target="_blank" rel="noreferrer">Manba sahifasi</a></div></>;
-}
-

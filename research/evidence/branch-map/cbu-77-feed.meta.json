@@ -1,0 +1,8 @@
+{
+  "bank_id": "cbu-77-feed",
+  "url": "https://brb.uz/api/locations/branches_uz",
+  "retrieved_at": "2026-12-03T12:06:28.895978+00:00",
+  "status": 200,
+  "final_url": "https://brb.uz/api/locations/branches_uz",
+  "sha256": "e7112569e58eb68ff2694464e5013300090f702a7f475ebb9c3d8909f5fbdbda"
+}
