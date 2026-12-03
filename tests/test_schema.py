@@ -4,6 +4,7 @@ import pytest
 
 from kurs.db import connect, migrate, require_schema, SchemaNotReady
 from kurs.worker import Worker, wait_for_schema
+from kurs.collector import initialize, tick
 
 
 @pytest.mark.parametrize('state', ['fresh', 'missing', 'future', 'checksum'])
@@ -24,6 +25,10 @@ def test_schema_gate_is_read_only_and_fails_closed(dsn, state, caplog):
     for operation in (worker.tick, worker.schedule, worker.claim):
         with pytest.raises(SchemaNotReady):
             operation()
+    with pytest.raises(SchemaNotReady):
+        initialize('blocked', ['cbu'], 2, 4500, dsn=dsn)
+    with pytest.raises(SchemaNotReady):
+        tick('blocked', dsn=dsn)
     assert not wait_for_schema(dsn, threading.Event(), timeout=0)
     assert 'schema_wait_timeout' in caplog.text
     if state == 'fresh':

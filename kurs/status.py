@@ -1,4 +1,5 @@
-from datetime import timedelta
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 
 from .db import connect
 from .domain import jsonable, utcnow
@@ -45,17 +46,32 @@ def pilot_report(dsn=None):
                          reliability_claim="Observed window only; fixture replays do not measure live reliability. First price state is a baseline, not a detected change."))
 
 
-def references(dsn=None):
+def references(dsn=None, *, clock=utcnow):
     with connect(dsn) as conn:
-        rows = conn.execute("""SELECT o.id,o.payload FROM observations o JOIN ingestion_runs r ON r.id=o.run_id
-          WHERE r.id=(SELECT id FROM ingestion_runs WHERE source_id='cbu' AND status='success' ORDER BY retrieved_at DESC,id DESC LIMIT 1)
+        rows = conn.execute("""SELECT o.id,o.payload,i.expires_at FROM latest_snapshots l
+          JOIN snapshot_items i ON i.snapshot_id=l.snapshot_id
+          JOIN observations o ON o.id=i.observation_id
+          JOIN sources s ON s.id=o.source_id JOIN source_policies p ON p.id=s.active_policy_id
+          WHERE l.mode='public' AND s.id='cbu' AND NOT s.suspended
+          AND p.rules->>'distribution'='reference_only'
           ORDER BY o.currency""").fetchall()
-        src = conn.execute("SELECT last_parse_success FROM sources WHERE id='cbu'").fetchone()
-    now = utcnow()
+    now = clock()
+    valid = []
+    for r in rows:
+        q = r['payload']
+        try:
+            effective = datetime.strptime(q['source_time'], '%d.%m.%Y').date()
+            retrieved = datetime.fromisoformat(q['retrieved_at'])
+        except (ValueError, TypeError):
+            continue
+        if (q['kind'] != 'reference' or not q['numeric_valid'] or not q['reference']
+                or retrieved > now or effective > now.astimezone(ZoneInfo('Asia/Tashkent')).date()):
+            continue
+        valid.append(q | {'observation_id':r['id'], 'expires_at':r['expires_at'].isoformat()})
     return jsonable(dict(kind="reference", source="CBU", calculated_at=now,
-        collection_stale=not src or not src["last_parse_success"] or src["last_parse_success"] + timedelta(hours=6) <= now,
+        collection_stale=not valid or any(datetime.fromisoformat(q['expires_at']) <= now for q in valid),
         reference_date_note="Official effective date, not an intraday bank update; never an executable offer.",
-        rates=[r["payload"] | {"observation_id": r["id"]} for r in rows]))
+        rates=valid))
 
 
 def source_history(source, dsn=None):
