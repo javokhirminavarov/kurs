@@ -1,0 +1,8 @@
+{
+  "url": "https://agrobank.uz/api/v1/?action=pages&code=en/person",
+  "started_at": "2026-12-03T11:29:03.365992+00:00",
+  "status": 200,
+  "final_url": "https://agrobank.uz/api/v1/?action=pages&code=en/person",
+  "sha256": "1b0b23d61d393d849344bd4cee9fe3d8f60c575498bb1a43fbc841d676b488f9",
+  "retrieved_at": "2026-12-03T11:29:03.774676+00:00"
+}

@@ -1,5 +1,10 @@
 # KursXabar
 
+**Current plan:** [Daily collection and public comparisons](DAILY_COLLECTION.md):
+all 29 QulayKurs banks, one Railway job at 09:00 Asia/Tashkent, verified official
+rates published with attribution and conditions. Telegram delivery stays disabled.
+This supersedes the limited-bank and frequent-polling milestones below.
+
 **Hosted deployment preparation:** see [DEPLOYMENT.md](DEPLOYMENT.md) for the public-only hosted API, API-owned migrations, worker schema gate, actual Docker verification and current Railway configuration caveat. Local research servers require explicit permission; `kurs.api:app` defaults to public-only.
 
 **Current notification milestone:** Bot onboarding, threshold evaluation, local-time daily summaries, PostgreSQL outbox and a separate worker are implemented. Delivery defaults to disabled. See [NOTIFICATIONS.md](NOTIFICATIONS.md) for exact semantics, commands, variables and Railway topology, and [DELIVERY.md](DELIVERY.md) for local verification. Application services and persistent data are hosted on Railway; delivery remains disabled. Earlier milestone descriptions below are historical.

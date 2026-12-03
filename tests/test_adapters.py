@@ -10,7 +10,7 @@ from kurs.ingest import fixture_capture
 
 
 @pytest.mark.parametrize("cycle", ["cycle-1", "cycle-2", "cycle-3"])
-@pytest.mark.parametrize("source", list(SOURCES))
+@pytest.mark.parametrize("source", ['cbu', 'infinbank', 'ofb', 'kapitalbank'])
 def test_regression(source, cycle):
     capture = fixture_capture(source, cycle)
     rows = parse(source, capture.body)
@@ -23,7 +23,7 @@ def test_regression(source, cycle):
         for side in ("buy", "sell", "reference"):
             assert q[side] == prev[side + "_uzs_per_unit"]
         assert q["source_time"] == prev["source_time"]
-        assert q["source_timezone"] is None
+        assert q["source_timezone"] == ('Asia/Tashkent' if source == 'kapitalbank' else None)
         assert q["source_url"] == SOURCES[source][1]
         assert q["body_hash"] == hashlib.sha256(capture.body).hexdigest()
         assert q["adapter_version"]
@@ -53,7 +53,7 @@ def test_review_is_not_numeric_error_and_scale_not_nominal():
     assert jpy["source_metadata"]["scale"] == 0
     assert jpy["original"]["nominal"] is None
     assert jpy["effective_nominal"] == "1"
-    assert jpy["effective_at"] is None
+    assert jpy["effective_at"].endswith('+05:00')
     cny = next(q for q in rows if q["currency"] == "CNY")
     assert cny["buy"] is cny["sell"] is None
 

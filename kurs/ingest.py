@@ -35,7 +35,7 @@ class Capture:
 def fetch(source):
     # No redirects: changed hosts/challenges require review, never a bypass.
     with httpx.Client(timeout=httpx.Timeout(15, connect=5), follow_redirects=False,
-                      headers={"User-Agent": "KursLocalResearch/0.1", "Accept": "text/html,application/json"}) as client:
+                      headers={"User-Agent": "KursXabar/1.0 (daily public rate check)", "Accept": "text/html,application/json"}) as client:
         with client.stream("GET", SOURCES[source][1]) as response:
             chunks, size = [], 0
             deadline = time.monotonic() + 25

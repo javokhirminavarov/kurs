@@ -1,0 +1,8 @@
+{
+  "url": "https://api.hayotbank.uz/api/curr-exchange-rate/get-all?size=2000&search=currExchangeRate.active%3Dtrue",
+  "started_at": "2026-12-03T11:30:25.469028+00:00",
+  "status": 200,
+  "final_url": "https://api.hayotbank.uz/api/curr-exchange-rate/get-all?size=2000&search=currExchangeRate.active%3Dtrue",
+  "sha256": "86403e033040a40bd3386298fdcc08632e1a043f336141c4bd2a99c1d5439608",
+  "retrieved_at": "2026-12-03T11:30:26.046368+00:00"
+}

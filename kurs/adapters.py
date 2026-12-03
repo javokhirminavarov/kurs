@@ -7,6 +7,7 @@ from decimal import Decimal
 from bs4 import BeautifulSoup
 
 from .domain import ADAPTER_VERSION, number, quote
+from .bank_adapters import CATALOG, extract, time_fields
 
 SOURCES = {
     "infinbank": ("cbu-75", "https://www.infinbank.com/uz/private/exchange-rates/"),
@@ -14,6 +15,7 @@ SOURCES = {
     "kapitalbank": ("cbu-69", "https://kapitalbank.uz/personal/exchange-rate"),
     "cbu": (None, "https://cbu.uz/uz/arkhiv-kursov-valyut/json/"),
 }
+SOURCES.update({sid: (b['bank_id'], b['url']) for sid, b in CATALOG.items()})
 
 
 class SchemaError(ValueError):
@@ -21,6 +23,8 @@ class SchemaError(ValueError):
 
 
 def _extract(source, body):
+    if source not in ('cbu', 'infinbank', 'ofb', 'kapitalbank'):
+        return extract(source, body)
     if source == "cbu":
         raw = json.loads(body, parse_float=Decimal)
         if not isinstance(raw, list) or not raw:
@@ -111,9 +115,15 @@ def parse(source, body):
     try:
         rows = _extract(source, body)
         currencies = [q["currency"] for q in rows]
-        if not {"USD", "EUR", "RUB"} <= set(currencies) or len(currencies) != len(set(currencies)):
-            raise SchemaError("missing pilot currencies or duplicate currencies")
+        if not {'USD'} <= set(currencies) or len(currencies) != len(set(currencies)):
+            raise SchemaError("missing USD or duplicate currencies")
         for q in rows:
+            if source in CATALOG:
+                q['source_metadata'].update(conditions=CATALOG[source]['conditions'],
+                                            page_url=CATALOG[source]['page_url'])
+            if source == 'kapitalbank' and q['source_time']:
+                q.update(time_fields(q['source_time'], effective_from=True))
+                q['effective_at'] = q['effective_at'].isoformat()
             q.update(source_id=source, bank_id=SOURCES[source][0], source_url=SOURCES[source][1],
                      adapter_version=ADAPTER_VERSION, body_hash=hashlib.sha256(body).hexdigest())
         return rows

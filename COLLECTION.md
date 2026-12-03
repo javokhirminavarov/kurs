@@ -1,5 +1,7 @@
 # Bounded fresh-data collection
 
+> Historical pilot record. Superseded by [DAILY_COLLECTION.md](DAILY_COLLECTION.md).
+
 The dedicated Railway collector builds the repository Dockerfile at the same
 verified release as Web and the notification worker. Only Web's pre-deploy
 command runs migrations.

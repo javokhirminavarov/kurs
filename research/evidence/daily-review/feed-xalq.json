@@ -1,0 +1,8 @@
+{
+  "url": "https://xb.uz/api/v1/external/client/default?destination=2&_f=json&_l=uz",
+  "started_at": "2026-12-03T11:28:29.099232+00:00",
+  "status": 200,
+  "final_url": "https://xb.uz/api/v1/external/client/default?destination=2&_f=json&_l=uz",
+  "sha256": "fb32b3413138bca88c516e3dc01ffddc714ac7e1da3586cc6d5166726a5bbbed",
+  "retrieved_at": "2026-12-03T11:28:29.593780+00:00"
+}

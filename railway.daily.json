@@ -1,0 +1,9 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "build": {"builder": "DOCKERFILE", "dockerfilePath": "Dockerfile"},
+  "deploy": {
+    "startCommand": "python -m kurs.daily",
+    "cronSchedule": "0 4 * * *",
+    "restartPolicyType": "NEVER"
+  }
+}

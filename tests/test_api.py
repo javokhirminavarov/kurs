@@ -77,14 +77,16 @@ def test_frontend_contract_missing_side_partial_failure_and_expiry(dsn, monkeypa
     client = TestClient(create_app(dsn))
     params = dict(currency="USD", amount="0.000001", direction="Sotaman", mode="synthetic")
     data = client.get("/compare", params=params).json()
-    assert data["coverage"]["eligible_banks"] == 1
+    assert data["coverage"]["eligible_banks"] == 0
     assert data["coverage"]["covered_sources"] == 3
     assert data["source_health"]["failed_sources"] == ["synthetic-a"]
-    assert data["offers"][0]["total_uzs"] == "0.012000125"
-    assert data["offers"][0]["display_total_uzs"] == "0.01"
+    assert data['offers'] == []
+    retained = next(r for r in data['coverage']['excluded'] if r['source_id'] == 'synthetic-a')
+    assert 'collection_failed' in retained['reasons']
+    assert retained['retained_rate'] == '12000.125'
     assert any("side_unavailable" in row["reasons"] for row in data["coverage"]["excluded"])
     assert client.get("/compare", params=params | {"direction": "Sotib olaman"}).json()["best_bank_ids"] == ["synthetic-b"]
-    expires = data["offers"][0]["expires_at"]
+    expires = retained['source']['expires_at']
     assert datetime.fromisoformat(expires) == now + timedelta(minutes=15)
     monkeypatch.setattr("kurs.snapshots.utcnow", lambda: now + timedelta(minutes=15))
     expired = client.get("/compare", params=params).json()

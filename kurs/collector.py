@@ -44,7 +44,7 @@ def initialize(pilot, sources, cycles, seconds, *, dsn=None, clock=utcnow):
             (pilot,sources,cycles,now,now+timedelta(seconds=seconds),now,
              os.getenv('RAILWAY_SERVICE_NAME'),os.getenv('RAILWAY_GIT_COMMIT_SHA')))
         for r in rows:
-            interval = max(MIN_INTERVALS[r['id']], int(r['rules']['poll_seconds']))
+            interval = max(MIN_INTERVALS.get(r['id'], 86400), int(r['rules']['poll_seconds']))
             c.execute('INSERT INTO collection_schedule(pilot_id,source_id,interval_seconds,due_at) VALUES (%s,%s,%s,%s)',
                       (pilot,r['id'],interval,now))
 
@@ -131,6 +131,7 @@ def main():
     args = parser.parse_args()
     if args.status:
         print(json.dumps(report(args.pilot),default=str)); return
+    parser.error('Pilot collection is retired. Use the Railway daily job: python -m kurs.daily')
     if os.getenv('KURS_ALLOW_LIVE') != '1' or os.getenv('KURS_DELIVERY_MODE','disabled') != 'disabled':
         raise SystemExit('collector requires explicit live collection and disabled delivery')
     if not args.sources:

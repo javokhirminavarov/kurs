@@ -65,7 +65,7 @@ def test_all_research_cycles_unchanged_and_public_excluded(dsn):
     for mode, sid in [("public", pub), ("research", research)]:
         result = compare("USD", "Sotaman", "100", mode=mode, snapshot_id=sid, dsn=dsn, now=NOW)
         assert not result["offers"]
-        assert all("distribution_ineligible" in e["reasons"] for e in result["coverage"]["excluded"])
+        assert all('distribution_ineligible' in e['reasons'] or 'currency_unavailable' in e['reasons'] for e in result['coverage']['excluded'])
     assert len(read_snapshot("research", dsn=dsn)["observations"]) == 94
     assert len(pilot_report(dsn)["observations"]) == 4
 

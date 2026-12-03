@@ -1,0 +1,8 @@
+{
+  "url": "https://brb.uz/api/currency/compare?type=jismoniy",
+  "started_at": "2026-12-03T11:28:29.098231+00:00",
+  "status": 200,
+  "final_url": "https://brb.uz/api/currency/compare?type=jismoniy",
+  "sha256": "0d0079ad191573d0e8896415d45dd61353ba9b2e93bb5f00309df1600d7362ed",
+  "retrieved_at": "2026-12-03T11:28:29.630208+00:00"
+}

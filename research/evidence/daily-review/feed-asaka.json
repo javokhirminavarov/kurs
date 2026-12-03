@@ -1,0 +1,8 @@
+{
+  "url": "https://back.asakabank.uz/core/v1/currency-list/",
+  "started_at": "2026-12-03T11:30:39.083713+00:00",
+  "status": 200,
+  "final_url": "https://back.asakabank.uz/core/v1/currency-list/",
+  "sha256": "a00dacf058915468725a9f9fd05ee7ca1523dfe8ebc7d055d3b2c19088986712",
+  "retrieved_at": "2026-12-03T11:30:39.449979+00:00"
+}

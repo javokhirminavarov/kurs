@@ -1,0 +1,263 @@
+{
+  "anorbank": {
+    "bank_id": "cbu-87",
+    "name": "Anorbank",
+    "url": "https://www.anorbank.uz/about/exchange-rates/",
+    "page_url": "https://www.anorbank.uz/about/exchange-rates/",
+    "fixture": "cbu-87",
+    "qulay_slug": "anorbank",
+    "conditions": "Bankning umumiy kassadagi kursi; USD hududga qarab farq qilishi mumkin."
+  },
+  "nbu": {
+    "bank_id": "cbu-22",
+    "name": "O‘zbekiston Milliy banki",
+    "url": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
+    "page_url": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
+    "fixture": "cbu-22",
+    "qulay_slug": "nbu",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "asakabank": {
+    "bank_id": "cbu-53",
+    "name": "Asakabank",
+    "url": "https://back.asakabank.uz/core/v1/currency-list/",
+    "page_url": "https://www.asakabank.uz",
+    "fixture": "feed-asaka",
+    "qulay_slug": "asakabank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "infinbank": {
+    "bank_id": "cbu-75",
+    "name": "Infinbank",
+    "url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "page_url": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "fixture": "cbu-75",
+    "qulay_slug": "infinbank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "brb": {
+    "bank_id": "cbu-77",
+    "name": "BRB",
+    "url": "https://brb.uz/api/currency/compare?type=jismoniy",
+    "page_url": "https://brb.uz/valyutalar-kursi",
+    "fixture": "feed-brb",
+    "qulay_slug": "brb",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "hayotbank": {
+    "bank_id": "cbu-91",
+    "name": "Hayot Bank",
+    "url": "https://api.hayotbank.uz/api/curr-exchange-rate/get-all?size=2000&search=currExchangeRate.active%3Dtrue",
+    "page_url": "https://hayotbank.uz/main/exchange-rate/individual",
+    "fixture": "feed-hayot",
+    "qulay_slug": "hayot-bank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "universalbank": {
+    "bank_id": "cbu-68",
+    "name": "Universal bank",
+    "url": "https://universalbank.uz/api/currencies/daily",
+    "page_url": "https://universalbank.uz/currency",
+    "fixture": "feed-universal",
+    "qulay_slug": "universal-bank",
+    "conditions": "Bosh ofis kursi; hududiy kurslar farq qilishi mumkin. Bank belgilagan eskirish holati saqlanadi."
+  },
+  "trastbank": {
+    "bank_id": "cbu-44",
+    "name": "Trastbank",
+    "url": "https://trustbank.uz/uz/services/exchange-rates/",
+    "page_url": "https://trustbank.uz/uz/services/exchange-rates/",
+    "fixture": "cbu-44",
+    "qulay_slug": "trastbank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "asiaalliance": {
+    "bank_id": "cbu-79",
+    "name": "Asia Alliance Bank",
+    "url": "https://www.aab.uz/uz/private/currency-operations/",
+    "page_url": "https://www.aab.uz/uz/private/currency-operations/",
+    "fixture": "cbu-79",
+    "qulay_slug": "asia-alliance",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "openbank": {
+    "bank_id": "cbu-89",
+    "name": "Openbank",
+    "url": "https://api.smartbank.uz/retail/cbs-acc-mgmt/currency/rate",
+    "page_url": "https://www.openbank.uz",
+    "fixture": "feed-open",
+    "qulay_slug": "openbank",
+    "conditions": "Faqat mobil ilovadagi konversiya; naqd kassa kurslari bilan taqqoslanmaydi."
+  },
+  "agrobank": {
+    "bank_id": "cbu-78",
+    "name": "Agrobank",
+    "url": "https://agrobank.uz/api/v1/?action=pages&code=en/person",
+    "page_url": "https://agrobank.uz/en",
+    "fixture": "feed-agro-person",
+    "qulay_slug": "agrobank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "ipakyuli": {
+    "bank_id": "cbu-10",
+    "name": "Ipak Yuli Bank",
+    "url": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
+    "page_url": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
+    "fixture": "cbu-10",
+    "qulay_slug": "ipak-yuli",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "ofb": {
+    "bank_id": "cbu-81",
+    "name": "Orient Finans Bank",
+    "url": "https://ofb.uz/kursy-valyut",
+    "page_url": "https://ofb.uz/kursy-valyut",
+    "fixture": "cbu-81",
+    "qulay_slug": "orient-finans",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "tengebank": {
+    "bank_id": "cbu-85",
+    "name": "Tenge Bank",
+    "url": "https://www.tengebank.uz/api/exchangerates/tables",
+    "page_url": "https://www.tengebank.uz/exchange-rates",
+    "fixture": "feed-tenge",
+    "qulay_slug": "tenge-bank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "mkbank": {
+    "bank_id": "cbu-37",
+    "name": "MKBank",
+    "url": "https://mkbank.uz/uz/services/exchange-rates/",
+    "page_url": "https://mkbank.uz/uz/services/exchange-rates/",
+    "fixture": "cbu-37",
+    "qulay_slug": "mkbank",
+    "conditions": "Bankning umumiy kassadagi kursi. Hududiy BXM kurslari farq qilishi mumkin."
+  },
+  "garantbank": {
+    "bank_id": "cbu-42",
+    "name": "Garant bank",
+    "url": "https://garantbank.uz/uz/exchange-rates",
+    "page_url": "https://garantbank.uz/uz/exchange-rates",
+    "fixture": "cbu-42",
+    "qulay_slug": "garant-bank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "octobank": {
+    "bank_id": "cbu-70",
+    "name": "Octobank",
+    "url": "https://octobank.uz/jismoniy-shaxslarga/kurs-v-otdelenii",
+    "page_url": "https://octobank.uz/jismoniy-shaxslarga/kurs-v-otdelenii",
+    "fixture": "cbu-70",
+    "qulay_slug": "octobank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "aloqabank": {
+    "bank_id": "cbu-48",
+    "name": "Aloqabank",
+    "url": "https://aloqabank.uz/uz/services/exchange-rates/",
+    "page_url": "https://aloqabank.uz/uz/services/exchange-rates/",
+    "fixture": "cbu-48",
+    "qulay_slug": "aloqabank",
+    "conditions": "Bankning umumiy kassadagi kursi. Hududiy KXKM kurslari farq qilishi mumkin."
+  },
+  "kapitalbank": {
+    "bank_id": "cbu-69",
+    "name": "Kapitalbank",
+    "url": "https://kapitalbank.uz/personal/exchange-rate",
+    "page_url": "https://kapitalbank.uz/personal/exchange-rate",
+    "fixture": "cbu-69",
+    "qulay_slug": "kapitalbank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "xalqbank": {
+    "bank_id": "cbu-25",
+    "name": "Xalq Banki",
+    "url": "https://xb.uz/api/v1/external/client/default?destination=2&_f=json&_l=uz",
+    "page_url": "https://www.xb.uz/page/valyuta-ayirboshlash",
+    "fixture": "feed-xalq",
+    "qulay_slug": "xalq-bank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "ipotekabank": {
+    "bank_id": "cbu-74",
+    "name": "Ipoteka bank",
+    "url": "https://www.ipotekabank.uz/services/currency/",
+    "page_url": "https://www.ipotekabank.uz/services/currency/",
+    "fixture": "cbu-74",
+    "qulay_slug": "ipoteka-bank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "ziraatbank": {
+    "bank_id": "cbu-1",
+    "name": "Ziraat Bank",
+    "url": "https://ziraatbank.uz/tr/GetCurrency",
+    "page_url": "https://ziraatbank.uz/ru/exchange-rates",
+    "fixture": "feed-ziraat",
+    "qulay_slug": "ziraat-bank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "poytaxtbank": {
+    "bank_id": "cbu-84",
+    "name": "Poytaxt bank",
+    "url": "https://poytaxtbank.uz/uz/services/exchange-rates/",
+    "page_url": "https://poytaxtbank.uz/uz/services/exchange-rates/",
+    "fixture": "cbu-84",
+    "qulay_slug": "poytaxt-bank",
+    "conditions": "Faqat Toshkent shahri. Buxoro va Farg‘ona kurslari farq qiladi."
+  },
+  "apexbank": {
+    "bank_id": "cbu-90",
+    "name": "APEXBANK",
+    "url": "https://www.apexbank.uz/about/exchange-rates/",
+    "page_url": "https://www.apexbank.uz/about/exchange-rates/",
+    "fixture": "cbu-90",
+    "qulay_slug": "apexbank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "sqb": {
+    "bank_id": "cbu-17",
+    "name": "O‘zsanoatqurilishbank",
+    "url": "https://sqb.uz/api/site-kurs-api/",
+    "page_url": "https://www.sqb.uz/uz/individuals/exchange-money/",
+    "fixture": "feed-sqb",
+    "qulay_slug": "sqb",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "turonbank": {
+    "bank_id": "cbu-8",
+    "name": "Turon bank",
+    "url": "https://turonbank.uz/uz/services/exchange-rates/",
+    "page_url": "https://turonbank.uz/uz/services/exchange-rates/",
+    "fixture": "cbu-8",
+    "qulay_slug": "turonbank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "kdbbank": {
+    "bank_id": "cbu-5",
+    "name": "KDB Bank Uzbekiston",
+    "url": "https://www.kdb.uz/uz/interactive-services/exchange-rates",
+    "page_url": "https://www.kdb.uz/uz/interactive-services/exchange-rates",
+    "fixture": "cbu-5",
+    "qulay_slug": "kdb-bank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  },
+  "hamkorbank": {
+    "bank_id": "cbu-64",
+    "name": "Hamkorbank",
+    "url": "https://api-dbo.hamkorbank.uz/webflow/v1/exchanges",
+    "page_url": "https://hamkorbank.uz/exchange-rate/",
+    "fixture": "feed-hamkor",
+    "qulay_slug": "hamkorbank",
+    "conditions": "Kassadagi bazaviy kurs; 10 000 USD dan boshlab alohida kurs mavjud."
+  },
+  "davrbank": {
+    "bank_id": "cbu-71",
+    "name": "Davr bank",
+    "url": "https://www.abbdavr-bank.uz/uz/exchange-rate",
+    "page_url": "https://www.abbdavr-bank.uz/uz/exchange-rate",
+    "fixture": "cbu-71",
+    "qulay_slug": "davrbank",
+    "conditions": "Bank e’lon qilgan ayirboshlash shoxobchasi kursi; filialda aniqlashtiring."
+  }
+}

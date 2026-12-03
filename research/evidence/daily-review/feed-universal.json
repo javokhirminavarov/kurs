@@ -1,0 +1,8 @@
+{
+  "url": "https://universalbank.uz/api/currencies/daily",
+  "started_at": "2026-12-03T11:29:50.543745+00:00",
+  "status": 200,
+  "final_url": "https://universalbank.uz/api/currencies/daily",
+  "sha256": "77668512e1852bcb5f14b6e4d02fdf50b73abee52cb4c74094b448a6109cd5c3",
+  "retrieved_at": "2026-12-03T11:29:50.983745+00:00"
+}

@@ -68,16 +68,7 @@ def main():
             conn.execute("UPDATE sources SET suspended=false WHERE id=%s", (args.source,))
         result = {"source_id": args.source, "collector_resumed": True, "distribution_unchanged": True}
     elif args.command == "observe":
-        if os.getenv("KURS_ALLOW_LIVE") != "1" or not 1 <= args.cycles <= 10080:
-            parser.error("observe needs KURS_ALLOW_LIVE=1 and 1..10080 scheduling ticks")
-        for i in range(args.cycles):
-            for source in SOURCES:
-                run = ingest(source, "pilot-" + str(uuid.uuid4()), live=True)
-                print(json.dumps(jsonable({"at": utcnow(), "source": source, "run": run})), flush=True)
-            publish("research")
-            if i + 1 < args.cycles:
-                time.sleep(60)
-        result = pilot_report()
+        parser.error('Frequent collection is retired. Use the Railway daily job: python -m kurs.daily')
     print(json.dumps(jsonable(result), ensure_ascii=False, indent=2))
     if args.command in ("ingest", "demo"):
         runs = result if isinstance(result, list) else result["runs"]

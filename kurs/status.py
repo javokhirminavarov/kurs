@@ -15,7 +15,7 @@ def public_sources(dsn=None):
     with connect(dsn) as conn:
         rows = conn.execute('''SELECT s.id,s.bank_id,s.url,s.kind,p.rules
             FROM sources s JOIN source_policies p ON p.id=s.active_policy_id
-            WHERE NOT s.synthetic AND NOT s.suspended ORDER BY s.id''').fetchall()
+            WHERE NOT s.synthetic ORDER BY s.id''').fetchall()
     return dict(calculated_at=utcnow().isoformat(), sources=[
         {k: r[k] for k in ('id', 'bank_id', 'url', 'kind')}
         for r in rows if public_policy(r['rules']) or
@@ -48,7 +48,7 @@ def pilot_report(dsn=None):
 
 def references(dsn=None, *, clock=utcnow):
     with connect(dsn) as conn:
-        rows = conn.execute("""SELECT o.id,o.payload,i.expires_at FROM latest_snapshots l
+        rows = conn.execute("""SELECT o.id,o.payload,i.expires_at,s.failure_reason FROM latest_snapshots l
           JOIN snapshot_items i ON i.snapshot_id=l.snapshot_id
           JOIN observations o ON o.id=i.observation_id
           JOIN sources s ON s.id=o.source_id JOIN source_policies p ON p.id=s.active_policy_id
@@ -69,7 +69,7 @@ def references(dsn=None, *, clock=utcnow):
             continue
         valid.append(q | {'observation_id':r['id'], 'expires_at':r['expires_at'].isoformat()})
     return jsonable(dict(kind="reference", source="CBU", calculated_at=now,
-        collection_stale=not valid or any(datetime.fromisoformat(q['expires_at']) <= now for q in valid),
+        collection_stale=not valid or any(datetime.fromisoformat(q['expires_at']) <= now for q in valid) or any(r['failure_reason'] for r in rows),
         reference_date_note="Official effective date, not an intraday bank update; never an executable offer.",
         rates=valid))
 

@@ -1,0 +1,8 @@
+{
+  "url": "https://api.smartbank.uz/retail/cbs-acc-mgmt/currency/rate",
+  "started_at": "2026-12-03T11:28:29.260289+00:00",
+  "status": 200,
+  "final_url": "https://api.smartbank.uz/retail/cbs-acc-mgmt/currency/rate",
+  "sha256": "f7d56586b7cb82c3eeb6938c37bfcf0892763006b393204d831f07d2201964e2",
+  "retrieved_at": "2026-12-03T11:28:29.811838+00:00"
+}

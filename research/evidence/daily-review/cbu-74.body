@@ -1,0 +1,2771 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="uz" lang="uz">
+
+<head>
+	<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BankOrCreditUnion",
+  "@id":"https://www.ipotekabank.uz/#organization",
+  "name":"Ipoteka Bank OTP Group",
+  "url":"https://www.ipotekabank.uz/",
+  "logo":"https://www.ipotekabank.uz/local/templates/ipotekatmpl/images/bank_logo.CNPl83kA.png",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"30 Shakhrisabz Street",
+    "addressLocality":"Tashkent",
+    "postalCode":"100000",
+    "addressCountry":"UZ"
+  },
+  "telephone":"+998781501122",
+  "email":"info@ipotekabank.uz",
+  "parentOrganization":{"@type":"Organization","name":"OTP Group"},
+  "sameAs":[
+    "https://www.facebook.com/ipotekabankofficial",
+    "https://www.instagram.com/ipotekabank.uz/",
+    "https://t.me/ipotekabankofficial",
+    "https://www.linkedin.com/company/ipotekabankofficial",
+    "https://www.youtube.com/@ipotekabankofficial"
+  ]
+}
+</script>
+
+	<meta charset="UTF-8" />
+	<meta name="format-detection" content="telephone=no">
+			<link rel="canonical" href="https://www.ipotekabank.uz/services/currency/" />
+	<link rel="alternate" hreflang="uz" href="https://www.ipotekabank.uz/services/currency/" />
+	<link rel="alternate" hreflang="en" href="https://www.ipotekabank.uz/en/services/currency/" />
+	<link rel="alternate" hreflang="ru" href="https://www.ipotekabank.uz/ru/services/currency/" />
+
+
+	<!-- Google Tag Manager -->
+	<script data-skip-moving="true">(function (w, d, s, l, i) {
+			w[l] = w[l] || []; w[l].push({
+				'gtm.start':
+					new Date().getTime(), event: 'gtm.js'
+			}); var f = d.getElementsByTagName(s)[0],
+				j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+					'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+		})(window, document, 'script', 'dataLayer', 'GTM-KQXSV6ZH');</script>
+	<!-- End Google Tag Manager -->
+
+
+
+	<link rel="shortcut icon" type="image/x-icon" href="/local/templates/ipotekatmpl/favicon.ico?v=3" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="yandex-verification" content="1ddaae91fec38912" />
+	<meta name="facebook-domain-verification" content="ikpf3vf8z262kzdgm2ua8rk0ozep9a" />
+	<meta name="google-site-verification" content="pNf1Zhx7gNAoNbPS7dm1iy4jUSkT2ZPnEnUQWtDhqxg" />
+	
+		
+		
+	<title>Valyuta kursi bugun — Ipoteka bank</title>
+	
+
+		<meta property="og:title" content="Valyuta kursi bugun — Ipoteka bank">
+		<meta property="og:description" content="O‘zbekistonda bugungi valyuta kurslari: USD, EUR, GBP, JPY, CHF. Amaldagi ayirboshlash kurslari va valyuta konvertori.">
+		<meta property="og:image" content="https://www.ipotekabank.uz/upload/_og/ipotekabank.jpg"/>
+		<meta property="og:url" content="https://www.ipotekabank.uz/services/currency/">
+		<meta property="og:type" content="website">
+		<meta property="og:site_name" content="Ipoteka Bank OTP Group">
+		<meta property="og:locale" content="uz_UZ">
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="Valyuta kursi bugun — Ipoteka bank">
+		<meta name="twitter:description" content="O‘zbekistonda bugungi valyuta kurslari: USD, EUR, GBP, JPY, CHF. Amaldagi ayirboshlash kurslari va valyuta konvertori.">
+		<meta name="twitter:image" content="https://www.ipotekabank.uz/upload/_og/ipotekabank.jpg"/>
+
+	
+	
+		
+			<link rel="preload" as="font" type="font/woff2" href="/local/templates/ipotekatmpl/css/fonts/SourceSans/ss3-normal-latin.woff2" crossorigin>
+		<link rel="preload" as="font" type="font/woff2" href="/local/templates/ipotekatmpl/css/fonts/SourceSans/ss3-normal-cyrillic.woff2" crossorigin>
+		<link rel="preload" as="style" href="/local/templates/ipotekatmpl/css/fonts.css?v=3" onload="this.onload=null;this.rel='stylesheet'">
+		<noscript><link rel="stylesheet" href="/local/templates/ipotekatmpl/css/fonts.css?v=3"></noscript>
+		
+	
+	<link rel="stylesheet" href="/local/templates/ipotekatmpl/css/bootstrap-grid.min.css?v=3">
+	<link rel="stylesheet" href="/local/templates/ipotekatmpl/css/splide.min.css?v=3" />
+				<link rel="stylesheet" href="/local/templates/ipotekatmpl/header.css?v=3" />
+	<link rel="stylesheet" href="/local/templates/ipotekatmpl/css/pages.css?v=3" />
+	<link rel="stylesheet" href="/local/templates/ipotekatmpl/footer.css?v=3" />
+	
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="robots" content="index, follow" />
+<meta name="description" content="O‘zbekistonda bugungi valyuta kurslari: USD, EUR, GBP, JPY, CHF. Amaldagi ayirboshlash kurslari va valyuta konvertori." />
+<script data-skip-moving="true">(function(w, d, n) {var cl = "bx-core";var ht = d.documentElement;var htc = ht ? ht.className : undefined;if (htc === undefined || htc.indexOf(cl) !== -1){return;}var ua = n.userAgent;if (/(iPad;)|(iPhone;)/i.test(ua)){cl += " bx-ios";}else if (/Windows/i.test(ua)){cl += ' bx-win';}else if (/Macintosh/i.test(ua)){cl += " bx-mac";}else if (/Linux/i.test(ua) && !/Android/i.test(ua)){cl += " bx-linux";}else if (/Android/i.test(ua)){cl += " bx-android";}cl += (/(ipad|iphone|android|mobile|touch)/i.test(ua) ? " bx-touch" : " bx-no-touch");cl += w.devicePixelRatio && w.devicePixelRatio >= 2? " bx-retina": " bx-no-retina";if (/Safari/i.test(ua) && !/Chrome/i.test(ua)){cl += " bx-safari";}else if (/AppleWebKit/.test(ua)){cl += " bx-chrome";}else if (/Opera/.test(ua)){cl += " bx-opera";}else if (/Firefox/.test(ua)){cl += " bx-firefox";}ht.className = htc ? htc + " " + cl : cl;})(window, document, navigator);</script>
+
+
+<link href="/bitrix/cache/css/s2/ipotekatmpl/page_5b5a1cd5a88dea65c448bb2fb3dc22e9/page_5b5a1cd5a88dea65c448bb2fb3dc22e9_v1.css?17871480346472&v=3" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/cache/css/s2/ipotekatmpl/template_3f04025a62d5be56b007ea3ea3d170ca/template_3f04025a62d5be56b007ea3ea3d170ca_v1.css?1787311932115638&v=3" type="text/css" rel="stylesheet" data-template-style="true"/>
+
+
+<script type="extension/settings" data-extension="main.baseline">{"collectData":false,"helpUrl":"https:\/\/helpdesk.bitrix24.com\/open\/code_27229654\/","helpCode":"redirect=detail\u0026code=27229654"}</script>
+
+
+
+
+
+
+
+
+
+	<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebPage",
+  "@id":"https://www.ipotekabank.uz/services/currency/#schema",
+  "url":"https://www.ipotekabank.uz/services/currency/",
+  "name":"Valyutalar kursi",
+  "description":"O‘zbekistonda bugungi valyuta kurslari: USD, EUR, GBP, JPY. Amaldagi ayirboshlash kurslari va valyuta konvertori.",
+  "provider":{
+    "@type":"BankOrCreditUnion",
+    "@id":"https://www.ipotekabank.uz/#organization"
+  }
+}
+</script>
+					<link rel="stylesheet" href="/local/templates/ipotekatmpl/css/special-version.css?v=3" />
+				
+
+</head>
+
+<body class="overflow page-currency">
+
+			<div id="special-version-widget" class="special-version-widget" data-special-version-widget>
+
+<div class="special-version-fab" data-special-version-fab aria-hidden="true">
+	<button type="button" class="special-version-fab__btn" data-special-action="expand" aria-label="Sozlamalarni ochish" title="Sozlamalarni ochish">
+		<svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+	</button>
+	<button type="button" class="special-version-fab__btn special-version-fab__btn--danger" data-special-action="quit" aria-label="Rejimni o'chirish" title="Rejimni o'chirish">
+		<svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M16 17l5-5-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M21 12H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+	</button>
+</div>
+
+<div id="special-version-panel" class="special-version-panel" data-special-version-panel aria-hidden="true">
+	<div class="special-version-panel__header">
+		<span class="special-version-panel__title">Ko'zi ojizlar uchun versiya</span>
+		<button type="button" class="special-version-panel__close" data-special-action="collapse" aria-label="Yig'ish" title="Yig'ish">
+			<svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+		</button>
+	</div>
+
+	<div class="special-version-group">
+		<span class="special-version-group__label">Shrift:</span>
+		<div class="special-version-group__buttons" role="group">
+						<button type="button" class="special-version-btn special-version-btn--font-size" data-special-action="font_size" data-special-value="1" aria-pressed="true" title="Kichik shrift"><i style="font-size:12px">A</i></button>
+						<button type="button" class="special-version-btn special-version-btn--font-size" data-special-action="font_size" data-special-value="2" aria-pressed="false" title="O'rta shrift"><i style="font-size:14px">A</i></button>
+						<button type="button" class="special-version-btn special-version-btn--font-size" data-special-action="font_size" data-special-value="3" aria-pressed="false" title="Katta shrift"><i style="font-size:16px">A</i></button>
+					</div>
+	</div>
+
+	<div class="special-version-group">
+		<span class="special-version-group__label">Rang:</span>
+		<div class="special-version-group__buttons" role="group">
+						<button type="button" class="special-version-btn special-version-btn--color special-version-btn--color-1" data-special-action="color" data-special-value="1" aria-pressed="true" title="Oq fonda qora"><i>Ц</i></button>
+						<button type="button" class="special-version-btn special-version-btn--color special-version-btn--color-2" data-special-action="color" data-special-value="2" aria-pressed="false" title="Qora fonda oq"><i>Ц</i></button>
+						<button type="button" class="special-version-btn special-version-btn--color special-version-btn--color-3" data-special-action="color" data-special-value="3" aria-pressed="false" title="Moviy fonda to'q ko'k"><i>Ц</i></button>
+					</div>
+	</div>
+
+	<div class="special-version-group">
+		<span class="special-version-group__label">Rasmlar:</span>
+		<div class="special-version-group__buttons" role="group">
+			<button type="button" class="special-version-btn special-version-btn--toggle" data-special-action="images" aria-pressed="true" title="Rasmlarni yashirish/ko'rsatish">
+				<svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"></rect><circle cx="8.5" cy="8.5" r="1.5" stroke="currentColor" stroke-width="2"></circle><path d="M21 15l-5-5L5 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+			</button>
+		</div>
+	</div>
+
+	<div class="special-version-group">
+		<span class="special-version-group__label">Sozlamalar:</span>
+		<div class="special-version-group__buttons" role="group">
+			<button type="button" class="special-version-btn special-version-btn--toggle" data-special-action="settings" aria-expanded="false" aria-controls="special-version-advanced" title="Qo'shimcha sozlamalar">
+				<svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z" stroke="currentColor" stroke-width="2"></path><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z" stroke="currentColor" stroke-width="2"></path></svg>
+			</button>
+		</div>
+	</div>
+
+	<div class="special-version-group">
+		<span class="special-version-group__label">Oddiy versiya:</span>
+		<div class="special-version-group__buttons" role="group">
+			<button type="button" class="special-version-btn special-version-btn--toggle" data-special-action="quit" title="Saytning oddiy versiyasi">
+				<svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M16 17l5-5-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M21 12H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+			</button>
+		</div>
+	</div>
+
+	<div id="special-version-advanced" class="special-version-advanced" hidden>
+		<hr>
+		<div class="special-version-group">
+			<span class="special-version-group__label">Shriftni tanlang:</span>
+			<div class="special-version-group__buttons" role="group">
+								<button type="button" class="special-version-btn" data-special-action="font_family" data-special-value="1" aria-pressed="true">Arial</button>
+								<button type="button" class="special-version-btn" data-special-action="font_family" data-special-value="2" aria-pressed="false">Times</button>
+							</div>
+		</div>
+
+		<div class="special-version-group">
+			<span class="special-version-group__label">Harflar orasidagi masofa (kerning):</span>
+			<div class="special-version-group__buttons" role="group">
+								<button type="button" class="special-version-btn" data-special-action="letter_spacing" data-special-value="1" aria-pressed="true">Standart</button>
+								<button type="button" class="special-version-btn" data-special-action="letter_spacing" data-special-value="2" aria-pressed="false">O'rta</button>
+								<button type="button" class="special-version-btn" data-special-action="letter_spacing" data-special-value="3" aria-pressed="false">Katta</button>
+							</div>
+		</div>
+
+		<div class="special-version-group">
+			<span class="special-version-group__label">Qatorlar orasidagi masofa:</span>
+			<div class="special-version-group__buttons" role="group">
+								<button type="button" class="special-version-btn" data-special-action="line_height" data-special-value="1" aria-pressed="true">Standart masofa</button>
+								<button type="button" class="special-version-btn" data-special-action="line_height" data-special-value="2" aria-pressed="false">Bir yarim masofa</button>
+								<button type="button" class="special-version-btn" data-special-action="line_height" data-special-value="3" aria-pressed="false">Ikki baravar masofa</button>
+							</div>
+		</div>
+
+		<div class="special-version-group">
+			<span class="special-version-group__label">Rang sxemasini tanlang:</span>
+			<div class="special-version-group__buttons" role="group">
+								<button type="button" class="special-version-btn special-version-btn--color special-version-btn--color-1" data-special-action="color" data-special-value="1" aria-pressed="true">Oq fonda qora</button>
+								<button type="button" class="special-version-btn special-version-btn--color special-version-btn--color-2" data-special-action="color" data-special-value="2" aria-pressed="false">Qora fonda oq</button>
+								<button type="button" class="special-version-btn special-version-btn--color special-version-btn--color-3" data-special-action="color" data-special-value="3" aria-pressed="false">Moviy fonda to'q ko'k</button>
+								<button type="button" class="special-version-btn special-version-btn--color special-version-btn--color-4" data-special-action="color" data-special-value="4" aria-pressed="false">Bej fonda jigarrang</button>
+								<button type="button" class="special-version-btn special-version-btn--color special-version-btn--color-5" data-special-action="color" data-special-value="5" aria-pressed="false">To'q jigarrang fonda yashil</button>
+							</div>
+		</div>
+
+		<hr>
+		<div class="special-version-group special-version-group--actions">
+			<button type="button" class="special-version-btn special-version-btn--wide" data-special-action="reset">Standart sozlamalar</button>
+			<button type="button" class="special-version-btn special-version-btn--wide" data-special-action="toggle-advanced">Yopish</button>
+		</div>
+	</div>
+</div>
+
+</div>
+
+	
+	<!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KQXSV6ZH" height="0" width="0"
+			style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+
+	<div id="panel"></div>
+
+
+	
+										<header class="header header_v2">
+		<div class="top-header-wrapper">
+			<div class="container">
+				<div class="top-header">
+						<ul class="inline-nav">
+					<li class="inline-nav__item">
+				<a href="/" class="link active">Jismoniy shaxslarga</a>
+			</li>
+					<li class="inline-nav__item">
+				<a href="/business/" class="link ">Kichik biznes</a>
+			</li>
+					<li class="inline-nav__item">
+				<a href="/corporate/" class="link ">Korporativ mijozlarga</a>
+			</li>
+					<li class="inline-nav__item">
+				<a href="/private/" class="link ">Private banking</a>
+			</li>
+					<li class="inline-nav__item">
+				<a href="/about/" class="link ">Bank haqida</a>
+			</li>
+					<li class="inline-nav__item">
+				<a href="/blog/" class="link ">Blog</a>
+			</li>
+					<li class="inline-nav__item">
+				<a href="/about/esg/" class="link "><span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M6 0.5H10.5C10.7788 0.5 11.0051 0.59349 11.2061 0.793945C11.4065 0.994037 11.5003 1.22004 11.5 1.49902V6C11.5 7.54519 10.9691 8.83557 9.90234 9.90234C8.83558 10.9691 7.54519 11.5 6 11.5C5.35314 11.5 4.75079 11.3989 4.18945 11.2002C3.62108 10.9989 3.1021 10.7158 2.63184 10.3496L2.28418 10.0781L0.94043 11.4219C0.910669 11.4516 0.881976 11.4685 0.854492 11.4795C0.820121 11.4932 0.786485 11.5 0.75 11.5C0.6637 11.5 0.615363 11.4759 0.570312 11.4307C0.524557 11.3847 0.500418 11.3356 0.5 11.25C0.5 11.2142 0.506565 11.1803 0.520508 11.1455C0.531687 11.1178 0.549729 11.0891 0.580078 11.0586L0.579102 11.0576L1.60938 10.0283L1.92285 9.71582L1.65039 9.36719C1.28395 8.89765 1.00047 8.37955 0.799805 7.81152C0.601543 7.25015 0.500499 6.64745 0.5 6C0.5 4.45481 1.03089 3.16442 2.09766 2.09766C3.16442 1.03089 4.45481 0.5 6 0.5ZM7.04395 2.15527C6.86574 2.17079 6.70565 2.23935 6.57129 2.3457L6.55859 2.35547L6.54785 2.36523L3.11816 5.43848C3.00504 5.53903 2.90425 5.67538 2.8584 5.84961C2.81234 6.02495 2.83377 6.19423 2.88672 6.33984C3.00136 6.65476 3.25508 6.85208 3.57422 6.90527L3.59082 6.9082L3.60742 6.91016L5.43457 7.08789L4.32129 8.61133L4.30762 8.62988L4.2959 8.64941C4.24321 8.73732 4.19803 8.84231 4.17871 8.96094L4.16895 9.08398L4.17383 9.16406C4.19507 9.3469 4.28663 9.49264 4.38867 9.5957C4.53024 9.73859 4.71774 9.81984 4.92578 9.81836C5.12324 9.81693 5.29482 9.74317 5.43066 9.63477L5.44141 9.62598L5.45117 9.61719L8.90137 6.54199C9.0143 6.44148 9.11437 6.30582 9.16016 6.13184C9.19476 6.00026 9.19208 5.87213 9.16602 5.75488L9.13281 5.6416L9.08301 5.5293C8.95331 5.2795 8.72375 5.12176 8.44434 5.0752L8.42773 5.07227L8.41113 5.07129L6.57715 4.89258L7.68066 3.36816L7.69238 3.35059L7.7041 3.33203C7.76817 3.22517 7.82126 3.09802 7.83789 2.9541C7.86328 2.73341 7.77517 2.55362 7.66309 2.42578L7.66504 2.4248C7.51849 2.24187 7.29741 2.13331 7.04395 2.15527Z" fill="currentColor" stroke="currentColor"/>
+				</svg>
+				</span> ESG</a>
+			</li>
+			</ul>
+					<ul class="inline-nav inline-nav--wider">
+					<li class="inline-nav__item">
+							<!-- <div class="navigation-wrapper">
+								<div class="navigation">
+									<nav class="nav main-menu-nav">
+										<a href="/develop/private/crediting/" data-menu-target="999" class="nav__link">TEST</a>
+									</nav>
+									<div class="mega-menu-wrapper">
+										<div class="mega-menu" data-mega-menu="999">
+											<div class="container">
+												<div class="row">
+													<nav class="mega-menu-nav">
+														<a href="/develop/private/crediting/" class="mega-menu-nav__link mega-menu-nav__link--head">Кредиты</a>
+													</nav>
+													<nav class="mega-menu-nav">
+														<a href="/develop/private/services/useful/" class="mega-menu-nav__link mega-menu-nav__link--head">Foydali ma'lumotlar</a>
+													</nav>
+												</div>
+												<div class="col-md-3 menu-card-col">
+													<div class="mega-menu-card">
+														<div class="mega-menu-card__title">
+															Мир, полный возможностей
+														</div>
+														<div class="mega-menu-card__img">
+															<img src="{img.src}" alt="">
+														</div>
+														<button class="button button--primary mega-menu-card__btn">Подробнее</button>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div> -->
+
+							
+							<!-- <a href="/contacts" data-menu-target="999" class="top-header-action ">TEST</a> -->
+							<a class="top-header-action contact-link" href="tel:1233"><svg width="14" height="14" viewBox="0 0 24 24"
+									fill="none" xmlns="http://www.w3.org/2000/svg">
+									<g>
+										<path
+											d="M14.9724 22.1469L14.9842 22.1538C16.0227 22.8149 17.2557 23.1019 18.4795 22.9678C19.7033 22.8336 20.8447 22.2859 21.7154 21.4156L22.4722 20.6589C22.8101 20.3204 23 19.8617 23 19.3835C23 18.9052 22.8101 18.4465 22.4722 18.1081L19.2835 14.9219C18.9451 14.5839 18.4863 14.3941 18.008 14.3941C17.5296 14.3941 17.0709 14.5839 16.7325 14.9219C16.5651 15.0894 16.3663 15.2223 16.1475 15.313C15.9288 15.4037 15.6942 15.4504 15.4574 15.4504C15.2206 15.4504 14.986 15.4037 14.7673 15.313C14.5485 15.2223 14.3497 15.0894 14.1824 14.9219L9.08023 9.81942C8.7422 9.48103 8.55235 9.0223 8.55235 8.54405C8.55235 8.06577 8.7422 7.60707 9.08023 7.26868C9.2478 7.10132 9.38074 6.9026 9.47144 6.68384C9.56214 6.46509 9.60882 6.23061 9.60882 5.9938C9.60882 5.75699 9.56214 5.52251 9.47144 5.30374C9.38074 5.085 9.2478 4.88626 9.08023 4.71892L5.89261 1.52781C5.55418 1.18983 5.0954 1 4.61708 1C4.13874 1 3.67998 1.18983 3.34155 1.52781L2.58473 2.28453C1.71432 3.15502 1.16674 4.29622 1.03235 5.51979C0.897963 6.74336 1.1848 7.97616 1.84552 9.0148L1.85334 9.02653C5.3474 14.1982 9.80082 18.6521 14.9724 22.1469Z"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+									</g>
+								</svg><span class="top-header-action__span"> Bog'lanish</span></a>
+						</li>
+						<li class="inline-nav__item">
+							<a href="/search/" class="top-header-action"><svg width="14" height="14"
+									viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<g>
+										<path
+											d="M1.70598 13.3278C2.16115 14.3988 2.82283 15.3697 3.6532 16.185C4.4836 17.0003 5.46645 17.6441 6.54563 18.0796C7.62482 18.515 8.77921 18.7337 9.94289 18.723C11.1066 18.7124 12.2568 18.4726 13.3278 18.0174C14.3988 17.5623 15.3697 16.9006 16.185 16.0702C17.0003 15.2398 17.6441 14.257 18.0796 13.1778C18.515 12.0986 18.7337 10.9442 18.723 9.7805C18.7123 8.61682 18.4726 7.46663 18.0174 6.3956C17.5622 5.32459 16.9006 4.35369 16.0702 3.53839C15.2398 2.72307 14.2569 2.0793 13.1777 1.64383C12.0986 1.20836 10.9442 0.98971 9.78048 1.00037C8.6168 1.01103 7.46661 1.2508 6.39558 1.70597C5.32455 2.16115 4.35367 2.82283 3.53837 3.6532C2.72306 4.4836 2.07929 5.46645 1.64382 6.54563C1.20835 7.62481 0.989707 8.77921 1.00037 9.94289C1.01104 11.1066 1.2508 12.2568 1.70598 13.3278Z"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+										<path d="M16.1271 16.1273L23 23.0011" stroke="currentColor" stroke-width="2"
+											stroke-linecap="round" stroke-linejoin="round"></path>
+									</g>
+								</svg> <span class="top-header-action__span"> Qidiruv</span></a>
+						</li>
+
+						<li class="inline-nav__item">
+							<button class="top-header-action specialButton"><svg width="14" height="14"
+									viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<g>
+										<path
+											d="M1 16.6667C1 17.2445 1.11381 17.8167 1.33493 18.3505C1.55605 18.8843 1.88015 19.3694 2.28873 19.778C2.6973 20.1865 3.18236 20.5107 3.71619 20.7317C4.25002 20.9529 4.82219 21.0667 5.4 21.0667C5.97781 21.0667 6.54998 20.9529 7.08381 20.7317C7.61764 20.5107 8.1027 20.1865 8.51127 19.778C8.91984 19.3694 9.24396 18.8843 9.46507 18.3505C9.68619 17.8167 9.8 17.2445 9.8 16.6667C9.8 16.0889 9.68619 15.5167 9.46507 14.9829C9.24396 14.449 8.91984 13.964 8.51127 13.5554C8.1027 13.1468 7.61764 12.8227 7.08381 12.6016C6.54998 12.3805 5.97781 12.2667 5.4 12.2667C4.82219 12.2667 4.25002 12.3805 3.71619 12.6016C3.18236 12.8227 2.6973 13.1468 2.28873 13.5554C1.88015 13.964 1.55605 14.449 1.33493 14.9829C1.11381 15.5167 1 16.0889 1 16.6667Z"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+										<path
+											d="M14.2 16.6667C14.2 17.2445 14.3138 17.8167 14.5349 18.3505C14.756 18.8843 15.0801 19.3694 15.4887 19.778C15.8973 20.1865 16.3823 20.5107 16.9161 20.7317C17.45 20.9529 18.0221 21.0667 18.6 21.0667C19.1778 21.0667 19.7499 20.9529 20.2837 20.7317C20.8176 20.5107 21.3027 20.1865 21.7112 19.778C22.1198 19.3694 22.444 18.8843 22.665 18.3505C22.8861 17.8167 23 17.2445 23 16.6667C23 16.0889 22.8861 15.5167 22.665 14.9829C22.444 14.449 22.1198 13.964 21.7112 13.5554C21.3027 13.1468 20.8176 12.8227 20.2837 12.6016C19.7499 12.3805 19.1778 12.2667 18.6 12.2667C18.0221 12.2667 17.45 12.3805 16.9161 12.6016C16.3823 12.8227 15.8973 13.1468 15.4887 13.5554C15.0801 13.964 14.756 14.449 14.5349 14.9829C14.3138 15.5167 14.2 16.0889 14.2 16.6667Z"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+										<path d="M9.80005 16.6667H14.2" stroke="currentColor" stroke-width="2"
+											stroke-linecap="round" stroke-linejoin="round"></path>
+										<path
+											d="M1 16.6667V4.93333C1 4.15537 1.30905 3.40925 1.85915 2.85915C2.40925 2.30906 3.15537 2 3.93333 2H4.66667"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+										<path
+											d="M23 16.6667V4.93333C23 4.15537 22.6911 3.40925 22.141 2.85915C21.5909 2.30906 20.8446 2 20.0667 2H19.3334"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+									</g>
+								</svg> <span class="top-header-action__span"> Maxsus imkoniyatlar </span></button>
+						</li>
+					</ul>
+				</div>
+
+				<div class="top-header top-header--mobile">
+					<a href="/" class="brand">
+						<img src="/local/templates/ipotekatmpl/images/bank_logo.CNPl83kA.png?v=3" height="36" />
+					</a>
+										<ul class="inline-nav inline-nav--wider">
+						<li class="inline-nav__item">
+							<button class="top-header-action specialButton"><svg width="16" height="16" viewBox="0 0 24 24"
+									fill="none" xmlns="http://www.w3.org/2000/svg">
+									<g>
+										<path
+											d="M1 16.6667C1 17.2445 1.11381 17.8167 1.33493 18.3505C1.55605 18.8843 1.88015 19.3694 2.28873 19.778C2.6973 20.1865 3.18236 20.5107 3.71619 20.7317C4.25002 20.9529 4.82219 21.0667 5.4 21.0667C5.97781 21.0667 6.54998 20.9529 7.08381 20.7317C7.61764 20.5107 8.1027 20.1865 8.51127 19.778C8.91984 19.3694 9.24396 18.8843 9.46507 18.3505C9.68619 17.8167 9.8 17.2445 9.8 16.6667C9.8 16.0889 9.68619 15.5167 9.46507 14.9829C9.24396 14.449 8.91984 13.964 8.51127 13.5554C8.1027 13.1468 7.61764 12.8227 7.08381 12.6016C6.54998 12.3805 5.97781 12.2667 5.4 12.2667C4.82219 12.2667 4.25002 12.3805 3.71619 12.6016C3.18236 12.8227 2.6973 13.1468 2.28873 13.5554C1.88015 13.964 1.55605 14.449 1.33493 14.9829C1.11381 15.5167 1 16.0889 1 16.6667Z"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+										<path
+											d="M14.2 16.6667C14.2 17.2445 14.3138 17.8167 14.5349 18.3505C14.756 18.8843 15.0801 19.3694 15.4887 19.778C15.8973 20.1865 16.3823 20.5107 16.9161 20.7317C17.45 20.9529 18.0221 21.0667 18.6 21.0667C19.1778 21.0667 19.7499 20.9529 20.2837 20.7317C20.8176 20.5107 21.3027 20.1865 21.7112 19.778C22.1198 19.3694 22.444 18.8843 22.665 18.3505C22.8861 17.8167 23 17.2445 23 16.6667C23 16.0889 22.8861 15.5167 22.665 14.9829C22.444 14.449 22.1198 13.964 21.7112 13.5554C21.3027 13.1468 20.8176 12.8227 20.2837 12.6016C19.7499 12.3805 19.1778 12.2667 18.6 12.2667C18.0221 12.2667 17.45 12.3805 16.9161 12.6016C16.3823 12.8227 15.8973 13.1468 15.4887 13.5554C15.0801 13.964 14.756 14.449 14.5349 14.9829C14.3138 15.5167 14.2 16.0889 14.2 16.6667Z"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+										<path d="M9.80005 16.6667H14.2" stroke="currentColor" stroke-width="2"
+											stroke-linecap="round" stroke-linejoin="round"></path>
+										<path
+											d="M1 16.6667V4.93333C1 4.15537 1.30905 3.40925 1.85915 2.85915C2.40925 2.30906 3.15537 2 3.93333 2H4.66667"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+										<path
+											d="M23 16.6667V4.93333C23 4.15537 22.6911 3.40925 22.141 2.85915C21.5909 2.30906 20.8446 2 20.0667 2H19.3334"
+											stroke="currentColor" stroke-width="2" stroke-linecap="round"
+											stroke-linejoin="round"></path>
+									</g>
+								</svg></button>
+						</li>
+						<li class="inline-nav__item">
+							
+<button class="top-header-action top-header-action_v2" data-bs-toggle="dropdown">
+	<span class="top-header-action__content">
+		<svg width="18" height="14"
+			viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<!-- globe icon -->
+			<g>
+				<path
+					d="M1 12C1 14.9174 2.15892 17.7153 4.22182 19.7782C6.28473 21.8411 9.08262 23 12 23C14.9174 23 17.7153 21.8411 19.7782 19.7782C21.8411 17.7153 23 14.9174 23 12C23 9.08262 21.8411 6.28473 19.7782 4.22182C17.7153 2.15892 14.9174 1 12 1C9.08262 1 6.28473 2.15892 4.22182 4.22182C2.15892 6.28473 1 9.08262 1 12Z"
+					stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+					stroke-linejoin="round"></path>
+				<path
+					d="M9.92715 22.8044C8.39204 20.6533 7.35559 16.6151 7.35559 12.0489C7.35559 7.48267 8.39204 3.34667 9.92715 1.24444"
+					stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+					stroke-linejoin="round"></path>
+				<path
+					d="M14.072 22.8044C15.6071 20.6533 16.6436 16.6151 16.6436 12.0489C16.6436 7.48267 15.6071 3.34667 14.072 1.24444"
+					stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+					stroke-linejoin="round"></path>
+				<path d="M1 12H23" stroke="currentColor" stroke-width="1.5"
+					stroke-linecap="round" stroke-linejoin="round"></path>
+				<path d="M2.27185 17.1333H21.7296" stroke="currentColor" stroke-width="1.5"
+					stroke-linecap="round" stroke-linejoin="round"></path>
+				<path d="M2.27185 6.86667H21.7296" stroke="currentColor" stroke-width="1.5"
+					stroke-linecap="round" stroke-linejoin="round"></path>
+			</g>
+		</svg>
+
+		<span class="top-header-action__text">O'zb</span>
+
+		<!-- dropdown arrow icon -->
+		<svg class="top-header-action__chevron" width="16" height="16" viewBox="0 0 24 24"
+			 fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M5 9L12 16L19 9" stroke="currentColor" stroke-width="1.6"
+				  stroke-linecap="round" stroke-linejoin="round"/>
+		</svg>
+	</span>
+</button>
+<ul class="dropdown-menu">
+					<li>
+												<a href="/ru/services/currency/" class="dropdown-item">Рус</a>
+		</li>
+					<li>
+												<a href="/services/currency/" class="dropdown-item">O'zb</a>
+		</li>
+					<li>
+												<a href="/en/services/currency/" class="dropdown-item">Eng</a>
+		</li>
+	</ul>
+						</li>
+						<li class="inline-nav__item">
+							<button class="top-header-action mobile-menu-trigger">
+								<svg class="x-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+									viewBox="0 0 24 24" fill="none">
+									<path d="M4.04883 4.04688L19.9587 19.9568" stroke="currentColor" stroke-width="1.6"
+										stroke-linecap="round"></path>
+									<path d="M4.04102 19.9561L19.9509 4.04615" stroke="currentColor" stroke-width="1.6"
+										stroke-linecap="round"></path>
+								</svg>
+								<svg width="16" height="16" viewBox="0 0 16 16" class="burger-icon" fill="none"
+									xmlns="http://www.w3.org/2000/svg">
+									<path d="M0.5 3.5H15.5M0.5 8H15.5M0.5 12.5H9.5" stroke="currentColor"
+										stroke-linecap="round"></path>
+								</svg></button>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="navigation-wrapper">
+			<div class="container">
+				<div class="navigation">
+					<a href="/" class="brand">
+						<img src="/local/templates/ipotekatmpl/images/bank_logo.CNPl83kA.png?v=3" height="36" 
+						 
+						/>
+					</a>
+
+										
+<nav class="nav main-menu-nav">
+        <a href="/crediting/microloan/" data-menu-target="0"
+                class="nav__link
+        ">
+        Mikroqarz    </a>
+        <a href="/crediting/" data-menu-target="1"
+                class="nav__link
+        ">
+        Kreditlar    </a>
+        <a href="/plastic-cards/" data-menu-target="2"
+                class="nav__link
+        ">
+        Bank kartalari    </a>
+        <a href="/deposits/" data-menu-target="3"
+                class="nav__link
+        ">
+        Omonatlar    </a>
+        <a href="#" data-menu-target="4"
+                class="nav__link
+        ">
+        Xizmatlar va servislar    </a>
+    </nav>
+
+
+
+<div class="mega-menu-wrapper">
+    <div class="mega-menu contact-menu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="contact-menu__header">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <nav class="mega-menu-nav mega-menu-nav__contacts">
+                                        <span
+                                            class="mega-menu-nav__link mega-menu-nav__link--head">Qisqa raqam</span>
+                                        <ul class="mega-menu-nav__list">
+                                            <li>
+                                                <a class="mega-menu-nav__link" href="tel:1233">1233</a>
+                                            </li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                                <div class="col-md-4">
+                                    <nav class="mega-menu-nav mega-menu-nav__contacts">
+                                        <span
+                                            class="mega-menu-nav__link mega-menu-nav__link--head">Jismoniy shaxslar uchun</span>
+                                        <ul class="mega-menu-nav__list">
+                                            <li>
+                                                <a class="mega-menu-nav__link" href="tel:+998781501122">+998 (78)
+                                                    150-11-22</a>
+                                            </li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                                <div class="col-md-4">
+                                    <nav class="mega-menu-nav mega-menu-nav__contacts">
+                                        <span
+                                            class="mega-menu-nav__link mega-menu-nav__link--head">Kichik va o‘rta biznes uchun</span>
+                                        <ul class="mega-menu-nav__list">
+                                            <li>
+                                                <a class="mega-menu-nav__link" href="tel:+998781502122">+998 (78)
+                                                    150-21-22</a>
+                                            </li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                                <div class="col-md-4">
+                                    <nav class="mega-menu-nav mega-menu-nav__contacts">
+                                        <span
+                                            class="mega-menu-nav__link mega-menu-nav__link--head">Private</span>
+                                        <ul class="mega-menu-nav__list">
+                                            <li>
+                                                <a class="mega-menu-nav__link" href="tel:+998781501888">+998 (78)
+                                                    150-18-88</a>
+                                            </li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                                <div class="col-md-12">
+                                    <a href="/contacts/"
+                                        class="button button--secondary button-main-menu">Barcha kontaktlar<svg
+                                            xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none">
+                                            <path d="M17 7L7 17M17 7V14.5M17 7H9.5" stroke="#242424" stroke-width="1.2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg></a>
+                                    <a href="/about/branches/"
+                                        class="button button--secondary button-main-menu">Filiallar<svg
+                                            xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none">
+                                            <path d="M17 7L7 17M17 7V14.5M17 7H9.5" stroke="#242424" stroke-width="1.2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg></a>
+                                    <a href="/contacts/requisites/"
+                                        class="button button--secondary button-main-menu">Bank rekvizitlari<svg
+                                            xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none">
+                                            <path d="M17 7L7 17M17 7V14.5M17 7H9.5" stroke="#242424" stroke-width="1.2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg></a>
+									<a href="/about/citizens-appeals/"
+                                        class="button button--secondary button-main-menu">Fuqarolar murojaati<svg
+                                            xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none">
+                                            <path d="M17 7L7 17M17 7V14.5M17 7H9.5" stroke="#242424" stroke-width="1.2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg></a>
+                                    <!-- <a href="/blog/news/" class="button button--secondary button-main-menu">Matbuot xizmati<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M17 7L7 17M17 7V14.5M17 7H9.5" stroke="#242424" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-menu__close-button">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 5L12 12M12 12L19 19M12 12L19 5M12 12L5 19" stroke="currentColor"
+                                    stroke-width="1.6" stroke-linecap="round"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            <div class="mega-menu" data-mega-menu="0">
+        <div class="container">
+            <div class="row">
+                                                                                <div class="col-md-3">
+                                        <nav class="mega-menu-nav">
+                        <a href="/crediting/microloan/weekly-draw/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            «Bank to‘laydi!» aksiyasi                        </a>
+                                            </nav>
+                                                                                    </div>
+                                </div>
+    </div>
+</div>
+        <div class="mega-menu" data-mega-menu="1">
+        <div class="container">
+            <div class="row">
+                                                                                <div class="col-md-3">
+                                        <nav class="mega-menu-nav">
+                        <a href="/crediting/microloan/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Mikroqarz                        </a>
+                                                <ul class="mega-menu-nav__list">
+                                                        <li>
+                                <a class="mega-menu-nav__link" href="/crediting/microloan/weekly-draw/">
+                                    «Bank to‘laydi!» aksiyasi                                </a>
+                            </li>
+                                                                                </ul>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/crediting/microloan-self-employed/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            O‘zini o‘zi band qilganlar uchun garovsiz mikrokredit                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/crediting/mortgage/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Ipoteka                        </a>
+                                                <ul class="mega-menu-nav__list">
+                                                        <li>
+                                <a class="mega-menu-nav__link" href="/crediting/mortgage/oson/">
+                                    Oson                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/mortgage/oson-universal/">
+                                    OSON Universal                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/mortgage/maqul/">
+                                    Maqul                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/mortgage/tijorat/">
+                                    Tijorat                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/mortgage/imkoniyat/">
+                                    Imkoniyat                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/mortgage/renovation/">
+                                    Uy-joy ta’miri uchun kredit                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/mortgage/oson/self-employed/">
+                                    O‘ zini o‘ zi band qilganlar uchun ipoteka krediti                                </a>
+                            </li>
+                                                                                </ul>
+                                            </nav>
+                                                        </div>
+                                                                                                                <div class="col-md-3">
+                                        <nav class="mega-menu-nav">
+                        <a href="/crediting/autocredit/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Avto kreditlar                        </a>
+                                                <ul class="mega-menu-nav__list">
+                                                        <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/super-cobalt/">
+                                    Avtokredit Super Cobalt                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/cobalt-special/">
+                                    Avtokredit Cobalt Special                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-special-payroll/">
+                                    Avtokredit Special Payroll                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-super-byd/">
+                                    Avtokredit Super BYD                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-super-chevy/">
+                                    Avtokredit Super Chevy                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-kia/">
+                                    KIA uchun Super ADM avtokrediti                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-hyundai/">
+                                    Avtokredit Hyundai (Super Royal)                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-super-evolution/">
+                                    Avtokredit Super Evolution                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-super-dongfeng/">
+                                    Avtokredit Super DongFeng                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-uni/">
+                                    Avtokredit UNI                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-super-jet/">
+                                    Avtokredit Super JET                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-super-changan/">
+                                    Avtokredit Super Changan                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-r-byd/">
+                                    Avtokredit R-BYD                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-adm/">
+                                    Avtokredit Super ADM                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/crediting/autocredit/avtokredit-super-geely/">
+                                    Avtokredit Super Geely                                </a>
+                            </li>
+                                                                                </ul>
+                                            </nav>
+                                                        </div>
+                                                                                                    </div>
+    </div>
+</div>
+        <div class="mega-menu" data-mega-menu="2">
+        <div class="container">
+            <div class="row">
+                                                                                <div class="col-md-3">
+                                        <nav class="mega-menu-nav">
+                        <a href="/plastic-cards/payroll/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Maosh dasturi                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/plastic-cards/national/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Milliy valyutada                        </a>
+                                                <ul class="mega-menu-nav__list">
+                                                        <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/uzcard/">
+                                    UZCARD                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/humo/">
+                                    HUMO                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/student-card/">
+                                    Student card                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/humo-visa/">
+                                    Humo-Visa                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/humo-mastercard/">
+                                    Humo-Mastercard                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/junior-uzcard-humo/">
+                                    Junior Uzcard/Humo                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/moment-card/">
+                                    Moment kartasi                                </a>
+                            </li>
+                                                                                </ul>
+                                            </nav>
+                                                        </div>
+                                                                                                                <div class="col-md-3">
+                                        <nav class="mega-menu-nav">
+                        <a href="/plastic-cards/virtualnye-karty/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Virtual kartalar                        </a>
+                                                <ul class="mega-menu-nav__list">
+                                                        <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/virtual-uzcard/">
+                                    UZCARD virtual karta                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/virtual-humo/">
+                                    HUMO virtual karta                                </a>
+                            </li>
+                                                                                </ul>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/plastic-cards/international/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Xalqaro                        </a>
+                                                <ul class="mega-menu-nav__list">
+                                                        <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/visa-classic/">
+                                     Visa Classic                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/visa-gold/">
+                                    Visa Gold                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/mastercard-gold/">
+                                    Mastercard Gold                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/mastercard-standard/">
+                                    Mastercard Standard                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/plastic-cards/visa-platinum/">
+                                    VISA Platinum                                </a>
+                            </li>
+                                                                                </ul>
+                                            </nav>
+                                                        </div>
+                                                                                                    </div>
+    </div>
+</div>
+        <div class="mega-menu" data-mega-menu="3">
+        <div class="container">
+            <div class="row">
+                                                                                <div class="col-md-3">
+                                        <nav class="mega-menu-nav">
+                        <a href="/deposits/#v-bankovskikh-kassakh" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Bank kassalarida omonatlar                        </a>
+                                                <ul class="mega-menu-nav__list">
+                                                        <li>
+                                <a class="mega-menu-nav__link" href="/deposits/oddiy/">
+                                    Muddatli omonat ‹‹Oddiy››                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/deposits/demand-deposit/">
+                                    Talab qilib olinguncha omonat                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/deposits/savings-account/">
+                                    Jamg‘arma hisob                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="mega-menu-nav__link" href="/deposits/target-mortgage-deposit/">
+                                    “Maqsadli Ipoteka” omonati                                </a>
+                            </li>
+                                                                                </ul>
+                                            </nav>
+                                                                                    </div>
+                                </div>
+    </div>
+</div>
+        <div class="mega-menu" data-mega-menu="4">
+        <div class="container">
+            <div class="row">
+                                                                                <div class="col-md-3">
+                                        <nav class="mega-menu-nav">
+                        <a href="/services/currency/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Valyuta ayirboshlash kurslari                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/services/p2p/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            P2P o'tkazmalari                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/services/repayments/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Kredit so’ndirish usullari                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/services/payments/transit/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Bank kartalari tranzit raqamlari                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/services/useful/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Foydali ma'lumotlar                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/zalog/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Garov sifatida qo‘yilgan mol-mulkni sotuvga chiqarish                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/services/access-to-services/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Ipoteka bank xizmatlaridan foydalanish                        </a>
+                                            </nav>
+                                                        </div>
+                                                                                                                <div class="col-md-3">
+                                        <nav class="mega-menu-nav">
+                        <a href="/services/money-transfers/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Pul o‘tkazmalari                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/services/deposit-boxes/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Bank seyflari                        </a>
+                                            </nav>
+                                                                                            <nav class="mega-menu-nav">
+                        <a href="/services/online-appointment/" class="mega-menu-nav__link mega-menu-nav__link--head">
+                            Filialga onlayn yozilish                        </a>
+                                            </nav>
+                                                                                    </div>
+                                </div>
+    </div>
+</div>
+</div>
+
+
+
+					<div class="nav-actions">
+
+												
+<button class="top-header-action top-header-action_v2" data-bs-toggle="dropdown">
+	<span class="top-header-action__content">
+		<svg width="18" height="14"
+			viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<!-- globe icon -->
+			<g>
+				<path
+					d="M1 12C1 14.9174 2.15892 17.7153 4.22182 19.7782C6.28473 21.8411 9.08262 23 12 23C14.9174 23 17.7153 21.8411 19.7782 19.7782C21.8411 17.7153 23 14.9174 23 12C23 9.08262 21.8411 6.28473 19.7782 4.22182C17.7153 2.15892 14.9174 1 12 1C9.08262 1 6.28473 2.15892 4.22182 4.22182C2.15892 6.28473 1 9.08262 1 12Z"
+					stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+					stroke-linejoin="round"></path>
+				<path
+					d="M9.92715 22.8044C8.39204 20.6533 7.35559 16.6151 7.35559 12.0489C7.35559 7.48267 8.39204 3.34667 9.92715 1.24444"
+					stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+					stroke-linejoin="round"></path>
+				<path
+					d="M14.072 22.8044C15.6071 20.6533 16.6436 16.6151 16.6436 12.0489C16.6436 7.48267 15.6071 3.34667 14.072 1.24444"
+					stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+					stroke-linejoin="round"></path>
+				<path d="M1 12H23" stroke="currentColor" stroke-width="1.5"
+					stroke-linecap="round" stroke-linejoin="round"></path>
+				<path d="M2.27185 17.1333H21.7296" stroke="currentColor" stroke-width="1.5"
+					stroke-linecap="round" stroke-linejoin="round"></path>
+				<path d="M2.27185 6.86667H21.7296" stroke="currentColor" stroke-width="1.5"
+					stroke-linecap="round" stroke-linejoin="round"></path>
+			</g>
+		</svg>
+
+		<span class="top-header-action__text">O'zb</span>
+
+		<!-- dropdown arrow icon -->
+		<svg class="top-header-action__chevron" width="16" height="16" viewBox="0 0 24 24"
+			 fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M5 9L12 16L19 9" stroke="currentColor" stroke-width="1.6"
+				  stroke-linecap="round" stroke-linejoin="round"/>
+		</svg>
+	</span>
+</button>
+<ul class="dropdown-menu">
+					<li>
+												<a href="/ru/services/currency/" class="dropdown-item">Рус</a>
+		</li>
+					<li>
+												<a href="/services/currency/" class="dropdown-item">O'zb</a>
+		</li>
+					<li>
+												<a href="/en/services/currency/" class="dropdown-item">Eng</a>
+		</li>
+	</ul>
+						<div class="currency-button_v2">
+	<a href="/services/currency/"  class="button">
+		<svg
+			xmlns="http://www.w3.org/2000/svg"
+			width="16"
+			height="16"
+			viewBox="0 0 20 18"
+			fill="none"
+		>
+			<path
+				d="M3.19116 9.41965C3.02981 9.41965 2.87468 9.3559 2.7605 9.24191L1.05737 7.53879C0.820147 7.30106 0.820153 6.91616 1.05737 6.67843C1.29522 6.4406 1.68086 6.44059 1.9187 6.67843L2.63062 7.38937C2.76939 6.1898 3.19984 5.03766 3.88941 4.03586C4.74144 2.79809 5.94951 1.84838 7.35327 1.31222C8.75701 0.776105 10.2905 0.678323 11.7507 1.03293C13.211 1.3876 14.5295 2.17819 15.531 3.29855C15.7548 3.54934 15.7328 3.93388 15.4822 4.15793C15.2315 4.38187 14.8469 4.3606 14.6228 4.11008C13.7858 3.1737 12.6841 2.51297 11.4636 2.21652C10.2431 1.92008 8.96116 2.00181 7.78784 2.44992C6.61466 2.898 5.60544 3.69188 4.89331 4.72629C4.36827 5.48903 4.02269 6.35614 3.87769 7.26242L4.46265 6.67843C4.70049 6.4406 5.08613 6.44059 5.32398 6.67844C5.56134 6.91619 5.56135 7.30104 5.32398 7.53879L3.62183 9.24191C3.5077 9.35604 3.35255 9.41955 3.19116 9.41965ZM9.99976 13.3923C9.66354 13.3921 9.39136 13.1192 9.39136 12.7829L9.39136 12.3835L8.48706 12.3835C8.1507 12.3835 7.87769 12.1105 7.87769 11.7741C7.87772 11.4378 8.15072 11.1648 8.48706 11.1648L10.4041 11.1648C10.5367 11.1646 10.6638 11.1121 10.7576 11.0183C10.8513 10.9245 10.904 10.7974 10.9041 10.6648C10.9041 10.4662 10.8258 10.3054 10.6287 10.1247C10.4094 9.92384 10.1013 9.7509 9.70679 9.5339C9.6966 9.5283 9.68586 9.522 9.67554 9.51633C9.31959 9.32066 8.88671 9.08299 8.54858 8.77316C8.17832 8.43375 7.87771 7.96931 7.87769 7.33566C7.87769 6.87984 8.05928 6.44216 8.38159 6.11984C8.65504 5.84658 9.01143 5.67536 9.39136 5.62961L9.39136 5.2175C9.39136 4.88124 9.66354 4.60829 9.99976 4.60812C10.3361 4.60812 10.6091 4.88114 10.6091 5.2175L10.6091 5.61691L11.5134 5.61691C11.8497 5.61702 12.1218 5.89 12.1218 6.22629C12.1216 6.56241 11.8496 6.83457 11.5134 6.83469L9.59644 6.83469C9.46389 6.83471 9.33674 6.88756 9.24292 6.98117C9.14904 7.07506 9.09546 7.20289 9.09546 7.33566C9.09548 7.53406 9.17397 7.69415 9.37085 7.87472C9.59018 8.07578 9.89885 8.24935 10.2937 8.46652C10.3037 8.47203 10.3138 8.47754 10.324 8.48312C10.6801 8.6789 11.1136 8.91716 11.4519 9.22726C11.8222 9.56669 12.1218 10.0311 12.1218 10.6648C12.1218 11.1204 11.9411 11.5574 11.6189 11.8796C11.3454 12.1531 10.9892 12.325 10.6091 12.3708L10.6091 12.7829C10.6091 13.1193 10.3361 13.3923 9.99976 13.3923ZM12.6472 16.6882C11.2434 17.2244 9.70904 17.3212 8.24878 16.9665C6.7887 16.6118 5.47085 15.8221 4.46948 14.7019C4.24543 14.4512 4.26684 14.0667 4.51733 13.8425C4.76811 13.6183 5.15352 13.6396 5.37769 13.8903C6.21471 14.8267 7.31644 15.4865 8.53687 15.7829C9.75732 16.0793 11.0394 15.9986 12.2126 15.5505C13.3857 15.1024 14.3951 14.3085 15.1072 13.2741C15.6323 12.5113 15.9778 11.6434 16.1228 10.737L15.5378 11.322C15.3 11.5598 14.9144 11.5598 14.6765 11.322C14.4387 11.0841 14.4387 10.6985 14.6765 10.4607L16.3787 8.75851C16.6165 8.52073 17.0022 8.52072 17.24 8.75851L18.9421 10.4607C19.18 10.6985 19.1799 11.0841 18.9421 11.322C18.7043 11.5598 18.3187 11.5598 18.0808 11.322L17.3689 10.6101C17.2301 11.8098 16.7998 12.9627 16.1101 13.9646C15.2581 15.2021 14.0508 16.1521 12.6472 16.6882Z"
+				fill="currentColor"></path>
+		</svg>
+		<span>Valyuta ayirboshlash</span>
+	</a>
+</div>
+						
+												
+							<div class="user-login">
+	<a href="https://my.ipotekabank.uz/#" target="_blank" rel="nofollow" class="button button--primary">
+		<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+			<path d="M16.25 17.5C15.8333 15.4167 13.2217 13.75 10 13.75C6.77834 13.75 4.16667 15.4167 3.75 17.5M5.83333 6.66667C5.83333 4.36548 7.69881 2.5 10 2.5C12.3012 2.5 14.1667 4.36548 14.1667 6.66667C14.1667 8.96785 12.3012 10.8333 10 10.8333C7.69881 10.8333 5.83333 8.96785 5.83333 6.66667Z" stroke="white" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+		</svg>
+		<span>Kirish</span>
+	</a>
+</div>
+
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+		
+			<div class="mobile-header-menu">
+		<div class="mobile-header">
+			<div class="mobile-header__body">
+				<div class="mobile-header__container">
+					<div class="mobile-tab">
+						<div class="mobile-tab__nav">
+							<ul class="tab-nav" role="tablist">
+									<li class="tab-item" role="presentation">
+										<button class="tab-button active" data-bs-toggle="tab" data-bs-target="#private-tab" aria-selected="true" aria-controls="private-tab">Jismoniy shaxslarga</button>
+									</li>
+									<li class="tab-item" role="presentation">
+										<button class="tab-button" data-bs-toggle="tab" data-bs-target="#business-tab" aria-selected="true" aria-controls="business-tab">Biznes</button>
+									</li>
+									<li class="tab-item" role="presentation">
+										<button class="tab-button" data-bs-toggle="tab" data-bs-target="#about-tab" aria-selected="true" aria-controls="about-tab">Bank haqida</button>
+									</li>
+							</ul>
+						</div>
+						<div class="mobile-tabs__content">
+							<div class="tab-content">
+								<div class="tab-pane fade show active" id="private-tab" role="tabpanel" tabindex="0">
+									
+	<div class="mobile-menu" id="mobprivate-sub-collapser">
+				
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-creditingmicroloan" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Mikroqarz					</button>
+					<div data-bs-parent="#mobprivate-sub-collapser" id="panelsStayOpen-creditingmicroloan" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/crediting/microloan/"  class="link-list__link">Mikroqarz</a>
+																	<a href="/crediting/microloan/weekly-draw/"  class="link-list__link">«Bank to‘laydi!» aksiyasi</a>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-crediting" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Kreditlar					</button>
+					<div data-bs-parent="#mobprivate-sub-collapser" id="panelsStayOpen-crediting" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/crediting/"  class="link-list__link">Kreditlar</a>
+																	<a href="/crediting/microloan/"  class="link-list__link">Mikroqarz</a>
+																			<div class="link-list link-list--inner__list">
+																							<a href="/crediting/microloan/weekly-draw/"  class="link-list__link">«Bank to‘laydi!» aksiyasi</a>
+																					</div>
+																										<a href="/crediting/microloan-self-employed/"  class="link-list__link">O‘zini o‘zi band qilganlar uchun garovsiz mikrokredit</a>
+																										<a href="/crediting/mortgage/"  class="link-list__link">Ipoteka</a>
+																			<div class="link-list link-list--inner__list">
+																							<a href="/crediting/mortgage/oson/"  class="link-list__link">Oson</a>
+																							<a href="/crediting/mortgage/oson-universal/"  class="link-list__link">OSON Universal</a>
+																							<a href="/crediting/mortgage/maqul/"  class="link-list__link">Maqul</a>
+																							<a href="/crediting/mortgage/tijorat/"  class="link-list__link">Tijorat</a>
+																							<a href="/crediting/mortgage/imkoniyat/"  class="link-list__link">Imkoniyat</a>
+																							<a href="/crediting/mortgage/renovation/"  class="link-list__link">Uy-joy ta’miri uchun kredit</a>
+																							<a href="/crediting/mortgage/oson/self-employed/"  class="link-list__link">O‘ zini o‘ zi band qilganlar uchun ipoteka krediti</a>
+																					</div>
+																										<a href="/crediting/autocredit/"  class="link-list__link">Avto kreditlar</a>
+																			<div class="link-list link-list--inner__list">
+																							<a href="/crediting/autocredit/super-cobalt/"  class="link-list__link">Avtokredit Super Cobalt</a>
+																							<a href="/crediting/autocredit/cobalt-special/"  class="link-list__link">Avtokredit Cobalt Special</a>
+																							<a href="/crediting/autocredit/avtokredit-special-payroll/"  class="link-list__link">Avtokredit Special Payroll</a>
+																							<a href="/crediting/autocredit/avtokredit-super-byd/"  class="link-list__link">Avtokredit Super BYD</a>
+																							<a href="/crediting/autocredit/avtokredit-super-chevy/"  class="link-list__link">Avtokredit Super Chevy</a>
+																							<a href="/crediting/autocredit/avtokredit-kia/"  class="link-list__link">KIA uchun Super ADM avtokrediti</a>
+																							<a href="/crediting/autocredit/avtokredit-hyundai/"  class="link-list__link">Avtokredit Hyundai (Super Royal)</a>
+																							<a href="/crediting/autocredit/avtokredit-super-evolution/"  class="link-list__link">Avtokredit Super Evolution</a>
+																							<a href="/crediting/autocredit/avtokredit-super-dongfeng/"  class="link-list__link">Avtokredit Super DongFeng</a>
+																							<a href="/crediting/autocredit/avtokredit-uni/"  class="link-list__link">Avtokredit UNI</a>
+																							<a href="/crediting/autocredit/avtokredit-super-jet/"  class="link-list__link">Avtokredit Super JET</a>
+																							<a href="/crediting/autocredit/avtokredit-super-changan/"  class="link-list__link">Avtokredit Super Changan</a>
+																							<a href="/crediting/autocredit/avtokredit-r-byd/"  class="link-list__link">Avtokredit R-BYD</a>
+																							<a href="/crediting/autocredit/avtokredit-adm/"  class="link-list__link">Avtokredit Super ADM</a>
+																							<a href="/crediting/autocredit/avtokredit-super-geely/"  class="link-list__link">Avtokredit Super Geely</a>
+																					</div>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-plastic-cards" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Bank kartalari					</button>
+					<div data-bs-parent="#mobprivate-sub-collapser" id="panelsStayOpen-plastic-cards" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/plastic-cards/"  class="link-list__link">Bank kartalari</a>
+																	<a href="/plastic-cards/payroll/"  class="link-list__link">Maosh dasturi</a>
+																										<a href="/plastic-cards/national/"  class="link-list__link">Milliy valyutada</a>
+																			<div class="link-list link-list--inner__list">
+																							<a href="/plastic-cards/uzcard/"  class="link-list__link">UZCARD</a>
+																							<a href="/plastic-cards/humo/"  class="link-list__link">HUMO</a>
+																							<a href="/plastic-cards/student-card/"  class="link-list__link">Student card</a>
+																							<a href="/plastic-cards/humo-visa/"  class="link-list__link">Humo-Visa</a>
+																							<a href="/plastic-cards/humo-mastercard/"  class="link-list__link">Humo-Mastercard</a>
+																							<a href="/plastic-cards/junior-uzcard-humo/"  class="link-list__link">Junior Uzcard/Humo</a>
+																							<a href="/plastic-cards/moment-card/"  class="link-list__link">Moment kartasi</a>
+																					</div>
+																										<a href="/plastic-cards/virtualnye-karty/"  class="link-list__link">Virtual kartalar</a>
+																			<div class="link-list link-list--inner__list">
+																							<a href="/plastic-cards/virtual-uzcard/"  class="link-list__link">UZCARD virtual karta</a>
+																							<a href="/plastic-cards/virtual-humo/"  class="link-list__link">HUMO virtual karta</a>
+																					</div>
+																										<a href="/plastic-cards/international/"  class="link-list__link">Xalqaro</a>
+																			<div class="link-list link-list--inner__list">
+																							<a href="/plastic-cards/visa-classic/"  class="link-list__link"> Visa Classic</a>
+																							<a href="/plastic-cards/visa-gold/"  class="link-list__link">Visa Gold</a>
+																							<a href="/plastic-cards/mastercard-gold/"  class="link-list__link">Mastercard Gold</a>
+																							<a href="/plastic-cards/mastercard-standard/"  class="link-list__link">Mastercard Standard</a>
+																							<a href="/plastic-cards/visa-platinum/"  class="link-list__link">VISA Platinum</a>
+																					</div>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-deposits" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Omonatlar					</button>
+					<div data-bs-parent="#mobprivate-sub-collapser" id="panelsStayOpen-deposits" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/deposits/"  class="link-list__link">Omonatlar</a>
+																	<a href="/deposits/#v-bankovskikh-kassakh"  class="link-list__link">Bank kassalarida omonatlar</a>
+																			<div class="link-list link-list--inner__list">
+																							<a href="/deposits/oddiy/"  class="link-list__link">Muddatli omonat ‹‹Oddiy››</a>
+																							<a href="/deposits/demand-deposit/"  class="link-list__link">Talab qilib olinguncha omonat</a>
+																							<a href="/deposits/savings-account/"  class="link-list__link">Jamg‘arma hisob</a>
+																							<a href="/deposits/target-mortgage-deposit/"  class="link-list__link">“Maqsadli Ipoteka” omonati</a>
+																					</div>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-services" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Xizmatlar va servislar					</button>
+					<div data-bs-parent="#mobprivate-sub-collapser" id="panelsStayOpen-services" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/services/"  class="link-list__link">Xizmatlar va servislar</a>
+																	<a href="/services/currency/"  class="link-list__link">Valyuta ayirboshlash kurslari</a>
+																										<a href="/services/p2p/"  class="link-list__link">P2P o'tkazmalari</a>
+																										<a href="/services/repayments/"  class="link-list__link">Kredit so’ndirish usullari</a>
+																										<a href="/services/payments/transit/"  class="link-list__link">Bank kartalari tranzit raqamlari</a>
+																										<a href="/services/useful/"  class="link-list__link">Foydali ma'lumotlar</a>
+																										<a href="/zalog/"  class="link-list__link">Garov sifatida qo‘yilgan mol-mulkni sotuvga chiqarish</a>
+																										<a href="/services/access-to-services/"  class="link-list__link">Ipoteka bank xizmatlaridan foydalanish</a>
+																										<a href="/services/money-transfers/"  class="link-list__link">Pul o‘tkazmalari</a>
+																										<a href="/services/deposit-boxes/"  class="link-list__link">Bank seyflari</a>
+																										<a href="/services/online-appointment/"  class="link-list__link">Filialga onlayn yozilish</a>
+																								</div>
+						</nav>
+					</div>
+							</div>
+				
+	</div>
+								</div>
+								<div class="tab-pane fade" id="business-tab" role="tabpanel" tabindex="0">
+									<ul class="tab-nav tab-nav--underline" role="tablist" >
+                                        <li class="tab-item" role="presentation" >
+                                            <button
+                                                class="tab-button active"
+                                                data-bs-toggle="tab"
+                                                data-bs-target="#small-biz-tab"
+                                                aria-selected="true"
+                                                aria-controls="small-biz-tab"
+                                                >Kichik biznes</button
+                                            >
+                                        </li>
+                                        <li
+                                            class="tab-item"
+                                            role="presentation"
+                                        >
+                                            <button
+                                                class="tab-button"
+                                                data-bs-toggle="tab"
+                                                data-bs-target="#corporate-tab"
+                                                aria-selected="true"
+                                                aria-controls="corporate-tab"
+                                                >Korporativ mijozlarga</button
+                                            >
+                                        </li>
+                                    </ul>
+									<div class="tab-content">
+                                        <div
+                                            class="tab-pane fade show active"
+                                            id="small-biz-tab"
+                                            role="tabpanel"
+                                            tabindex="0"
+                                        >
+											
+	<div class="mobile-menu" id="mobsmallbusiness-sub-collapser">
+				
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/business/" class="mobile-menu__button">Kichik biznes</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-businesscash-services" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Joriy hisob					</button>
+					<div data-bs-parent="#mobsmallbusiness-sub-collapser" id="panelsStayOpen-businesscash-services" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/business/cash-services/"  class="link-list__link">Joriy hisob</a>
+																	<a href="/business/cash-services/rko/"  class="link-list__link">Hisob-kitob-kassa xizmatlarini ko'rsatish</a>
+																										<a href="/business/start-up/"  class="link-list__link">Yangi mijozlar uchun maxsus taklif</a>
+																										<a href="/business/internet-banking/"  class="link-list__link">Ipoteka Business</a>
+																										<a href="/business/cash-services/plastic-cards/"  class="link-list__link">Korporativ bank kartalari</a>
+																										<a href="/business/cash-services/online-services/"  class="link-list__link">Bankning onlayn-xizmatlari</a>
+																										<a href="/business/cash-services/payroll-project/"  class="link-list__link">Biznes uchun ish haqi loyihasi</a>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-businessfinancing" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Kreditlar					</button>
+					<div data-bs-parent="#mobsmallbusiness-sub-collapser" id="panelsStayOpen-businessfinancing" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/business/financing/"  class="link-list__link">Kreditlar</a>
+																	<a href="/business/msecorp/"  class="link-list__link">Biznes uchun kreditlar</a>
+																										<a href="/business/financing/business-chevy/"  class="link-list__link">BUSINESS CHEVY tadbirkorlik subyektlari uchun avtokredit</a>
+																										<a href="/business/financing/avto-kredit-super-byd/"  class="link-list__link">BYD tadbirkorlik subyektlari uchun avtokredit</a>
+																										<a href="/business/financing/loan-for-purchasing-of-fixed-assets/"  class="link-list__link">Asosiy vositalarni sotib olish uchun</a>
+																										<a href="/business/financing/loan-for-replenishing-of-working-capital/"  class="link-list__link">Aylanma mablag‘larni to‘ldirish</a>
+																										<a href="/business/financing/auto-loan/"  class="link-list__link">Tadbirkorlik subyektlari uchun avtokreditlar</a>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-businessdeposites" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Omonatlar					</button>
+					<div data-bs-parent="#mobsmallbusiness-sub-collapser" id="panelsStayOpen-businessdeposites" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/business/deposites/"  class="link-list__link">Omonatlar</a>
+																	<a href="/business/deposites/onlayn-depozit-prime-730/"  class="link-list__link">&quot;Prime - 730&quot; onlayn depoziti</a>
+																										<a href="/business/deposites/prime-400-onlayn-depoziti/"  class="link-list__link">&quot;Prime - 400&quot; onlayn depoziti</a>
+																										<a href="/business/deposites/prime-365-onlayn-depoziti/"  class="link-list__link">&quot;Prime - 365&quot; onlayn depoziti</a>
+																										<a href="/business/deposites/prime-180-depoziti/"  class="link-list__link">“Prime - 180” depoziti</a>
+																										<a href="/business/deposites/yuridik-shaxslar-uchun-depozit/"  class="link-list__link">Tadbirkorlik subyektlari uchun xorijiy valyutada depozit (USD)</a>
+																										<a href="/business/deposites/yuridik-shaxslar-uchun-depozit-euro/"  class="link-list__link">Tadbirkorlik subyektlari uchun xorijiy valyutada depozit (EURO)</a>
+																										<a href="/business/deposites/yuridik-shaxslar-uchun-depozit-nat/"  class="link-list__link">Tadbirkorlik subyektlari uchun milliy valyutada depozit</a>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/business/acquiring/" class="mobile-menu__button">Ekvayring</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/business/trade-financing/" class="mobile-menu__button">Tashqi savdo</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/business/bank-guarantees/" class="mobile-menu__button">Bank kafolatlari</a>
+					</div>
+							</div>
+				
+	</div>
+										</div>
+                                        <div
+                                            class="tab-pane fade"
+                                            id="corporate-tab"
+                                            role="tabpanel"
+                                            tabindex="0"
+                                        >
+											
+	<div class="mobile-menu" id="mobcorporate-sub-collapser">
+				
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/corporate/" class="mobile-menu__button">Korporativ mijozlarga</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-corporatepayment_services" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						To'lov xizmatlari					</button>
+					<div data-bs-parent="#mobcorporate-sub-collapser" id="panelsStayOpen-corporatepayment_services" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/corporate/payment_services/"  class="link-list__link">To'lov xizmatlari</a>
+																	<a href="/corporate/payment_services/international-trade/"  class="link-list__link">Korporativ biznes uchun tashqi iqtisodiy faoliyat</a>
+																										<a href="/corporate/payment_services/cash-management/"  class="link-list__link">Hisob-kitob-kassa xizmatlari</a>
+																										<a href="/corporate/payment_services/acquiring/"  class="link-list__link">Har qanday turdagi biznes uchun ekvayring</a>
+																										<a href="/corporate/payment_services/plastic-cards/"  class="link-list__link">Korporativ bank kartalari</a>
+																										<a href="/corporate/payment_services/correspondent/"  class="link-list__link">Korrespondent banklar</a>
+																										<a href="/corporate/payment_services/agreement_forms/"  class="link-list__link">Shartnomalar va shakllar</a>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-corporatecrediting" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Kredit mahsulotlari					</button>
+					<div data-bs-parent="#mobcorporate-sub-collapser" id="panelsStayOpen-corporatecrediting" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/corporate/crediting/"  class="link-list__link">Kredit mahsulotlari</a>
+																	<a href="/corporate/crediting/investment-loan/"  class="link-list__link">Investitsion kredit</a>
+																										<a href="/corporate/crediting/revolving-wc-loan/"  class="link-list__link">Aylanma mablag‘larni to‘ldirish uchun kredit</a>
+																										<a href="/corporate/crediting/escrow-loan/"  class="link-list__link">Ko‘chmas mulklar qurilishini loyihaviy moliyalashtirish</a>
+																										<a href="/corporate/crediting/export-and-pre-export-financing/"  class="link-list__link">Eksport va pre-eksport moliyalashtirish</a>
+																										<a href="/corporate/crediting/car-loan/"  class="link-list__link">Jozibador avtokredit</a>
+																										<a href="/corporate/crediting/modular-loan-for-corporate-clients/"  class="link-list__link">Korporativ mijozlar uchun modulli kredit</a>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-corporatetreasury_service" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						G'aznachilik xizmatlari					</button>
+					<div data-bs-parent="#mobcorporate-sub-collapser" id="panelsStayOpen-corporatetreasury_service" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/corporate/treasury_service/"  class="link-list__link">G'aznachilik xizmatlari</a>
+																	<a href="/corporate/payment_services/accountservice/"  class="link-list__link">Hisobvaraq xizmatlari</a>
+																										<a href="/corporate/payment_services/"  class="link-list__link">To'lov xizmatlari</a>
+																			<div class="link-list link-list--inner__list">
+																							<a href="/corporate/payment_services/international-trade/"  class="link-list__link">Korporativ biznes uchun tashqi iqtisodiy faoliyat</a>
+																							<a href="/corporate/payment_services/cash-management/"  class="link-list__link">Hisob-kitob-kassa xizmatlari</a>
+																							<a href="/corporate/payment_services/acquiring/"  class="link-list__link">Har qanday turdagi biznes uchun ekvayring</a>
+																							<a href="/corporate/payment_services/plastic-cards/"  class="link-list__link">Korporativ bank kartalari</a>
+																							<a href="/corporate/payment_services/correspondent/"  class="link-list__link">Korrespondent banklar</a>
+																							<a href="/corporate/payment_services/agreement_forms/"  class="link-list__link">Shartnomalar va shakllar</a>
+																					</div>
+																										<a href="/corporate/payment_services/onlineservice/"  class="link-list__link">Raqamli xizmatlar</a>
+																										<a href="/corporate/crediting/"  class="link-list__link">Kredit mahsulotlari</a>
+																			<div class="link-list link-list--inner__list">
+																							<a href="/corporate/crediting/investment-loan/"  class="link-list__link">Investitsion kredit</a>
+																							<a href="/corporate/crediting/revolving-wc-loan/"  class="link-list__link">Aylanma mablag‘larni to‘ldirish uchun kredit</a>
+																							<a href="/corporate/crediting/escrow-loan/"  class="link-list__link">Ko‘chmas mulklar qurilishini loyihaviy moliyalashtirish</a>
+																							<a href="/corporate/crediting/export-and-pre-export-financing/"  class="link-list__link">Eksport va pre-eksport moliyalashtirish</a>
+																							<a href="/corporate/crediting/car-loan/"  class="link-list__link">Jozibador avtokredit</a>
+																							<a href="/corporate/crediting/modular-loan-for-corporate-clients/"  class="link-list__link">Korporativ mijozlar uchun modulli kredit</a>
+																					</div>
+																										<a href="/corporate/treasury_service/"  class="link-list__link">G'aznachilik xizmatlari</a>
+																										<a href="/corporate/crediting/trade-finance/"  class="link-list__link">Savdoni moliyalashtirish xizmatlari</a>
+																										<a href="/corporate/treasury_service/bank-guarantees/"  class="link-list__link">Bank kafolatlari</a>
+																										<a href="/corporate/factoring/"  class="link-list__link">Faktoring xizmatlari</a>
+																										<a href="/corporate/payment_services/correspondent/"  class="link-list__link">Korrespondent banklar</a>
+																										<a href="/corporate/payment_services/agreement_forms/"  class="link-list__link">Shartnomalar va shakllar</a>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/corporate/payment_services/agreement_forms/" class="mobile-menu__button">Hujjatlar va shakllar</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/corporate/factoring/" class="mobile-menu__button">Faktoring</a>
+					</div>
+							</div>
+				
+	</div>
+										</div>
+									</div>
+								</div>
+								<div class="tab-pane fade" id="about-tab" role="tabpanel" tabindex="0">
+									
+	<div class="mobile-menu" id="mobabout-sub-collapser">
+				
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/" class="mobile-menu__button">Bank haqida</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/karera/" class="mobile-menu__button">Karyera</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/politica_kachestva/" class="mobile-menu__button">«Ipoteka-bank» ATIB sifat siyosati</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<button class="mobile-menu__button collapsed" type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#panelsStayOpen-aboutinvestors" aria-expanded="true"
+						aria-controls="panelsStayOpen-collapseOne">
+						Aksiyadorlar va investorlar					</button>
+					<div data-bs-parent="#mobabout-sub-collapser" id="panelsStayOpen-aboutinvestors" class="collapse">
+						<nav class="link-list">
+							<div class="link-list link-list--inner">
+								<a href="/about/investors/"  class="link-list__link">Aksiyadorlar va investorlar</a>
+																	<a href="/about/investors/international-bonds/"  class="link-list__link">Xalqaro obligatsiyalar</a>
+																										<a href="/about/investors/shai_debtin/"  class="link-list__link">Qarz qimmatli qog‘ozlar</a>
+																										<a href="/about/investors/shai_credr/"  class="link-list__link">Kredit reytingi</a>
+																										<a href="/about/investors/shai_finain/"  class="link-list__link">Moliyaviy ma’lumotlar</a>
+																										<a href="/about/investors/shai_sharad/"  class="link-list__link">Aksiyalar va dividendlar</a>
+																										<a href="/about/investors/shai_infodi/"  class="link-list__link">Ochiq ma’lumotlar</a>
+																										<a href="/about/investors/shai_corpgo/"  class="link-list__link">Korporativ boshqaruv</a>
+																										<a href="/about/investors/shai_conta/"  class="link-list__link">Kоntаktlar</a>
+																								</div>
+						</nav>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/esg/" class="mobile-menu__button">ESG</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/license/" class="mobile-menu__button">Bank litsenziyasi</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/management/" class="mobile-menu__button">Bank menejmenti haqida</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/compliance/" class="mobile-menu__button">Komplaens</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/in_digits/" class="mobile-menu__button">Bank hujjatlari</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/correspondent/" class="mobile-menu__button">Korrespondent banklar</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/reports/" class="mobile-menu__button">Hisobotlar</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/branches/" class="mobile-menu__button">Filiallar va mini-banklar</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/citizens-appeals/" class="mobile-menu__button">Fuqarolar murojaatlari</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/rates/" class="mobile-menu__button">Bank tariflari</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/tenders/" class="mobile-menu__button">Tender va tanlovlar</a>
+					</div>
+							</div>
+					<div class="mobile-menu__item">
+									<div class="mobile-menu__item">
+						<a href="/about/request_customer/" class="mobile-menu__button">Bank xizmatlari iste'molchilariga</a>
+					</div>
+							</div>
+				
+	</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="mobile-header__actions">
+						<div class="mobile-header__search">
+							<a href="/search/" class="mobile-search"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+									height="16" viewBox="0 0 16 16" fill="none">
+									<path
+										d="M2.36101 8.30393C2.59377 8.85161 2.93212 9.34808 3.35674 9.765C3.78137 10.1819 4.28396 10.5111 4.83581 10.7338C5.38766 10.9565 5.97797 11.0683 6.57303 11.0628C7.16809 11.0574 7.75625 10.9348 8.30393 10.702C8.85161 10.4693 9.34808 10.1309 9.76499 9.70628C10.1819 9.28165 10.5111 8.77907 10.7338 8.22721C10.9565 7.67536 11.0683 7.08505 11.0628 6.48999C11.0574 5.89493 10.9348 5.30677 10.702 4.75909C10.4692 4.21141 10.1309 3.71494 9.70627 3.29803C9.28164 2.88111 8.77905 2.55191 8.2272 2.32923C7.67535 2.10655 7.08504 1.99474 6.48998 2.00019C5.89492 2.00564 5.30676 2.12825 4.75908 2.36101C4.2114 2.59376 3.71493 2.93211 3.29802 3.35674C2.8811 3.78137 2.55191 4.28396 2.32922 4.83581C2.10654 5.38766 1.99474 5.97797 2.00019 6.57303C2.00564 7.16809 2.12825 7.75625 2.36101 8.30393Z"
+										stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+										stroke-linejoin="round"></path>
+									<path d="M9.73633 9.73438L13.2508 13.2494" stroke="currentColor"
+										stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+								</svg>Saytdan qidirish</a>
+						</div>
+						<div class="mobile-header__contacts">
+							<a href="tel:1233" class="mobile-short-number">Qisqa raqam: 1233</a>
+							<a href="#contactModal" data-bs-toggle="modal" class="mobile-contact"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+									height="16" viewBox="0 0 16 16" fill="none">
+									<path
+										d="M9.25643 14.4959L9.26337 14.4999C9.87705 14.8906 10.6056 15.0602 11.3288 14.9809C12.052 14.9016 12.7265 14.5781 13.2409 14.0637L13.6881 13.6166C13.8878 13.4166 14 13.1456 14 12.863C14 12.5803 13.8878 12.3093 13.6881 12.1093L11.8039 10.2266C11.6039 10.0268 11.3328 9.91467 11.0502 9.91467C10.7675 9.91467 10.4964 10.0268 10.2965 10.2266C10.1976 10.3256 10.0801 10.4041 9.95083 10.4577C9.82155 10.5113 9.68297 10.5389 9.54302 10.5389C9.40307 10.5389 9.26449 10.5113 9.13521 10.4577C9.00593 10.4041 8.88848 10.3256 8.78958 10.2266L5.77468 7.21147C5.57494 7.01151 5.46275 6.74045 5.46275 6.45784C5.46275 6.17523 5.57494 5.90418 5.77468 5.70422C5.8737 5.60533 5.95226 5.4879 6.00585 5.35864C6.05945 5.22937 6.08704 5.09081 6.08704 4.95088C6.08704 4.81095 6.05945 4.67239 6.00585 4.54312C5.95226 4.41386 5.8737 4.29643 5.77468 4.19754L3.89109 2.31189C3.6911 2.11218 3.42001 2 3.13736 2C2.85472 2 2.58363 2.11218 2.38364 2.31189L1.93643 2.75904C1.4221 3.27342 1.09853 3.94776 1.01912 4.67078C0.939705 5.3938 1.1092 6.12228 1.49962 6.73601L1.50425 6.74295C3.56892 9.79895 6.2005 12.4308 9.25643 14.4959Z"
+										stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+										stroke-linejoin="round"></path>
+								</svg>Kontaktlar</a>
+							<a href="/about/branches/" class="mobile-contact"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+									height="16" viewBox="0 0 16 16" fill="none">
+									<path
+										d="M6.03693 11.4197C4.49954 9.93772 3 8.49223 3 6.15627C3 5.02926 3.43875 3.94437 4.22815 3.09965C4.30373 3.01877 4.38253 2.94009 4.46447 2.86379C5.40215 1.99057 6.67392 1.5 8 1.5C9.32608 1.5 10.5979 1.99057 11.5355 2.86379C12.4732 3.73701 13 4.92135 13 6.15627C13 8.48808 11.5051 9.93053 9.97036 11.4114C9.84139 11.5358 9.71212 11.6606 9.58343 11.7861C9.49407 11.8733 9.40499 11.9609 9.31649 12.049C8.99656 12.3678 8.72749 12.8253 8.50679 13.2805C8.31781 13.6703 8.14742 14.0945 8.00052 14.5C7.85415 14.0954 7.68442 13.6724 7.49618 13.2837C7.27603 12.8291 7.00725 12.3718 6.68767 12.0536C6.49963 11.8666 6.30901 11.6821 6.11857 11.4984M6.03693 11.4197C6.06411 11.4459 6.09137 11.4722 6.11857 11.4984M6.03693 11.4197L6.11857 11.4984"
+										stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+										stroke-linejoin="round"></path>
+									<path
+										d="M8 4.5C7.46957 4.5 6.96086 4.71071 6.58579 5.08579C6.21071 5.46086 6 5.96957 6 6.5C6 7.03043 6.21071 7.53914 6.58579 7.91421C6.96086 8.28929 7.46957 8.5 8 8.5C8.53043 8.5 9.03914 8.28929 9.41421 7.91421C9.78929 7.53914 10 7.03043 10 6.5C10 5.96957 9.78929 5.46086 9.41421 5.08579C9.03914 4.71071 8.53043 4.5 8 4.5Z"
+										stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+										stroke-linejoin="round"></path>
+								</svg>Xizmat ko‘rsatish nuqtalari</a>
+							<a href="/services/currency/" class="mobile-contact"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+									height="16" viewBox="0 0 16 16" fill="none">
+									<path
+										d="M2.55509 8.03803C2.7894 8.27235 3.1693 8.27235 3.40361 8.03803C3.63793 7.80372 3.63793 7.42382 3.40361 7.1895L2.97935 7.61377L2.55509 8.03803ZM1.81935 6.45378L2.24361 6.02951C2.13088 5.91678 1.97792 5.85355 1.81849 5.85378C1.65906 5.85401 1.50628 5.91768 1.39387 6.03073L1.81935 6.45378ZM0.240532 7.19073C0.00689301 7.42572 0.00798636 7.80561 0.242974 8.03925C0.477962 8.27289 0.85786 8.2718 1.0915 8.03681L0.666016 7.61377L0.240532 7.19073ZM13.4436 7.96294C13.2093 7.72863 12.8294 7.72863 12.5951 7.96294C12.3608 8.19726 12.3608 8.57716 12.5951 8.81147L13.0194 8.38721L13.4436 7.96294ZM14.1794 9.5472L13.7551 9.97147C13.9894 10.2058 14.3693 10.2058 14.6036 9.97147L14.1794 9.5472ZM15.7636 8.81147C15.9979 8.57716 15.998 8.19726 15.7636 7.96294C15.5293 7.72863 15.1494 7.72863 14.9151 7.96294L15.3394 8.38721L15.7636 8.81147ZM14.1727 8.00049L13.5727 8.00049L13.5727 8.00307L14.1727 8.00049ZM2.71214 3.76407C2.50424 4.02211 2.54489 4.39983 2.80293 4.60773C3.06097 4.81562 3.43868 4.77498 3.64658 4.51694L3.17936 4.1405L2.71214 3.76407ZM1.82601 8.00045L2.42601 8.00045L2.426 7.99786L1.82601 8.00045ZM13.2866 12.2369C13.4945 11.9788 13.4538 11.6011 13.1958 11.3932C12.9377 11.1853 12.56 11.226 12.3521 11.484L12.8193 11.8604L13.2866 12.2369ZM8.59935 4.66715C8.59935 4.33578 8.33072 4.06715 7.99935 4.06715C7.66798 4.06715 7.39935 4.33578 7.39935 4.66715H7.99935H8.59935ZM7.39935 11.3338C7.39935 11.6652 7.66798 11.9338 7.99935 11.9338C8.33072 11.9338 8.59935 11.6652 8.59935 11.3338H7.99935H7.39935ZM7.01605 7.81319L6.90379 8.4026L6.90379 8.4026L7.01605 7.81319ZM8.98265 8.18778L9.09491 7.59838L9.09491 7.59838L8.98265 8.18778ZM6.59935 9.5243C6.59935 9.19293 6.33072 8.9243 5.99935 8.9243C5.66798 8.9243 5.39935 9.19293 5.39935 9.5243H5.99935H6.59935ZM9.39935 6.47668C9.39935 6.80805 9.66798 7.07668 9.99935 7.07668C10.3307 7.07668 10.5993 6.80805 10.5993 6.47668H9.99935H9.39935ZM2.97935 7.61377L3.40361 7.1895L2.24361 6.02951L1.81935 6.45378L1.39509 6.87804L2.55509 8.03803L2.97935 7.61377ZM1.81935 6.45378L1.39387 6.03073L0.240532 7.19073L0.666016 7.61377L1.0915 8.03681L2.24483 6.87682L1.81935 6.45378ZM13.0194 8.38721L12.5951 8.81147L13.7551 9.97147L14.1794 9.5472L14.6036 9.12294L13.4436 7.96294L13.0194 8.38721ZM14.1794 9.5472L14.6036 9.97147L15.7636 8.81147L15.3394 8.38721L14.9151 7.96294L13.7551 9.12293L14.1794 9.5472ZM14.1794 9.5472L14.7794 9.54461L14.7727 7.9979L14.1727 8.00049L13.5727 8.00307L13.5794 9.54979L14.1794 9.5472ZM14.1727 8.00049H14.7727C14.7727 4.25536 11.737 1.22715 7.99936 1.22715V1.82715V2.42715C11.0751 2.42715 13.5727 4.91895 13.5727 8.00049H14.1727ZM7.99936 1.82715V1.22715C5.86237 1.22715 3.95374 2.22302 2.71214 3.76407L3.17936 4.1405L3.64658 4.51694C4.67165 3.24465 6.24303 2.42715 7.99936 2.42715V1.82715ZM1.81935 6.45378L1.21936 6.45636L1.22601 8.00303L1.82601 8.00045L2.426 7.99786L2.41935 6.45119L1.81935 6.45378ZM1.82601 8.00045H1.22601C1.22601 11.7456 4.26173 14.7738 7.99934 14.7738V14.1738V13.5738C4.92363 13.5738 2.42601 11.082 2.42601 8.00045H1.82601ZM7.99934 14.1738V14.7738C10.1363 14.7738 12.045 13.7779 13.2866 12.2369L12.8193 11.8604L12.3521 11.484C11.3271 12.7563 9.75568 13.5738 7.99934 13.5738V14.1738ZM7.99935 4.66715H7.39935V5.33382H7.99935H8.59935V4.66715H7.99935ZM7.99935 10.6672H7.39935V11.3338H7.99935H8.59935V10.6672H7.99935ZM7.01605 7.81319L6.90379 8.4026L8.87038 8.77719L8.98265 8.18778L9.09491 7.59838L7.12832 7.22379L7.01605 7.81319ZM7.14221 10.6672V10.0672C6.84239 10.0672 6.59935 9.82411 6.59935 9.5243H5.99935H5.39935C5.39935 10.4869 6.17965 11.2672 7.14221 11.2672V10.6672ZM9.99935 9.41642H9.39935C9.39935 9.77581 9.10801 10.0672 8.74862 10.0672V10.6672V11.2672C9.77075 11.2672 10.5993 10.4386 10.5993 9.41642H9.99935ZM8.98265 8.18778L8.87038 8.77719C9.1773 8.83565 9.39935 9.10399 9.39935 9.41642H9.99935H10.5993C10.5993 8.52783 9.96782 7.76465 9.09491 7.59838L8.98265 8.18778ZM5.99935 6.58455H5.39935C5.39935 7.47315 6.03088 8.23633 6.90379 8.4026L7.01605 7.81319L7.12832 7.22379C6.8214 7.16533 6.59935 6.89699 6.59935 6.58455H5.99935ZM7.25008 5.33382V4.73382C6.22795 4.73382 5.39935 5.56242 5.39935 6.58455H5.99935H6.59935C6.59935 6.22516 6.89069 5.93382 7.25008 5.93382V5.33382ZM9.99935 6.47668H10.5993C10.5993 5.51413 9.81905 4.73382 8.85649 4.73382V5.33382V5.93382C9.1563 5.93382 9.39935 6.17687 9.39935 6.47668H9.99935ZM8.74862 10.6672V10.0672H7.99935V10.6672V11.2672H8.74862V10.6672ZM7.99935 10.6672V10.0672H7.14221V10.6672V11.2672H7.99935V10.6672ZM8.85649 5.33382V4.73382H7.99935V5.33382V5.93382H8.85649V5.33382ZM7.99935 5.33382V4.73382H7.25008V5.33382V5.93382H7.99935V5.33382Z"
+										fill="currentColor"></path>
+								</svg>Valyuta kursi</a>
+														<a href="/blog/" class="mobile-contact"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+									height="16" viewBox="0 0 16 16" fill="none">
+									<path
+										d="M7.99935 3.66734C7.99935 3.66734 6.31577 2.47258 3.35722 2.51476C2.37765 2.52873 1.66602 3.38645 1.66602 4.36611V10.646C1.66602 11.8798 2.78028 12.7998 4.01261 12.859C6.56312 12.9814 7.99935 14.0007 7.99935 14.0007M7.99935 3.66734V14.0007M7.99935 3.66734C7.99935 3.66734 9.68292 2.47258 12.6415 2.51477C13.621 2.52873 14.3327 3.38645 14.3327 4.36612V10.646C14.3327 11.8798 13.2184 12.7998 11.9861 12.859C9.43558 12.9814 7.99935 14.0007 7.99935 14.0007M5.66602 6.00067H3.99935M4.99935 8.00067H3.99935"
+										stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+										stroke-linejoin="round"></path>
+								</svg>Blog</a>
+							<a href="/private/" class="mobile-contact">
+							<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<g clip-path="url(#clip0_4_12715)">
+								<path fill-rule="evenodd" clip-rule="evenodd" d="M1 7.94829C1 4.11344 4.10079 1 7.93564 1V3.50594C5.49298 3.50594 3.50594 5.49298 3.50594 7.94829C3.50594 10.4036 5.49298 12.3906 7.94829 12.3906C10.3783 12.3906 12.3906 10.4163 12.3906 7.93564H14.8966C14.8966 11.7831 11.7831 14.8966 7.94829 14.8966C4.11344 14.8966 1 11.7831 1 7.94829Z" fill="#595959"/>
+								<path d="M4.88574 7.94824C4.88574 6.2523 6.26528 4.86011 7.97387 4.86011C9.66981 4.86011 11.062 6.23964 11.062 7.94824C11.062 9.64418 9.68247 11.0237 7.97387 11.0237C6.26528 11.0237 4.88574 9.64418 4.88574 7.94824Z" fill="#595959"/>
+								<path d="M10.1006 4.0502C10.1006 3.07567 10.8853 2.27832 11.8725 2.27832C12.847 2.27832 13.6443 3.06301 13.6443 4.0502C13.6443 5.02473 12.8597 5.82208 11.8725 5.82208C10.8979 5.80942 10.1006 5.02473 10.1006 4.0502Z" fill="#595959"/>
+								</g>
+								<defs>
+								<clipPath id="clip0_4_12715">
+								<rect width="14" height="14" fill="white" transform="translate(1 1)"/>
+								</clipPath>
+								</defs>
+							</svg>							Private banking</a>
+							<a href="/about/esg/" class="mobile-contact">
+								<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M6 0.5H10.5C10.7788 0.5 11.0051 0.59349 11.2061 0.793945C11.4065 0.994037 11.5003 1.22004 11.5 1.49902V6C11.5 7.54519 10.9691 8.83557 9.90234 9.90234C8.83558 10.9691 7.54519 11.5 6 11.5C5.35314 11.5 4.75079 11.3989 4.18945 11.2002C3.62108 10.9989 3.1021 10.7158 2.63184 10.3496L2.28418 10.0781L0.94043 11.4219C0.910669 11.4516 0.881976 11.4685 0.854492 11.4795C0.820121 11.4932 0.786485 11.5 0.75 11.5C0.6637 11.5 0.615363 11.4759 0.570312 11.4307C0.524557 11.3847 0.500418 11.3356 0.5 11.25C0.5 11.2142 0.506565 11.1803 0.520508 11.1455C0.531687 11.1178 0.549729 11.0891 0.580078 11.0586L0.579102 11.0576L1.60938 10.0283L1.92285 9.71582L1.65039 9.36719C1.28395 8.89765 1.00047 8.37955 0.799805 7.81152C0.601543 7.25015 0.500499 6.64745 0.5 6C0.5 4.45481 1.03089 3.16442 2.09766 2.09766C3.16442 1.03089 4.45481 0.5 6 0.5ZM7.04395 2.15527C6.86574 2.17079 6.70565 2.23935 6.57129 2.3457L6.55859 2.35547L6.54785 2.36523L3.11816 5.43848C3.00504 5.53903 2.90425 5.67538 2.8584 5.84961C2.81234 6.02495 2.83377 6.19423 2.88672 6.33984C3.00136 6.65476 3.25508 6.85208 3.57422 6.90527L3.59082 6.9082L3.60742 6.91016L5.43457 7.08789L4.32129 8.61133L4.30762 8.62988L4.2959 8.64941C4.24321 8.73732 4.19803 8.84231 4.17871 8.96094L4.16895 9.08398L4.17383 9.16406C4.19507 9.3469 4.28663 9.49264 4.38867 9.5957C4.53024 9.73859 4.71774 9.81984 4.92578 9.81836C5.12324 9.81693 5.29482 9.74317 5.43066 9.63477L5.44141 9.62598L5.45117 9.61719L8.90137 6.54199C9.0143 6.44148 9.11437 6.30582 9.16016 6.13184C9.19476 6.00026 9.19208 5.87213 9.16602 5.75488L9.13281 5.6416L9.08301 5.5293C8.95331 5.2795 8.72375 5.12176 8.44434 5.0752L8.42773 5.07227L8.41113 5.07129L6.57715 4.89258L7.68066 3.36816L7.69238 3.35059L7.7041 3.33203C7.76817 3.22517 7.82126 3.09802 7.83789 2.9541C7.86328 2.73341 7.77517 2.55362 7.66309 2.42578L7.66504 2.4248C7.51849 2.24187 7.29741 2.13331 7.04395 2.15527Z" fill="currentColor" stroke="currentColor"></path>
+								</svg>ESG</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="mobile-header__footer">
+				<div class="mobile-login">
+					<a href="https://my.ipotekabank.uz/#" target="_blank" rel="nofollow" class="button button--secondary"><svg width="20" height="20" viewBox="0 0 24 24"
+							fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path
+								d="M9.79817 22.3347C9.23468 22.3065 8.70509 22.0568 8.32552 21.6393C7.95075 21.2272 7.7526 20.6851 7.77213 20.1289V16.0729C7.77213 15.6127 8.14523 15.2396 8.60547 15.2396C9.06552 15.2397 9.4388 15.6128 9.4388 16.0729V20.1445C9.4388 20.1569 9.43806 20.1699 9.4375 20.1823C9.43194 20.3057 9.47548 20.4268 9.55859 20.5183C9.6382 20.6057 9.74837 20.6595 9.86588 20.6693H20.9206C21.0379 20.6595 21.1484 20.6057 21.2279 20.5183C21.3106 20.4271 21.3532 20.3067 21.3476 20.1836V3.8164C21.3531 3.69323 21.3095 3.57304 21.2266 3.48177C21.1471 3.39441 21.0379 3.34063 20.9206 3.33073H9.86588C9.74835 3.34052 9.6382 3.39423 9.5586 3.48177C9.47568 3.57301 9.43208 3.69325 9.4375 3.8164C9.43806 3.8288 9.4388 3.84175 9.4388 3.85416V7.92708C9.4388 8.38719 9.06552 8.7602 8.60547 8.76041C8.14523 8.76041 7.77213 8.38732 7.77213 7.92708V3.87109C7.75255 3.31495 7.95082 2.77285 8.32552 2.36068C8.70509 1.94326 9.23468 1.69215 9.79817 1.66406L20.9896 1.66406C21.5527 1.69265 22.0818 1.94341 22.461 2.36068C22.8354 2.77283 23.0339 3.31512 23.0143 3.87109V20.1289C23.034 20.6848 22.8355 21.2272 22.461 21.6393C22.0815 22.0568 21.5518 22.3065 20.9883 22.3347C20.9746 22.3353 20.9604 22.336 20.9466 22.336H9.83984C9.82604 22.336 9.81196 22.3353 9.79817 22.3347ZM13.2669 15.9792C12.9415 16.3047 12.414 16.3045 12.0885 15.9792C11.7632 15.6537 11.7631 15.1261 12.0885 14.8008L14.0599 12.8294H1.81771C1.35747 12.8294 0.984374 12.4563 0.984375 11.9961C0.984426 11.5359 1.35751 11.1628 1.81771 11.1628H14.0599L12.0885 9.1914C11.7632 8.86596 11.7631 8.33843 12.0885 8.01301C12.4139 7.68761 12.9415 7.68768 13.2669 8.01301L16.6615 11.4075C16.9863 11.733 16.9867 12.2607 16.6615 12.5859L13.2669 15.9792Z"
+								fill="currentColor"></path>
+						</svg>
+						<span>Kirish</span></a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	</header>
+	
+
+<div class="modal contact-modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-body">
+				<div class="contact-block__close" type="button" data-bs-dismiss="modal">
+					<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+						<path d="M4.04883 4.04639L19.9587 19.9563" stroke="#8C8C8C" stroke-width="1.6" stroke-linecap="round"/>
+						<path d="M4.04102 19.9565L19.9509 4.04664" stroke="#8C8C8C" stroke-width="1.6" stroke-linecap="round"/>
+					</svg>
+				</div>
+				<div class="contact-block">
+					<div class="contact-block__title">Kontaktlar <br>Ipoteka bank OTP Group</div>
+					<div class="contact-block__dl">
+						<div class="contact-dl">
+							<div class="contact-dt">Qisqa raqam</div>
+							<div class="contact-dd">
+								<a href="tel:1233">1233</a>
+							</div>
+						</div>
+						<div class="contact-dl">
+							<div class="contact-dt">Jismoniy shaxslar uchun</div>
+							<div class="contact-dd">
+								<a href="tel:+998781501122">+998 (78) 150-11-22</a>
+							</div>
+						</div>
+						<div class="contact-dl">
+							<div class="contact-dt">Kichik va o‘rta biznes uchun</div>
+							<div class="contact-dd">
+								<a href="tel:+998781502122">+998 (78) 150-21-22</a>
+							</div>
+						</div>
+						<div class="contact-dl">
+							<div class="contact-dt">Private</div>
+							<div class="contact-dd">
+								<a class="mega-menu-nav__link" href="tel:+998781501888">+998 (78) 150-18-88</a>
+							</div>
+						</div>
+					</div>
+					<div class="contact-block__btn-list">
+						<a href="/contacts/" class="button button--secondary">
+							Barcha kontaktlar							<svg
+								xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+								viewBox="0 0 24 24" fill="none">
+								<path d="M17 7L7 17M17 7V14.5M17 7H9.5" stroke="#242424" stroke-width="1.2"
+									stroke-linecap="round" stroke-linejoin="round" />
+							</svg>
+						</a>
+						<a href="/about/branches/" class="button button--secondary">
+							Filiallar							<svg
+								xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+								viewBox="0 0 24 24" fill="none">
+								<path d="M17 7L7 17M17 7V14.5M17 7H9.5" stroke="#242424" stroke-width="1.2"
+									stroke-linecap="round" stroke-linejoin="round" />
+							</svg>
+						</a>
+						<a href="/contacts/requisites/" class="button button--secondary">
+							Bank rekvizitlari							<svg
+								xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+								viewBox="0 0 24 24" fill="none">
+								<path d="M17 7L7 17M17 7V14.5M17 7H9.5" stroke="#242424" stroke-width="1.2"
+									stroke-linecap="round" stroke-linejoin="round" />
+							</svg>
+						</a>
+						<a href="/about/citizens-appeals/" class="button button--secondary">
+							Fuqarolar murojaati							<svg
+								xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+								viewBox="0 0 24 24" fill="none">
+								<path d="M17 7L7 17M17 7V14.5M17 7H9.5" stroke="#242424" stroke-width="1.2"
+									stroke-linecap="round" stroke-linejoin="round" />
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="button button--secondary" data-bs-dismiss="modal">Yopish</button>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+	
+							
+	<main>
+		<div class="container">
+
+						 
+	<div class="currency-page page-main-section">
+        <section class="currency-hero-section section">
+				<div class="currency-hero">
+					<h1 class="section__title currency-hero__title">
+						Valyuta kurslari					</h1>
+					<p class="lead-normal currency-hero__subtitle">
+						Valyuta kurslari :
+						<time datetime="2026-12-03T16:15:00+05:00">16:15, 3.12.2026</time>
+					</p>
+				</div>
+				<p style="text-align: center; max-width: 800px; margin: 1rem auto 0">
+					Valyuta kurslari kun davomida o‘zgarishi mumkin. Aniq kurs operatsiya amalga oshirilgan paytda qo‘llaniladi.				</p>
+        </section>
+		
+        <section class="currency-table-section section">
+                <div class="currency-table-tab">
+                    <div class="currency-table-tab__nav">
+						<ul class="tab-nav" id="tab-nav" role="tablist">  
+							<li class="tab-item" role="presentation">
+								<button data-filter="all" data-bs-toggle="tab" data-bs-target="#all" aria-selected="true" aria-controls="all" role="tab" class="active tab-button">Filialda</button>
+							</li> 
+							<li class="tab-item" role="presentation">
+								<button data-filter="atms" data-bs-toggle="tab" data-bs-target="#atms" aria-selected="false" aria-controls="atms" role="tab" class="tab-button" tabindex="-1">Bankomatda</button>
+							</li> 
+							<li class="tab-item" role="presentation">
+								<button data-filter="mobileApp" data-bs-toggle="tab" data-bs-target="#mobileApp" aria-selected="false" aria-controls="mobileApp" role="tab" class="tab-button" tabindex="-1">Ilovada</button>
+							</li>  
+						</ul>
+                    </div>
+					<div class="currency-table-tab__content" >
+						<div class="currency-wrapper" >
+							<div class="tab-content" id="tab-content">
+								<div class="tab-pane fade active show" id="all" role="tabpanel" aria-labelledby="all-tab" tabindex="0" >
+									<div class="currency-table-wrapper" >
+										<table class="currency-table" >
+											<thead class="currency-table-head" >
+												<tr>
+													<th class="currency-table-th">Valyuta</th>
+													<th class="currency-table-th currency-sale">Xarid</th>
+													<th class="currency-table-th currency-sale">Sotish</th>
+													<th class="currency-table-th currency-sale">MB kursi</th>
+												</tr>
+											</thead>
+											<tbody class="currency-table-body" >
+																																						<tr>
+														<td  class="currency-table-td">
+																														<div class="currency-badge" > 
+																<img src="images/USD.png" alt="" > 
+																<span >AQSH Dollari</span> 
+																<span >USD</span> 
+															</div>
+														</td>
+														<td class="currency-table-td currency-sale">
+															11 990														</td>
+														<td class="currency-table-td currency-sale">
+															12 070														</td>
+														<td class="currency-table-td currency-sale">
+															12045.97														</td>
+													</tr>
+																																						<tr>
+														<td  class="currency-table-td">
+																														<div class="currency-badge" > 
+																<img src="images/EUR.png" alt="" > 
+																<span >Yevro</span> 
+																<span >EUR</span> 
+															</div>
+														</td>
+														<td class="currency-table-td currency-sale">
+															12 450														</td>
+														<td class="currency-table-td currency-sale">
+															13 500														</td>
+														<td class="currency-table-td currency-sale">
+															13092.76														</td>
+													</tr>
+																																						<tr>
+														<td  class="currency-table-td">
+																														<div class="currency-badge" > 
+																<img src="images/GBP.png" alt="" > 
+																<span >Angliya funt sterlingi</span> 
+																<span >GBP</span> 
+															</div>
+														</td>
+														<td class="currency-table-td currency-sale">
+															13 450														</td>
+														<td class="currency-table-td currency-sale">
+															16 800														</td>
+														<td class="currency-table-td currency-sale">
+															15695.9														</td>
+													</tr>
+																																						<tr>
+														<td  class="currency-table-td">
+																														<div class="currency-badge" > 
+																<img src="images/JPY.png" alt="" > 
+																<span >Yaponiya iyenasi</span> 
+																<span >JPY</span> 
+															</div>
+														</td>
+														<td class="currency-table-td currency-sale">
+															64														</td>
+														<td class="currency-table-td currency-sale">
+															80														</td>
+														<td class="currency-table-td currency-sale">
+															74.62														</td>
+													</tr>
+																																						<tr>
+														<td  class="currency-table-td">
+																														<div class="currency-badge" > 
+																<img src="images/CHF.png" alt="" > 
+																<span >Shveytsariya franki</span> 
+																<span >CHF</span> 
+															</div>
+														</td>
+														<td class="currency-table-td currency-sale">
+															12 150														</td>
+														<td class="currency-table-td currency-sale">
+															15 200														</td>
+														<td class="currency-table-td currency-sale">
+															14193.44														</td>
+													</tr>
+												
+											</tbody>
+										</table>
+									</div>
+								</div>
+								<div class="tab-pane fade" id="atms" role="tabpanel" aria-labelledby="all-tab" tabindex="0" data-nosnippet>
+									<div class="currency-table-wrapper" >
+										<table class="currency-table" >
+											<thead class="currency-table-head" >
+												<tr>
+													<th class="currency-table-th">Valyuta</th>
+													<th class="currency-table-th currency-sale">Xarid</th>
+													<th class="currency-table-th currency-sale">Sotish</th>
+												</tr>
+											</thead>
+											<tbody class="currency-table-body" >
+																																																																<tr>
+														<td  class="currency-table-td">
+															<div class="currency-badge" > 
+																<img src="images/USD.png" alt="" > 
+																<span >AQSH Dollari</span> 
+																<span >USD</span> 
+															</div>
+														</td>
+														<td class="currency-table-td currency-sale">
+															11 500														</td>
+														<td class="currency-table-td currency-sale">
+															12 060														</td>
+													</tr>
+																																																																																										
+											</tbody>
+										</table>
+									</div>
+								</div>
+								<div class="tab-pane fade" id="mobileApp" role="tabpanel" aria-labelledby="all-tab" tabindex="0" data-nosnippet>
+									<div class="currency-table-wrapper" >
+										<table class="currency-table" >
+											<thead class="currency-table-head" >
+												<tr>
+													<th class="currency-table-th">Valyuta</th>
+													<th class="currency-table-th currency-sale">Xarid</th>
+													<th class="currency-table-th currency-sale">Sotish</th>
+												</tr>
+											</thead>
+											<tbody class="currency-table-body" >
+																																						<tr>
+														<td  class="currency-table-td">
+																														<div class="currency-badge" > 
+																<img src="images/USD.png" alt="" > 
+																<span >AQSH Dollari</span> 
+																<span >USD</span> 
+															</div>
+														</td>
+														<td class="currency-table-td currency-sale">
+															12 035														</td>
+														<td class="currency-table-td currency-sale">
+															12 055														</td>
+													</tr>
+																																						<tr>
+														<td  class="currency-table-td">
+																														<div class="currency-badge" > 
+																<img src="images/EUR.png" alt="" > 
+																<span >Yevro</span> 
+																<span >EUR</span> 
+															</div>
+														</td>
+														<td class="currency-table-td currency-sale">
+															12 880														</td>
+														<td class="currency-table-td currency-sale">
+															13 140														</td>
+													</tr>
+																																																			
+											</tbody>
+										</table>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+                </div>
+        </section>
+		
+		
+		
+		
+	<div id="curr" style="display: none !important;">
+					<div id="USD" data-buy="11990" data-sell="12070"></div>
+					<div id="EUR" data-buy="12450" data-sell="13500"></div>
+					<div id="GBP" data-buy="13450" data-sell="16800"></div>
+					<div id="JPY" data-buy="64" data-sell="80"></div>
+					<div id="CHF" data-buy="12150" data-sell="15200"></div>
+			</div>	
+	
+		
+	<div id="currAtm" style="display: none !important;" data-nosnippet>
+					<div id="USD" data-buy="11500" data-sell="12060"></div>
+					<div id="EUR" data-buy="12650" data-sell="-"></div>
+			</div>	
+	
+		
+		
+		
+	<div id="currIm" style="display: none !important;" data-nosnippet>
+					<div id="USD" data-buy="12035" data-sell="12055"></div>
+					<div id="EUR" data-buy="12880" data-sell="13140"></div>
+			</div>	
+	
+		
+        <section class="currency-converter-section section">
+                <div class="section__title">Valyuta konvertori</div>
+					<div class="currency-wrapper" > 
+						<div class="currency-converter" > 
+							<div class="source-currency currency-field" > 
+								<div class="currency-input-field" > 
+									<input type="text" placeholder="Menda bor" id="sourceCurrencyInput" data-name="[[MONEY]]" > 
+									<div class="currrency-input-addon" > 
+										<img src="images/uzb-input.png" alt="" > 
+										UZS
+									</div> 
+								</div> 
+							</div> 	
+							<button class="currency-field__swap button" data-astro-cid-qdqfbkd6="true"> 
+								<svg xmlns="http://www.w3.org/2000/svg" width="22" height="14" viewBox="0 0 22 14" fill="none" > <path d="M3.92383 7.48627C3.65542 7.75461 3.22063 7.75449 2.95215 7.48627L0.202149 4.73627C0.136332 4.67045 0.0862834 4.59456 0.0527351 4.51361C0.0191203 4.43255 7.73191e-07 4.34315 7.81341e-07 4.24994C4.84211e-05 4.07405 0.0679545 3.8978 0.202149 3.76361L2.95215 1.01361C3.22059 0.745631 3.65546 0.745518 3.92383 1.01361C4.19231 1.28209 4.19231 1.71778 3.92383 1.98627L2.34766 3.56244L12.375 3.56244C12.7546 3.56244 13.0624 3.87033 13.0625 4.24994C13.0625 4.62963 12.7547 4.93744 12.375 4.93744L2.34766 4.93744L3.92383 6.51361C4.19231 6.78209 4.19231 7.21778 3.92383 7.48627ZM19.0488 12.9863C18.7804 13.2546 18.3456 13.2545 18.0771 12.9863C17.8087 12.7178 17.8087 12.2821 18.0771 12.0136L19.6533 10.4374L9.625 10.4374C9.24545 10.4373 8.9375 10.1295 8.9375 9.74994C8.9376 9.37043 9.24551 9.06261 9.625 9.06244L19.6533 9.06244L18.0771 7.48627C17.8087 7.21778 17.8087 6.7821 18.0771 6.51361C18.3456 6.24563 18.7805 6.24552 19.0488 6.51361L21.7988 9.26361C21.8647 9.32953 21.9147 9.40616 21.9482 9.48724C21.9818 9.56818 22 9.65689 22 9.74994C22 9.84316 21.9819 9.93255 21.9482 10.0136C21.9147 10.0946 21.8647 10.1704 21.7988 10.2363L19.0488 12.9863Z" fill="#858FA3" ></path> </svg>  
+							</button> 
+							<div class="target-currency currency-field" > 
+								<div class="currency-input-field" > 
+									<input type="text" readonly="" placeholder="Men olaman" id="targetCurrencyInput" data-name="[[MONEY_FLOAT]]"  > 
+									<div id="currencySelect" class="currrency-input-addon dropdown-toggle" data-currency="USD" data-astro-cid-qdqfbkd6="true" data-bs-toggle="dropdown" aria-expanded="false" currency="USD"> 
+										<span id="currencySelectContent" > 
+										<img src="images/USD.png" alt="" >USD</span> 
+										<svg xmlns="http://www.w3.org/2000/svg" width="16" height="10" viewBox="0 0 16 10" fill="none" > <path d="M14.6691 0.969788C14.962 0.677016 15.4368 0.676917 15.7296 0.969788C16.0224 1.26265 16.0223 1.73747 15.7296 2.03033L8.87024 8.88971H8.86926C8.63876 9.12032 8.32619 9.25001 8.00012 9.25006C7.67398 9.25006 7.36056 9.12038 7.13 8.88971L0.27063 2.03033C-0.022277 1.73745 -0.0222496 1.26269 0.27063 0.969788C0.563519 0.676995 1.03831 0.676946 1.33118 0.969788L8.00012 7.63776L14.6691 0.969788Z" fill="#2A2B2E" ></path> </svg> 
+										<ul class="dropdown-menu" id="currencySelectMenu" data-astro-cid-qdqfbkd6="true" style="">  
+																																																	<li>
+														<div data-currency="USD" class="currency-dropdown-menu__item dropdown-item" data-astro-cid-qdqfbkd6="true" href="#!"> 
+															<img src="images/USD.png" alt="" >
+															USD														</div>
+													</li>
+																																																													<li>
+														<div data-currency="EUR" class="currency-dropdown-menu__item dropdown-item" data-astro-cid-qdqfbkd6="true" href="#!"> 
+															<img src="images/EUR.png" alt="" >
+															EUR														</div>
+													</li>
+																																																													<li>
+														<div data-currency="GBP" class="currency-dropdown-menu__item dropdown-item" data-astro-cid-qdqfbkd6="true" href="#!"> 
+															<img src="images/GBP.png" alt="" >
+															GBP														</div>
+													</li>
+																																																													<li>
+														<div data-currency="JPY" class="currency-dropdown-menu__item dropdown-item" data-astro-cid-qdqfbkd6="true" href="#!"> 
+															<img src="images/JPY.png" alt="" >
+															JPY														</div>
+													</li>
+																																																													<li>
+														<div data-currency="CHF" class="currency-dropdown-menu__item dropdown-item" data-astro-cid-qdqfbkd6="true" href="#!"> 
+															<img src="images/CHF.png" alt="" >
+															CHF														</div>
+													</li>
+																																	</ul> 
+									</div> 
+								</div> 
+								<div class="currency-field__label" ></div> 
+							</div> 
+						</div> 
+					</div>
+
+
+                <div class="currency-actions" > 
+					<a href="/about/branches/" class="button button--secondary"> Filial topish </a> 
+					<a href="https://onelink.to/newipotekamobileqr" target="_blank" rel="nofollow" class="button button--primary">  Ilovada xarid qilish </a> 
+				</div>
+        </section>
+	</div>
+		
+		
+
+
+
+
+
+
+
+
+
+<style>
+	 .currency-input-field .currrency-input-addon {
+		width: 6rem;
+		justify-content: end;
+	 }
+</style><style>
+    .currency-hero-section .currency-hero {
+        text-align: center;
+    }
+
+    .currency-hero-section .currency-hero .currency-hero__title {
+        margin-bottom: var(--space-2x);
+    }
+
+    .currency-hero-section .currency-hero .currency-hero__subtitle {
+        color: var(--on-surface-variant);
+    }
+
+    .currency-table-section .currency-table-tab .currency-table-tab__nav {
+        display: flex;
+        justify-content: center;
+        margin-bottom: var(--space-2x);
+    }
+
+    .currency-actions {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-2x);
+        padding: var(--space-3x) 0;
+    }
+
+    .currency-table-section
+        .currency-table-tab
+        .currency-table-tab__nav
+        .tab-nav {
+        background-color: var(--container-high);
+    }
+
+    .currency-table-section .currency-table-tab .currency-table-tab__content {
+        display: flex;
+        justify-content: center;
+    }
+
+    .currency-wrapper {
+        width: 100%;
+        max-width: var(--dimension-256);
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .currency-converter {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .currency-input-field {
+        display: inline-flex;
+        padding: var(--space-2x);
+        background-color: var(--container-high);
+        border-radius: var(--radius-16);
+        gap: var(--space-2x);
+        align-items: center;
+    }
+
+    .currency-field {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        width: 100%;
+        gap: var(--space-half);
+    }
+
+    .currency-field .currency-field__label {
+        text-align: right;
+        color: var(--on-surface-variant);
+    }
+
+    .currency-input-field input {
+        flex-grow: 1;
+    }
+
+    .currency-field__changer,
+    .currency-input-field {
+        height: var(--dimension-16);
+    }
+
+    .currency-input-field .currrency-input-addon {
+        display: flex;
+        align-items: center;
+        gap: var(--space-base);
+    }
+
+    .currency-input-field input:focus {
+        outline: none;
+    }
+
+    .currency-input-field .currrency-input-addon {
+        cursor: pointer;
+    }
+
+    @media (min-width: 768px) {
+        .currency-converter {
+            align-items: flex-start;
+            flex-direction: row;
+        }
+
+        .currency-field {
+            width: unset;
+        }
+
+        .currency-actions {
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+</style>
+<style>
+    .currency-table-wrapper {
+        width: 100%;
+        background-color: var(--container-high);
+        padding: var(--space-2x);
+        border-radius: var(--radius-16);
+    }
+
+    .currency-table {
+        width: 100%;
+		background: unset;
+    }
+
+    .currency-table .currency-table-th,
+    .currency-table .currency-table-td {
+        padding: var(--space-base);
+        text-align: left;
+		border: unset;
+		background: unset;
+    }
+
+    .currency-table .currency-table-th {
+        color: var(--on-surface-variant);
+        --font-size: var(--small-font-size);
+        --line-height: var(--small-line-height);
+        --font-weight: var(--small-font-weight);
+        --font-family: var(--small-font-family);
+        font-family: var(--font-family);
+        font-weight: var(--font-weight);
+        font-size: var(--font-size);
+        line-height: var(--line-height);
+    }
+
+    .currency-table .currency-table-td {
+        --font-size: var(--small-font-size);
+        --line-height: var(--small-line-height);
+        --font-weight: var(--small-highlighted-font-weight);
+        --font-family: var(--small-font-family);
+        font-family: var(--font-family);
+        font-weight: var(--font-weight);
+        font-size: var(--font-size);
+        line-height: var(--line-height);
+    }
+
+    .currency-table .currency-sale {
+        text-align: right;
+    }
+
+    .currency-table .currency-badge {
+        display: flex;
+        align-items: center;
+        gap: var(--space-base);
+    }
+	    .currency-table .currency-badge *{
+			color: inherit;
+		}
+
+    .currency-table .currency-badge img {
+        width: var(--dimension-5);
+    }
+
+    .currency-table .currency-badge span:first-of-type {
+        display: none;
+    }
+
+    @media (min-width: 578px) {
+        .currency-table .currency-badge span:first-of-type {
+            display: unset;
+        }
+
+        .currency-table .currency-badge span:nth-of-type(2) {
+            display: none;
+        }
+
+        .currency-table .currency-badge img {
+            width: none;
+        }
+
+        .currency-table .currency-table-th {
+            --font-size: var(--body-font-size);
+            --line-height: var(--body-line-height);
+            --font-weight: var(--body-font-weight);
+            --font-family: var(--body-font-family);
+            font-family: var(--font-family);
+            font-weight: var(--font-weight);
+            font-size: var(--font-size);
+            line-height: var(--line-height);
+        }
+
+        .currency-table .currency-table-td {
+            --font-size: var(--lead-font-size);
+            --line-height: var(--lead-line-height);
+            --font-weight: var(--lead-highlighted-font-weight);
+            --font-family: var(--lead-font-family);
+            font-family: var(--font-family);
+            font-weight: var(--font-weight);
+            font-size: var(--font-size);
+            line-height: var(--line-height);
+        }
+
+        .currency-table .currency-table-th,
+        .currency-table .currency-table-td {
+            padding: 0.75rem var(--space-2x);
+            text-align: left;
+        }
+
+        .currency-table .currency-sale {
+            text-align: left;
+        }
+    }
+</style>
+
+
+	<section class="accordion-section ">
+	  <div class="container">
+		<div class="deposit-faq">
+							<h2 class="headline-1 deposit-faq__title">Tez-tez beriladigan savollar (FAQ)</h2>
+									<div class="accordion" id="deposit-faq">
+																					  						<div class="accordion-item">
+							<div class="accordion-header">
+								<button data-bs-toggle="collapse" data-bs-target="#faq-item-1" aria-expanded="true" aria-controls="faq-item-1" data-bs-parent="#deposit-faq" class=" accordion-button hero-subtitle">Amaldagi valyuta kurslarini qayerdan bilsa bo‘ladi?</button>
+							</div>
+							<div id="faq-item-1" data-bs-parent="#deposit-faq" class="show collapse">
+								<div class="accordion-body">
+																			Ipoteka bank’ning amaldagi valyuta kurslari — <a href = "https://www.ipotekabank.uz/services/currency/usd-uzs/">dollar (USD)</a>, <a href = "https://www.ipotekabank.uz/services/currency/eur-uzs/">yevro (EUR)</a>, shuningdek, Angliya funt sterlingi (GBP), Yaponiya iyenasi (JPY) va Shveytsariya franki (CHF) kurslari — bank saytining “Valyuta kurslari” sahifasida, “Ipoteka Mobile” ilovasida hamda bank bo‘limlaridagi axborot tablolarida mavjud. Tanlangan kanal (bo‘lim/bankomat/ilova) bo‘yicha kurslar va shartlarni tekshirish uchun ilovadan foydalanish qulay.																	</div>
+							</div>
+						</div>
+																											  						<div class="accordion-item">
+							<div class="accordion-header">
+								<button data-bs-toggle="collapse" data-bs-target="#faq-item-2" aria-expanded="false" aria-controls="faq-item-2" data-bs-parent="#deposit-faq" class="collapsed accordion-button hero-subtitle">Nega saytdagi kurs ayirboshlash/konvertatsiya vaqtidagi kursdan farq qilishi mumkin?</button>
+							</div>
+							<div id="faq-item-2" data-bs-parent="#deposit-faq" class=" collapse">
+								<div class="accordion-body">
+																			Saytdagi kurs axborot uchun berilgan bo‘lib, yangilanishi kechikish bilan aks etishi mumkin. Bundan tashqari, kurslar kanallar (bo‘lim, bankomat, ilova) bo‘yicha farqlanishi mumkin. Ayirboshlash/konvertatsiya vaqtida amaliyot bajarilayotgan paytdagi tanlangan kanalning haqiqiy kursi qo‘llaniladi.																	</div>
+							</div>
+						</div>
+																											  						<div class="accordion-item">
+							<div class="accordion-header">
+								<button data-bs-toggle="collapse" data-bs-target="#faq-item-3" aria-expanded="false" aria-controls="faq-item-3" data-bs-parent="#deposit-faq" class="collapsed accordion-button hero-subtitle">«Bo‘limdagi», «Bankomatdagi» va «Ilovadagi» kurslar bir-biridan qanday farq qiladi?</button>
+							</div>
+							<div id="faq-item-3" data-bs-parent="#deposit-faq" class=" collapse">
+								<div class="accordion-body">
+																			Bular operatsiyalarni amalga oshirishning turli usullari uchun belgilangan kurslardir. Tanlangan usulga qarab — bank kassasida, bankomat orqali yoki Ipoteka Mobile mobil ilovasida — turlicha shartlar va kurs qiymatlari amal qilishi mumkin.
+
+Sizga qulay bo‘lishi uchun valyuta kurslari sahifasida almashtirgich mavjud: aynan tanlangan ayirboshlash usuli bo‘yicha dollar, yevro, funt sterling va boshqa valyutalarning joriy kotirovkalarini ko‘rish uchun o‘zingizga ma’qul usulni tanlang.																	</div>
+							</div>
+						</div>
+																											  						<div class="accordion-item">
+							<div class="accordion-header">
+								<button data-bs-toggle="collapse" data-bs-target="#faq-item-4" aria-expanded="false" aria-controls="faq-item-4" data-bs-parent="#deposit-faq" class="collapsed accordion-button hero-subtitle">Kurs jadvalidagi “xarid” va “sotuv” nimani anglatadi?</button>
+							</div>
+							<div id="faq-item-4" data-bs-parent="#deposit-faq" class=" collapse">
+								<div class="accordion-body">
+																			Xarid — bank mijozdan valyutani sotib oladigan kurs (siz valyutani bankka sotasiz).
+Sotuv — bank mijozga valyutani sotadigan kurs (siz valyutani bankdan sotib olasiz).																	</div>
+							</div>
+						</div>
+																											  						<div class="accordion-item">
+							<div class="accordion-header">
+								<button data-bs-toggle="collapse" data-bs-target="#faq-item-5" aria-expanded="false" aria-controls="faq-item-5" data-bs-parent="#deposit-faq" class="collapsed accordion-button hero-subtitle">“MB kursi” nima va u bankning xarid/sotuv kurslaridan nimasi bilan farq qiladi?</button>
+							</div>
+							<div id="faq-item-5" data-bs-parent="#deposit-faq" class=" collapse">
+								<div class="accordion-body">
+																			MB kursi — O‘zbekiston Respublikasi Markaziy bankining rasmiy yo‘naltiruvchi kursi. Ipoteka Bank’ning xarid va sotuv kurslari esa operatsiyalarni amalga oshirish uchun tijorat kurslaridir; ular MB kursidan farq qilishi va xarid hamda sotuv kurslari o‘rtasidagi farqni o‘z ichiga olishi mumkin.																	</div>
+							</div>
+						</div>
+																					</div>
+							<div class="faq-collapse">
+					<div class="collapse" id="faq-collapse">
+																				<div class="accordion-item">
+								<div class="accordion-header">
+									<button data-bs-toggle="collapse" data-bs-target="#faq-item-6" aria-expanded="false" aria-controls="faq-item-6" data-bs-parent="#deposit-faq" class="collapsed accordion-button hero-subtitle">Tanlangan valyuta bo‘yicha miqdorni hisoblash uchun sahifadagi konverterdan qanday foydalanish kerak?</button>
+								</div>
+								<div id="faq-item-6" data-bs-parent="#deposit-faq" class=" collapse">
+									<div class="accordion-body">
+										Valyuta juftligini tanlang (masalan, USD/UZS, EUR/UZS yoki GBP/UZS), so‘ng miqdorni kiriting — konverter dastlabki hisob-kitobni ko‘rsatadi. Natija taxminiy hisoblanadi: aniq miqdor operatsiya vaqtida tanlangan kanalning amaldagi kursi bo‘yicha hisoblab chiqiladi.									</div>
+								</div>
+							</div>
+											</div> 
+				
+					<button class="button button--secondary" data-bs-toggle="collapse" data-bs-target="#faq-collapse"
+						aria-expanded="false" aria-controls="faq-collapse" data-show-content="Ko'proq" data-hide-content="Yashirish"> 
+						<span>Ko'proq</span>
+						<svg xmlns="http://www.w3.org/2000/svg" width="32"
+							height="32" viewBox="0 0 32 32" fill="none">
+							<path d="M9.33341 13.3333L16.0001 20L22.6667 13.3333" stroke="#151617" stroke-width="2"
+								stroke-linecap="round" stroke-linejoin="round"></path>
+						</svg> 
+					</button>
+				</div>
+					</div>
+	  </div>
+	</section>
+
+	</div>
+</div>
+</div>
+</section>
+
+
+
+<section id="promo-section" class="promo-section-v3 section">
+    <div class="container">
+        <div class="promo-block">
+            <div class="row promo-row">
+                <div class="col-sm-6 promo-block-content">
+                    <!-- <div class="promo__logo">
+						<img src="/images/mobapp4.svg?v=3" alt="">
+					</div> -->
+                    <div class="promo__title">Ipoteka Mobile ilovasini yuklab oling va bankka bormasdan turib moliyangizni boshqaring</div>
+                    <p class="promo__subtitle">Oylik maosh, o‘tkazmalar, kreditlar va Ipoteka bank OTP Group’ning boshqa xizmatlari doimo qo‘l ostingizda</p>
+                    <div class="promo__qr">
+                        <img src="/local/templates/ipotekatmpl/components/ipotekabank/panel_single/index_mob_app/qr_code.svg?v=3"
+                            class="promo__qr__img" alt="">
+                        <div class="promo__qr__content">
+                            <div class="promo__qr__title">
+                                Ipoteka Mobile ilovasini yuklab oling                            </div>
+                            <div class="promo__qr__btns">
+                                                                <a href="https://apps.apple.com/uz/app/ipoteka-mobile/id6502378970"
+                                    target="_blank" class="promo__btn promo__btn_link1"
+									onclick="metrikaSend('webdev_goto_appstore');"									>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M26.235 10.8549C24.8828 9.16988 22.9857 8.19507 21.1947 8.19507C18.8254 8.19507 17.8244 9.32071 16.1807 9.32071C14.4865 9.32071 13.1982 8.19671 11.1489 8.19671C9.136 8.19671 6.99587 9.4194 5.63907 11.509C3.72977 14.4476 4.05307 19.9764 7.14899 24.6879C8.25627 26.3725 9.73505 28.2671 11.6686 28.2851C13.3871 28.3009 13.8733 27.189 16.2049 27.1759C18.5369 27.1631 18.9779 28.2972 20.696 28.2812C22.6296 28.2628 24.1897 26.165 25.2963 24.48C26.0895 23.273 26.3849 22.6631 27.001 21.2988C22.525 19.6076 21.8053 13.2829 26.235 10.8549Z"
+                                            fill="#242424" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M19.3959 6.31233C20.2566 5.208 20.9104 3.6479 20.673 2.05371C19.267 2.15077 17.6223 3.04492 16.6623 4.21122C15.7908 5.26964 15.071 6.83924 15.3511 8.36491C16.8859 8.41245 18.4742 7.49535 19.3959 6.31233Z"
+                                            fill="#242424" />
+                                    </svg>
+                                </a>
+                                                                                                <a href="https://play.google.com/store/apps/details?id=com.IpotekaMobile.v2"
+                                    target="_blank" class="promo__btn promo__btn_link2"
+									onclick="metrikaSend('webdev_goto_playmarket');"									>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none">
+                                        <path
+                                            d="M11.2496 4.36499L24.0909 12.2325L21.3385 15.1654L11.2496 4.36499ZM8.58918 3.729L20.3767 16.2403L8.59016 28.7516C7.99036 28.469 7.57941 27.8403 7.57941 27.1095C7.57941 27.0855 7.57941 27.0615 7.58039 27.0386V27.0417V5.43992C7.57941 5.42011 7.57941 5.39613 7.57941 5.37215C7.57941 4.64128 7.99036 4.01259 8.57939 3.73422L8.59016 3.73005L8.58918 3.729ZM28.0821 14.7744C28.4872 15.0945 28.7465 15.6033 28.7465 16.1756C28.7465 16.1986 28.7465 16.2205 28.7455 16.2434V16.2403C28.7494 16.2851 28.7523 16.3383 28.7523 16.3915C28.7523 16.9294 28.5077 17.407 28.13 17.7031L28.1261 17.7062L25.3737 19.3671L22.3933 16.2403L25.3747 13.0635L28.0821 14.7744ZM11.2496 28.1156L21.3395 17.3152L24.0919 20.2481L11.2496 28.1156Z"
+                                            fill="#242424" />
+                                    </svg>
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="promo__btns">
+                                                <a href="https://apps.apple.com/uz/app/ipoteka-mobile/id6502378970"
+                            target="_blank" class="promo__btn promo__btn_link1"
+							 onclick="metrikaSend('webdev_goto_appstore');"							>
+                            <img src="/images/apple.svg?v=3" alt="">
+                        </a>
+                                                                        <a href="https://play.google.com/store/apps/details?id=com.IpotekaMobile.v2"
+                            target="_blank" class="promo__btn promo__btn_link2"
+							 onclick="metrikaSend('webdev_goto_playmarket');"							>
+                            <img src="/images/android.svg?v=3" alt="">
+                        </a>
+                                            </div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="promo__screens">
+                        <img src="/upload/images/mob-app-2.png?v=3" class="promo-screen-2" alt="" />
+                        <img src="/upload/images/mob-app-1.png?v=3" class="promo-screen-1" alt="" />
+                    </div>
+                </div>
+            </div>
+            <img src="/images/mobapp3.png?v=3" class="promo__bg" alt="bg" />
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+<div class="bottom-right-actions">
+    <div id="scrollTopBtn" class="scroll-top-btn">↑</div>
+        				
+<div class="chat-widget">
+    <div class="chat-widget__menu">
+        <ul class="chat-widget__button-list button-list">
+            <li class="button-list__item">
+                <a href="https://t.me/ipoteka_bank_loan_bot?start=_services_currency_" class="button-list__button circle-button"
+                    data-bs-toggle="chat-widget-tooltip" data-bs-placement="left"
+					target="_blank" 
+					rel="nofollow"
+                    data-bs-title="Bank mahsulotini tanlash">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 48 48" fill="#fff">
+                        <path
+                            d="M41.4193 7.30899C41.4193 7.30899 45.3046 5.79399 44.9808 9.47328C44.8729 10.9883 43.9016 16.2908 43.1461 22.0262L40.5559 39.0159C40.5559 39.0159 40.3401 41.5048 38.3974 41.9377C36.4547 42.3705 33.5408 40.4227 33.0011 39.9898C32.5694 39.6652 24.9068 34.7955 22.2086 32.4148C21.4531 31.7655 20.5897 30.4669 22.3165 28.9519L33.6487 18.1305C34.9438 16.8319 36.2389 13.8019 30.8426 17.4812L15.7331 27.7616C15.7331 27.7616 14.0063 28.8437 10.7686 27.8698L3.75342 25.7055C3.75342 25.7055 1.16321 24.0823 5.58815 22.459C16.3807 17.3729 29.6555 12.1786 41.4193 7.30899Z">
+                        </path>
+                    </svg>
+                </a>
+            </li>        </ul>
+    </div>
+
+
+    <div class="chat-list-wrapper">
+        <div class="chat-wrapper">
+            <div id="web-chat-root-id"></div>
+            <button type="button" class="chat-close-btn circle-button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none">
+                    <path d="M5.8667 20.5333L20.5334 5.86664M20.5334 20.5333L5.8667 5.86664" stroke="black"
+                        stroke-width="1.8" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+    </div>
+    <div class="chat-widget__trigger">
+        <button type="button" class="chat-widget__trigger-button circle-button" data-bs-toggle="chat-widget-tooltip"
+            data-bs-placement="left" data-bs-title="Bank bilan aloqa">
+            <span class="close-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none">
+                    <path d="M5.8667 20.5333L20.5334 5.86664M20.5334 20.5333L5.8667 5.86664" stroke="white"
+                        stroke-width="1.8" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </span>
+            <span class="open-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none">
+                    <path
+                        d="M4.78077 18.5171C3.43602 16.8548 2.63989 14.784 2.63989 12.54C2.63989 7.07439 7.36714 2.64001 13.1999 2.64001C19.0326 2.64001 23.7599 7.07439 23.7599 12.54C23.7599 18.0056 19.0326 22.44 13.1999 22.44C11.6943 22.44 10.2629 22.143 8.96764 21.615L4.16614 23.6734C4.01352 23.7394 3.85677 23.76 3.69177 23.76C3.11014 23.76 2.63989 23.2898 2.63989 22.7081C2.63989 22.5308 2.68527 22.3575 2.76777 22.2049L4.78077 18.5171ZM6.31939 17.2714C6.82264 17.8943 6.90102 18.7605 6.51739 19.4659L5.77489 20.8313L8.18802 19.7959C8.67477 19.5855 9.22752 19.5814 9.71839 19.7835C10.7785 20.2166 11.9541 20.46 13.1958 20.46C18.055 20.46 21.7758 16.797 21.7758 12.54C21.7758 8.28301 18.0591 4.62001 13.1999 4.62001C8.34064 4.62001 4.61989 8.28301 4.61989 12.54C4.61989 14.3055 5.24277 15.939 6.31939 17.2714Z"
+                        fill="white" />
+                </svg>
+            </span>
+        </button>
+    </div>
+</div>
+
+
+<style>
+#web-chat-root-id {
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    z-index: 999;
+}
+
+.web-chat-welcome-input:nth-of-type(2),
+.web-chat-welcome-input:nth-of-type(3) {
+    display: none !important;
+}
+
+.web-chat-footer-input:disabled {
+    background-color: #f0f0f0 !important;
+    color: #999 !important;
+    cursor: not-allowed !important;
+}
+
+@media (min-width: 768px) {
+    #web-chat-root-id {
+        bottom: 20px;
+        right: 80px;
+    }
+}
+
+.web-chat-welcome-button:disabled {
+    cursor: not-allowed !important;
+    opacity: 0.5 !important;
+    pointer-events: none !important;
+}
+</style>	    
+</div>
+
+
+			<div class="ipoteka-change-time-wrapper">
+	<div class="container">	
+		<div class="ipoteka-change-time">
+			<svg fill="#000000" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+			  <path d="M19.146 4.854l-1.489 1.489A8 8 0 1 0 12 20a8.094 8.094 0 0 0 7.371-4.886 1 1 0 1 0-1.842-.779A6.071 6.071 0 0 1 12 18a6 6 0 1 1 4.243-10.243l-1.39 1.39a.5.5 0 0 0 .354.854H19.5A.5.5 0 0 0 20 9.5V5.207a.5.5 0 0 0-.854-.353z"/>
+			</svg>
+			Oxirgi yangilanish sanasi: 03.12.2026		</div>
+	</div>
+</div>
+	
+<footer class="ipoteka-footer ipoteka-footer_v2">
+    <div class="ipoteka-footer__top-decoration"></div>
+    <div class="ipoteka-footer__container">
+        <!-- Верхняя часть: контакты и соцсети -->
+        <div class="ipoteka-footer__top">
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-xl-9">
+                        <div class="ipoteka-footer__contacts">
+                            <!-- <div class="ipoteka-footer__contact-item">
+                                <strong><a href="tel:1233">1233</a></strong>
+                                <span>
+                                    Aloqa markazi 24/7                                </span>
+                            </div> -->
+                            <div class="ipoteka-footer__contact-item">
+                                <strong style="display: flex; align-items: center"><a href="tel:1233">1233</a>
+                                    <span style="display: block">/</span>
+                                    <a href="tel:781501122">(78) 150-11-22</a></strong>
+                                <span>
+                                    Aloqa markazi 24/7                                </span>
+                            </div>
+                            <div class="ipoteka-footer__contact-item">
+
+                                <strong><a href="/about/citizens-appeals/" target="_blank">
+                                        Bizga yozing</a>
+                                </strong>
+                                <span>
+
+                                    Murojaat qoldiring
+                                </span>
+
+                            </div>
+                            <!-- <div class="ipoteka-footer__contact-item">
+								<strong><a href="mailto:etika@ipotekabank.uz">etika@ipotekabank.uz</a></strong>
+								<span>
+									Tizim qoidalari buzilganda								</span>
+							</div> -->
+                            <!-- <div class="ipoteka-footer__contact-item">
+                                <strong><a href="mailto:procurement@ipotekabank.uz">
+                                        procurement@ipotekabank.uz</a></strong>
+                                <span>
+                                    Tijorat takliflari                                </span>
+                            </div> -->
+                        </div>
+                    </div>
+                    <div class="col" style="margin-left: auto">
+                        
+	<div class="ipoteka-footer__social ipoteka-footer__social_v2">
+					<a href="https://www.facebook.com/ipotekabankofficial" class="ipoteka-footer__social-link" aria-label="facebook" target="_blank">
+				<img src="/upload/footer_images/v2/facebook.svg?v=3" alt="facebook">
+			</a>
+					<a href="https://www.instagram.com/ipotekabank.uz/?hl=ru" class="ipoteka-footer__social-link" aria-label="instagram" target="_blank">
+				<img src="/upload/footer_images/v2/instagram.svg?v=3" alt="instagram">
+			</a>
+					<a href="https://www.linkedin.com/company/ipotekabankofficial" class="ipoteka-footer__social-link" aria-label="linkedin" target="_blank">
+				<img src="/upload/footer_images/v2/linkedin.svg?v=3" alt="linkedin">
+			</a>
+					<a href="https://t.me/ipotekabankofficial" class="ipoteka-footer__social-link" aria-label="telegram" target="_blank">
+				<img src="/upload/footer_images/v2/telegram.svg?v=3" alt="telegram">
+			</a>
+					<a href="https://www.youtube.com/@ipotekabankofficial" class="ipoteka-footer__social-link" aria-label="youtube" target="_blank">
+				<img src="/upload/footer_images/v2/youtube.svg?v=3" alt="youtube">
+			</a>
+			</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <!-- Навигация (5 колонок) -->
+        <nav class="ipoteka-footer__nav">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg">
+                        <!-- 1. Розничным клиентам -->
+                        	<div class="ipoteka-footer__nav-column ipoteka-footer__nav-column_v2">
+						<h3 class="ipoteka-footer__nav-title">Jismoniy shaxslarga				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<g opacity="0.8">
+					<path d="M5 9L12 16L19 9" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+					</g>
+					</svg>
+				</h3>
+																									
+		
+		<ul class="ipoteka-footer__nav-list">
+					<li><a href="/crediting/">Kreditlar</a> </li>
+					<li><a href="/plastic-cards/">Bank kartalari</a> </li>
+					<li><a href="/deposits/">Omonatlar</a> </li>
+					<li><a href="/services/currency/">Valyuta ayirboshlash</a> </li>
+					<li><a href="/zalog/">Garov sifatida qo‘yilgan mol-mulkni sotuvga chiqarish</a> </li>
+					<li><a href="/services/currency/usd-uzs/">Dollar kursi</a> </li>
+					<li><a href="/services/currency/eur-uzs/">Yevro kursi</a> </li>
+				</ul>
+	</div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg">
+                        <!-- 2. Малому и среднему бизнесу -->
+                        	<div class="ipoteka-footer__nav-column ipoteka-footer__nav-column_v2">
+						<h3 class="ipoteka-footer__nav-title">Bank haqida				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<g opacity="0.8">
+					<path d="M5 9L12 16L19 9" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+					</g>
+					</svg>
+				</h3>
+																											
+		
+		<ul class="ipoteka-footer__nav-list">
+					<li><a href="/about/karera/vakansii-banka/">Karyera</a> </li>
+					<li><a href="/about/management/">Bank menejmenti haqida</a> </li>
+					<li><a href="/about/license/">Bank litsenziyasi</a> </li>
+					<li><a href="/about/compliance/">Komplaens</a> </li>
+					<li><a href="/about/esg/">ESG</a> </li>
+					<li><a href="/about/rates/">Bank tariflari</a> </li>
+					<li><a href="/about/citizens-appeals/">Fuqarolar murojaatlari</a> </li>
+					<li><a href="/about/procurement/">Xaridlar</a> </li>
+				</ul>
+	</div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg">
+                        <!-- 3. Корпоративному бизнесу -->
+                        	<div class="ipoteka-footer__nav-column ipoteka-footer__nav-column_v2">
+						<h3 class="ipoteka-footer__nav-title">Kichik biznes va tadbirkorlarga				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<g opacity="0.8">
+					<path d="M5 9L12 16L19 9" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+					</g>
+					</svg>
+				</h3>
+																			
+		
+		<ul class="ipoteka-footer__nav-list">
+					<li><a href="/business/cash-services/">Hisob-kitob-kassa xizmatlarini ko'rsatish</a> </li>
+					<li><a href="/business/deposites/">Yuridik shaxslar uchun depozitlar</a> </li>
+					<li><a href="/business/plastic-cards/">Korporativ kartalar</a> </li>
+					<li><a href="/business/financing/">Mikro va kichik biznesni kreditlash</a> </li>
+				</ul>
+	</div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg">
+                        <!-- 4. Private -->
+                        	<div class="ipoteka-footer__nav-column ipoteka-footer__nav-column_v2">
+						<h3 class="ipoteka-footer__nav-title">Korporativ mijozlarga				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<g opacity="0.8">
+					<path d="M5 9L12 16L19 9" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+					</g>
+					</svg>
+				</h3>
+																			
+		
+		<ul class="ipoteka-footer__nav-list">
+					<li><a href="/corporate/payment_services/cash-management/">To‘lov xizmatlari</a> </li>
+					<li><a href="/corporate/crediting/">Kreditlar va moliyalashtirish</a> </li>
+					<li><a href="/corporate/treasury_service/">Kafolatlar va g‘aznachilik</a> </li>
+					<li><a href="/corporate/payment_services/agreement_forms/">Hujjatlar va shakllar	</a> </li>
+				</ul>
+	</div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg">
+                        <!-- 5. Дополнительно -->
+                        	<div class="ipoteka-footer__nav-column ipoteka-footer__nav-column_v2">
+						<h3 class="ipoteka-footer__nav-title">Bog'lanish				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<g opacity="0.8">
+					<path d="M5 9L12 16L19 9" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+					</g>
+					</svg>
+				</h3>
+																	
+		
+		<ul class="ipoteka-footer__nav-list">
+					<li><a href="/contacts/">Bosh ofis</a> </li>
+					<li><a href="/contacts/requisites/">Bank rekvizitlari</a> </li>
+					<li><a href="/contacts/press/">Axborot va bank brendi xizmati</a> </li>
+				</ul>
+	</div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Нижняя часть: логотип и копирайт -->
+
+        <div class="container">
+            <div class="ipoteka-footer__bottom">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="ipotek-footer__logo">
+                            <a href="/">
+                                <img src="/local/templates/ipotekatmpl/images/brand_logo.svg?v=3" alt="Ipoteka Bank">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="link-icons">
+
+                            <img src="/local/templates/ipotekatmpl/images/fci_logo.svg?v=3" alt="Ipoteka Bank">
+
+
+                        </div>
+                    </div>
+                    <div class="ipoteka-footer__copyright">
+                        <p>
+ <strong>© 2007-2026 ATIB «Ipoteka-Bank», rasmiy sayt. Barcha huquqlar himoyalangan. Sayt materiallarini qayta chop etishda veb-saytga havola majburiy.</strong>
+</p>
+<p>
+	 O‘zbekiston Respublikasi Markaziy banki litsenziyasi №74, 2021-yil 25-dekabr.<br>
+	 ATIB «Ipoteka-Bank» — jismoniy va yuridik shaxslarga ipoteka, iste’mol va avtokreditlari, omonatlar, mikroqarz, korporativ xizmatlar va masofaviy bank xizmatlarini taqdim etuvchi tijorat banki.<br>
+	 Bank OTP Group (Vengriya) xalqaro moliyaviy guruh tarkibiga kiradi.<br>
+</p>
+<p>
+	 Bosh ofis: 100000, Toshkent sh., Shahrisabz ko‘chasi, 30<br>
+	 Tel.: +998 78 150 11 22 | E-mail: <a href="mailto:info@ipotekabank.uz">info@ipotekabank.uz</a>
+</p>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<!-- Input Mask -->
+<script type="text/javascript">
+		function resizeIframe(obj) {
+			obj.style.height = obj.contentWindow.document.documentElement.scrollHeight + 'px';
+		}
+	</script>
+<script type="text/javascript" src="/local/templates/ipotekatmpl/js/jquery-3.7.1.min.js?v=3"></script>
+<script type="text/javascript" src="/local/templates/ipotekatmpl/js/main.js?v=3"></script>
+<script>if(!window.BX)window.BX={};if(!window.BX.message)window.BX.message=function(mess){if(typeof mess==='object'){for(let i in mess) {BX.message[i]=mess[i];} return true;}};</script>
+<script>(window.BX||top.BX).message({"pull_server_enabled":"Y","pull_config_timestamp":1750256916,"shared_worker_allowed":"Y","pull_guest_mode":"N","pull_guest_user_id":0,"pull_worker_mtime":1776296077});(window.BX||top.BX).message({"PULL_OLD_REVISION":"Для продолжения корректной работы с сайтом необходимо перезагрузить страницу."});</script>
+<script>(window.BX||top.BX).message({"MAIN_BASELINE_BROWSER_OUTDATED":"Вы используете устаревшую версию браузера. Обновите его для безопасной и стабильной работы","MAIN_BASELINE_DETAILS":"Подробнее","MAIN_BASELINE_CLOSE":"Закрыть"});</script><script src="/bitrix/js/main/baseline/dist/baseline.bundle.min.js?17871476794439&v=3"></script><script>(window.BX||top.BX).message({"JS_CORE_LOADING":"Загрузка...","JS_CORE_NO_DATA":"- Нет данных -","JS_CORE_WINDOW_CLOSE":"Закрыть","JS_CORE_WINDOW_EXPAND":"Развернуть","JS_CORE_WINDOW_NARROW":"Свернуть в окно","JS_CORE_WINDOW_SAVE":"Сохранить","JS_CORE_WINDOW_CANCEL":"Отменить","JS_CORE_WINDOW_CONTINUE":"Продолжить","JS_CORE_H":"ч","JS_CORE_M":"м","JS_CORE_S":"с","JSADM_AI_HIDE_EXTRA":"Скрыть лишние","JSADM_AI_ALL_NOTIF":"Показать все","JSADM_AUTH_REQ":"Требуется авторизация!","JS_CORE_WINDOW_AUTH":"Войти","JS_CORE_IMAGE_FULL":"Полный размер"});</script><script src="/bitrix/js/main/core/core.min.js?1787147691181429&v=3"></script><script>BX.Runtime.registerExtension({"name":"main.core","namespace":"BX","loaded":true});</script>
+<script>BX.setJSList(["\/bitrix\/js\/main\/core\/core_ajax.js","\/bitrix\/js\/main\/core\/core_promise.js","\/bitrix\/js\/main\/polyfill\/promise\/js\/promise.js","\/bitrix\/js\/main\/loadext\/loadext.js","\/bitrix\/js\/main\/loadext\/extension.js","\/bitrix\/js\/main\/polyfill\/promise\/js\/promise.js","\/bitrix\/js\/main\/polyfill\/find\/js\/find.js","\/bitrix\/js\/main\/polyfill\/includes\/js\/includes.js","\/bitrix\/js\/main\/polyfill\/matches\/js\/matches.js","\/bitrix\/js\/ui\/polyfill\/closest\/js\/closest.js","\/bitrix\/js\/main\/polyfill\/fill\/main.polyfill.fill.js","\/bitrix\/js\/main\/polyfill\/find\/js\/find.js","\/bitrix\/js\/main\/polyfill\/matches\/js\/matches.js","\/bitrix\/js\/main\/polyfill\/core\/dist\/polyfill.bundle.js","\/bitrix\/js\/main\/core\/core.js","\/bitrix\/js\/main\/polyfill\/intersectionobserver\/js\/intersectionobserver.js","\/bitrix\/js\/main\/lazyload\/dist\/lazyload.bundle.js","\/bitrix\/js\/main\/polyfill\/core\/dist\/polyfill.bundle.js","\/bitrix\/js\/main\/parambag\/dist\/parambag.bundle.js"]);
+</script>
+<script>(window.BX||top.BX).message({"LANGUAGE_ID":"uz","FORMAT_DATE":"DD.MM.YYYY","FORMAT_DATETIME":"DD.MM.YYYY HH:MI:SS","COOKIE_PREFIX":"BITRIX_SM","SERVER_TZ_OFFSET":"18000","UTF_MODE":"Y","SITE_ID":"s2","SITE_DIR":"\/","USER_ID":"","SERVER_TIME":1796297194,"USER_TZ_OFFSET":0,"USER_TZ_AUTO":"Y","bitrix_sessid":"ae1ea1bfd9f15cc1ca2ca3b9515fd16d"});</script><script src="/bitrix/js/pull/protobuf/protobuf.js?1776296077274055&v=3"></script>
+<script src="/bitrix/js/pull/protobuf/model.min.js?177629607714190&v=3"></script>
+<script src="/bitrix/js/main/core/core_promise.min.js?17871475342494&v=3"></script>
+<script src="/bitrix/js/rest/client/rest.client.min.js?17762960779240&v=3"></script>
+<script src="/bitrix/js/pull/client/pull.client.min.js?177629607749849&v=3"></script>
+<script>BX.setJSList(["\/local\/templates\/ipotekatmpl\/components\/astatroth\/currency.informer\/currency-page\/script.js","\/local\/templates\/ipotekatmpl\/components\/bitrix\/news.list\/faq_list_accordion\/script.js","\/local\/templates\/ipotekatmpl\/components\/ipotekabank\/html\/header_v2\/script.js","\/local\/templates\/ipotekatmpl\/components\/ipotekabank\/html\/chat_widget\/script.js"]);</script>
+<script>BX.setCSSList(["\/local\/templates\/ipotekatmpl\/components\/astatroth\/currency.informer\/currency-page\/style.css","\/local\/templates\/ipotekatmpl\/components\/bitrix\/news.list\/faq_list_accordion\/style.css","\/local\/templates\/ipotekatmpl\/components\/ipotekabank\/html\/header_v2\/style.css","\/local\/templates\/ipotekatmpl\/components\/bitrix\/menu\/top-menu_v2\/style.css","\/local\/templates\/ipotekatmpl\/components\/bitrix\/main.site.selector\/selects_v2\/style.css","\/local\/templates\/ipotekatmpl\/components\/bitrix\/menu\/main-menu\/style.css","\/local\/templates\/ipotekatmpl\/components\/ipotekabank\/panel_single\/currency_btn_v2\/style.css","\/local\/templates\/ipotekatmpl\/components\/ipotekabank\/panel_single\/login_btn_v2\/style.css","\/local\/templates\/ipotekatmpl\/components\/bitrix\/menu\/mobile-submenu\/style.css","\/local\/templates\/ipotekatmpl\/components\/ipotekabank\/html\/footer_v3\/style.css","\/local\/templates\/ipotekatmpl\/components\/ipotekabank\/panel_single\/index_mob_app_v3\/style.css","\/local\/templates\/ipotekatmpl\/components\/ipotekabank\/html\/chat_widget\/style.css","\/local\/templates\/ipotekatmpl\/components\/ipotekabank\/html\/last_edit_time\/style.css","\/local\/templates\/ipotekatmpl\/components\/bitrix\/menu\/footer-social_v2\/style.css","\/local\/templates\/ipotekatmpl\/components\/bitrix\/menu\/footer_menu_v2\/style.css","\/local\/templates\/ipotekatmpl\/template_styles.css"]);</script>
+<script>
+					(function () {
+						"use strict";
+
+						var counter = function ()
+						{
+							var cookie = (function (name) {
+								var parts = ("; " + document.cookie).split("; " + name + "=");
+								if (parts.length == 2) {
+									try {return JSON.parse(decodeURIComponent(parts.pop().split(";").shift()));}
+									catch (e) {}
+								}
+							})("BITRIX_CONVERSION_CONTEXT_s2");
+
+							if (cookie && cookie.EXPIRE >= BX.message("SERVER_TIME"))
+								return;
+
+							var request = new XMLHttpRequest();
+							request.open("POST", "/bitrix/tools/conversion/ajax_counter.php", true);
+							request.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+							request.send(
+								"SITE_ID="+encodeURIComponent("s2")+
+								"&sessid="+encodeURIComponent(BX.bitrix_sessid())+
+								"&HTTP_REFERER="+encodeURIComponent(document.referrer)
+							);
+						};
+
+						if (window.frameRequestStart === true)
+							BX.addCustomEvent("onFrameDataReceived", counter);
+						else
+							BX.ready(counter);
+					})();
+				</script>
+
+
+
+<script  src="/bitrix/cache/js/s2/ipotekatmpl/template_a2e8c6a8f2e6cc25d00c2507010e6368/template_a2e8c6a8f2e6cc25d00c2507010e6368_v1.js?179180535518352&v=3"></script>
+<script  src="/bitrix/cache/js/s2/ipotekatmpl/page_7a74915ad6dea7a58fa4b369bc500794/page_7a74915ad6dea7a58fa4b369bc500794_v1.js?17913770797007&v=3"></script>
+
+
+
+<script src="https://www.google.com/recaptcha/api.js?onload=vueRecaptchaApiLoaded&render=explicit&hl=ru" async
+		defer></script>
+
+
+<script src="/local/templates/ipotekatmpl/js/special-version.js?v=3" defer></script>
+<script id="web-chat-library" crossorigin="anonymous" defer
+    src="/local/templates/ipotekatmpl/js/webchat/webchat.js?v=3"></script><script src="/local/templates/ipotekatmpl/js/old_site_js_fix.js?v=3"></script>
+<script src="/local/templates/ipotekatmpl/js/splide.min.js?v=3"></script>
+<script src="/local/templates/ipotekatmpl/js/bootstrap.bundle.min.js?v=3"></script>
+<script src="/local/templates/ipotekatmpl/js/jquery.inputmask.min.js?v=3"></script>
+</body>
+
+</html>

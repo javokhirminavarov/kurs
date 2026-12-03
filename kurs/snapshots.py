@@ -15,7 +15,7 @@ def publish(mode="public", dsn=None, *, clock=utcnow, before_commit=None):
         conn.execute("SELECT pg_advisory_xact_lock(700003)")
         rows = conn.execute("""
             SELECT s.id,s.kind,s.bank_id,p.id AS policy_id,p.version,p.rules,
-                   o.id AS observation_id,o.payload,o.retrieved_at
+                   o.id AS observation_id,o.payload,o.retrieved_at,s.failure_reason,s.suspended
             FROM sources s JOIN source_policies p ON p.id=s.active_policy_id
             LEFT JOIN LATERAL (SELECT id FROM ingestion_runs WHERE source_id=s.id AND status='success'
                                ORDER BY retrieved_at DESC,id DESC LIMIT 1) r ON true
@@ -30,7 +30,11 @@ def publish(mode="public", dsn=None, *, clock=utcnow, before_commit=None):
             if row["observation_id"] is None:
                 continue
             expiry = row["retrieved_at"] + timedelta(seconds=row["rules"]["ttl_seconds"])
-            q = row["payload"] | {"expires_at": expiry.isoformat()}
+            if row['rules'].get('freshness_schedule'):
+                from .daily import next_check
+                expiry = next_check(row['retrieved_at']) + timedelta(minutes=30)
+            q = row["payload"] | {"expires_at": expiry.isoformat(),
+                                  'collection_failed': bool(row['failure_reason'] or row['suspended'])}
             frozen = {side: exclusion_reasons(q, row["rules"], now=now, side=side, mode=mode) for side in ("buy", "sell")}
             conn.execute("INSERT INTO snapshot_items(snapshot_id,source_id,observation_id,expires_at,frozen_reasons) VALUES (%s,%s,%s,%s,%s)",
                          (snapshot_id, row["id"], row["observation_id"], expiry, jb(frozen)))
@@ -53,8 +57,11 @@ def read_snapshot(mode="public", snapshot_id=None, dsn=None, *, public_only=Fals
             raise LookupError("no snapshot for this mode")
         rows = conn.execute("""SELECT o.id,o.payload,i.expires_at,i.frozen_reasons FROM snapshot_items i
                              JOIN observations o ON o.id=i.observation_id WHERE snapshot_id=%s ORDER BY o.source_id,o.currency""", (snapshot["id"],)).fetchall()
+        failed = {r['id'] for r in conn.execute('SELECT id FROM sources WHERE failure_reason IS NOT NULL OR suspended').fetchall()}
     snapshot["id"] = str(snapshot["id"])
     snapshot["observations"] = [r["payload"] | dict(id=r["id"], expires_at=r["expires_at"].isoformat(), frozen_reasons=r["frozen_reasons"]) for r in rows]
+    for q in snapshot['observations']:
+        q['collection_failed'] = q['source_id'] in failed
     if public_only:
         current = {s['id'] for s in public_sources(dsn)['sources'] if s['kind'] == 'commercial'}
         # Both frozen approval and current approval are required. Revocation
@@ -76,6 +83,10 @@ def compare(currency, direction, amount, *, mode="public", snapshot_id=None, dsn
                        now=now or utcnow(), currency=currency, direction=direction, amount=amount, mode=mode)
     result["policy_version"] = snapshot["policy_version"]
     result["snapshot_created_at"] = snapshot["created_at"]
+    from .daily import next_check
+    result['daily_schedule'] = {'time': '09:00', 'timezone': 'Asia/Tashkent',
+                               'checked_at': snapshot['created_at'],
+                               'next_check': next_check(now or utcnow()).isoformat()}
     # Presentation enrichment only; eligibility and all monetary values remain
     # determined by the frozen snapshot and decimal calculation above.
     with connect(dsn) as conn:
@@ -86,14 +97,20 @@ def compare(currency, direction, amount, *, mode="public", snapshot_id=None, dsn
         offer["bank_name"] = names[offer["bank_id"]]
     for excluded in result["coverage"]["excluded"]:
         observation = next((q for q in snapshot["observations"] if q["source_id"] == excluded["source_id"]), None)
+        from .bank_adapters import CATALOG
+        bank = CATALOG.get(excluded['source_id'])
+        if bank:
+            excluded.update(bank_id=bank['bank_id'], bank_name=bank['name'])
         if observation:
             excluded["bank_id"] = observation["bank_id"]
             excluded["bank_name"] = names.get(observation["bank_id"], observation["bank_id"])
         quote = next((q for q in snapshot["observations"] if q["id"] == excluded.get("observation_id")), None)
         if quote:
+            excluded['retained_rate'] = quote['buy' if direction == 'Sotaman' else 'sell']
             excluded["source"] = {key: quote[key] for key in
                                   ("source_time", "source_time_precision", "source_timezone", "source_url", "expires_at")}
             excluded["source"]["checked_at"] = quote["retrieved_at"]
+            excluded['source']['conditions'] = quote.get('source_metadata', {}).get('conditions')
     return result
 
 

@@ -11,7 +11,7 @@ from decimal import Decimal, Inexact, InvalidOperation, localcontext, ROUND_HALF
 from zoneinfo import ZoneInfo
 
 POLICY_VERSION = "core-v1"
-ADAPTER_VERSION = "core-1.0"
+ADAPTER_VERSION = "daily-1.0"
 MISSING = {"", "-", "—", "n/a"}
 
 
@@ -141,6 +141,12 @@ def exclusion_reasons(q, policy, *, now, side, mode):
     """Independent validity, comparability, freshness, review and distribution axes."""
     now = instant(now)
     reasons = []
+    if q.get('collection_failed') or any('collection_failed' in r for r in q.get('frozen_reasons', {}).values()):
+        reasons.append('collection_failed')
+    if policy.get('comparable') is False:
+        reasons.append('product_not_comparable')
+    if q.get('source_metadata', {}).get('source_stale'):
+        reasons.append('source_date_stale')
     if q["kind"] != "commercial":
         reasons.append("reference_not_offer")
     issues = q["numeric_issues"]
@@ -165,15 +171,20 @@ def exclusion_reasons(q, policy, *, now, side, mode):
     if q.get("effective_at") and instant(q["effective_at"]) > now:
         reasons.append("future_effective")
     precision = q.get("source_time_precision")
+    if policy.get('daily_source_date') and precision == 'datetime' and q.get('effective_at'):
+        zone = ZoneInfo(policy['calendar_zone'])
+        if instant(q['effective_at']).astimezone(zone).date() < instant(q['retrieved_at']).astimezone(zone).date():
+            reasons.append('source_date_stale')
     if precision == "datetime_without_offset" and not q.get("effective_at"):
         reasons.append("effective_timezone_unresolved")
     if precision == "effective_date":
         try:
             date = datetime.strptime(q["source_time"], "%d.%m.%Y").date()
             today = now.astimezone(ZoneInfo(policy["calendar_zone"])).date()
+            checked_date = instant(q['retrieved_at']).astimezone(ZoneInfo(policy['calendar_zone'])).date() if policy.get('daily_source_date') else today
             if date > today:
                 reasons.append("future_effective")
-            elif policy["require_current_date"] and date != today:
+            elif policy["require_current_date"] and date != checked_date:
                 reasons.append("source_date_stale")
         except (ValueError, TypeError):
             reasons.append("source_date_invalid")
@@ -208,7 +219,7 @@ def calculate(rows, policies, *, snapshot_id, now, currency, direction, amount, 
                                checked_at=q["retrieved_at"], expires_at=q["expires_at"],
                                source_time=q["source_time"], source_time_precision=q["source_time_precision"],
                                source_timezone=q["source_timezone"], source_url=q["source_url"],
-                               review_flags=q["review_flags"],
+                               review_flags=q["review_flags"], conditions=q.get('source_metadata', {}).get('conditions'),
                                age_seconds=max(0, int((now - instant(q["retrieved_at"])).total_seconds()))))
     # Compare Decimals directly: negation/multiplication under the default
     # 28-digit context could round a 38-digit NUMERIC sort key.

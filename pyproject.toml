@@ -22,7 +22,7 @@ kurs = "kurs.cli:main"
 include = ["kurs*"]
 
 [tool.setuptools.package-data]
-kurs = ["migrations/*.sql"]
+kurs = ["migrations/*.sql", "bank_catalog.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
