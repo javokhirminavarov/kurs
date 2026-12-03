@@ -1,8 +1,12 @@
 param(
     [ValidateSet('setup','start','stop','status')][string]$Action = 'status',
-    [int]$Port = 56432
+    [int]$Port = 56432,
+    [switch]$AllowLocalServices
 )
 $ErrorActionPreference = 'Stop'
+if ($Action -in @('setup','start') -and -not $AllowLocalServices) {
+    throw 'Local PostgreSQL is disabled by workplace policy. Use isolated GitHub Actions; only after an explicit local-run request, pass -AllowLocalServices.'
+}
 $projectRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $localRoot = Join-Path $projectRoot '.local'
 $dataPath = Join-Path $localRoot 'pgdata'

@@ -1,101 +1,73 @@
-# Kurs local core data service
+# KursXabar
 
-**Hosted deployment preparation:** see [DEPLOYMENT.md](DEPLOYMENT.md) for the public-only hosted API, API-owned migrations, worker schema gate, actual Docker verification and current Railway configuration caveat. Use `kurs.local:app` explicitly for local research; `kurs.api:app` defaults to public-only.
+**Hosted deployment preparation:** see [DEPLOYMENT.md](DEPLOYMENT.md) for the public-only hosted API, API-owned migrations, worker schema gate, actual Docker verification and current Railway configuration caveat. Local research servers require explicit permission; `kurs.api:app` defaults to public-only.
 
-**Current notification milestone:** Bot onboarding, threshold evaluation, local-time daily summaries, PostgreSQL outbox and a separate worker are implemented. Delivery defaults to disabled. See [NOTIFICATIONS.md](NOTIFICATIONS.md) for exact semantics, commands, variables and Railway topology, and [DELIVERY.md](DELIVERY.md) for local verification. Railway configuration is prepared only; no deployment or real message has occurred. Earlier milestone descriptions below are historical.
+**Current notification milestone:** Bot onboarding, threshold evaluation, local-time daily summaries, PostgreSQL outbox and a separate worker are implemented. Delivery defaults to disabled. See [NOTIFICATIONS.md](NOTIFICATIONS.md) for exact semantics, commands, variables and Railway topology, and [DELIVERY.md](DELIVERY.md) for local verification. Application services and persistent data are hosted on Railway; delivery remains disabled. Earlier milestone descriptions below are historical.
 
-Independent FastAPI/PostgreSQL backend for Kurs. The feasibility evidence in `research/` is unchanged. The approved frontend is now connected locally (see the frontend section below). Server-verified Telegram authentication and durable per-user notification settings are implemented locally. Bot delivery, deployment, paid infrastructure and Odat integration are excluded. See [authentication setup and design](AUTHENTICATION.md).
+Independent FastAPI/PostgreSQL backend for Kurs. The feasibility evidence in `research/` is unchanged. The approved frontend connects to the API; server-verified Telegram authentication and durable per-user notification settings are implemented. Application runtime and persistent data stay on Railway. Bot delivery remains disabled. See [authentication setup and design](AUTHENTICATION.md).
 
 Implemented: four strict adapters; raw-response retention; immutable exact-decimal observations; durable attempts and failures; price-change history; versioned source decisions; atomic, sealed snapshots; comparison and reference APIs; branch provenance; operational reports; a bounded opt-in pilot runner. All real commercial sources remain **research-only**. Synthetic banks demonstrate ranking without approving real banks.
 
-## Start on this Windows workspace
+## Workplace development workflow
 
-The local `.venv` and isolated PostgreSQL cluster are already prepared. PostgreSQL listens only on `127.0.0.1:56432`; the API binds to loopback. Run from the repository root:
+This PC is for source code and development tools only. Application runtime and
+persistent application data remain on Railway. Do not start local PostgreSQL,
+Docker containers, API/frontend servers or workers unless explicitly requested
+for the current task. Do not start Docker Desktop for routine verification.
+[AGENTS.md](AGENTS.md) is the current policy and supersedes historical local-run
+instructions in milestone documents.
 
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/postgres.ps1 -Action start
-.venv/Scripts/python.exe -m kurs.cli migrate
-.venv/Scripts/python.exe -m kurs.cli seed
-.venv/Scripts/python.exe -m kurs.cli ingest --cycle cycle-1
-.venv/Scripts/python.exe -m kurs.cli ingest --cycle cycle-2
-.venv/Scripts/python.exe -m kurs.cli ingest --cycle cycle-3
-.venv/Scripts/python.exe -m kurs.cli import-branches
-.venv/Scripts/python.exe -m kurs.cli publish --mode research
-.venv/Scripts/python.exe -m kurs.cli publish --mode public
-.venv/Scripts/python.exe -m kurs.cli demo
-.venv/Scripts/python.exe -m uvicorn kurs.local:app --host 127.0.0.1 --port 8000
-```
-
-If port 8000 is already serving this instance, use it instead of launching another. The `ExecutionPolicy` setting above applies only to that PowerShell process; it does not change machine policy. Port 55432 was reserved by Windows on the verification machine, so this project uses 56432.
-
-The validation session left the API running in the background, with logs in `.local/api.stdout.log` and `.local/api.stderr.log`. Its server PID is in `.local/api.pid`; while that instance is running, stop it with `Stop-Process -Id (Get-Content .local/api.pid)`. A foreground Uvicorn started with the command above stops with Ctrl+C.
-
-Fixture commands are repeatable by stable cycle key and preserve **original 1 December 2026 retrieval timestamps**. They cannot make old evidence fresh. Replay cycles chronologically into a new database; old captures with new keys are rejected after a newer capture. `demo` creates fresh **synthetic** checks and a separate synthetic snapshot, valid for 15 minutes. Run it again after expiry.
-
-## Reproduce dependencies and database on another machine
-
-Use Python 3.12 and PostgreSQL 17.11. `requirements.lock` pins all runtime/test dependencies; `pyproject.toml` defines the installable package and CLI. A checkout is required for fixture and branch imports because they use the retained research files.
+Local editing, static analysis, builds and tests without services are allowed:
 
 ```powershell
-py -3.12 -m venv .venv
-.venv/Scripts/python.exe -m pip install -r requirements.lock
-.venv/Scripts/python.exe -m pip install --no-deps --no-build-isolation -e .
+.venv/Scripts/python.exe -m pytest tests/test_domain.py -q
+npm.cmd --prefix frontend test
+npm.cmd --prefix frontend run typecheck
+npm.cmd --prefix frontend run build
+npm.cmd --prefix frontend run build:connected
 ```
 
-On this machine `python` was an inaccessible Windows alias and `py` did not discover the installation. Its usable interpreter was:
+Install development dependencies with Python 3.12, `requirements.lock`, and
+`npm.cmd --prefix frontend ci`. Keep Dockerfile, dependency lockfiles, migrations,
+Railway configuration and GitHub Actions configuration: they support remote builds.
+Do not leave task-started background processes running.
 
-```powershell
-& 'C:/Users/j.minavarov/AppData/Local/Programs/Python/Python312/python.exe' -m venv .venv
-```
+### Database and container verification
 
-This machine also required Windows certificate trust for pip 24, including build subprocesses: `$env:PIP_USE_FEATURE='truststore'`. No TLS certificate validation was disabled. Normal machines need no extra setting.
+Run `.github/workflows/verify.yml` in isolated GitHub Actions environments, on
+`verify/railway-readiness`, `main`, or by manual dispatch. It covers PostgreSQL 18 (production's
+major version) and 17, the database-backed regression suite, frontend checks and
+the actual Docker image smoke test. Each job uses disposable test storage; smoke
+application containers use an internal network. Artifacts are named
+`docker-smoke-pg18-log` and `docker-smoke-pg17-log`.
 
-Choose **one** PostgreSQL setup:
+Never point automated tests, reset scripts, synthetic fixtures or demo imports at
+Railway production. CI needs no Railway credentials. Review deployment triggers
+before pushing; a push is not permission to deploy during a cleanup task.
+Browser integration harnesses also belong in isolated CI, but the current workflow
+does not run the legacy Windows/Edge browser suite automatically. Historical
+screenshots and evidence are preserved; they are not proof of a new run.
 
-**Docker Compose**, when Docker is running:
+### Exceptional local execution
 
-```powershell
-docker compose up -d db
-docker compose exec db createdb -U kurs kurs_test
-docker compose exec db pg_isready -U kurs -d kurs
-```
+Only after an explicit user request for local services, the PostgreSQL helper's
+`setup`/`start` actions require `-AllowLocalServices`; Compose, frontend dev/browser
+commands and database regressions require `KURS_ALLOW_LOCAL_SERVICES=1`; the Docker
+smoke script requires `--allow-local-services`. Do not set these switches as part
+of normal setup, and do not set `GITHUB_ACTIONS` locally to bypass the guards.
+Direct Uvicorn or worker commands remain subject to the same explicit-request rule.
+These guards do not change Railway entry points. Always stop task-started services
+and remove only verified disposable test resources when finished.
 
-`createdb` is only needed once. The named volume persists data. Docker is optional and was unavailable during verification; tests ran against native PostgreSQL instead.
+The stopped `.local/pgdata` cluster is retained pending review: it contains `kurs`
+and test databases and may hold unique research. Do not delete it based on its
+`.local` path. Preserve research captures, fixtures, screenshots and credentials.
 
-**Native Windows**, used for verification: obtain the official [EDB binary archive](https://www.enterprisedb.com/download-postgresql-binaries), as linked by [PostgreSQL's Windows downloads](https://www.postgresql.org/download/windows/), and extract it so `.local/pgsql/bin/pg_ctl.exe` exists. The exact tested archive was `https://get.enterprisedb.com/postgresql/postgresql-17.11-3-windows-x64-binaries.zip`. Runtime binaries and cluster data are ignored by Git. No Windows service is installed.
+## API and data reference
 
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/postgres.ps1 -Action setup
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/postgres.ps1 -Action status
-# When finished:
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/postgres.ps1 -Action stop
-```
-
-The helper creates only the project-local cluster and `kurs` / `kurs_test` databases, binds loopback, and uses SCRAM authentication with the example development password. It never deletes a cluster. Existing PostgreSQL users may instead create those databases and supply their own connection URLs.
-
-Configuration is environment-based; `.env.example` documents defaults and is **not automatically loaded**:
-
-```powershell
-$env:KURS_DATABASE_URL='postgresql://kurs:kurs_local@127.0.0.1:56432/kurs'
-$env:KURS_TEST_DATABASE_URL='postgresql://kurs:kurs_local@127.0.0.1:56432/kurs_test'
-$env:KURS_ALLOW_LIVE='0'
-```
-
-On Linux/macOS use `python3.12 -m venv .venv`, `.venv/bin/python`, and the same CLI commands; Compose supplies PostgreSQL. Never point the test URL at an application database: tests reset `public` only in databases whose names end in `_test`.
-
-## Validate and inspect
-
-```powershell
-.venv/Scripts/python.exe scripts/verify.py
-.venv/Scripts/python.exe -m kurs.cli status
-.venv/Scripts/python.exe -m kurs.cli report
-.venv/Scripts/python.exe -m kurs.cli compare --mode synthetic --currency USD --amount 100.25 --direction Sotaman
-Invoke-RestMethod http://127.0.0.1:8000/health
-Invoke-RestMethod http://127.0.0.1:8000/ready
-Invoke-RestMethod 'http://127.0.0.1:8000/compare?mode=synthetic&currency=USD&amount=100.25&direction=Sotaman'
-```
-
-`scripts/verify.py` saves original probe and core-suite results under `verification/`. No bank requests occur during tests. PostgreSQL is required; database tests fail instead of silently skipping when it is unavailable. Test network access is limited to loopback. OpenAPI is at `/docs`.
+The following endpoint descriptions concern the research API; production uses the
+restricted hosted API described in [DEPLOYMENT.md](DEPLOYMENT.md). They do not
+instruct starting a local server.
 
 | Read endpoint | Behavior |
 | --- | --- |
@@ -162,32 +134,10 @@ Plan a supervised multi-day/weekend pilot and review known source changes, gaps,
 
 The design is preserved. Shared dialogs, marks, direction controls, switches and CSS serve both entries. The connected build excludes the demo entry, fixtures, settings store, scenario controls and review gallery. No source approval or freshness policy changed.
 
-Run each service in its own terminal from the repository root:
-
-```powershell
-# Standalone demo; no PostgreSQL required
-npm.cmd --prefix frontend ci
-npm.cmd --prefix frontend run dev
-# http://127.0.0.1:5173/
-
-# PostgreSQL; reuse it if already running
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/postgres.ps1 -Action start
-.venv/Scripts/python.exe -m kurs.cli migrate
-.venv/Scripts/python.exe -m kurs.cli seed
-# API (reuse an existing instance if /ready succeeds)
-.venv/Scripts/python.exe -m uvicorn kurs.local:app --host 127.0.0.1 --port 8000
-
-# Connected frontend, public eligibility policy
-npm.cmd --prefix frontend run dev:connected
-# http://127.0.0.1:5174/
-
-# Optional isolated synthetic backend comparison verification
-.venv/Scripts/python.exe -m kurs.cli demo
-npm.cmd --prefix frontend run dev:synthetic
-# http://127.0.0.1:5175/ ? synthetic data only; expires after 15 minutes
-```
-
-For a new database, prepare supported observations using the chronological `ingest --cycle cycle-1`, `cycle-2`, `cycle-3`, `import-branches`, and `publish --mode public` / `research` commands above. These replay original December 1 captures; they are not live collection and never gain a new source timestamp. Do not replay old captures after collecting newer observations. Existing workspace data is already prepared. `demo` only refreshes isolated synthetic observations.
+Frontend source, standalone demo assets and connected builds remain available.
+Use the static build/test commands above on this PC. Runtime belongs on Railway;
+synthetic/database/browser integration belongs in isolated CI. Local `dev*` npm
+commands require the explicit opt-in described above.
 
 The connected frontend calls `/api/*` through Vite's fixed loopback proxy to port 8000. Database credentials and the bot token remain server-only. Authenticated account/settings endpoints use same-origin HttpOnly cookies; no permissive CORS is enabled. Configuration is in `frontend/.env.connected`, `.env.synthetic`, and `.env.research`. The optional `npm.cmd --prefix frontend run dev:research` starts port 5176 with the same restrictive research policy; it is not needed for the normal connected screen.
 
@@ -198,16 +148,11 @@ npm.cmd --prefix frontend run typecheck
 npm.cmd --prefix frontend test
 npm.cmd --prefix frontend run build
 npm.cmd --prefix frontend run build:connected
-.venv/Scripts/python.exe -m pytest tests -q
-# Start all three frontend servers and API; refresh synthetic observations first:
-.venv/Scripts/python.exe -m kurs.cli demo
-npm.cmd --prefix frontend run test:browser
-# Demo-only browser suite needs only port 5173:
-npm.cmd --prefix frontend run test:browser -- prototype.spec.ts
+# Database and browser integration: isolated GitHub Actions only by default.
 ```
 
 See [frontend documentation](frontend/README.md) for data boundaries and [delivery](DELIVERY.md) for verification. The [connected screenshot gallery](http://127.0.0.1:5174/review/connected.html) and [approved demo gallery](http://127.0.0.1:5173/review/index.html) are development artifacts, excluded from builds. Static connected artifacts in `frontend/dist-connected/` require a same-origin `/api` reverse proxy if served outside Vite; no deployment was performed.
 
 ## Telegram accounts milestone
 
-See [AUTHENTICATION.md](AUTHENTICATION.md) for the exact environment variables, migrations 004/005, session/replay/CSRF design, authenticated API contracts and isolated browser test commands. See [DELIVERY.md](DELIVERY.md) for results and screenshot links. `npm.cmd --prefix frontend run test:auth` runs the signed-payload browser harness against a separate PostgreSQL test database; no bot credential is needed. No messages are sent.
+See [AUTHENTICATION.md](AUTHENTICATION.md) for the exact environment variables, migrations 004/005, session/replay/CSRF design, authenticated API contracts and isolated browser test commands. See [DELIVERY.md](DELIVERY.md) for results and screenshot links. In an explicitly authorized isolated integration environment, `npm.cmd --prefix frontend run test:auth` runs the signed-payload browser harness against a separate PostgreSQL test database; no bot credential is needed. No messages are sent.

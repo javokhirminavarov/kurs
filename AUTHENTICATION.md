@@ -1,5 +1,13 @@
 # Telegram accounts and saved notifications
 
+> Workplace policy (3 December 2026): local service instructions and statements
+> about running servers below are historical, not current startup instructions.
+> Follow [AGENTS.md](AGENTS.md) and [README.md](README.md#workplace-development-workflow).
+> Local PostgreSQL, containers, API/frontend servers and workers require an explicit
+> request. Integration tests belong in isolated GitHub Actions; runtime/data remain
+> on Railway. Never load test fixtures into production or leave background processes.
+
+
 **Current milestone:** [NOTIFICATIONS.md](NOTIFICATIONS.md) extends this authentication implementation with server-observed bot capability, webhook handling, evaluation and a separate durable worker. The original milestone record below remains historical. Delivery now has explicit operational states; default transport is still disabled. Same-origin cookies, CSRF and ownership checks are preserved, including the new hosted `/api` mount.
 
 This local milestone verifies Telegram Mini App identities and saves user settings in PostgreSQL. It does **not** deliver messages, evaluate thresholds, schedule digests, register webhooks, or make Bot API calls. Commercial source approvals and comparison eligibility are unchanged.

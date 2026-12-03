@@ -1,5 +1,13 @@
 # Railway readiness corrections ? 3 December 2026
 
+> Workplace policy (3 December 2026): local service instructions and statements
+> about running servers below are historical, not current startup instructions.
+> Follow [AGENTS.md](AGENTS.md) and [README.md](README.md#workplace-development-workflow).
+> Local PostgreSQL, containers, API/frontend servers and workers require an explicit
+> request. Integration tests belong in isolated GitHub Actions; runtime/data remain
+> on Railway. Never load test fixtures into production or leave background processes.
+
+
 Current work supersedes the historical hosting/migration instructions below.
 The clean starting branch was `main` at `4ed1705`, verified against freshly fetched
 `origin/main`. No applicable AGENTS.md was present. No frontend source/design,

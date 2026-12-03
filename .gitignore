@@ -3,6 +3,21 @@ __pycache__/
 .pytest_cache/
 .local/
 .env
+.env.*
+!.env.example
+# Reviewed, non-secret frontend build settings.
+!frontend/.env.auth-test
+!frontend/.env.connected
+!frontend/.env.research
+!frontend/.env.synthetic
+*.pem
+*.key
+*.pid
+*.log
+*.sqlite
+*.sqlite3
+*.db
+pgdata/
 *.egg-info/
 build/
 dist/

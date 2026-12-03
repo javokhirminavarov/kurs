@@ -1,10 +1,22 @@
 """Build and exercise the actual Dockerfile using only disposable Docker resources."""
 from pathlib import Path
+import argparse
+import os
 import subprocess
 import time
 from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parent.parent
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--postgres-major', type=int, choices=(17, 18), default=18)
+parser.add_argument('--allow-local-services', action='store_true',
+                    help='Only use after an explicit request to run local containers')
+args = parser.parse_args()
+if os.getenv('GITHUB_ACTIONS') != 'true' and not args.allow_local_services:
+    parser.error('Container tests run in isolated GitHub Actions. Local execution requires explicit permission and --allow-local-services.')
+POSTGRES_MAJOR = args.postgres_major
+POSTGRES_IMAGE = f'postgres:{POSTGRES_MAJOR}-bookworm'
+POSTGRES_VOLUME_PATH = '/var/lib/postgresql' if POSTGRES_MAJOR >= 18 else '/var/lib/postgresql/data'
 PREFIX = 'kurs-smoke-' + uuid4().hex[:10]
 IMAGE = PREFIX + ':test'
 NETWORK, VOLUME = PREFIX + '-net', PREFIX + '-data'
@@ -35,17 +47,21 @@ try:
     docker('volume', 'create', VOLUME)
     # Pull before using the isolated network. Application containers have no
     # external route, so even a regression cannot contact Telegram or banks.
-    docker('pull', 'postgres:17-bookworm')
+    docker('pull', POSTGRES_IMAGE)
     docker('run', '-d', '--name', DB, '--network', NETWORK, '--network-alias', 'db',
            '-e', 'POSTGRES_USER=smoke', '-e', 'POSTGRES_PASSWORD=isolated-test-password',
-           '-e', 'POSTGRES_DB=kurs_container_test', '-v', VOLUME + ':/var/lib/postgresql/data',
-           'postgres:17-bookworm')
+           '-e', 'POSTGRES_DB=kurs_container_test', '-v', VOLUME + ':' + POSTGRES_VOLUME_PATH,
+           POSTGRES_IMAGE)
     for _ in range(60):
         if docker('exec', DB, 'pg_isready', '-U', 'smoke', '-d', 'kurs_container_test', check=False, capture=True).returncode == 0:
             break
         time.sleep(1)
     else:
         raise RuntimeError('isolated PostgreSQL did not start')
+    version = docker('exec', DB, 'psql', '-U', 'smoke', '-d', 'kurs_container_test',
+                     '-Atc', 'SHOW server_version_num', capture=True).stdout.strip()
+    assert int(version) // 10000 == POSTGRES_MAJOR, version
+    print(f'PostgreSQL server_version_num={version}', flush=True)
     docker('run', '-d', '--name', API, '--network-alias', 'api', *app_args(), '-e', 'PORT=8765', IMAGE)
     probe('before')
     failure = docker('run', '--rm', *app_args(), '-e', 'KURS_SCHEMA_WAIT_SECONDS=0', IMAGE,
@@ -79,3 +95,4 @@ finally:
         docker('rm', '-f', name, check=False, capture=True)
     docker('volume', 'rm', VOLUME, check=False, capture=True)
     docker('network', 'rm', NETWORK, check=False, capture=True)
+    docker('image', 'rm', IMAGE, check=False, capture=True)

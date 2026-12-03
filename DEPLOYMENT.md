@@ -95,14 +95,16 @@ A freshly migrated database has no users, quotes or snapshots. Missing snapshots
 return 404; empty source/branch lists and unavailable comparisons are expected.
 Do not run `demo`, fixture imports or synthetic account loaders on that database.
 
-For explicit local research/synthetic development, bind
+Only after an explicit user request for local services (see AGENTS.md), bind
 `python -m uvicorn kurs.local:app --host 127.0.0.1 --port 8000` or inject
 `create_local_app(...)` in a local harness. The standalone frontend demo is unchanged.
 Never use this local entry point as the hosted start command.
 
 ## Actual image verification
 
-Run `python scripts/docker_smoke.py` with a working Docker daemon. It builds the
+Run `python scripts/docker_smoke.py --postgres-major 18` in isolated GitHub Actions,
+not on the workplace PC. PostgreSQL 17 is also covered by the matrix. Local execution
+requires an explicit user request and `--allow-local-services`. The script builds the
 repository Dockerfile, creates a disposable PostgreSQL database and volume, and
 uses an internal Docker network with no Internet route for application containers.
 It verifies installed package/SQL/assets, non-root runtime, a nondefault PORT,
@@ -115,7 +117,7 @@ clean startup checks. Resources are removed afterward; no production secrets are
 
 `.github/workflows/verify.yml` runs backend/research/frontend regressions and this
 actual Docker smoke test on `main`, `verify/railway-readiness`, or manual dispatch.
-The `docker-smoke-log` Actions artifact retains runtime/build evidence. Local
+The `docker-smoke-pg18-log` and `docker-smoke-pg17-log` Actions artifacts retain runtime/build evidence. Local
 Python/Node builds are not a substitute for the `docker` job succeeding. This CI
 workflow has no Railway deploy step or token and cannot register a webhook.
 

@@ -2,20 +2,20 @@
 
 The approved emerald/navy React + TypeScript design now has two isolated data modes. The standalone prototype remains independently runnable. Source approvals, policy rules and research evidence are unchanged.
 
-## Run locally
+## Workplace development
 
-From the repository root, use separate terminals:
+Follow [the root workflow](../README.md#workplace-development-workflow) and
+[AGENTS.md](../AGENTS.md). Local editing, unit tests, type checking and builds are
+allowed. API/frontend servers, PostgreSQL, containers and workers require an
+explicit request; application runtime and persistent data stay on Railway.
+Database/container and browser integration use isolated GitHub Actions resources,
+never production credentials or fixtures loaded into production.
 
-```powershell
-npm.cmd --prefix frontend ci
-npm.cmd --prefix frontend run dev             # demo: http://127.0.0.1:5173
-npm.cmd --prefix frontend run dev:connected   # API public policy: http://127.0.0.1:5174
-npm.cmd --prefix frontend run dev:synthetic   # API synthetic: http://127.0.0.1:5175
-```
-
-Only demo works without PostgreSQL. Connected modes require the API on `127.0.0.1:8000`. Database, migrations, imports and backend startup are documented in [the root README](../README.md). Synthetic comparisons require `.venv/Scripts/python.exe -m kurs.cli demo`; they expire after 15 minutes. Run it again to prepare a fresh synthetic snapshot. No automatic collection or synthetic refresh runs in the frontend.
-
-All Vite scripts bind loopback and use strict ports. Use `npm` on non-Windows systems. Stop foreground servers with Ctrl+C.
+The `dev*`, `test:browser` and `test:auth` npm commands are guarded. Exceptional
+local execution requires explicit permission plus `KURS_ALLOW_LOCAL_SERVICES=1`.
+No background processes may remain after a task. The current CI workflow runs
+unit/type/build and database/container tests; it does not yet automate the legacy
+Windows/Edge browser suite. Preserve its evidence without claiming a new run.
 
 Development configuration chooses the mode at build/startup. `.env.connected` sets `VITE_DATA_MODE=connected` and `VITE_API_MODE=public`; `.env.synthetic` selects `synthetic`. `dev:research` optionally runs the restricted research view on 5176. No client-side credential is needed. Vite proxies `/api` to the fixed loopback backend. The backend does not enable broad CORS.
 
@@ -37,12 +37,7 @@ npm.cmd --prefix frontend run typecheck
 npm.cmd --prefix frontend test
 npm.cmd --prefix frontend run build
 npm.cmd --prefix frontend run build:connected
-.venv/Scripts/python.exe -m pytest tests -q
-# Keep API and ports 5173, 5174, 5175 running:
-.venv/Scripts/python.exe -m kurs.cli demo
-npm.cmd --prefix frontend run test:browser
-# Independent frontend-only regression:
-npm.cmd --prefix frontend run test:browser -- prototype.spec.ts
+# Service-backed integration runs in isolated GitHub Actions.
 ```
 
 Playwright uses installed Microsoft Edge (`channel: msedge`). On a different machine, use an installed browser or install Playwright Chromium and remove the channel setting. Tests fail if the expected backend/data are absent; there is no skip or fallback. Database tests reset only the explicitly suffixed `kurs_test` database, never the application database.
@@ -61,4 +56,4 @@ No real map provider, rule evaluation or message delivery exists yet. Telegram i
 
 ## Account browser verification
 
-Run `npm.cmd --prefix frontend run test:auth` for isolated signed-payload browser tests at 360px, 390px and desktop width. The harness uses real PostgreSQL (`kurs_auth_browser_test`), ephemeral signing credentials, and the normal verifier; it has no normal-backend authentication bypass. The SDK object is simulated, so this is not actual Telegram WebView verification. Authenticated screenshots are in `review/auth/`. [Full setup, storage and security design](../AUTHENTICATION.md).
+In an explicitly authorized isolated integration environment, run `npm.cmd --prefix frontend run test:auth` for isolated signed-payload browser tests at 360px, 390px and desktop width. The harness uses real PostgreSQL (`kurs_auth_browser_test`), ephemeral signing credentials, and the normal verifier; it has no normal-backend authentication bypass. The SDK object is simulated, so this is not actual Telegram WebView verification. Authenticated screenshots are in `review/auth/`. [Full setup, storage and security design](../AUTHENTICATION.md).

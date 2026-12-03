@@ -32,7 +32,7 @@ def counts(dsn):
 def test_real_postgres_migrations_idempotent(dsn):
     migrate(dsn)
     with connect(dsn) as conn:
-        assert "PostgreSQL 17" in conn.execute("SELECT version() AS version").fetchone()["version"]
+        assert int(conn.execute("SHOW server_version_num").fetchone()['server_version_num']) // 10000 in (17, 18)
         assert conn.execute("SELECT count(*) AS n FROM schema_migrations").fetchone()["n"] == 6
         assert conn.execute("SELECT count(*) AS n FROM banks WHERE NOT synthetic").fetchone()["n"] == 35
 

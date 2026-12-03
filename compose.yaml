@@ -3,6 +3,7 @@ services:
   db:
     image: postgres:17.11
     environment:
+      KURS_ALLOW_LOCAL_SERVICES: ${KURS_ALLOW_LOCAL_SERVICES:?Local PostgreSQL is disabled; explicit user permission and KURS_ALLOW_LOCAL_SERVICES=1 are required}
       POSTGRES_USER: kurs
       POSTGRES_PASSWORD: kurs_local
       POSTGRES_DB: kurs

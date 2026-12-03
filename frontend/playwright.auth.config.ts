@@ -1,4 +1,5 @@
 import { defineConfig } from '@playwright/test';
+import './require-services.mjs';
 import { randomBytes } from 'node:crypto';
 process.env.KURS_BROWSER_TEST_SECRET ||= randomBytes(32).toString('hex');
 export default defineConfig({

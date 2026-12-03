@@ -14,6 +14,8 @@ from kurs.ingest import ingest, fixture_capture
 from kurs.messaging import DeliveryConfig
 
 if __name__ == '__main__':
+    if os.getenv('GITHUB_ACTIONS') != 'true' and os.getenv('KURS_ALLOW_LOCAL_SERVICES') != '1':
+        raise SystemExit('Browser integration runs in isolated GitHub Actions; local services require explicit permission and KURS_ALLOW_LOCAL_SERVICES=1')
     secret = os.environ.get('KURS_BROWSER_TEST_SECRET')
     if not secret:
         raise SystemExit('Run only via playwright.auth.config.ts; ephemeral test secret required')

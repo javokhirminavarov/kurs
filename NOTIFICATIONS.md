@@ -1,5 +1,13 @@
 # Bot messaging and durable notifications
 
+> Workplace policy (3 December 2026): local service instructions and statements
+> about running servers below are historical, not current startup instructions.
+> Follow [AGENTS.md](AGENTS.md) and [README.md](README.md#workplace-development-workflow).
+> Local PostgreSQL, containers, API/frontend servers and workers require an explicit
+> request. Integration tests belong in isolated GitHub Actions; runtime/data remain
+> on Railway. Never load test fixtures into production or leave background processes.
+
+
 Implemented locally on 2 December 2026. Default delivery is **disabled**. No Telegram messages, webhook registration, Railway resources, deployments, source approvals or Odat changes were made. The worker does not collect source data: it consumes the latest published snapshot from the existing ingestion/publishing pipeline.
 
 ## Boundaries and onboarding

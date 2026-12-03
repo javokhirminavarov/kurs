@@ -4,6 +4,12 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "predev": "node require-services.mjs",
+    "predev:connected": "node require-services.mjs",
+    "predev:synthetic": "node require-services.mjs",
+    "predev:research": "node require-services.mjs",
+    "pretest:browser": "node require-services.mjs",
+    "pretest:auth": "node require-services.mjs",
     "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
     "dev:connected": "vite --mode connected --host 127.0.0.1 --port 5174 --strictPort",
     "dev:synthetic": "vite --mode synthetic --host 127.0.0.1 --port 5175 --strictPort",
