@@ -4,6 +4,8 @@ The connected Xarita uses official directories, MapLibre and OpenFreeMap. The st
 
 Initial evidence captured 3 December 2026: **336 staffed offices across eight banks**, with **283 published, geographically plausible coordinates** and **53 list-only records**. Of these, 188 explicitly publish exchange services. The other offices are labelled as exchange-service unconfirmed and appear after confirmed offices. ATMs, OFB's contradictory “Bankomat №24”, Ipoteka terminals, Anor merchants and unclassified locations are excluded.
 
+Railway's first live refresh succeeded for seven directories; Kapitalbank returned HTTP 403. Its 90 branches are initialized from the checksummed official response captured successfully on 3 December, with that original retrieval timestamp. `branch_bootstrap` only imports this real evidence if no public Kapital baseline exists; it never overwrites a later refresh. Weekly attempts still record the HTTP failure and preserve the baseline. No access restriction is bypassed.
+
 | Bank | Offices | Mapped | List only | Explicit exchange evidence |
 |---|---:|---:|---:|---:|
 | Kapitalbank | 90 | 90 | 0 | 90 |

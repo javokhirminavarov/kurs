@@ -77,6 +77,9 @@ def refresh(dsn=None, fetch=None):
 def main():
     if not os.getenv('RAILWAY_ENVIRONMENT_ID'):
         raise SystemExit('Branch refresh runtime belongs on Railway.')
+    from .branch_bootstrap import bootstrap
+    require_schema()
+    print(json.dumps({'official_baseline_imported': bootstrap()}), flush=True)
     result = refresh()
     print(json.dumps(result, ensure_ascii=False))
     if any(r['status'] == 'failed' for r in result): raise SystemExit(1)

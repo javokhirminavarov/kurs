@@ -12,6 +12,7 @@ WORKDIR /app
 COPY pyproject.toml requirements.lock ./
 COPY kurs/ ./kurs/
 COPY research/source-inventory.json ./research/source-inventory.json
+COPY research/evidence/branch-map/cbu-69.body research/evidence/branch-map/cbu-69.meta.json ./research/evidence/branch-map/
 RUN pip install --no-cache-dir -r requirements.lock && pip install --no-cache-dir --no-deps .
 COPY --from=frontend /build/frontend/dist-connected ./frontend/dist-connected/
 RUN useradd --create-home kurs

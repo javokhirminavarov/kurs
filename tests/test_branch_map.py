@@ -75,3 +75,14 @@ def test_same_capture_stable_identity_and_revision(dsn):
         save_directory(conn, bank, url, body, at, rows)
         assert conn.execute('SELECT count(*) AS n FROM branches').fetchone()['n'] == 90
         assert conn.execute('SELECT count(*) AS n FROM branch_revisions').fetchone()['n'] == 90
+
+
+def test_official_baseline_is_idempotent_and_keeps_original_retrieval_time(dsn):
+    import json
+    from kurs.branch_bootstrap import bootstrap
+    assert bootstrap(dsn) == 90
+    assert bootstrap(dsn) == 0
+    expected = json.loads((EVIDENCE/'cbu-69.meta.json').read_text('utf-8'))['retrieved_at']
+    rows = TestClient(create_app(dsn)).get('/branches?bank=cbu-69').json()['records']
+    assert len(rows) == 90
+    assert all(r['provenance']['retrieved_at'] == expected for r in rows)
