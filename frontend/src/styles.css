@@ -36,6 +36,9 @@
 .branch-actions{display:flex;flex-wrap:wrap;gap:12px}.branch-actions a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;min-height:44px}
 .branch-rate a{font-size:13px;color:var(--green)}
 .real-map .maplibregl-ctrl-attrib{font-size:10px;max-width:100%;line-height:16px}.real-map .maplibregl-ctrl-attrib a{color:#14263d}
+.connected .mobile-map-tabs{padding:4px;border:1px solid var(--border);border-radius:11px;background:#edf3f1;gap:4px}
+.connected .mobile-map-tabs button{flex:1;min-height:44px;padding:9px 12px;border-radius:8px;background:transparent;font-size:13px;font-weight:600;color:var(--muted)}
+.connected .mobile-map-tabs button.active{background:#fff;color:var(--green);box-shadow:0 1px 4px #14263d12}
 @media(max-width:700px){.real-branches-layout{display:block}.real-branches-layout.view-map .branch-list{display:none}.real-branches-layout.view-list .real-map-panel{display:none}.real-map{height:440px}.real-branches-layout .branch-list{max-height:none}.real-map-panel{position:relative;top:0}.real-branches-layout .branch-row{gap:10px}.real-branches-layout .branch-row>svg{flex-shrink:0}.real-map .maplibregl-ctrl-attrib{max-width:275px}.map-filters select{min-width:0;max-width:100%}.fx-only{line-height:1.5}}
 .digest-currencies label { display: flex; flex-direction: row; align-items: center; gap: 7px; }
 .digest-currencies input { width: 17px; height: 17px; accent-color: #087f64; }
