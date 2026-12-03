@@ -96,8 +96,25 @@ delivery is not claimed.
 429 honors Retry-After; explicit negative 5xx and connection-not-established failures
 use bounded backoff, at most five attempts within expiry. Permanent 400/403/401 stop;
 403 marks blocked, 400 conservatively unreachable. Read/write timeouts, malformed
-responses and unknown outcomes become uncertain. Plain text has no parse mode.
+responses and unknown outcomes become uncertain. Message templates use Telegram HTML,
+escaping dynamic text, with a single inline button to the existing Mini App entry.
 Never log credentials, raw Telegram responses or credential-bearing URLs.
+
+## Copy and message formatting
+
+Daily messages use “Kunlik valyuta kurslari”, the local summary date, and separate
+Sotaman/Sotib olaman lines for selected currencies only. CBU stays in the Mini App.
+Freshness uses the included quotes' actual retrieval times, with a range for
+different checks and an explicit older-day label. Unavailable sides remain labelled.
+Threshold messages say “Siz belgilagan shart bajarildi”, retain inclusive comparisons,
+and show the matched observation time without claiming an observed rise or drop.
+Both use `https://t.me/KursXabar_bot?startapp` as one inline URL button; the frontend
+URL is never appended to new message text. No unsupported navigation parameter is added.
+
+The interface keeps detailed sources, coverage and failures in bank sheets. Healthy
+delivery status is quiet, and successful saves show “Saqlandi” for three seconds.
+The collection cadence appears once on settings. Calculations, scheduling, source
+approvals, delivery controls and persisted preferences are unchanged by this release.
 
 Web/API and every worker replica must run the reviewed revision and
 KURS_DELIVERY_MODE=live, while retaining KURS_ALLOW_LIVE=0. Collector/branch jobs keep

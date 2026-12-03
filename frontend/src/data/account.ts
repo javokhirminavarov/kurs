@@ -1,11 +1,11 @@
 export type Delivery = { status: 'not_activated' | 'setup_required' | 'available' | 'bot_unreachable'; messaging_permission: 'unverified' | 'available' | 'blocked' | 'unreachable'; mode?: 'disabled' | 'dry_run' | 'live'; bot_entry_url?: string | null };
 export type Session = { user: { id: string; first_name: string }; csrf_token: string; expires_at: string; launch_digest: string; delivery: Delivery };
 export function deliveryText(delivery: Delivery): string {
-  if (delivery.status === 'bot_unreachable') return 'Bot bloklangan yoki xabar qabul qila olmaydi. Telegramda botni qayta oching.';
-  if (delivery.status === 'setup_required') return 'Bot orqali xabar olishni sozlash kerak. Botni ochib Start tugmasini bosing. Bu obunalarni yoqmaydi.';
-  if (delivery.status === 'available' && delivery.mode === 'live') return 'Xabar yetkazish mavjud. Faqat saqlangan, yoqilgan tanlovlar bo‘yicha.';
-  if (delivery.mode === 'live') return 'Sozlamalar saqlangan. Yetkazish xizmati vaqtincha tayyor emas; holatni qayta tekshiring.';
-  return delivery.mode === 'dry_run' ? 'Sozlamalar saqlangan. Sinov rejimi: Telegramga xabar yuborilmaydi.' : 'Sozlamalar saqlangan; xabar yetkazish hali ishga tushirilmagan.';
+  if (delivery.status === 'bot_unreachable') return 'Xabar olish uchun Telegramda botni blokdan chiqaring va Start tugmasini bosing.';
+  if (delivery.status === 'setup_required') return 'Xabar olish uchun botni ochib, Start tugmasini bosing.';
+  if (delivery.status === 'available' && delivery.mode === 'live') return '';
+  if (delivery.mode === 'live') return 'Xabar yuborish vaqtincha ishlamayapti. Qayta tekshiring.';
+  return 'Hozircha Telegramga xabar yuborilmaydi.';
 }
 export function botEntry(value: string | null | undefined): string | null {
   if (!value) return null;

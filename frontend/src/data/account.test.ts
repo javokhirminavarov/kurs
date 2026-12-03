@@ -3,8 +3,10 @@ import { accountRequest, ruleInput, telegramEntry, botEntry, deliveryText, valid
 afterEach(() => vi.unstubAllGlobals());
 describe('account boundary', () => {
   it('keeps operational status separate from preferences and validates bot entry', () => {
-    expect(deliveryText({ status: 'available', messaging_permission: 'available', mode: 'disabled' })).toContain('hali ishga tushirilmagan');
+    expect(deliveryText({ status: 'available', messaging_permission: 'available', mode: 'disabled' })).toContain('yuborilmaydi');
     expect(deliveryText({ status: 'available', messaging_permission: 'available', mode: 'dry_run' })).toContain('yuborilmaydi');
+    expect(deliveryText({ status: 'available', messaging_permission: 'available', mode: 'live' })).toBe('');
+    expect(deliveryText({ status: 'setup_required', messaging_permission: 'unverified', mode: 'live' })).toContain('Start');
     expect(botEntry('https://t.me/kurs_test_bot?start=notifications')).toBeTruthy();
     for (const value of ['javascript:alert(1)', 'https://t.me@evil.test/bot?start=notifications','https://t.me/kurs_test_bot?startapp']) expect(botEntry(value)).toBeNull();
   });

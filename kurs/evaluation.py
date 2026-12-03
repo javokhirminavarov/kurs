@@ -1,10 +1,11 @@
-"""Shared-policy evaluation and Uzbek plain-text message construction."""
+"""Shared-policy evaluation and Uzbek Telegram message construction."""
 from datetime import datetime, time, timedelta, timezone
 from decimal import Decimal
 from zoneinfo import ZoneInfo
 
 from .domain import calculate, digest, instant
 from .snapshots import read_snapshot
+from .message_format import CURRENCY_UNITS, safe, telegram_options
 
 
 def snapshot_for(conn, dsn, mode):
@@ -84,12 +85,12 @@ def evaluate(rule, snap, now, mode):
 
 
 def plain(value):
-    # No Telegram parse mode. Also prevent embedded lines/control characters in names.
+    # Keep bank labels bounded and prevent embedded lines/control characters.
     return ' '.join(str(value).split())[:32]
 
 
 def stamp(value, zone='Asia/Tashkent'):
-    return instant(value).astimezone(ZoneInfo(zone)).strftime('%d.%m %H:%M')
+    return instant(value).astimezone(ZoneInfo(zone)).strftime('%d.%m.%Y, %H:%M')
 
 
 def decimal_text(value):
@@ -99,13 +100,13 @@ def decimal_text(value):
 
 def threshold_payload(rule, offer, snap, config, mode):
     bank = plain(snap['names'].get(offer['bank_id'], offer['bank_id']))
-    side = 'bank xaridi' if rule['direction'] == 'Sotaman' else 'bank sotuvi'
     text = (('SINTETIK SINOV · ' if mode == 'synthetic' else '') +
-            f"Kurs · {rule['currency']} · {rule['direction']}\n{bank}: {offer['rate']} so‘m ({side}).\n"
-            f"Shart: {'kamida' if rule['operator']=='gte' else 'ko‘pi bilan'} {decimal_text(rule['target'])} so‘m.\n"
-            f"Tekshirildi: {stamp(offer['checked_at'])} (Asia/Tashkent).\n"
-            'Qamrab olingan bank ma’lumoti; filialdagi kurs kafolatlanmaydi.\n' + config.mini_app_url)
-    return dict(text=text, matched_quote=offer, bank_id=offer['bank_id'], bank_name=bank,
+            '<b>Siz belgilagan shart bajarildi</b>\n\n'
+            f"<b>{safe(rule['currency'])} · {safe(rule['direction'])}</b>\n"
+            f"{safe(bank)}: <b>{decimal_text(offer['rate'])}</b> so‘m\n"
+            f"Shart: {decimal_text(rule['target'])} so‘m yoki {'undan yuqori' if rule['operator']=='gte' else 'undan past'}\n\n"
+            f"Tekshirildi: {stamp(offer['checked_at'])} (Toshkent)")
+    return dict(text=text, **telegram_options('threshold'), matched_quote=offer, bank_id=offer['bank_id'], bank_name=bank,
                 snapshot_id=snap['id'], observation_time=offer['checked_at'],
                 rule_version=rule['evaluation_version'], policy_version=snap['policy_version'])
 
@@ -114,44 +115,38 @@ def preference_fingerprint(p):
     return digest({k: str(p[k]) for k in ('digest_currencies','delivery_time','timezone')})
 
 
+def freshness_line(quotes, now, zone):
+    if not quotes:
+        return 'Yangi kurslar mavjud emas.'
+    times = sorted({instant(q['checked_at']).astimezone(ZoneInfo(zone)) for q in quotes})
+    first, last = times[0], times[-1]
+    # A range describes separate retrievals, never a fictitious shared batch time.
+    value = stamp(first, zone)
+    if first != last:
+        if first.strftime('%Y%m%d%H%M') == last.strftime('%Y%m%d%H%M'):
+            value = first.strftime('%d.%m.%Y, %H:%M:%S') + '–' + last.strftime('%H:%M:%S')
+        else:
+            value += '–' + (last.strftime('%H:%M') if first.date() == last.date() else stamp(last, zone))
+    old = first.date() < now.astimezone(ZoneInfo(zone)).date()
+    return f"Tekshirildi: {value} ({'Toshkent' if zone == 'Asia/Tashkent' else safe(zone)})" + (' · Oldingi kun ma’lumotlari.' if old else '')
+
+
 def digest_payload(p, snap, now, config, mode):
-    lines = [('SINTETIK SINOV · ' if mode == 'synthetic' else '') + 'Kurs · kunlik xulosa']
-    if snap:
-        lines.append(f"Ma’lumotlar to‘plami: {stamp(snap['created_at'], p['timezone'])} ({p['timezone']}).")
-        if instant(snap['created_at']).astimezone(ZoneInfo(p['timezone'])).date() < now.astimezone(ZoneInfo(p['timezone'])).date():
-            lines.append('Oldingi kundagi tekshirilgan ma’lumotlar; bugungi yangilanish hali e’lon qilinmagan.')
+    lines = [('SINTETIK SINOV · ' if mode == 'synthetic' else '') + '<b>Kunlik valyuta kurslari</b>',
+             now.astimezone(ZoneInfo(p['timezone'])).strftime('%d.%m.%Y')]
     evidence, expiries = [], []
     for currency in p['digest_currencies']:
-        lines.append(currency)
-        partial = False
-        for direction, label in [('Sotaman','Bank xaridi'),('Sotib olaman','Bank sotuvi')]:
+        lines.extend(['', f"<b>{safe(currency)} · 1 {safe(CURRENCY_UNITS.get(currency, currency))}</b>"])
+        for direction in ('Sotaman', 'Sotib olaman'):
             result = comparison(snap, currency, direction, now, mode)
             if result['offers']:
                 o = result['offers'][0]
                 name = plain(snap['names'].get(o['bank_id'], o['bank_id']))
-                lines.append(f"  {label}: {o['rate']} so‘m — {name}; tekshirildi {stamp(o['checked_at'], p['timezone'])}.")
+                lines.append(f"{direction}: <b>{decimal_text(o['rate'])}</b> so‘m — {safe(name)}")
                 evidence.append(o | {'currency': currency, 'direction': direction})
                 expiries.append(instant(o['expires_at']))
             else:
-                lines.append(f'  {label}: yangi, mos bank taklifi yo‘q.')
-            if result['coverage']['excluded']:
-                partial = True
-        if partial:
-            lines.append('  Qamrov qisman: ayrim manbalar mos emas yoki yo‘q.')
-        refs = [] if not snap else [q for q in snap['observations'] if q['kind']=='reference' and q['source_id']=='cbu' and q['currency']==currency]
-        reference_added = False
-        for q in refs:
-            try:
-                effective = datetime.strptime(q['source_time'], '%d.%m.%Y').date()
-                if (q['reference'] is None or Decimal(q['reference']) <= 0 or q['numeric_issues']
-                        or instant(q['retrieved_at']) > now or effective > now.astimezone(ZoneInfo('Asia/Tashkent')).date()):
-                    continue
-                age = 'eskirgan ma’lumot' if instant(q['expires_at']) <= now else 'yangi ma’lumot'
-                lines.append(f"  CBU: {q['reference']} so‘m; amal sanasi {q['source_time']} ({age}); bank taklifi emas.")
-                reference_added = True
-            except (ValueError, TypeError):
-                continue
-        if not reference_added:
-            lines.append('  CBU ma’lumotnomasi mavjud emas.')
-    lines.extend([f"Vaqt mintaqasi: {p['timezone']}. Qamrab olingan banklar bo‘yicha.", config.mini_app_url])
-    return dict(text='\n'.join(lines), quotes=evidence, snapshot_id=snap['id'] if snap else None), min(expiries) if expiries else None
+                lines.append(f'{direction}: yangi kurs mavjud emas.')
+    lines.extend(['', freshness_line(evidence, now, p['timezone'])])
+    return dict(text='\n'.join(lines), **telegram_options('digest'), quotes=evidence,
+                snapshot_id=snap['id'] if snap else None), min(expiries) if expiries else None

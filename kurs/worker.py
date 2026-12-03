@@ -294,7 +294,9 @@ class Worker:
             # No database transaction spans this network boundary. A process death here
             # leaves send intent durable; recovery marks it uncertain and never resends.
             try:
-                result = self.transport.send(prepared['chat_id'],prepared['event']['payload']['text'])
+                payload = prepared['event']['payload']
+                options = {k: payload[k] for k in ('parse_mode', 'reply_markup') if k in payload}
+                result = self.transport.send(prepared['chat_id'], payload['text'], **options)
             except Exception:
                 result = SendResult('uncertain','transport_exception')
             self.acknowledge(prepared,result)

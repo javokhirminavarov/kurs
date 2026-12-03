@@ -186,7 +186,7 @@ def test_independent_preferences_multiple_digest_currencies(dsn,daily,conditiona
     if daily:
         text=next(e['payload']['text'] for e in rows(dsn,'notification_events') if e['kind']=='digest')
         assert all(c in text for c in ('USD','EUR','RUB'))
-        assert 'Bank xaridi' in text and 'Bank sotuvi' in text and 'CBU' in text
+        assert 'Sotaman:' in text and 'Sotib olaman:' in text and 'CBU' not in text
         assert len(text)<=4096
 
 
@@ -504,7 +504,7 @@ def test_hosted_same_origin_retains_cookie_and_csrf(dsn,tmp_path):
     assert client.put('/api/notifications/preferences',json=PREF).status_code==403
 
 
-def test_digest_cbu_separate_and_length(dsn):
+def test_digest_omits_cbu_and_stays_within_telegram_length(dsn):
     from kurs.evaluation import digest_payload, snapshot_for
     from kurs.snapshots import read_snapshot
     clock,_,_,w,_=setup(dsn,pref={'daily_enabled':True})
@@ -518,7 +518,9 @@ def test_digest_cbu_separate_and_length(dsn):
         snap['observations'] += read_snapshot('public',dsn=dsn)['observations']
         p=rows(dsn,'notification_preferences')[0] | {'digest_currencies':list(currencies)}
         body,expiry=digest_payload(p,snap,clock(),CFG,'synthetic')
-    assert 'CBU:' in body['text'] and 'bank taklifi emas' in body['text'] and 'amal sanasi' in body['text']
+    assert 'CBU' not in body['text'] and 'http' not in body['text']
+    assert body['parse_mode'] == 'HTML'
+    assert body['reply_markup']['inline_keyboard'][0][0]['url'] == 'https://t.me/KursXabar_bot?startapp'
     assert len(body['text'])<=4096 and all(q['source_id'].startswith('synthetic-') for q in body['quotes'])
 
 
@@ -539,10 +541,10 @@ def test_any_bank_not_only_best_rank_and_stop_between_sends(dsn):
     quotes(dsn,clock,sources=('a','c')); quotes(dsn,clock,buy='11900',sources=('b',))
     stop=threading.Event()
     original=fake.send
-    def send(chat,text):
+    def send(chat,text,**options):
         with connect(dsn) as conn:
             assert conn.execute("SELECT count(*) AS n FROM pg_stat_activity WHERE datname=current_database() AND state='idle in transaction'").fetchone()['n']==0
-        result=original(chat,text); stop.set(); return result
+        result=original(chat,text,**options); stop.set(); return result
     fake.send=send
     w.tick(stop)
     assert len(fake.calls)==1 and len(rows(dsn,'notification_events'))==2

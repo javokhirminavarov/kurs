@@ -14,7 +14,7 @@ class SendResult:
 
 
 class Transport(Protocol):
-    def send(self, chat_id: int, text: str) -> SendResult: ...
+    def send(self, chat_id: int, text: str, *, parse_mode=None, reply_markup=None) -> SendResult: ...
 
 
 class FakeTransport:
@@ -22,9 +22,11 @@ class FakeTransport:
     def __init__(self, results=None):
         self.results = list(results or [])
         self.calls = []
+        self.options = []
 
-    def send(self, chat_id, text):
+    def send(self, chat_id, text, *, parse_mode=None, reply_markup=None):
         self.calls.append((chat_id, text))
+        self.options.append(dict(parse_mode=parse_mode, reply_markup=reply_markup))
         return self.results.pop(0) if self.results else SendResult('delivered', message_id=len(self.calls))
 
 
@@ -34,12 +36,17 @@ class TelegramTransport:
             raise ValueError('Telegram transport requires a bot token')
         self._token = token
 
-    def send(self, chat_id, text):
+    def send(self, chat_id, text, *, parse_mode=None, reply_markup=None):
         try:
-            # Plain text, no parse_mode: user/bank content cannot inject markup.
+            # New templates escape dynamic HTML. Legacy plain-text calls stay plain.
+            options = {}
+            if parse_mode is not None:
+                options['parse_mode'] = parse_mode
+            if reply_markup is not None:
+                options['reply_markup'] = reply_markup
             with httpx.Client(timeout=httpx.Timeout(10, connect=3), follow_redirects=False, trust_env=False) as client:
                 response = client.post(f'https://api.telegram.org/bot{self._token}/sendMessage',
-                    json={'chat_id': chat_id, 'text': text, 'link_preview_options': {'is_disabled': True}})
+                    json={'chat_id': chat_id, 'text': text, 'link_preview_options': {'is_disabled': True}, **options})
             data = response.json()
             if data.get('ok') is True and type(data.get('result', {}).get('message_id')) is int:
                 return SendResult('delivered', message_id=data['result']['message_id'])

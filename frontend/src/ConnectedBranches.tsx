@@ -40,7 +40,7 @@ export default function ConnectedBranches({ records, loading, error, refresh, ci
           return <button className={`branch-row ${selectedId === r.id ? 'selected' : ''}`} key={r.id} onClick={() => onSelect(r)}><Mark bank={{ id: r.bank_id, mark: r.bank_name.slice(0, 2).toUpperCase() }}/><span><strong>{r.bank_name}</strong><span>{r.name}</span><small>{r.address}</small><small className="hours-line">{r.fx_service_evidence.published === true ? 'Ayirboshlash xizmati ko‘rsatilgan' : 'Ayirboshlash xizmati tasdiqlanmagan'}</small>{!p && <small>Xaritadagi joylashuv mavjud emas</small>}{p && position && <small>{distanceKm(position, p).toLocaleString('uz-UZ', { maximumFractionDigits: 1 })} km · to‘g‘ri chiziq</small>}</span><ChevronRight size={17}/></button>;
         })}
       </section>
-      <div className="real-map-panel"><Suspense fallback={<div className="map-status">Xarita yuklanmoqda…</div>}><BranchMap records={loading || error ? [] : filtered} selectedId={selectedId} onSelect={onSelect}/></Suspense><p className="map-list-hint">{mapped} ta xaritada · {filtered.length - mapped} ta faqat ro‘yxatda. Valyuta turi va mavjudligini filialda aniqlashtiring.</p></div>
+      <div className="real-map-panel"><Suspense fallback={<div className="map-status">Xarita yuklanmoqda…</div>}><BranchMap records={loading || error ? [] : filtered} selectedId={selectedId} onSelect={onSelect}/></Suspense><p className="map-list-hint">{mapped} ta xaritada · {filtered.length - mapped} ta faqat ro‘yxatda.</p></div>
     </div>
   </>;
 }
