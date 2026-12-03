@@ -7,7 +7,7 @@ from uuid import uuid4
 import pytest
 from fastapi.testclient import TestClient
 
-from kurs.api import create_app
+from kurs.api import create_local_app as create_app
 from kurs.db import connect, jb
 from kurs.domain import quote
 from kurs.ingest import ingest, fixture_capture
@@ -446,7 +446,7 @@ def test_hosted_same_origin_retains_cookie_and_csrf(dsn,tmp_path):
     from kurs.hosted import create_hosted_app
     from test_accounts import signed, ORIGIN
     (tmp_path/'index.html').write_text('<html>Kurs</html>')
-    client=TestClient(create_hosted_app(create_app(dsn,CONFIG),tmp_path))
+    client=TestClient(create_hosted_app(tmp_path, dsn=dsn, auth_config=CONFIG))
     assert client.get('/').status_code==200 and client.get('/api/ready').status_code==200
     login=client.post('/api/auth/telegram',json={'init_data':signed()},headers={'Origin':ORIGIN,'X-Kurs-Request':'1'})
     assert login.status_code==200 and 'HttpOnly' in login.headers['set-cookie'] and 'SameSite=strict' in login.headers['set-cookie']

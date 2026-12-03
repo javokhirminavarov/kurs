@@ -15,7 +15,7 @@ $env:KURS_APP_ORIGINS='http://127.0.0.1:5174,http://127.0.0.1:5175,http://127.0.
 $env:KURS_COOKIE_SECURE='0' # loopback HTTP development only
 # Configure KURS_TELEGRAM_BOT_TOKEN privately in your local environment/secret manager.
 # Do not paste it into chat, a URL, a frontend variable, a command saved in history, or source control.
-.venv/Scripts/python.exe -m uvicorn kurs.api:app --host 127.0.0.1 --port 8000 --no-access-log
+.venv/Scripts/python.exe -m uvicorn kurs.local:app --host 127.0.0.1 --port 8000 --no-access-log
 # In another terminal:
 npm.cmd --prefix frontend run dev:connected
 ```

@@ -74,20 +74,24 @@ def preferences_view(row):
             'delivery_time': row['delivery_time'].strftime('%H:%M')}
 
 
-def catalog(conn):
+def catalog(conn, public_only=False):
     # Supported coverage is not approval. Evaluation must later apply public eligibility.
     return conn.execute("""SELECT b.id, b.name, array_agg(DISTINCT o.currency ORDER BY o.currency) AS currencies
         FROM banks b JOIN sources s ON s.bank_id=b.id JOIN observations o ON o.source_id=s.id
+        JOIN source_policies p ON p.id=s.active_policy_id
         WHERE NOT b.synthetic AND NOT s.synthetic AND s.kind='commercial' AND o.currency=ANY(%s)
-        GROUP BY b.id,b.name ORDER BY b.name""", (list(CURRENCIES),)).fetchall()
+        AND (NOT %s OR (NOT s.suspended AND p.rules->>'distribution'='public'
+            AND p.rules->'product_approved'='true'::jsonb
+            AND p.rules->'unit_approved'='true'::jsonb AND p.rules->'geography_approved'='true'::jsonb))
+        GROUP BY b.id,b.name ORDER BY b.name""", (list(CURRENCIES), public_only)).fetchall()
 
 
-def validate_bank(conn, body):
-    if body.bank_id is not None and not any(b['id'] == body.bank_id and body.currency in b['currencies'] for b in catalog(conn)):
+def validate_bank(conn, body, public_only=False):
+    if body.bank_id is not None and not any(b['id'] == body.bank_id and body.currency in b['currencies'] for b in catalog(conn, public_only)):
         raise HTTPException(422, 'Unsupported bank for this currency')
 
 
-def router(dsn, config, delivery_config):
+def router(dsn, config, delivery_config, *, public_only=False):
     api = APIRouter()
 
     def read_session(request: Request):
@@ -119,7 +123,7 @@ def router(dsn, config, delivery_config):
     @api.get('/notifications/options')
     def options(session=Depends(read_session)):
         with connect(dsn) as conn:
-            return {'currencies': CURRENCIES, 'banks': catalog(conn), 'eligibility': 'apply_public_policy_at_evaluation'}
+            return {'currencies': CURRENCIES, 'banks': catalog(conn, public_only), 'eligibility': 'apply_public_policy_at_evaluation'}
 
     @api.get('/notifications/preferences')
     def preferences(session=Depends(read_session)):
@@ -161,7 +165,7 @@ def router(dsn, config, delivery_config):
                 if not row:
                     raise HTTPException(409, 'Previously saved rule was deleted')
                 return rule_view(row)
-            validate_bank(conn, body)
+            validate_bank(conn, body, public_only)
             rule_id = uuid4()
             row = conn.execute('''INSERT INTO alert_rules(id,user_id,currency,direction,bank_id,operator,target,recurring,paused)
                 VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s) RETURNING *''', (rule_id, session['user_id'], body.currency,
@@ -175,7 +179,7 @@ def router(dsn, config, delivery_config):
         with connect(dsn) as conn, conn.transaction():
             if not conn.execute('SELECT id FROM alert_rules WHERE id=%s AND user_id=%s FOR UPDATE', (rule_id, session['user_id'])).fetchone():
                 raise HTTPException(404, 'Rule not found')
-            validate_bank(conn, body)
+            validate_bank(conn, body, public_only)
             row = conn.execute('''UPDATE alert_rules SET currency=%s,direction=%s,bank_id=%s,operator=%s,target=%s,
                 recurring=%s,paused=%s,updated_at=now() WHERE id=%s AND user_id=%s RETURNING *''',
                 (body.currency, body.direction, body.bank_id, body.operator, Decimal(body.target), body.recurring,

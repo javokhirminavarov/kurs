@@ -1,0 +1,55 @@
+name: Verify deployment image
+on:
+  push:
+    branches: [main, verify/railway-readiness]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:17-bookworm
+        env:
+          POSTGRES_USER: kurs
+          POSTGRES_PASSWORD: isolated-test-password
+          POSTGRES_DB: kurs_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U kurs -d kurs_test"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      KURS_TEST_DATABASE_URL: postgresql://kurs:isolated-test-password@127.0.0.1:5432/kurs_test
+      KURS_DELIVERY_MODE: disabled
+      KURS_ALLOW_LIVE: '0'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: pip install -r requirements.lock
+      - run: python -m pytest tests research/test_feasibility.py -q
+      - run: npm ci
+        working-directory: frontend
+      - run: npm test && npm run typecheck && npm run build && npm run build:connected
+        working-directory: frontend
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and smoke-test actual image with isolated PostgreSQL
+        run: python3 scripts/docker_smoke.py 2>&1 | tee docker-smoke.log
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: docker-smoke-log
+          path: docker-smoke.log

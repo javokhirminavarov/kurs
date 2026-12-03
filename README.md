@@ -1,5 +1,7 @@
 # Kurs local core data service
 
+**Hosted deployment preparation:** see [DEPLOYMENT.md](DEPLOYMENT.md) for the public-only hosted API, API-owned migrations, worker schema gate, actual Docker verification and current Railway configuration caveat. Use `kurs.local:app` explicitly for local research; `kurs.api:app` defaults to public-only.
+
 **Current notification milestone:** Bot onboarding, threshold evaluation, local-time daily summaries, PostgreSQL outbox and a separate worker are implemented. Delivery defaults to disabled. See [NOTIFICATIONS.md](NOTIFICATIONS.md) for exact semantics, commands, variables and Railway topology, and [DELIVERY.md](DELIVERY.md) for local verification. Railway configuration is prepared only; no deployment or real message has occurred. Earlier milestone descriptions below are historical.
 
 Independent FastAPI/PostgreSQL backend for Kurs. The feasibility evidence in `research/` is unchanged. The approved frontend is now connected locally (see the frontend section below). Server-verified Telegram authentication and durable per-user notification settings are implemented locally. Bot delivery, deployment, paid infrastructure and Odat integration are excluded. See [authentication setup and design](AUTHENTICATION.md).
@@ -21,7 +23,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/postgres.ps1 -Action
 .venv/Scripts/python.exe -m kurs.cli publish --mode research
 .venv/Scripts/python.exe -m kurs.cli publish --mode public
 .venv/Scripts/python.exe -m kurs.cli demo
-.venv/Scripts/python.exe -m uvicorn kurs.api:app --host 127.0.0.1 --port 8000
+.venv/Scripts/python.exe -m uvicorn kurs.local:app --host 127.0.0.1 --port 8000
 ```
 
 If port 8000 is already serving this instance, use it instead of launching another. The `ExecutionPolicy` setting above applies only to that PowerShell process; it does not change machine policy. Port 55432 was reserved by Windows on the verification machine, so this project uses 56432.
@@ -173,7 +175,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/postgres.ps1 -Action
 .venv/Scripts/python.exe -m kurs.cli migrate
 .venv/Scripts/python.exe -m kurs.cli seed
 # API (reuse an existing instance if /ready succeeds)
-.venv/Scripts/python.exe -m uvicorn kurs.api:app --host 127.0.0.1 --port 8000
+.venv/Scripts/python.exe -m uvicorn kurs.local:app --host 127.0.0.1 --port 8000
 
 # Connected frontend, public eligibility policy
 npm.cmd --prefix frontend run dev:connected

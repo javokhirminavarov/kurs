@@ -1,3 +1,31 @@
+# Railway readiness corrections ? 3 December 2026
+
+Current work supersedes the historical hosting/migration instructions below.
+The clean starting branch was `main` at `4ed1705`, verified against freshly fetched
+`origin/main`. No applicable AGENTS.md was present. No frontend source/design,
+standalone demo, real source approvals, Railway resources, Telegram registration,
+messages, or Odat files were changed. Delivery and live collection remain disabled.
+
+- Explicit hosted/public API configuration; server-side mode and snapshot-ID guards;
+  current/frozen source approval filtering; public-safe source/snapshot projections;
+  no candidate branches, internal research routes, or mounted docs/OpenAPI. Explicit
+  `kurs.local:app` preserves loopback research and synthetic development.
+- API alone owns migration pre-deploy. Worker checks exact schema versions/checksums,
+  including a fresh database, waits with observable bounded retries and fails closed.
+- Actual Docker image smoke harness and isolated PostgreSQL Actions workflow added.
+  Local Docker daemon is unavailable; CI runtime verification is required before
+  promoting the corrections to `main`.
+
+Local regression: 169 backend tests, 29 original research tests, 33 frontend unit
+checks passed; TypeScript and standalone/connected builds passed. Current Docker
+and browser results will be recorded here after completion.
+
+[Deployment/startup, compatibility and recovery instructions](DEPLOYMENT.md) include
+confirmed repository config paths/start commands and the newly documented Railway
+legacy-config limitation for new services. No deployment is authorized or performed.
+
+---
+
 # Bot onboarding and durable notifications — 2 December 2026
 
 Implemented locally for the existing FastAPI/PostgreSQL application. **Delivery remains disabled.** No Telegram Bot API calls/messages, webhook registration, Railway provisioning/deployment, real-source approval or Odat changes occurred. Complete behavior, exact alert semantics, configuration and future rollout guidance: [NOTIFICATIONS.md](NOTIFICATIONS.md).
@@ -213,7 +241,7 @@ npm.cmd --prefix frontend run dev
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/postgres.ps1 -Action start
 .venv/Scripts/python.exe -m kurs.cli migrate
 .venv/Scripts/python.exe -m kurs.cli seed
-.venv/Scripts/python.exe -m uvicorn kurs.api:app --host 127.0.0.1 --port 8000
+.venv/Scripts/python.exe -m uvicorn kurs.local:app --host 127.0.0.1 --port 8000
 
 # Connected frontend
 npm.cmd --prefix frontend run dev:connected

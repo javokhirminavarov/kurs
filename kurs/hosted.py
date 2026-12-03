@@ -1,4 +1,4 @@
-"""Same-origin Railway entry: bundled frontend at /, unchanged API at /api."""
+"""Same-origin Railway entry: bundled frontend and explicitly public-only API."""
 import os
 from pathlib import Path
 
@@ -8,9 +8,9 @@ from fastapi.staticfiles import StaticFiles
 from .api import create_app
 
 
-def create_hosted_app(api=None, static_dir=None):
+def create_hosted_app(static_dir=None, *, dsn=None, auth_config=None, delivery_config=None):
     app = FastAPI(docs_url=None,openapi_url=None,redoc_url=None)
-    app.mount('/api',api or create_app())
+    app.mount('/api', create_app(dsn, auth_config, delivery_config, exposure='public'))
     app.mount('/',StaticFiles(directory=static_dir or Path(__file__).resolve().parent.parent / 'frontend/dist-connected',html=True))
     return app
 

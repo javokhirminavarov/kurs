@@ -4,6 +4,23 @@ from .db import connect
 from .domain import jsonable, utcnow
 
 
+def public_policy(rules):
+    return (rules.get('distribution') == 'public'
+            and all(rules.get(axis + '_approved') is True for axis in ('product', 'unit', 'geography')))
+
+
+def public_sources(dsn=None):
+    """Intentional presentation contract; never serialize the internal status row."""
+    with connect(dsn) as conn:
+        rows = conn.execute('''SELECT s.id,s.bank_id,s.url,s.kind,p.rules
+            FROM sources s JOIN source_policies p ON p.id=s.active_policy_id
+            WHERE NOT s.synthetic AND NOT s.suspended ORDER BY s.id''').fetchall()
+    return dict(calculated_at=utcnow().isoformat(), sources=[
+        {k: r[k] for k in ('id', 'bank_id', 'url', 'kind')}
+        for r in rows if public_policy(r['rules']) or
+        (r['id'] == 'cbu' and r['kind'] == 'reference' and r['rules'].get('distribution') == 'reference_only')])
+
+
 def sources_status(dsn=None):
     with connect(dsn) as conn:
         rows = conn.execute("""SELECT s.*,p.version AS policy_version,p.decision_reason,p.rules,

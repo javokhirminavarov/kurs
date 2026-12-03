@@ -93,23 +93,26 @@ On this Windows workspace, Python is `.venv/Scripts/python.exe` and npm is `npm.
 | `KURS_LEASE_SECONDS` | 60; minimum 30, longer than bounded normal HTTP timeout |
 | `KURS_MAX_ATTEMPTS` | 5 |
 | `KURS_POLL_SECONDS` | 10 |
+| `KURS_SCHEMA_WAIT_SECONDS` | 120; bounded read-only schema wait, 0?600 seconds |
 | `PORT` | Railway-assigned public API/frontend listen port |
 | `KURS_ALLOW_LIVE` | Existing collector switch; leave `0`; independent of notification transport |
 | `KURS_TEST_DATABASE_URL` | Destructive test-only DSN ending `_test` |
 
 ## Railway preparation only
 
-Topology: public HTTPS → **frontend + FastAPI service** (`kurs.hosted`) → private PostgreSQL; separate **worker service** → same PostgreSQL and, only after future activation, Telegram. The frontend is built into the application image and calls relative `/api/*`. FastAPI mounts the existing API under `/api`; no proxy must rewrite cookies or weaken origin/CSRF protections. Secure, HttpOnly, host-only, SameSite=Strict cookies and account guards remain. No cross-domain credential CORS or SameSite=None workaround is introduced. Verify the actual Telegram mobile WebView on this same-origin HTTPS arrangement before activation.
+Topology: public HTTPS → **frontend + FastAPI service** (`kurs.hosted`) → private PostgreSQL; separate **worker service** → same PostgreSQL and, only after future activation, Telegram. The frontend is built into the application image and calls relative `/api/*`. FastAPI mounts an explicitly public-only API under `/api`; no proxy must rewrite cookies or weaken origin/CSRF protections. Secure, HttpOnly, host-only, SameSite=Strict cookies and account guards remain. No cross-domain credential CORS or SameSite=None workaround is introduced. Verify the actual Telegram mobile WebView on this same-origin HTTPS arrangement before activation.
 
 `Dockerfile` builds the connected frontend and installs Python dependencies. Runtime uses an unprivileged user, reads bundled assets and stores durable state only in PostgreSQL. It defaults to disabled messaging and disabled live collection. A public source catalog can be seeded separately; sources still remain unapproved. No ingestion/import is performed at container startup.
 
-Select `/railway.api.json` and `/railway.worker.json` as the respective service config paths in a **future authorized deployment**. Both use `python -m kurs.cli migrate` as the pre-deploy command (checksummed, advisory-lock protected); API starts `python -m kurs.hosted`, worker starts `python -m kurs.worker`. The API listens on `PORT`; worker needs no public port/domain. Use private database DNS/reference variables, not a local IP. No Redis, queue framework, persistent application volume, cron-in-API or Windows script is required.
+The reviewed service specifications are `/railway.api.json` and `/railway.worker.json`. Current Railway documentation deprecates these files for new services; see [DEPLOYMENT.md](DEPLOYMENT.md) before a **future authorized deployment**. **Only the API** uses `python -m kurs.cli migrate` as the pre-deploy command (checksummed, advisory-lock protected); the worker has no migration command. API starts `python -m kurs.hosted`, worker starts `python -m kurs.worker`. The API listens on `PORT`; worker needs no public port/domain. Use private database DNS/reference variables, not a local IP. No Redis, queue framework, persistent application volume, cron-in-API or Windows script is required.
+
+Initial order is database ? API migration/readiness ? worker. Startup order is not assumed: the worker waits with bounded, logged retries, then exits nonzero if the exact migration versions/checksums are unavailable. It rechecks before scheduling/claims. For schema-changing releases, drain old workers, migrate via API, verify readiness, then start matching workers. On migration failure, fix and rerun the API pre-deploy step; never migrate in the worker. Full compatibility and recovery instructions: [DEPLOYMENT.md](DEPLOYMENT.md).
 
 The API healthcheck is `/api/ready` (database/migration readiness). Worker heartbeats update at ticks and between deliveries; stale after 90 seconds for UI availability. Monitor the newest running worker, pending age, failures, uncertain counts and skip reasons. Stopped workers retain their final heartbeat. `SIGTERM`/`SIGINT` stop new work and allow an in-flight delivery to settle; configuration provides a 30-second drain. A hard kill uses lease recovery. For larger user counts, measure scheduler duration and introduce bounded batches before exceeding the heartbeat window; this version serializes a complete scheduling pass and caps each delivery batch at 50.
 
 Official Railway references checked: [config/start/pre-deploy/drain settings](https://docs.railway.com/config-as-code/reference), [healthchecks are deployment checks, not continuous monitoring](https://docs.railway.com/deployments/healthchecks), [private networking](https://docs.railway.com/networking/private-networking), and [pre-deploy containers do not persist filesystem changes](https://docs.railway.com/deployments/pre-deploy-command). The Railway docs connector returned inconsistent full-page lookup results; official web pages were used to verify those details.
 
-No Railway project, database, variable, domain, service or webhook setting was changed. The Docker daemon is unavailable locally, so the image build and Railway runtime are not verified; local Python/Node builds and same-origin host tests are separate evidence.
+No Railway project, database, variable, domain, service or webhook setting was changed. The local Docker daemon is unavailable. The actual-image verification fallback is the `docker` job in `.github/workflows/verify.yml`, with isolated PostgreSQL and no production secrets; see the current result in [DELIVERY.md](DELIVERY.md). Actual Railway deployment remains outside this task.
 
 ## Before actual Telegram testing/deployment
 

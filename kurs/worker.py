@@ -5,6 +5,7 @@ import logging
 import os
 import signal
 import threading
+import time
 from datetime import datetime, timedelta, timezone
 from uuid import uuid4
 from zoneinfo import ZoneInfo
@@ -12,7 +13,7 @@ from zoneinfo import ZoneInfo
 from psycopg.conninfo import conninfo_to_dict
 
 from .config import database_url
-from .db import connect, jb
+from .db import connect, jb, require_schema, SchemaNotReady
 from .domain import instant, utcnow
 from .evaluation import (digest_payload, evaluate, preference_fingerprint, snapshot_for,
                          threshold_payload, comparison, matches)
@@ -20,6 +21,24 @@ from .messaging import DeliveryConfig
 from .transport import FakeTransport, SendResult, TelegramTransport
 
 LOG = logging.getLogger('kurs.worker')
+
+
+def wait_for_schema(dsn, stop, timeout=120, interval=5):
+    """Bounded read-only startup gate; the API pre-deploy owns migrations."""
+    deadline = time.monotonic() + timeout
+    while not stop.is_set():
+        try:
+            version = require_schema(dsn)
+            LOG.info('schema_ready migration=%s', version)
+            return True
+        except SchemaNotReady:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                LOG.error('schema_wait_timeout: API migration must succeed before worker startup')
+                return False
+            LOG.warning('schema_not_ready retry_in_seconds=%s', min(interval, remaining))
+            stop.wait(min(interval, remaining))
+    return False
 
 
 def cancel(conn, event_id, reason):
@@ -83,6 +102,7 @@ class Worker:
                     conn.execute("UPDATE delivery_attempts SET outcome='uncertain',reason='worker_lost_after_send_intent',finished_at=%s WHERE event_id=%s AND outcome='sending'", (now,row['id']))
 
     def schedule(self):
+        require_schema(self.dsn)
         now, c = self.clock(), self.config
         with connect(self.dsn) as conn, conn.transaction():
             if not conn.execute('SELECT pg_try_advisory_xact_lock(700006) AS acquired').fetchone()['acquired']:
@@ -129,6 +149,7 @@ class Worker:
                     mode=self.data_mode,local_date=local.date(),fingerprint=preference_fingerprint(p),skip=skip)
 
     def claim(self):
+        require_schema(self.dsn)
         if self.config.mode == 'disabled':
             return None
         now, token = self.clock(), uuid4()
@@ -260,6 +281,7 @@ class Worker:
         return True
 
     def tick(self, stop=None):
+        require_schema(self.dsn)
         self.heartbeat()
         self.recover()
         self.suppress()
@@ -291,6 +313,11 @@ def main():
     worker, stop = Worker(), threading.Event()
     for sig in (signal.SIGTERM,signal.SIGINT):
         signal.signal(sig,lambda *_: stop.set())
+    timeout = int(os.getenv('KURS_SCHEMA_WAIT_SECONDS', '120'))
+    if not 0 <= timeout <= 600:
+        raise SystemExit('KURS_SCHEMA_WAIT_SECONDS must be between 0 and 600')
+    if not wait_for_schema(worker.dsn, stop, timeout=timeout):
+        raise SystemExit(1)
     try:
         while not stop.is_set():
             try:

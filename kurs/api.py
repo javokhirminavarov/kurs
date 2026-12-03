@@ -1,9 +1,8 @@
 from typing import Literal
 from uuid import UUID
-from pathlib import Path
 
 import psycopg
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import Depends, FastAPI, HTTPException, Query
 from fastapi.responses import JSONResponse
 from fastapi.exceptions import RequestValidationError
 from .auth import AuthConfig
@@ -11,18 +10,29 @@ from .notifications import router as notification_router
 from .messaging import DeliveryConfig, router as messaging_router
 
 from .branches import list_branches
-from .db import connect
+from .db import require_schema, SchemaNotReady
 from .snapshots import compare, coverage, snapshot_view
-from .status import pilot_report, references, sources_status, source_history, source_runs
+from .status import pilot_report, references, sources_status, source_history, source_runs, public_sources
 
 Mode = Literal["public", "research", "synthetic"]
 
 
-def create_app(dsn=None, auth_config=None, delivery_config=None):
-    app = FastAPI(title="Kurs local core", version="0.1.0", description="Local research and synthetic comparison service. No real commercial source approved for public distribution.")
+def create_app(dsn=None, auth_config=None, delivery_config=None, *, exposure="public"):
+    if exposure not in ("public", "local"):
+        raise ValueError("unknown API exposure")
+    public_only = exposure == "public"
+    app = FastAPI(title="KursXabar", version="0.1.0",
+                  docs_url=None if public_only else "/docs",
+                  redoc_url=None if public_only else "/redoc",
+                  openapi_url=None if public_only else "/openapi.json")
     delivery_config = delivery_config or DeliveryConfig.from_env()
-    app.include_router(notification_router(dsn, auth_config or AuthConfig.from_env(), delivery_config))
+    app.include_router(notification_router(dsn, auth_config or AuthConfig.from_env(), delivery_config, public_only=public_only))
     app.include_router(messaging_router(dsn, delivery_config))
+
+    def allowed_mode(mode: Mode = "public"):
+        if public_only and mode != "public":
+            raise HTTPException(422, "Only public mode is available")
+        return mode
 
     @app.middleware('http')
     async def private_responses(request, call_next):
@@ -57,43 +67,40 @@ def create_app(dsn=None, auth_config=None, delivery_config=None):
 
     @app.get("/ready")
     def ready():
-        with connect(dsn) as conn:
-            version = conn.execute("SELECT version FROM schema_migrations ORDER BY version DESC LIMIT 1").fetchone()
-            expected = sorted((Path(__file__).parent / "migrations").glob("*.sql"))[-1].name
-            if not version or version["version"] != expected:
-                raise HTTPException(503, "migrations required")
-        return {"status": "ready", "migration": version["version"]}
+        try:
+            version = require_schema(dsn)
+        except SchemaNotReady:
+            raise HTTPException(503, "database unavailable or schema not ready") from None
+        return {"status": "ready", "migration": version}
 
     @app.get("/sources")
     def sources():
-        return sources_status(dsn)
+        return public_sources(dsn) if public_only else sources_status(dsn)
 
-    @app.get("/sources/{source_id}/history")
     def history(source_id: str):
         return source_history(source_id, dsn)
 
-    @app.get("/sources/{source_id}/runs")
     def runs(source_id: str, limit: int = Query(default=100, ge=1, le=1000)):
         return source_runs(source_id, dsn, limit)
 
     @app.get("/currencies")
-    def currencies(mode: Mode = "public"):
-        return coverage(mode, dsn)
+    def currencies(mode: str = Depends(allowed_mode)):
+        return coverage(mode, dsn, public_only=public_only)
 
     @app.get("/snapshots/latest")
-    def latest(mode: Mode = "public"):
-        return snapshot_view(mode, dsn=dsn)
+    def latest(mode: str = Depends(allowed_mode)):
+        return snapshot_view(mode, dsn=dsn, public_only=public_only)
 
     @app.get("/snapshots/{snapshot_id}")
-    def snapshot(snapshot_id: UUID, mode: Mode = "public"):
-        return snapshot_view(mode, str(snapshot_id), dsn)
+    def snapshot(snapshot_id: UUID, mode: str = Depends(allowed_mode)):
+        return snapshot_view(mode, str(snapshot_id), dsn, public_only=public_only)
 
     @app.get("/compare")
     def comparison(currency: str = Query(min_length=3, max_length=3, pattern="^[A-Z]{3}$"),
                    amount: str = Query(max_length=50),
                    direction: Literal["Sotaman", "Sotib olaman"] = "Sotaman",
-                   mode: Mode = "public", snapshot_id: UUID | None = None):
-        return compare(currency, direction, amount, mode=mode, snapshot_id=str(snapshot_id) if snapshot_id else None, dsn=dsn)
+                   mode: str = Depends(allowed_mode), snapshot_id: UUID | None = None):
+        return compare(currency, direction, amount, mode=mode, snapshot_id=str(snapshot_id) if snapshot_id else None, dsn=dsn, public_only=public_only)
 
     @app.get("/reference-rates")
     def reference_rates():
@@ -101,13 +108,26 @@ def create_app(dsn=None, auth_config=None, delivery_config=None):
 
     @app.get("/branches")
     def branches(city: str | None = None, bank: str | None = None):
+        # There is no reviewed branch-publication workflow yet. Never infer
+        # approval from a source policy or a candidate's payload fields.
+        if public_only:
+            return {"data_kind": "public", "records": []}
         return {"data_kind": "real_research", "records": list_branches(dsn, city, bank)}
 
-    @app.get("/reports/pilot")
     def report():
         return pilot_report(dsn)
+
+    if not public_only:
+        app.get("/sources/{source_id}/history")(history)
+        app.get("/sources/{source_id}/runs")(runs)
+        app.get("/reports/pilot")(report)
 
     return app
 
 
-app = create_app()
+def create_local_app(dsn=None, auth_config=None, delivery_config=None):
+    """Explicit opt-in for loopback research/synthetic development only."""
+    return create_app(dsn, auth_config, delivery_config, exposure="local")
+
+
+app = create_app(exposure="public")

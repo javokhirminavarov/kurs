@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import psycopg
 import uvicorn
-from kurs.api import create_app
+from kurs.api import create_local_app as create_app
 from kurs.auth import AuthConfig
 from kurs.db import connect, migrate
 from kurs.seed import seed

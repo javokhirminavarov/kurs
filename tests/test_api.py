@@ -2,7 +2,7 @@ from decimal import Decimal
 
 from fastapi.testclient import TestClient
 
-from kurs.api import create_app
+from kurs.api import create_local_app as create_app
 from kurs.branches import import_branches
 from kurs.ingest import demo, fixture_capture, ingest
 from kurs.snapshots import publish

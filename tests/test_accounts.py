@@ -10,7 +10,7 @@ import pytest
 from fastapi import HTTPException
 from fastapi.testclient import TestClient
 
-from kurs.api import create_app
+from kurs.api import create_local_app as create_app
 from kurs.auth import AuthConfig, COOKIE, verify_init_data
 from kurs.db import connect, migrate
 from kurs.domain import utcnow

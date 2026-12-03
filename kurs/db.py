@@ -18,6 +18,29 @@ def jb(value):
     return Jsonb(jsonable(value))
 
 
+class SchemaNotReady(RuntimeError):
+    pass
+
+
+def require_schema(dsn=None):
+    """Read-only, exact schema compatibility check, including fresh databases.
+
+    Missing, extra or changed migrations fail closed. No DDL is performed.
+    Fixed error text avoids leaking connection credentials into startup logs.
+    """
+    expected = {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in (Path(__file__).parent / 'migrations').glob('*.sql')}
+    try:
+        with connect(dsn) as conn:
+            actual = {r['version']: r['sha256'] for r in
+                      conn.execute('SELECT version,sha256 FROM schema_migrations').fetchall()}
+    except psycopg.Error:
+        raise SchemaNotReady('database unavailable or schema not ready') from None
+    if not expected or actual != expected:
+        raise SchemaNotReady('missing or incompatible migrations')
+    return max(expected)
+
+
 def migrate(dsn=None):
     with connect(dsn) as conn, conn.transaction():
         conn.execute("SELECT pg_advisory_xact_lock(700001)")

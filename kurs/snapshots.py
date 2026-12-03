@@ -3,6 +3,7 @@ from datetime import timedelta
 
 from .db import connect, jb
 from .domain import POLICY_VERSION, calculate, exclusion_reasons, jsonable, utcnow
+from .status import public_policy, public_sources
 
 
 def publish(mode="public", dsn=None, *, clock=utcnow, before_commit=None):
@@ -40,7 +41,9 @@ def publish(mode="public", dsn=None, *, clock=utcnow, before_commit=None):
         return str(snapshot_id)
 
 
-def read_snapshot(mode="public", snapshot_id=None, dsn=None):
+def read_snapshot(mode="public", snapshot_id=None, dsn=None, *, public_only=False):
+    if public_only and mode != "public":
+        raise ValueError("Only public mode is available")
     with connect(dsn) as conn:
         if snapshot_id:
             snapshot = conn.execute("SELECT s.* FROM snapshots s JOIN snapshot_publications p ON p.snapshot_id=s.id WHERE s.id=%s AND s.mode=%s", (uuid.UUID(str(snapshot_id)), mode)).fetchone()
@@ -52,14 +55,22 @@ def read_snapshot(mode="public", snapshot_id=None, dsn=None):
                              JOIN observations o ON o.id=i.observation_id WHERE snapshot_id=%s ORDER BY o.source_id,o.currency""", (snapshot["id"],)).fetchall()
     snapshot["id"] = str(snapshot["id"])
     snapshot["observations"] = [r["payload"] | dict(id=r["id"], expires_at=r["expires_at"].isoformat(), frozen_reasons=r["frozen_reasons"]) for r in rows]
+    if public_only:
+        current = {s['id'] for s in public_sources(dsn)['sources'] if s['kind'] == 'commercial'}
+        # Both frozen approval and current approval are required. Revocation
+        # cannot be bypassed by requesting an older public snapshot ID.
+        snapshot['source_policies'] = {sid: p for sid, p in snapshot['source_policies'].items()
+                                       if sid in current and public_policy(p)}
+        snapshot['observations'] = [q for q in snapshot['observations']
+                                    if q['source_id'] in snapshot['source_policies']]
     return jsonable(snapshot)
 
 
-def compare(currency, direction, amount, *, mode="public", snapshot_id=None, dsn=None, now=None):
-    snapshot = read_snapshot(mode, snapshot_id, dsn)
+def compare(currency, direction, amount, *, mode="public", snapshot_id=None, dsn=None, now=None, public_only=False):
+    snapshot = read_snapshot(mode, snapshot_id, dsn, public_only=public_only)
     # CBU reference-only currencies are not supported commercial comparison inputs.
     supported = {q["currency"] for q in snapshot["observations"] if q["kind"] == "commercial"}
-    if currency not in supported:
+    if currency not in supported and not (public_only and currency in ('USD', 'EUR', 'RUB', 'GBP', 'CHF', 'JPY', 'KZT', 'CNY')):
         raise ValueError("unsupported comparison currency")
     result = calculate(snapshot["observations"], snapshot["source_policies"], snapshot_id=snapshot["id"],
                        now=now or utcnow(), currency=currency, direction=direction, amount=amount, mode=mode)
@@ -70,7 +81,7 @@ def compare(currency, direction, amount, *, mode="public", snapshot_id=None, dsn
     with connect(dsn) as conn:
         names = {r["id"]: r["name"] for r in conn.execute("SELECT id,name FROM banks").fetchall()}
         failed = conn.execute("SELECT id FROM sources WHERE synthetic=%s AND failure_reason IS NOT NULL ORDER BY id", (mode == "synthetic",)).fetchall()
-    result["source_health"] = {"failed_sources": [r["id"] for r in failed]}
+    result["source_health"] = {"failed_sources": [r["id"] for r in failed if not public_only or r['id'] in snapshot['source_policies']]}
     for offer in result["offers"]:
         offer["bank_name"] = names[offer["bank_id"]]
     for excluded in result["coverage"]["excluded"]:
@@ -86,19 +97,26 @@ def compare(currency, direction, amount, *, mode="public", snapshot_id=None, dsn
     return result
 
 
-def snapshot_view(mode="public", snapshot_id=None, dsn=None, now=None):
-    snapshot = read_snapshot(mode, snapshot_id, dsn)
+def snapshot_view(mode="public", snapshot_id=None, dsn=None, now=None, *, public_only=False):
+    snapshot = read_snapshot(mode, snapshot_id, dsn, public_only=public_only)
     now = now or utcnow()
     for q in snapshot["observations"]:
         p = snapshot["source_policies"][q["source_id"]]
         q["current_exclusions"] = {side: exclusion_reasons(q, p, now=now, side=side, mode=mode) for side in ("buy", "sell")}
     snapshot["calculated_at"] = now.isoformat()
     snapshot["data_kind"] = "synthetic" if mode == "synthetic" else "real_research"
+    if public_only:
+        snapshot.pop('source_policies')
+        snapshot['data_kind'] = 'public'
+        fields = ('id', 'source_id', 'bank_id', 'currency', 'kind', 'buy', 'sell',
+                  'retrieved_at', 'expires_at', 'source_url', 'source_time',
+                  'source_time_precision', 'source_timezone', 'current_exclusions')
+        snapshot['observations'] = [{k: q[k] for k in fields} for q in snapshot['observations']]
     return snapshot
 
 
-def coverage(mode="public", dsn=None):
-    snapshot = read_snapshot(mode, dsn=dsn)
+def coverage(mode="public", dsn=None, *, public_only=False):
+    snapshot = read_snapshot(mode, dsn=dsn, public_only=public_only)
     now = utcnow()
     currencies = sorted({q["currency"] for q in snapshot["observations"] if q["kind"] == "commercial"})
     return dict(snapshot_id=snapshot["id"], calculated_at=now.isoformat(), currencies=[
