@@ -77,4 +77,4 @@ def test_evidence_integrity_and_inventory():
             assert hashlib.sha256(body).hexdigest() == meta["sha256"]
             assert len(body) == meta["bytes"]
             checked += 1
-    assert checked == 97
+    assert checked == 117

@@ -4,5 +4,6 @@
   "retrieved_at": "2026-12-03T12:05:20.178250+00:00",
   "status": 200,
   "final_url": "https://trustbank.uz/uz/branches/",
-  "sha256": "acbc5b8044560f86d61c4bf0d579dcefcdc33f926473340d009c02a896b599d5"
+  "sha256": "acbc5b8044560f86d61c4bf0d579dcefcdc33f926473340d009c02a896b599d5",
+  "bytes": 297387
 }

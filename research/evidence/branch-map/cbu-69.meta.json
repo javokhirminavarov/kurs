@@ -4,5 +4,6 @@
   "retrieved_at": "2026-12-03T12:05:21.795449+00:00",
   "status": 200,
   "final_url": "https://kapitalbank.uz/branches?tab=branch",
-  "sha256": "7967e6714aa7d959715665dda8ee60ef685130f78c8612ebf3b762a4d80e9b16"
+  "sha256": "7967e6714aa7d959715665dda8ee60ef685130f78c8612ebf3b762a4d80e9b16",
+  "bytes": 1366468
 }

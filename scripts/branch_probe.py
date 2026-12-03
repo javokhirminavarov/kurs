@@ -23,7 +23,7 @@ def capture(item):
     meta = dict(bank_id=bank, url=url, retrieved_at=datetime.now(timezone.utc).isoformat())
     try:
         r = httpx.get(url, verify=ssl.create_default_context(), timeout=35, follow_redirects=True, headers={'User-Agent': 'KursXabar/1.0 (official branch directory research)'})
-        meta.update(status=r.status_code, final_url=str(r.url), sha256=hashlib.sha256(r.content).hexdigest())
+        meta.update(status=r.status_code, final_url=str(r.url), sha256=hashlib.sha256(r.content).hexdigest(), bytes=len(r.content))
         target.with_suffix('.body').write_bytes(r.content)
         return bank, r.status_code, len(r.content)
     except Exception as e:

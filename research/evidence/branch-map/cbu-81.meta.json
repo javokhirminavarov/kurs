@@ -4,5 +4,6 @@
   "retrieved_at": "2026-12-03T12:05:20.999735+00:00",
   "status": 200,
   "final_url": "https://ofb.uz/api/collections/locations/entries?filter[site]=uz&fields=id,title,coords,location_type,slug,excerpt_bard,default_option,parent,point_type,phone,city,street,house,metro,work_day_first,work_day_last,work_day_start,work_day_end,work_aday_start,work_aday_end,client_category,code_cbu,branch_internal_number,transfer_time,website,processing_center&limit=2000",
-  "sha256": "c24e5890e3a995627a60793d9fc85bcc4846c3a172b8334cf305363558dd8d5a"
+  "sha256": "c24e5890e3a995627a60793d9fc85bcc4846c3a172b8334cf305363558dd8d5a",
+  "bytes": 488581
 }

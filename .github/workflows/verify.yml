@@ -24,7 +24,7 @@ jobs:
       - run: npx playwright test --config playwright.map.config.ts
         working-directory: frontend
       - uses: actions/upload-artifact@v4
-        if: failure()
+        if: always()
         with:
           name: branch-map-traces
           path: frontend/test-results/
