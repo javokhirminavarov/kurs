@@ -1,5 +1,19 @@
 # KursXabar deployment preparation
 
+## Fresh collection milestone (3 December 2026)
+
+The project now has deployed PostgreSQL, Web, notification worker and a dedicated
+collector. The earlier preparation-only sections below describe the original
+rollout. [COLLECTION.md](COLLECTION.md) defines the bounded collector and
+[FRESH_COLLECTION.md](FRESH_COLLECTION.md) records the current source decisions.
+Only the collector received task-specific live-collection authorization; Web and
+notification worker keep `KURS_ALLOW_LIVE=0`, and delivery stays `disabled` on all
+services. The collector has no public domain, Telegram credentials or recurring
+schedule. All application services use the same verified, pinned release.
+The API remains the sole migration owner, including `007_collection_pilots.sql`.
+Do not roll back to a six-migration application without addressing the exact
+schema-readiness contract. No applied migration was edited.
+
 Target: `javokhirminavarov/kurs`, branch `main`; existing Railway project **KursXabar**
 (formerly hospitable-nature), ID `3f511403-8092-4394-bce6-65e1e4e43c14`.
 No services are provisioned by this repository's verification workflow. Delivery
