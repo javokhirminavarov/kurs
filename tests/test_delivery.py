@@ -222,7 +222,8 @@ def test_no_bank_quotes_skip_and_partial_policy(dsn):
     assert rows(dsn,'notification_events')[0]['reason']=='fresh_publication_unavailable'
     clock.advance(); quotes(dsn,clock); w.tick(); assert not fake.calls
     clock.now=NOW+timedelta(days=1); quotes(dsn,clock,sell=None,sources=('a',)); w.tick()
-    assert len(fake.calls)==1 and 'Qamrov qisman' in fake.calls[0][1]
+    assert len(fake.calls)==1 and 'Sotib olaman: yangi kurs mavjud emas.' in fake.calls[0][1]
+    assert 'Qamrov qisman' not in fake.calls[0][1]
 
 
 def test_summary_waits_for_daily_publication_then_delivers_once(dsn, monkeypatch):
