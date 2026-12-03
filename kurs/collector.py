@@ -116,7 +116,8 @@ def report(pilot, dsn=None):
             count(a.id) AS requests,min(a.attempted_at) AS first_request,max(a.retrieved_at) AS last_retrieval,
             count(a.id) FILTER (WHERE a.http_status=200) AS http_200
             FROM ingestion_runs r LEFT JOIN ingestion_attempts a ON a.run_id=r.id
-            WHERE r.idempotency_key LIKE %s GROUP BY r.source_id ORDER BY r.source_id''', ('pilot:'+pilot+':%',)).fetchall()
+            WHERE split_part(r.idempotency_key,':',1)='pilot' AND split_part(r.idempotency_key,':',2)=%s
+            GROUP BY r.source_id ORDER BY r.source_id''', (pilot,)).fetchall()
     return dict(pilot=p,schedules=rows,counts=runs)
 
 
