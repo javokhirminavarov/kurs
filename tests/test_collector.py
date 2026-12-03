@@ -138,9 +138,8 @@ def test_shutdown_stops_before_next_source_and_publishes(dsn,monkeypatch):
     assert len(references(dsn,clock=lambda:now[0])['rates'])==74
 
 
-def test_process_deadline_even_when_ticks_fail(dsn,monkeypatch):
+def test_retired_collector_never_ticks(monkeypatch):
     import kurs.collector as module
-    monkeypatch.setenv('KURS_DATABASE_URL',dsn)
     monkeypatch.setenv('KURS_ALLOW_LIVE','1')
     monkeypatch.setenv('KURS_DELIVERY_MODE','disabled')
     monkeypatch.setattr(module.signal,'signal',lambda *_: None)
@@ -150,5 +149,8 @@ def test_process_deadline_even_when_ticks_fail(dsn,monkeypatch):
         ticks.append(1)
         raise RuntimeError('database outage')
     monkeypatch.setattr(module,'tick',unavailable)
-    module.main()
-    assert 1 <= len(ticks) <= 2
+    import pytest
+    with pytest.raises(SystemExit) as stopped:
+        module.main()
+    assert stopped.value.code == 2
+    assert ticks == []

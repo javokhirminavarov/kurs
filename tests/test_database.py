@@ -189,7 +189,12 @@ def test_partial_failure_keeps_history_without_extending_expiry(dsn):
     assert result["status"] == "failed"
     second = publish("research", dsn)
     before, after = read_snapshot("research", first, dsn), read_snapshot("research", second, dsn)
-    assert before["observations"] == after["observations"]
+    # Quotes, retrieval times and expiry remain unchanged; the new publication
+    # freezes the collection failure as an additional ranking exclusion.
+    assert [{k: v for k, v in q.items() if k != 'frozen_reasons'} for q in before['observations']] == [
+        {k: v for k, v in q.items() if k != 'frozen_reasons'} for q in after['observations']]
+    assert all('collection_failed' in q['frozen_reasons']['buy']
+               for q in after['observations'] if q['source_id'] == 'ofb')
     status = next(s for s in sources_status(dsn)["sources"] if s["id"] == "ofb")
     assert status["last_http_success"] == NOW.isoformat()
     assert status["last_parse_success"] == original.retrieved_at.isoformat()

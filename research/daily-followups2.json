@@ -1,0 +1,12 @@
+{
+  "feed-sqb": "https://sqb.uz/api/site-kurs-api/",
+  "feed-tenge": "https://www.tengebank.uz/api/exchangerates/tables",
+  "feed-agro-person": "https://agrobank.uz/api/v1/?action=pages&code=en/person",
+  "js-asaka-home": "https://asakabank.uz/_nuxt/CLJi8qPU.js",
+  "js-hayot-rates": "https://hayotbank.uz/chunk-GFIB4RU4.js",
+  "js-universal-DaUnfAj5": "https://universalbank.uz/_nuxt/DaUnfAj5.js",
+  "js-universal-COhs8PXU": "https://universalbank.uz/_nuxt/COhs8PXU.js",
+  "js-universal-BJmCy_TH": "https://universalbank.uz/_nuxt/BJmCy_TH.js",
+  "js-universal-CQZAILft": "https://universalbank.uz/_nuxt/CQZAILft.js",
+  "js-universal-B9KE39_D": "https://universalbank.uz/_nuxt/B9KE39_D.js"
+}

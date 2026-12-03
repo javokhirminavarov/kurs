@@ -75,8 +75,12 @@ try:
     failure = docker('run', '--rm', *app_args(), '-e', 'KURS_SCHEMA_WAIT_SECONDS=0',
                      '-e', 'KURS_ALLOW_LIVE=1', IMAGE, 'python', '-m', 'kurs.collector',
                      '--pilot', 'smoke', '--sources', 'cbu', check=False, capture=True)
-    assert failure.returncode == 1 and 'collector_schema_not_ready' in failure.stdout, failure.stdout
-    print('PASS: collector fails closed before migrations without network calls', flush=True)
+    assert failure.returncode == 2 and 'Pilot collection is retired' in failure.stdout, failure.stdout
+    print('PASS: retired frequent collector cannot start', flush=True)
+    failure = docker('run', '--rm', *app_args(), IMAGE, 'python', '-c',
+                     'from kurs.daily import run; run()', check=False, capture=True)
+    assert failure.returncode == 1 and 'SchemaNotReady' in failure.stdout, failure.stdout
+    print('PASS: daily collection fails closed before migrations without network calls', flush=True)
     probe('before')  # worker must not have created even the migration table
     docker('run', '-d', '--name', WORKER, *app_args(), '-e', 'KURS_POLL_SECONDS=1', IMAGE, 'python', '-m', 'kurs.worker')
     for _ in range(30):

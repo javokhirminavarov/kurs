@@ -1,0 +1,11 @@
+{
+  "feed-brb": "https://brb.uz/api/currency/compare?type=jismoniy",
+  "feed-hamkor": "https://api-dbo.hamkorbank.uz/webflow/v1/exchanges",
+  "feed-ziraat": "https://ziraatbank.uz/tr/GetCurrency",
+  "feed-xalq": "https://xb.uz/api/v1/external/client/default?destination=2&_f=json&_l=uz",
+  "feed-agro": "https://agrobank.uz/api/v1/?action=pages&code=en",
+  "feed-open": "https://api.smartbank.uz/retail/cbs-acc-mgmt/currency/rate",
+  "js-tenge-rates": "https://www.tengebank.uz/themes/halyk/assets/js/chunks/exchange-rates-page-C5J4LCN2.js",
+  "js-universal-rates": "https://universalbank.uz/_nuxt/DoQOibB6.js",
+  "js-hayot-main": "https://hayotbank.uz/main-BSDTPTMW.js"
+}
