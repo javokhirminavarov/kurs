@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { BackendSource } from './backend';
+import { BackendSource, comparisonExpiry } from './backend';
+import type { Comparison } from './types';
 import { formatDecimal, normalizeAmount } from './decimal';
 import { demoSource } from './demo';
 
@@ -14,6 +15,11 @@ describe('decimal strings', () => {
   });
 });
 describe('isolated providers', () => {
+  it('orders expiry instants across different UTC offsets', () => {
+    const result = { freshness: { next_expiry: '2026-12-04T20:00:00Z' },
+      change_dates: { valid_until: '2026-12-05T00:00:00+05:00' } } as Comparison;
+    expect(comparisonExpiry(result)).toBe('2026-12-05T00:00:00+05:00');
+  });
   it('expires day comparisons at Tashkent midnight and rejects mixed calendar dates', async () => {
     let rollover = false;
     vi.stubGlobal('fetch', vi.fn().mockImplementation(async (url: string) => {

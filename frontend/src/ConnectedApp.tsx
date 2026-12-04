@@ -9,7 +9,7 @@ import { ChangeDetails } from './RateChange';
 import { bankRates, readRateSort, saveRateSort } from './data/rates';
 import { useTelegramLayout } from './useTelegramLayout';
 import { useAccount } from './useAccount';
-import { BackendSource } from './data/backend';
+import { BackendSource, comparisonExpiry } from './data/backend';
 import { formatDecimal as number, normalizeAmount } from './data/decimal';
 import { useRemote } from './data/useRemote';
 import { checkedLabel, quoteCondition, exclusionText } from './data/presentation';
@@ -65,7 +65,7 @@ export default function ConnectedApp() {
     ...side.offers.map(o => o.checked_at), ...side.coverage.excluded.flatMap(o => o.source ? [o.source.checked_at] : []),
   ]));
   const comparison = useRemote(`${snapshot}:${currency}:${direction}:${normalized}`, signal => source.compare({ currency, direction, amount: normalized!, snapshot_id: snapshot }, signal), {
-    enabled: calculatorOpen && !!normalized && !!snapshot, expiry: data => data.freshness.next_expiry, serverTime: data => data.calculated_at,
+    enabled: calculatorOpen && !!normalized && !!snapshot, expiry: comparisonExpiry, serverTime: data => data.calculated_at,
   });
   const reference = useRemote('references', signal => source.references(signal));
   const branchCatalog = useRemote('branch-catalog', signal => source.branches(undefined, undefined, signal), { enabled: screen === 'map' });

@@ -1,5 +1,10 @@
 import type { ApiMode, Branches, Comparison, ComparisonInput, CurrencyCoverage, RatesSource, References } from './types';
 
+export function comparisonExpiry(result: Comparison): string | null {
+  return [result.freshness.next_expiry, result.change_dates?.valid_until]
+    .filter((v): v is string => !!v).sort((a, b) => Date.parse(a) - Date.parse(b))[0] ?? null;
+}
+
 export class ApiError extends Error {
   constructor(public status: number, message: string) { super(message); }
 }
@@ -23,9 +28,9 @@ export class BackendSource implements RatesSource<Comparison, CurrencyCoverage, 
     if (!buying.snapshot_id) throw new Error('Missing quote snapshot');
     const selling = await this.compare({ currency, direction: 'buy', amount: '1', snapshot_id: buying.snapshot_id }, signal);
     if (buying.change_dates?.today !== selling.change_dates?.today) throw new Error('Comparison date changed; refresh required');
-    const expiries = [buying.freshness.next_expiry, selling.freshness.next_expiry, buying.change_dates?.valid_until].filter((v): v is string => !!v);
+    const expiries = [comparisonExpiry(buying), comparisonExpiry(selling)].filter((v): v is string => !!v);
     return { buying, selling, snapshot_id: buying.snapshot_id, calculated_at: buying.calculated_at,
-      next_expiry: expiries.sort()[0] ?? null };
+      next_expiry: expiries.sort((a, b) => Date.parse(a) - Date.parse(b))[0] ?? null };
   }
   currencies(signal?: AbortSignal) { return this.get<CurrencyCoverage>('/currencies', { mode: this.apiMode }, signal); }
   branches(city?: string, bank?: string, signal?: AbortSignal) {
