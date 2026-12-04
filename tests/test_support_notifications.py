@@ -175,3 +175,15 @@ def test_support_navigation_never_creates_or_inherits_campaign(dsn):
     with connect(dsn) as conn:
         assert [r['code'] for r in conn.execute('SELECT code FROM campaigns')] == ['an-ad']
         assert conn.execute("SELECT count(*) AS n FROM campaign_arrivals WHERE channel='app'").fetchone()['n'] == 0
+
+
+def test_reading_newer_reply_does_not_acknowledge_unseen_earlier_reply(dsn, monkeypatch):
+    user, _, admin, _, _, base, _, _, _ = setup(dsn, monkeypatch)
+    earlier = post(admin, base+'/messages', {'body': 'Earlier, offscreen'}).json()['id']
+    newer = post(admin, base+'/messages', {'body': 'Newer, visible'}).json()['id']
+    assert user.post('/support/read', json={'through_id': newer}).status_code == 200
+    thread = user.get('/support/conversation').json()
+    assert {m['id'] for m in thread['messages'] if m['unread']} == {earlier}
+    assert user.get('/support/unread').json()['unread'] == 1
+    assert user.post('/support/read', json={'through_id': earlier}).status_code == 200
+    assert user.get('/support/unread').json()['unread'] == 0

@@ -19,21 +19,27 @@ export function Conversation({ session, userId, onRead, onRefresh }: { session: 
   const receipt = useRef<{ body: string; key: string } | null>(null);
   const busy = useRef(false);
   const history = useRef<HTMLDivElement>(null);
-  const acknowledged = useRef(0);
-  const [readThrough, setReadThrough] = useState(0);
+  const acknowledged = useRef(new Set<number>());
+  const [readIds, setReadIds] = useState(new Set<number>());
   useEffect(() => {
     if (!data.data || !history.current) return;
     let disposed = false;
     let sending = false;
     const visible = new Set<number>();
     const acknowledge = () => {
-      const through = Math.max(0, ...visible);
-      if (disposed || sending || document.visibilityState !== 'visible' || through <= acknowledged.current) return;
+      const ids = [...visible].filter(id => !acknowledged.current.has(id));
+      if (disposed || sending || document.visibilityState !== 'visible' || !ids.length) return;
       sending = true;
-      let succeeded = false;
-      void accountRequest(`${path}/read`, session, 'POST', { through_id: through }).then(() => {
-        if (!disposed) { acknowledged.current = through; setReadThrough(through); onRead?.(); succeeded = true; }
-      }).catch(() => {}).finally(() => { sending = false; if (succeeded) acknowledge(); });
+      void Promise.all(ids.map(id => accountRequest(`${path}/read`, session, 'POST', { through_id: id }).then(() => {
+        if (!disposed) acknowledged.current.add(id);
+        return true;
+      }).catch(() => false))).then(results => {
+        sending = false;
+        if (disposed) return;
+        setReadIds(new Set(acknowledged.current));
+        if (results.some(Boolean)) onRead?.();
+        if (results.every(Boolean)) acknowledge();
+      });
     };
     const observer = new IntersectionObserver(entries => {
       for (const entry of entries) {
@@ -71,7 +77,7 @@ export function Conversation({ session, userId, onRead, onRefresh }: { session: 
     <div className="support-history" ref={history}>
       {before && <button className="text-button" onClick={() => setBefore(null)}>So‘nggi xabarlar</button>}
       {data.data?.next_before && <button className="text-button" onClick={() => setBefore(data.data!.next_before)}>Oldingi xabarlar</button>}
-      {data.data?.messages.map(m => <article key={m.id} data-message-id={m.id} className={`support-message ${m.from_admin ? 'admin-reply' : ''}`}><div><strong>{m.from_admin ? 'Admin' : userId ? 'Foydalanuvchi' : 'Siz'}</strong><time dateTime={m.created_at}>{localTime(m.created_at)}</time></div>{!userId && m.unread && m.id > readThrough && <small>Yangi javob</small>}<p>{m.body}</p>{userId && m.from_admin && <small className="reply-delivery-status">{replyNotificationText(m.notification)}</small>}</article>)}
+      {data.data?.messages.map(m => <article key={m.id} data-message-id={m.id} className={`support-message ${m.from_admin ? 'admin-reply' : ''}`}><div><strong>{m.from_admin ? 'Admin' : userId ? 'Foydalanuvchi' : 'Siz'}</strong><time dateTime={m.created_at}>{localTime(m.created_at)}</time></div>{!userId && m.unread && !readIds.has(m.id) && <small>Yangi javob</small>}<p>{m.body}</p>{userId && m.from_admin && <small className="reply-delivery-status">{replyNotificationText(m.notification)}</small>}</article>)}
       {data.data && !data.data.messages.length && <p>Hali xabar yo‘q. Savolingizni yozing.</p>}
     </div>
     {data.data?.conversation?.resolved && <p className="basis-note">Hal qilingan. Yangi xabar suhbatni qayta ochadi.</p>}

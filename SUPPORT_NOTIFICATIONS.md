@@ -33,8 +33,10 @@ with the existing bounded backoff/attempt limit. Unknown acknowledgments or a wo
 crash after durable send intent become `uncertain` and are never automatically sent
 again: Telegram sendMessage has no idempotency key. A claimed job without send intent
 can safely recover. Admins see queued/sending/retry/sent/failed/uncertain status per
-reply; sent explicitly does not imply read. User read receipts are separate and only
-submitted while the conversation's messages intersect the visible app viewport.
+reply; sent explicitly does not imply read. User read receipts are separate, per
+message, and only submitted while messages intersect the visible app viewport.
+Reading a newer reply does not acknowledge unseen older pages or skipped messages.
+Existing read receipts are preserved by the migration.
 
 The support sheet explains bot notifications and offers the existing Start link and
 connection refresh when needed. Permission is never a prerequisite for submitting

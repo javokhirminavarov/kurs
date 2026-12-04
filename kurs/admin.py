@@ -50,7 +50,7 @@ class Read(Input):
 def thread(conn, user_id, before=None, *, admin=False, delivery_config=None):
     conversation = conn.execute('SELECT * FROM support_conversations WHERE user_id=%s', (user_id,)).fetchone()
     messages = conn.execute('''SELECT m.id,m.body,m.from_admin,m.created_at,
-        (m.from_admin AND m.id>c.user_read_id) AS unread
+        (m.from_admin AND m.user_read_at IS NULL) AS unread
         FROM support_messages m JOIN support_conversations c USING(user_id)
         WHERE m.user_id=%s AND m.id < %s ORDER BY m.id DESC LIMIT 51''', (user_id, before or 2**63-1)).fetchall()
     if admin:
@@ -109,13 +109,16 @@ def send_message(conn, user_id, sender_id, body, key, from_admin):
 
 
 def mark_read(conn, user_id, through, admin):
-    # Only acknowledge the last message actually displayed. Concurrent new replies
-    # remain unread; an arbitrary future ID cannot suppress future unread badges.
+    # Users acknowledge exactly the displayed message. Earlier offscreen/paginated
+    # replies and concurrent replies remain unread. Admin inbox keeps its watermark.
     row = conn.execute('SELECT id FROM support_messages WHERE user_id=%s AND id=%s', (user_id, through)).fetchone()
     if not row:
         raise HTTPException(404, 'Message not found')
-    column = 'admin_read_id' if admin else 'user_read_id'
-    conn.execute(f'UPDATE support_conversations SET {column}=greatest({column},%s) WHERE user_id=%s', (through, user_id))
+    if admin:
+        conn.execute('UPDATE support_conversations SET admin_read_id=greatest(admin_read_id,%s) WHERE user_id=%s', (through, user_id))
+    else:
+        conn.execute('''UPDATE support_messages SET user_read_at=COALESCE(user_read_at,now())
+            WHERE user_id=%s AND id=%s AND from_admin''', (user_id, through))
     return {'ok': True}
 
 
@@ -178,8 +181,8 @@ def router(dsn, config, delivery_config):
     @api.get('/support/unread')
     def unread(session=Depends(reader)):
         with connect(dsn) as conn:
-            return conn.execute('''SELECT count(*) AS unread FROM support_messages m JOIN support_conversations c USING(user_id)
-                WHERE m.user_id=%s AND m.from_admin AND m.id>c.user_read_id''', (session['user_id'],)).fetchone()
+            return conn.execute('''SELECT count(*) AS unread FROM support_messages
+                WHERE user_id=%s AND from_admin AND user_read_at IS NULL''', (session['user_id'],)).fetchone()
 
     @api.get('/support/conversation')
     def own_thread(before: int | None = Query(None, gt=0, le=2**63-1), session=Depends(reader)):
