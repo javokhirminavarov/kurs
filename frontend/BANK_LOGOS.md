@@ -37,3 +37,30 @@ Official favicon/mobile artwork is preferred. ICO frames are decoded to optimize
 | KDB Bank Uzbekiston / `cbu-5` | [Official site](https://www.kdb.uz/uz/interactive-services/exchange-rates) | [Asset](https://www.kdb.uz/img/logo.png) | `cbu-5.png` |
 | Hamkorbank / `cbu-64` | [Official site](https://hamkorbank.uz/exchange-rate/) | [Asset](https://hamkorbank.uz/favicon.ico) | `cbu-64.png` |
 | Davr bank / `cbu-71` | [Official site](https://www.abbdavr-bank.uz/uz/exchange-rate) | [Asset](https://www.abbdavr-bank.uz/icon.svg) | `cbu-71.svg` |
+
+## Verification and screenshots
+
+Application revision `64ba1e65899f0124d01fb12b578d037f7e23979f` passed
+[isolated CI run 47267335267](https://github.com/javokhirminavarov/kurs/actions/runs/47267335267):
+398 backend tests on PostgreSQL 17 and 18; 42 frontend tests; type checking;
+prototype and connected builds; both Docker/PostgreSQL smoke checks; 14 browser
+checks (four duplicate desktop-project executions intentionally skipped because
+320, 360, 390 and 1440 px are explicitly covered once).
+
+Browser checks include every inventory logo, temporarily unavailable rates, tied
+winners, long names, full amounts, branch list/sheets, native selects, selected
+notification rules and failed-image fallback. Existing map and preference tests
+also pass. The screenshots below use isolated CI responses, **not production
+rates, branches or accounts**. No production fixtures, test messages, broadcasts,
+local application servers, databases or workers were used. The desktop browser
+connector could not attach, so no live Telegram/WebView screenshot is claimed.
+
+- [Rates, desktop](review/logos/rates-1440.png) and [mobile summary](review/logos/rates-390.png)
+- [Bank sheet](review/logos/bank-sheet-390.png)
+- [Branch list](review/logos/branches-390.png) and [branch sheet](review/logos/branch-sheet-390.png)
+- [Selected-bank rule preview](review/logos/rule-preview-390.png)
+- [Failed-asset initials fallback](review/logos/failed-asset-fallback.png)
+
+Calculations, eligibility, sorting, filtering, navigation handlers, stored
+preferences, Telegram message formatting/buttons, delivery flags, source approvals
+and collection schedules were not changed. No dependencies or migrations added.
