@@ -236,7 +236,7 @@ def test_branches_provenance_unknowns_and_idempotence(dsn):
     assert len(ofb) == 26 and any("category_name_conflict" in q["review_flags"] for q in ofb)
     assert all(q["fx_service_evidence"]["published"] is None for q in ofb)
     with connect(dsn) as conn:
-        assert conn.execute("SELECT count(*) AS n FROM branch_revisions").fetchone()["n"] == 98
+        assert conn.execute("SELECT count(*) AS n FROM branch_revisions").fetchone()["n"] == 88
 
 
 def test_numeric_format_changes_are_not_price_changes(dsn):

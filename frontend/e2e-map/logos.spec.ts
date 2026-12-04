@@ -9,8 +9,14 @@ const rule = { id: 'logo-test-rule', currency: 'USD', direction: 'Sotaman', bank
 async function fixtures(page: Page) {
   await page.route('https://tiles.openfreemap.org/**', route => route.abort());
   await page.route('**/api/**', route => {
-    expect(route.request().method()).toBe('GET');
     const url = new URL(route.request().url());
+    if (url.pathname === '/api/analytics/events') {
+      expect(route.request().method()).toBe('POST');
+      expect(['bank_open', 'map_open', 'interaction']).toContain(route.request().postDataJSON().kind);
+      return route.fulfill({ status: 204 });
+    }
+    if (url.pathname === '/api/analytics/calculation') return route.fulfill({ status: 503, json: {} });
+    expect(route.request().method()).toBe('GET');
     const offer = (bank: typeof banks[number]) => ({ bank_id: bank.id, bank_name: bank.name, source_id: bank.id, rate: '12100', display_total_uzs: '12100000', display_difference_uzs: '0', is_best: true, checked_at: '2026-12-04T04:00:00Z', expires_at: '2099-12-04T04:00:00Z', source_time: '04.12.2026', source_url: 'https://example.invalid/rates', conditions: null });
     const body = url.pathname === '/api/compare' ? { snapshot_id: 'logo-snapshot', snapshot_created_at: new Date().toISOString(), data_kind: 'public', currency: url.searchParams.get('currency'), direction: url.searchParams.get('direction'), amount: url.searchParams.get('amount'), offers: banks.slice(0, 2).map(offer), calculated_at: new Date().toISOString(), freshness: { next_expiry: null }, coverage: { eligible_banks: 2, covered_sources: 29, excluded: banks.slice(2).map(bank => ({ bank_id: bank.id, bank_name: bank.name, source_id: bank.id, reasons: ['collection_failed'] })) } }
       : url.pathname === '/api/currencies' ? { currencies: [{ currency: 'USD' }, { currency: 'EUR' }] }

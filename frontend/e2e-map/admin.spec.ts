@@ -10,7 +10,7 @@ async function fixtures(page: Page, admin = true) {
   await page.route('**/api/**', async route => {
     const request = route.request(); const url = new URL(request.url()); const path = url.pathname.replace('/api', '');
     let value: unknown;
-    if (path === '/auth/me') value = { user: { id: 'user1', first_name: 'Tester' }, is_admin: admin, csrf_token: 'ci', expires_at: '2099-01-01T00:00:00Z', launch_digest: 'ci', delivery: { status: 'not_activated', messaging_permission: 'available', mode: 'disabled' } };
+    if (path === '/auth/me') value = { user: { id: 'user1', first_name: 'Tester' }, is_admin: admin, csrf_token: 'ci', expires_at: new Date(Date.now() + 3600000).toISOString(), launch_digest: 'ci', delivery: { status: 'not_activated', messaging_permission: 'available', mode: 'disabled' } };
     else if (path === '/currencies') value = { currencies: [{ currency: 'USD' }] };
     else if (path === '/reference-rates') value = { rates: [] };
     else if (path === '/branches') value = { records: [] };
@@ -68,7 +68,8 @@ for (const width of [320, 390, 1440]) test(`admin statistics and inbox layout ${
 test('user support safely renders text, retries same key, and polling never records activity', async ({ page }, info) => {
   const requests = await fixtures(page, false); await page.goto('/');
   await expect(page.getByRole('button', { name: 'Admin', exact: true })).toHaveCount(0);
-  await page.getByRole('button', { name: 'Adminga yozish' }).click();
+  await expect(page.getByRole('button', { name: /Adminga yozish.*o?qilmagan/ })).toBeVisible();
+  await page.getByRole('button', { name: /Adminga yozish/ }).click();
   await expect(page.locator('.support-message')).toHaveCount(2);
   await expect(page.locator('.support-message img')).toHaveCount(0);
   await page.getByLabel('Xabaringiz').fill('Help please');
