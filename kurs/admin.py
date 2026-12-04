@@ -1,11 +1,10 @@
 """Authenticated admin metrics and the small, in-app-only support inbox."""
-from decimal import Decimal
 from typing import Literal
 from uuid import UUID
 
 import psycopg
 from fastapi import APIRouter, Depends, Header, HTTPException, Query, Request
-from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from .analytics import campaign_statistics, event, is_admin, optional_tracking, statistics
 from .auth import current_session
@@ -26,19 +25,6 @@ class Calculation(Input):
     direction: Literal['Sotaman', 'Sotib olaman']
     amount: str = Field(max_length=50)
     snapshot_id: UUID | None = None
-
-
-class Campaign(Input):
-    name: str = Field(min_length=1, max_length=100)
-    code: str = Field(pattern='^[A-Za-z0-9_-]{1,48}$')
-    spend: Decimal | None = Field(default=None, ge=0, le=99999999999999, decimal_places=2, allow_inf_nan=False)
-    currency: str | None = Field(default=None, pattern='^[A-Z]{3}$')
-
-    @model_validator(mode='after')
-    def valid(self):
-        if not self.name.strip() or (self.spend is None) != (self.currency is None):
-            raise ValueError('Provide name and both spend and currency, or neither')
-        return self
 
 
 class Message(Input):
@@ -133,27 +119,7 @@ def router(dsn, config, delivery_config):
     def campaigns(days: int = Query(7, ge=1, le=30), offset: int = Query(0, ge=0, le=10000), session=Depends(admin_read)):
         with connect(dsn) as conn, conn.transaction():
             conn.execute('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY')
-            return campaign_statistics(conn, days, offset, delivery_config.bot_username)
-
-    @api.post('/admin/campaigns', status_code=201)
-    def create_campaign(body: Campaign, session=Depends(admin_write)):
-        with connect(dsn) as conn:
-            try:
-                return conn.execute('''INSERT INTO campaigns(code,name,spend,currency) VALUES (%s,%s,%s,%s)
-                    RETURNING *''', (body.code, body.name.strip(), body.spend, body.currency)).fetchone()
-            except psycopg.errors.UniqueViolation:
-                raise HTTPException(409, 'Campaign code already exists') from None
-
-    @api.put('/admin/campaigns/{code}')
-    def edit_campaign(code: str, body: Campaign, session=Depends(admin_write)):
-        if body.code != code:
-            raise HTTPException(422, 'Campaign code is immutable')
-        with connect(dsn) as conn:
-            row = conn.execute('UPDATE campaigns SET name=%s,spend=%s,currency=%s WHERE code=%s RETURNING *',
-                               (body.name.strip(), body.spend, body.currency, code)).fetchone()
-            if not row:
-                raise HTTPException(404, 'Campaign not found')
-            return row
+            return campaign_statistics(conn, days, offset)
 
     @api.post('/analytics/events', status_code=204)
     def interaction(body: EventInput, idempotency_key: UUID = Header(), session=Depends(writer)):

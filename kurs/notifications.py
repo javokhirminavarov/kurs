@@ -141,6 +141,10 @@ def router(dsn, config, delivery_config, *, public_only=False):
             if (body.daily_enabled and not previous['daily_enabled']) or (body.conditional_enabled and not previous['conditional_enabled']):
                 with optional_tracking(conn):
                     event(conn, session['user_id'], 'notification_enabled', uuid4())
+                    for kind in ('daily', 'conditional'):
+                        if getattr(body, kind + '_enabled') and not previous[kind + '_enabled']:
+                            conn.execute('''INSERT INTO notification_enablements(user_id,kind)
+                                VALUES (%s,%s) ON CONFLICT DO NOTHING''', (session['user_id'], kind))
             return preferences_view(row)
 
     @api.get('/notifications/rules')

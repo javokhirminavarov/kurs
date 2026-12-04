@@ -19,12 +19,7 @@ def post(client, path, body, key=None):
     return client.post(path, json=body, headers={'Idempotency-Key': str(key or uuid4())})
 
 
-def campaign(dsn, code='spring'):
-    with connect(dsn) as conn:
-        conn.execute('INSERT INTO campaigns(code,name,spend,currency) VALUES (%s,%s,100,\'USD\')', (code, code))
-
-
-def bot(dsn, tid, uid, payload='c_spring', membership=None):
+def bot(dsn, tid, uid, payload='spring', membership=None):
     item = {'chat': {'id': tid, 'type': 'private'}, 'from': {'id': tid, 'is_bot': False},
             'date': 1796342400, 'text': '/start ' + payload}
     if membership:
@@ -45,9 +40,9 @@ def test_tashkent_boundaries_and_fail_closed_allowlist(monkeypatch):
     for invalid in ('', '101,owner', '0', '101,', str(2**52), '@owner'):
         monkeypatch.setenv('KURS_ADMIN_TELEGRAM_IDS', invalid)
         assert not is_admin(101)
-    assert verify_init_data(signed(fields={'start_param': 'c_spring'}), SECRET)['start_param'] == 'c_spring'
+    assert verify_init_data(signed(fields={'start_param': 'spring'}), SECRET)['start_param'] == 'spring'
     with pytest.raises(Exception):
-        verify_init_data(signed(fields={'start_param': 'c_spring'}).replace('c_spring', 'c_fake'), SECRET)
+        verify_init_data(signed(fields={'start_param': 'spring'}).replace('spring', 'c_fake'), SECRET)
 
 
 def test_every_admin_endpoint_checks_server_identity(dsn, monkeypatch):
@@ -58,8 +53,6 @@ def test_every_admin_endpoint_checks_server_identity(dsn, monkeypatch):
     for client, status in ((anonymous, 401), (user, 403)):
         for method, path, body in [
             ('GET', '/admin/statistics', None), ('GET', '/admin/campaigns', None),
-            ('POST', '/admin/campaigns', {'code': 'x', 'name': 'x'}),
-            ('PUT', '/admin/campaigns/x', {'code': 'x', 'name': 'x'}),
             ('GET', '/admin/conversations', None), ('GET', f'/admin/conversations/{other_id}', None),
             ('POST', f'/admin/conversations/{other_id}/messages', {'body': 'x'}),
             ('POST', f'/admin/conversations/{other_id}/read', {'through_id': 1}),
@@ -72,7 +65,8 @@ def test_every_admin_endpoint_checks_server_identity(dsn, monkeypatch):
     assert admin.get('/admin/statistics?days=7').status_code == 200
     assert admin.get('/admin/statistics?days=2').status_code == 422
     assert admin.get('/admin/statistics').headers['cache-control'] == 'no-store'
-    assert admin.post('/admin/campaigns', json={'code': 'x', 'name': 'x'}, headers={'X-CSRF-Token': 'fake'}).status_code == 403
+    assert admin.post('/admin/campaigns', json={'code': 'x', 'name': 'x'}).status_code == 405
+    assert admin.put('/admin/campaigns/x', json={'code': 'x', 'name': 'x'}).status_code == 404
     monkeypatch.setenv('KURS_ADMIN_TELEGRAM_IDS', '')
     assert admin.get('/admin/statistics').status_code == 403
 
@@ -134,19 +128,18 @@ def test_support_concurrent_retry_and_pagination(dsn):
 
 
 def test_bot_to_app_attribution_first_source_and_retry_dedup(dsn):
-    campaign(dsn); campaign(dsn, 'later')
     assert bot(dsn, 101, 1) == 'private_start'
     assert bot(dsn, 101, 1) == 'duplicate'
     raw = signed(101)
     a, me = login(dsn, 101, raw)
     login(dsn, 101, raw)
-    bot(dsn, 101, 2, 'c_later')
-    login(dsn, 101, signed(101, fields={'start_param': 'c_later'}))
-    login(dsn, 102, signed(102, fields={'start_param': 'c_unknown'}))
-    login(dsn, 102, signed(102, fields={'start_param': 'c_spring'}))
+    bot(dsn, 101, 2, 'later')
+    login(dsn, 101, signed(101, fields={'start_param': 'later'}))
+    login(dsn, 102, signed(102, fields={'start_param': 'bad.code'}))
+    login(dsn, 102, signed(102, fields={'start_param': 'spring'}))
     login(dsn, 103)
     bot(dsn, 103, 3)
-    bot(dsn, 104, 4, 'unknown')
+    bot(dsn, 104, 4, 'bad.code')
     bot(dsn, 104, 5)
     login(dsn, 104)
     bot(dsn, 101, 6, membership='kicked')
@@ -162,13 +155,79 @@ def test_bot_to_app_attribution_first_source_and_retry_dedup(dsn):
         assert observed['block']['actions'] == 1 and observed['unblock']['actions'] == 1
 
 
+def test_automatic_campaigns_exact_codes_reserved_and_organic(dsn):
+    with connect(dsn) as conn:
+        assert conn.execute('SELECT count(*) AS n FROM campaigns').fetchone()['n'] == 0
+    assert bot(dsn, 101, 1, 'c_Exact-01') == 'private_start'
+    assert bot(dsn, 101, 1, 'c_Exact-01') == 'duplicate'
+    raw = signed(102, fields={'start_param': 'x' * 64})
+    login(dsn, 102, raw); login(dsn, 102, raw)
+    login(dsn, 103)  # Organic stays organic, including on later tagged visits.
+    login(dsn, 103, signed(103, fields={'start_param': 'c_Exact-01'}))
+    login(dsn, 104, signed(104, fields={'start_param': 'notifications'}))
+    bot(dsn, 105, 2, 'notifications')
+    login(dsn, 106, signed(106, fields={'start_param': 'bad.code'}))
+    login(dsn, 107, signed(107, fields={'start_param': 'x' * 65}))
+    login(dsn, 108, signed(108, fields={'start_param': 'C_Exact-01'}))
+    login(dsn, 109, signed(109, fields={'start_param': 'Exact-01'}))
+    anonymous = TestClient(create_app(dsn, CONFIG))
+    forged = signed(110, fields={'start_param': 'original'}).replace('original', 'forged')
+    assert anonymous.post('/auth/telegram', json={'init_data': forged}, headers={'Origin': 'http://testserver', 'X-Kurs-Request': '1'}).status_code == 401
+    with connect(dsn) as conn:
+        codes = {r['code'] for r in conn.execute('SELECT code FROM campaigns')}
+        assert codes == {'c_Exact-01', 'C_Exact-01', 'Exact-01', 'x' * 64}
+        sources = {r['telegram_id']: r['campaign_code'] for r in conn.execute('SELECT * FROM acquisition_sources')}
+        assert sources[101] == 'c_Exact-01' and sources[102] == 'x' * 64
+        assert all(sources[tid] is None for tid in (103, 104, 105, 106, 107))
+        report = campaign_statistics(conn, 7, 0)
+        rows = {r['code']: r for r in report['items']}
+        assert rows['c_Exact-01']['arrivals'] == {'bot': 1, 'app': 1}
+        assert rows['c_Exact-01']['returning'] == 1
+        assert rows['x' * 64]['arrivals']['app'] == 1
+        assert rows['x' * 64]['returning'] == 0  # Retry isn't a return.
+        assert report['organic_acquired'] == 4
+
+
+def test_later_visits_and_notification_conversions_do_not_reassign_acquisition(dsn):
+    client, me = login(dsn, 101, signed(101, fields={'start_param': 'first'}))
+    login(dsn, 102)  # This user can return through a campaign, but was not acquired by it.
+    for _ in range(2):
+        login(dsn, 102, signed(102, fields={'start_param': 'first'}))
+    bot(dsn, 102, 1, 'first'); bot(dsn, 102, 2, 'first')
+    assert client.put('/notifications/preferences', json={**PREF, 'daily_enabled': True}).status_code == 200
+    assert client.put('/notifications/preferences', json={**PREF, 'daily_enabled': True}).status_code == 200
+    client, _ = login(dsn, 101, signed(101, fields={'start_param': 'later'}))
+    assert client.put('/notifications/preferences', json={**PREF, 'daily_enabled': True, 'conditional_enabled': True}).status_code == 200
+    assert client.put('/notifications/preferences', json=PREF).status_code == 200
+    assert client.put('/notifications/preferences', json={**PREF, 'conditional_enabled': True}).status_code == 200
+    login(dsn, 101)  # Untagged launch must not erase first acquisition.
+    with connect(dsn) as conn:
+        report = {r['code']: r for r in campaign_statistics(conn, 7, 0)['items']}
+        assert report['first'] == dict(code='first', acquired=1, returning=1, daily_enabled=1,
+                                      conditional_enabled=1, arrivals={'bot': 1, 'app': 2})
+        assert report['later'] == dict(code='later', acquired=0, returning=1, daily_enabled=0,
+                                      conditional_enabled=0, arrivals={'bot': 0, 'app': 1})
+        assert conn.execute('SELECT count(*) AS n FROM notification_enablements WHERE user_id=%s', (me['user']['id'],)).fetchone()['n'] == 2
+        assert conn.execute('SELECT campaign_code FROM acquisition_sources WHERE telegram_id=101').fetchone()['campaign_code'] == 'first'
+
+
+def test_concurrent_unseen_code_and_bot_retries(dsn):
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        outcomes = list(pool.map(lambda args: bot(dsn, *args, 'automatic'), [(101, 1), (101, 1), (102, 2), (103, 3)]))
+    assert outcomes.count('duplicate') == 1
+    with connect(dsn) as conn:
+        assert conn.execute('SELECT count(*) AS n FROM campaigns').fetchone()['n'] == 1
+        assert conn.execute('SELECT count(*) AS n FROM campaign_arrivals').fetchone()['n'] == 3
+        row = campaign_statistics(conn, 7, 0)['items'][0]
+        assert row['arrivals']['bot'] == 3 and row['returning'] == 0
+
+
 def test_metrics_cohorts_exclusions_and_timezone(dsn, monkeypatch):
     monkeypatch.setenv('KURS_ADMIN_TELEGRAM_IDS', '999')
     monkeypatch.setenv('KURS_ANALYTICS_TEST_TELEGRAM_IDS', '888')
-    campaign(dsn)
     people = {}
     for tid in (101, 102, 103, 888, 999):
-        _, me = login(dsn, tid, signed(tid, fields={'start_param': 'c_spring'})); people[tid] = me['user']['id']
+        _, me = login(dsn, tid, signed(tid, fields={'start_param': 'spring'})); people[tid] = me['user']['id']
     now = datetime(2026, 12, 4, 8, tzinfo=timezone.utc)
     monkeypatch.setattr('kurs.analytics.period_bounds', lambda days: (datetime(2026,12,3,19,tzinfo=timezone.utc), now))
     with connect(dsn) as conn:
@@ -185,26 +244,24 @@ def test_metrics_cohorts_exclusions_and_timezone(dsn, monkeypatch):
         assert stats['current_optins'] == {'daily': 3, 'conditional': 3}
         assert stats['features'] == [{'kind': 'bank_open', 'actions': 3, 'users': 2}]
         assert stats['chart'][0]['new_users'] == 2 and stats['chart'][0]['active_users'] == 2
-        c = campaign_statistics(conn, 1, 0, 'kursxabar_bot')['items'][0]
-        assert (c['acquired'], c['activated'], c['activation_rate']) == (2, 1, .5)
-        assert c['lifetime_acquired'] == 3 and c['cost_per_acquired'] == '33.33'
-        assert c['bot_link'].endswith('?start=c_spring') and c['app_link'].endswith('?startapp=c_spring')
+        c = campaign_statistics(conn, 1, 0)['items'][0]
+        assert c['code'] == 'spring' and c['acquired'] == 2
+        assert c['daily_enabled'] == c['conditional_enabled'] == 0  # Current state is not conversion evidence.
         # End is exclusive; a boundary event must not leak into the selected period.
         conn.execute('UPDATE interaction_events SET created_at=%s', (now,))
         assert statistics(conn, 1)['active_users'] == 0
 
 
 def test_unknown_bot_start_clears_visit_and_historical_bot_identity_stays_unknown(dsn):
-    campaign(dsn)
     bot(dsn, 101, 1)
-    bot(dsn, 101, 2, 'unknown')
+    bot(dsn, 101, 2, 'notifications')
     login(dsn, 101)
     # Simulate the retained pre-tracking bot destination, without invented history.
     with connect(dsn) as conn:
         conn.execute('''INSERT INTO bot_destinations(telegram_id,chat_id,status,evidence,evidence_at,update_id)
             VALUES (102,102,'available','private_start',now()-interval '60 days',100)''')
     bot(dsn, 102, 3)
-    login(dsn, 102, signed(102, fields={'start_param': 'c_spring'}))
+    login(dsn, 102, signed(102, fields={'start_param': 'spring'}))
     with connect(dsn) as conn:
         assert conn.execute("SELECT count(*) AS n FROM campaign_arrivals WHERE telegram_id=101 AND channel='app'").fetchone()['n'] == 0
         assert conn.execute('SELECT campaign_code FROM acquisition_sources WHERE telegram_id=101').fetchone()['campaign_code'] == 'spring'

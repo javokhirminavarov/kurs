@@ -163,11 +163,9 @@ body:has(dialog[open]){overflow:hidden}
 .admin-table-wrap th,.admin-table-wrap td { text-align: left; border-bottom: 1px solid #e3e9e5; padding: 12px 10px; vertical-align: top; }
 .admin-table-wrap th { color: #52625c; font-weight: 500; }
 .admin-table-wrap td small { display: block; margin-top: 6px; color: #52625c; }
-.campaign-table { min-width: 720px; }
-.campaign-link { margin-bottom: 8px; }
-.campaign-form { display: grid; gap: 14px; }
-.campaign-form label { display: grid; gap: 6px; font-size: 13px; }
-.campaign-form input,.campaign-link input,.support-thread textarea { width: 100%; border: 1px solid #c8d5cd; border-radius: 10px; background: white; padding: 12px; color: #193b2e; font: inherit; box-sizing: border-box; }
+.campaign-table { min-width: 850px; }
+.campaign-table td:first-child { overflow-wrap: anywhere; max-width: 240px; }
+.support-thread textarea { width: 100%; border: 1px solid #c8d5cd; border-radius: 10px; background: white; padding: 12px; color: #193b2e; font: inherit; box-sizing: border-box; }
 .support-thread textarea { resize: vertical; min-height: 100px; }
 .daily-chart { height: 155px; display: flex; gap: 3px; align-items: end; margin: 18px 0; }
 .chart-day { flex: 1; min-width: 0; height: 100%; text-align: center; }

@@ -1,44 +1,21 @@
-import { useRef, useState } from 'react';
-import { accountRequest, AccountError, type Session } from './data/account';
+import { useState } from 'react';
+import { accountRequest, type Session } from './data/account';
 import { useRemote } from './data/useRemote';
 import { Conversation, localTime } from './Support';
-import { Dialog } from './ui';
 
 type Counts = { actions: number; users: number };
 type Stats = { tracking_started_at: string; new_users: number; active_users: number; returning_users: number; meaningful_users: number;
   current_optins: { daily: number; conditional: number }; features: (Counts & { kind: string })[];
   chart: { day: string; new_users: number; active_users: number }[]; bot: (Counts & { interaction: string })[];
   deliveries: { outcome: string; attempts: number; users: number }[] };
-type Campaign = { code: string; name: string; spend: string | null; currency: string | null; acquired: number; activated: number; activation_rate: number | null;
-  arrivals: { bot?: number; app?: number }; lifetime_acquired: number; cost_per_acquired: string | null; bot_link: string | null; app_link: string | null };
+type Campaign = { code: string; acquired: number; returning: number; daily_enabled: number; conditional_enabled: number;
+  arrivals: { bot?: number; app?: number } };
 const features = { bank_open: 'Bank tafsilotlari', calculation: 'Muvaffaqiyatli hisoblash', map_open: 'Xarita ochilishi', directions: 'Yo‘l tugmasi', notification_enabled: 'Bildirishnoma yoqilishi', support_sent: 'Yuborilgan yordam xabarlari' };
-
-function CopyLink({ value, label }: { value: string | null; label: string }) {
-  const [copied, setCopied] = useState(false);
-  const [failed, setFailed] = useState(false);
-  return value ? <div className="campaign-link"><button className="text-button" onClick={() => { void navigator.clipboard.writeText(value).then(() => { setCopied(true); setFailed(false); }).catch(() => setFailed(true)); }}>{copied ? 'Nusxalandi' : label}</button>{failed && <input aria-label={label} value={value} readOnly onFocus={e => e.target.select()}/>}</div> : <small>Bot nomi sozlanmagan</small>;
-}
-
-function CampaignForm({ session, existing, saved }: { session: Session; existing?: Campaign; saved: () => void }) {
-  const [name, setName] = useState(existing?.name || ''); const [code, setCode] = useState(existing?.code || '');
-  const [spend, setSpend] = useState(existing?.spend ?? ''); const [currency, setCurrency] = useState(existing?.currency || 'UZS');
-  const [pending, setPending] = useState(false); const [error, setError] = useState('');
-  return <form className="campaign-form" onSubmit={e => { e.preventDefault(); if (pending) return; setPending(true); setError('');
-    void accountRequest(`/admin/campaigns${existing ? `/${existing.code}` : ''}`, session, existing ? 'PUT' : 'POST', { name, code, spend: spend || null, currency: spend ? currency : null })
-      .then(saved).catch(e => setError(e instanceof AccountError && e.status === 409 ? 'Bu kod band. Boshqa kod tanlang.' : 'Saqlanmadi. Maydonlarni tekshirib, qayta urinib ko‘ring.')).finally(() => setPending(false)); }}>
-    <label>Nomi<input required maxLength={100} value={name} onChange={e => setName(e.target.value)}/></label>
-    <label>Noyob kod<input required pattern="[A-Za-z0-9_-]{1,48}" maxLength={48} value={code} disabled={!!existing} onChange={e => setCode(e.target.value)}/></label>
-    <label>Jami xarajat (ixtiyoriy)<input inputMode="decimal" type="number" min="0" step="0.01" value={spend} onChange={e => setSpend(e.target.value)}/></label>
-    <label>Valyuta<input required={!!spend} maxLength={3} pattern="[A-Z]{3}" value={currency} onChange={e => setCurrency(e.target.value.toUpperCase())}/></label>
-    <button className="primary-button" disabled={pending}>{pending ? 'Saqlanmoqda…' : 'Saqlash'}</button>{error && <p role="alert">{error}</p>}
-  </form>;
-}
 
 function Statistics({ session }: { session: Session }) {
   const [days, setDays] = useState(7); const [offset, setOffset] = useState(0);
   const data = useRemote(`admin-stats:${days}`, () => accountRequest<Stats>(`/admin/statistics?days=${days}`, session));
-  const campaigns = useRemote(`admin-campaigns:${days}:${offset}`, () => accountRequest<{ items: Campaign[]; next_offset: number | null }>(`/admin/campaigns?days=${days}&offset=${offset}`, session));
-  const [editing, setEditing] = useState<Campaign | 'new' | null>(null); const trigger = useRef<HTMLElement | null>(null);
+  const campaigns = useRemote(`admin-campaigns:${days}:${offset}`, () => accountRequest<{ items: Campaign[]; next_offset: number | null; organic_acquired: number; campaign_metrics_started_at: string }>(`/admin/campaigns?days=${days}&offset=${offset}`, session));
   const stats = data.data; const max = Math.max(1, ...stats?.chart.flatMap(d => [d.active_users, d.new_users]) || []);
   return <><div className="admin-toolbar"><div className="segmented" aria-label="Davr">{[[1, 'Bugun'], [7, '7 kun'], [30, '30 kun']].map(([n, label]) => <button key={n} className={days === n ? 'active' : ''} aria-pressed={days === n} onClick={() => { setDays(Number(n)); setOffset(0); }}>{label}</button>)}</div><small>Asia/Tashkent</small></div>
     {data.loading && <p role="status">Statistika yuklanmoqda…</p>}{data.error && <p role="alert">Statistika olinmadi. <button className="text-button" onClick={data.refresh}>Qayta urinish</button></p>}
@@ -51,15 +28,16 @@ function Statistics({ session }: { session: Session }) {
       <section className="panel admin-section"><h3>Bot va yetkazish</h3><div className="admin-table-wrap"><table><thead><tr><th>Kuzatilgan hodisa</th><th>Jami</th><th>Noyob foydalanuvchilar</th></tr></thead><tbody>{[['start', '/start'], ['block', 'Bloklash'], ['unblock', 'Blokdan chiqarish']].map(([kind, label]) => { const count = stats.bot.find(b => b.interaction === kind); return <tr key={kind}><td>{label}</td><td>{count?.actions || 0}</td><td>{count?.users || 0}</td></tr>; })}{[['delivered', 'Muvaffaqiyatli yetkazish'], ['failed', 'Yetkazish xatosi'], ['retry', 'Qayta urinishga qolgan'], ['uncertain', 'Natijasi noaniq']].map(([kind, label]) => { const count = stats.deliveries.find(d => d.outcome === kind); return <tr key={kind}><td>{label}</td><td>{count?.attempts || 0}</td><td>{count?.users || 0}</td></tr>; })}</tbody></table></div><p className="basis-note">Yetkazish sonlari — qayd etilgan urinishlar. Xabar o‘qilgani yoki ochilgani o‘lchanmaydi. Bloklash faqat Telegram yuborgan hodisalar bo‘yicha.</p></section>
       <details className="panel admin-section"><summary>Ko‘rsatkichlar qanday hisoblanadi?</summary><p>Yangi — davrda birinchi marta Telegram orqali ro‘yxatdan o‘tganlar. Faol — tasdiqlangan yangi Mini App ochilishi yoki foydalanuvchi bajargan harakat. Qaytgan — davrdan oldin ro‘yxatdan o‘tib, davrda faol bo‘lganlar. Muhim harakat — bank tafsiloti, muvaffaqiyatli hisoblash, xarita yoki bildirishnomani muvaffaqiyatli yoqish.</p><p>Sessiya yangilanishi, sahifa qayta chizilishi va fon so‘rovlari faollik emas. Avtorizatsiyasiz tashriflar hisoblanmaydi. Eski ro‘yxatdan o‘tish va yetkazish yozuvlari mavjud bo‘lsa ishlatiladi; tarixiy harakatlar taxmin qilinmaydi.</p></details>
     </>}
-    <section className="panel admin-section"><div className="admin-toolbar"><h3>Kampaniyalar</h3><button className="secondary-button" onClick={e => { trigger.current = e.currentTarget; setEditing('new'); }}>Kampaniya yaratish</button></div>
-      <p className="basis-note">Havolaga bog‘langan kelishlar; pullik reklama bosilganining isboti emas. Ko‘rishlar, reklama bosishlari va xarajat avtomatik olinmaydi.</p>
+    <section className="panel admin-section"><h3>Kampaniyalar</h3>
+      <p className="basis-note">Kod Telegram havolasidan avtomatik olinadi. Kampaniya nomi — URL kodi; Telegram Ads sarlavhasi olinmaydi. Bu kelishlar va keyingi harakatlar hisoboti; reklama ko‘rishlari yoki havola bosishlari emas.</p>
       {campaigns.loading && <p role="status">Yuklanmoqda…</p>}{campaigns.error && <p role="alert">Kampaniyalar olinmadi. <button className="text-button" onClick={campaigns.refresh}>Qayta urinish</button></p>}
-      <div className="admin-table-wrap"><table className="campaign-table"><thead><tr><th>Kampaniya</th><th>Bot / App kelishlari</th><th>Yangi / faollashgan</th><th>Faollashuv</th><th>Jami xarajat / CPA</th><th>Havolalar</th></tr></thead><tbody>{campaigns.data?.items.map(c => <tr key={c.code}><td><button className="text-button" onClick={e => { trigger.current = e.currentTarget; setEditing(c); }}>{c.name}</button><small>{c.code}</small></td><td>{c.arrivals.bot || 0} / {c.arrivals.app || 0}</td><td>{c.acquired} / {c.activated}</td><td>{c.activation_rate === null ? '—' : `${(c.activation_rate * 100).toFixed(1)}%`}<small>{c.activated} / {c.acquired}</small></td><td>{c.spend === null ? '—' : `${c.spend} ${c.currency}`}<small>CPA: {c.cost_per_acquired === null ? '—' : `${c.cost_per_acquired} ${c.currency}`}</small><small>Jami olingan: {c.lifetime_acquired}</small></td><td><CopyLink value={c.bot_link} label="Bot havolasi"/><CopyLink value={c.app_link} label="Mini App havolasi"/></td></tr>)}</tbody></table></div>
+      <div className="admin-table-wrap"><table className="campaign-table"><thead><tr><th>Kampaniya kodi</th><th>Noyob bot boshlovchilar</th><th>Noyob Mini App tashrifchilar</th><th>Yangi foydalanuvchilar</th><th>Qaytgan foydalanuvchilar</th><th>Kunlik xulosani yoqqanlar</th><th>Shartli xabarlarni yoqqanlar</th></tr></thead><tbody>{campaigns.data?.items.map(c => <tr key={c.code}><td>{c.code}</td><td>{c.arrivals.bot || 0}</td><td>{c.arrivals.app || 0}</td><td>{c.acquired}</td><td>{c.returning}</td><td>{c.daily_enabled}</td><td>{c.conditional_enabled}</td></tr>)}</tbody></table></div>
+      {campaigns.data && <p>Organic / Unknown — yangi foydalanuvchilar: <strong>{campaigns.data.organic_acquired}</strong></p>}
       {campaigns.data && !campaigns.data.items.length && <p>Hali kampaniya yo‘q.</p>}
       <div className="admin-toolbar"><button className="text-button" disabled={!offset} onClick={() => setOffset(Math.max(0, offset - 20))}>Oldingi</button><button className="text-button" disabled={campaigns.data?.next_offset == null} onClick={() => setOffset(campaigns.data!.next_offset!)}>Keyingi</button></div>
-      <p className="basis-note">Bot va App ustunlari alohida noyob Telegram foydalanuvchilari. Yangi — birinchi manbasi shu kampaniya bo‘lgan va tanlangan davrda ro‘yxatdan o‘tganlar. Faollashuv = ulardan ro‘yxatdan o‘tgach muhim harakat qilganlar / shu yangi foydalanuvchilar. Keyingi kampaniya tashrifi birinchi manbani o‘zgartirmaydi. Botdan Appga bog‘lanish oynasi: 30 kun. CPA = qo‘lda kiritilgan jami kampaniya xarajati / barcha davrlarda shu kampaniyadan olingan foydalanuvchilar. Valyutalar qo‘shilmaydi.</p>
+      <p className="basis-note">Kelishlar tanlangan davrdagi noyob Telegram foydalanuvchilari. Qaytgan — kelishdan oldin Bot yoki Appda ma’lum bo‘lgan foydalanuvchi; ikkala kanal bo‘yicha bir marta sanaladi. Yangi — birinchi manbasi shu kod bo‘lgan va davrda Mini Appda ro‘yxatdan o‘tganlar. Oxirgi ikki ustun — shu yangi foydalanuvchilardan ro‘yxatdan o‘tgach tegishli sozlamani yoqqanlar. Keyinchalik o‘chirish yoki qayta yoqish sonni o‘zgartirmaydi. Keyingi tashriflar birinchi manbani o‘zgartirmaydi. Botdan kodsiz App ochilishiga bog‘lanish oynasi: 30 kun.</p>
+      {campaigns.data && <p className="basis-note">Qaytish va alohida yoqish harakatlari kuzatuvi: {localTime(campaigns.data.campaign_metrics_started_at)} (Toshkent). Oldingi harakatlar taxmin qilinmaydi.</p>}
     </section>
-    {editing && <Dialog title={editing === 'new' ? 'Kampaniya yaratish' : 'Kampaniya xarajati'} returnFocus={trigger} onClose={() => setEditing(null)}><CampaignForm session={session} existing={editing === 'new' ? undefined : editing} saved={() => { setEditing(null); campaigns.refresh(); }}/></Dialog>}
   </>;
 }
 

@@ -15,12 +15,17 @@ allowlist; writes also require the existing origin, CSRF and account checks.
 Admins and these test identities are excluded from metrics, including bot arrivals.
 Neither setting changes notification consent, source approvals or delivery mode.
 
-The existing `KURS_TELEGRAM_BOT_USERNAME` supplies links. Creating code `spring`
-produces `https://t.me/<bot>?start=c_spring` and
-`https://t.me/<bot>?startapp=c_spring`. The latter uses the configured Telegram Main
-Mini App. Only recognized, case-sensitive codes are attributed. Mini App
-`start_param` is read only after the existing Telegram HMAC verification, never
-from URL parameters or `initDataUnsafe`.
+Campaigns are managed in Telegram Ads, not in this admin panel. The campaign API
+and table are read-only. A valid previously unseen code from
+`https://t.me/KursXabar_bot?start=<code>` or
+`https://t.me/KursXabar_bot?startapp=<code>` is recorded automatically with no
+registration or allowlist. The exact case-sensitive code is the displayed label;
+Telegram's campaign title is unavailable. No prefix is stripped or added.
+Codes use 1–64 ASCII letters, digits, underscores or hyphens (the common
+[bot-link format](https://core.telegram.org/bots/features#deep-linking)). Functional
+`notifications` parameters are excluded, including case variants. Invalid codes
+are not stored. Mini App `start_param` is read only after Telegram HMAC verification,
+never from URL parameters or `initDataUnsafe`. Labels are rendered as React text.
 
 ## Metric definitions
 
@@ -47,24 +52,55 @@ from URL parameters or `initDataUnsafe`.
   are not backfilled. Delivery counts reuse public delivery attempts; retry and
   uncertain outcomes are separate. Dry runs and synthetic delivery are excluded.
 
-First source is immutable, including unknown/unattributed sources. A recognized
+First source is immutable, including unknown/unattributed sources. A valid tagged
 bot start before registration preserves acquisition into the app; an existing
 registered user is never relabeled as acquired by a later campaign. A subsequent
 app launch without a start parameter inherits the latest observed bot campaign
-start within 30 days, only as a visit. A later unknown bot start clears the carried
-visit context. An explicit unknown start parameter never inherits a campaign.
+start within 30 days, only as a visit. A later untagged, invalid or functional bot
+start clears the carried visit context, but never the original acquisition.
+An explicit invalid or functional app parameter never inherits a campaign.
 Previously known bot identities without attribution remain unknown rather than
 being relabeled by a new campaign. All arrival times are server receipt times.
 
-Campaign arrivals count distinct Telegram identities separately per bot and app;
-they are not additive across channels or campaigns. Links can be shared, so these
-are attributed arrivals, not evidence of paid clicks. The selected-period acquired
-cohort is users registered during that period whose immutable first campaign matches.
-Activation is that cohort's users with a meaningful action after registration and
-before report time divided by the cohort size. Empty denominators display `—`.
-Spend is optional, manually entered campaign-lifetime spend with one currency.
-CPA divides it by lifetime acquired users, explicitly distinct from period counts.
-No cross-currency totals, impressions, automatic ad spend, or Telegram Ads integration.
+The campaign table shows six metrics:
+
+- Distinct bot starters in the selected period.
+- Distinct Mini App visitors in the selected period, including the established
+  30-day bot-to-app carryover for app launches with no parameter.
+- Newly acquired users: Mini App registrations in the selected period whose
+  immutable first acquisition code matches. Bot-only identities are arrivals.
+- Returning users: identities already known to the bot or app before a later
+  arrival through that code, counted once across both channels in the period.
+  A user can be acquired and later return in the same period. Replayed updates
+  and initData are not return visits.
+- Acquired users in that registration cohort with a recorded daily-summary
+  off-to-on transition after registration/acquisition and before report time.
+- The same conversion measure for conditional alerts, counted independently.
+
+Conversion records preserve the first observed enable transition per user and
+setting. Retries, repeated enables and later disables do not inflate or erase it.
+Current opt-in cards elsewhere retain their existing current-state meaning.
+Organic / Unknown shows registrations with no known first acquisition code,
+including accounts predating tracking. A later tagged visit cannot relabel them.
+Arrivals are not additive across channels/campaigns and do not prove paid clicks.
+There are no spend fields, management forms, impressions, link-click counts or
+Telegram Ads integration. Existing stored metadata is retained but not displayed.
+
+## Private-chat welcome
+
+The existing `/start` handler now responds with the requested Uzbek welcome and
+one **Kurslarni ko‘rish** button to the established KursXabar Main Mini App.
+The button carries the exact validated, persisted campaign code, when present.
+Plain, invalid and `notifications` starts use the untagged Mini App entry;
+notification setup still records private-chat capability without enabling consent.
+
+Attribution and the update-ID receipt commit before the
+[Telegram webhook reply](https://core.telegram.org/bots/faq#how-can-i-make-requests-in-response-to-updates)
+returns `sendMessage`. Duplicate update IDs return acknowledgement only. A genuine
+later start receives a new welcome. This is an at-most-once reply attempt: Telegram
+provides no send result for webhook replies, and a lost response is not resent.
+No separate welcome sender, scheduled job, broadcast or notification opt-in is
+introduced. Scheduled delivery modes, schedules and source approvals are unchanged.
 
 ## Data and operational boundaries
 
@@ -78,6 +114,12 @@ use savepoints and a short timeout; database failures do not undo normal actions
 Reports use indexed date predicates, 30-day bounds, repeatable-read snapshots, and
 20-row campaign / 30-row conversation / 50-message pagination. Lifetime acquisition
 and current consent counts are explicitly lifetime/current indexed data.
+
+Migration `010_automatic_campaigns.sql` expands code validation and adds returning
+visit classification and separate enablement records. It seeds no campaigns and
+does not rewrite historical acquisition. Its timestamp is shown in the panel:
+older combined enable events and unclassified visits cannot establish these new
+metrics, so no conversion or returning history is invented.
 
 Support messages are plain text (1–2,000 characters), rendered as React text.
 User limits: 5/minute and 20/hour; admins: 20/minute and 120/hour. Sender locks and

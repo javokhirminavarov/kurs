@@ -42,7 +42,9 @@ separates crossings by much longer than cooldown. No timeout was extended to a d
 
 Verified identity, separate saved daily/conditional opt-ins, server-observed private
 bot reachability and a healthy live worker are all required. Login and /start never
-enable preferences. /start sends no welcome reply. The existing secret-protected
+enable preferences. /start returns the Uzbek welcome with one Main Mini App button;
+validated campaign codes carry into that button after attribution commits. See
+[welcome and attribution rules](ADMIN.md#private-chat-welcome). The existing secret-protected
 webhook limits bodies to 64 KiB, deduplicates update IDs and accepts identity-matched
 private start/write-access/membership evidence. Event time and update ID stop older
 evidence undoing a block. New server-observed start/unblock can restore capability.

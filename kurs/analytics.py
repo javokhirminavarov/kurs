@@ -56,11 +56,19 @@ def event(conn, user_id, kind, key):
         ON CONFLICT DO NOTHING''', (user_id, kind, key))
 
 
-def recognized(conn, code):
-    if not isinstance(code, str) or not re.fullmatch(r'c_[A-Za-z0-9_-]{1,48}', code):
+def campaign_code(value):
+    # Functional entry points are not advertising codes. Preserve case otherwise.
+    if (not isinstance(value, str) or not re.fullmatch(r'[A-Za-z0-9_-]{1,64}', value)
+            or value.casefold() in {'notifications'}):
         return None
-    row = conn.execute('SELECT code FROM campaigns WHERE code=%s', (code[2:],)).fetchone()
-    return row['code'] if row else None
+    return value
+
+
+def observe_campaign(conn, value):
+    code = campaign_code(value)
+    if code:
+        conn.execute('INSERT INTO campaigns(code,name) VALUES (%s,%s) ON CONFLICT DO NOTHING', (code, code))
+    return code
 
 
 def acquisition(conn, tid, code, source):
@@ -68,15 +76,15 @@ def acquisition(conn, tid, code, source):
         VALUES (%s,%s,%s) ON CONFLICT DO NOTHING''', (tid, code, source))
 
 
-def arrival(conn, tid, code, channel, key):
+def arrival(conn, tid, code, channel, key, is_returning):
     if code:
-        conn.execute('''INSERT INTO campaign_arrivals(telegram_id,campaign_code,channel,dedup_key)
-            VALUES (%s,%s,%s,%s) ON CONFLICT DO NOTHING''', (tid, code, channel, str(key)))
+        conn.execute('''INSERT INTO campaign_arrivals(telegram_id,campaign_code,channel,dedup_key,is_returning)
+            VALUES (%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING''', (tid, code, channel, str(key), is_returning))
 
 
 def app_launch(conn, identity, user, launch_digest):
     tid = identity['telegram_id']
-    code = recognized(conn, identity.get('start_param'))
+    code = observe_campaign(conn, identity.get('start_param'))
     known_bot = conn.execute('SELECT 1 FROM bot_destinations WHERE telegram_id=%s', (tid,)).fetchone()
     if user['new_user'] and not known_bot:
         acquisition(conn, tid, code, 'app')
@@ -89,19 +97,19 @@ def app_launch(conn, identity, user, launch_digest):
             AND interaction='start' AND received_at >= now()-interval '30 days'
             ORDER BY received_at DESC,update_id DESC LIMIT 1''', (tid,)).fetchone()
         code = previous['campaign_code'] if previous else None
-    arrival(conn, tid, code, 'app', launch_digest)
+    arrival(conn, tid, code, 'app', launch_digest, not user['new_user'] or bool(known_bot))
     event(conn, user['id'], 'app_open', uuid5(NAMESPACE_URL, launch_digest))
 
 
 def bot_interaction(conn, tid, update_id, kind, payload=None):
     conn.execute('UPDATE telegram_updates SET telegram_id=%s,interaction=%s WHERE update_id=%s', (tid, kind, update_id))
     if kind == 'start':
-        code = recognized(conn, payload)
+        code = observe_campaign(conn, payload)
         existing = conn.execute('''SELECT 1 FROM users WHERE telegram_id=%s
             UNION ALL SELECT 1 FROM bot_destinations WHERE telegram_id=%s LIMIT 1''', (tid, tid)).fetchone()
         acquisition(conn, tid, None if existing else code, 'existing' if existing else 'bot')
         conn.execute('UPDATE telegram_updates SET campaign_code=%s WHERE update_id=%s', (code, update_id))
-        arrival(conn, tid, code, 'bot', update_id)
+        arrival(conn, tid, code, 'bot', update_id, bool(existing))
 
 
 def statistics(conn, days):
@@ -147,27 +155,39 @@ def statistics(conn, days):
                 **users, **activity, current_optins=optins, features=features, chart=chart, bot=bot, deliveries=deliveries)
 
 
-def campaign_statistics(conn, days, offset, bot_username):
+def campaign_statistics(conn, days, offset):
     start, end = period_bounds(days)
-    rows = conn.execute('SELECT * FROM campaigns ORDER BY created_at DESC,code LIMIT 21 OFFSET %s', (offset,)).fetchall()
+    args = dict(start=start, end=end, excluded=excluded_ids())
+    rows = conn.execute('''SELECT code FROM campaigns c
+        WHERE EXISTS(SELECT 1 FROM campaign_arrivals a WHERE a.campaign_code=c.code
+            AND NOT(a.telegram_id=ANY(%s::bigint[])))
+        ORDER BY created_at DESC,code LIMIT 21 OFFSET %s''', (args['excluded'], offset)).fetchall()
     result = []
     for row in rows[:20]:
-        args = dict(start=start, end=end, code=row['code'], excluded=excluded_ids(), meaningful=list(MEANINGFUL))
-        arrivals = conn.execute('''SELECT channel,count(DISTINCT telegram_id) AS users FROM campaign_arrivals
-            WHERE campaign_code=%(code)s AND created_at >= %(start)s AND created_at < %(end)s
-            AND NOT(telegram_id=ANY(%(excluded)s::bigint[])) GROUP BY channel''', args).fetchall()
+        args['code'] = row['code']
+        arrivals = conn.execute('''SELECT
+            count(DISTINCT telegram_id) FILTER(WHERE channel='bot') AS bot,
+            count(DISTINCT telegram_id) FILTER(WHERE channel='app') AS app,
+            count(DISTINCT telegram_id) FILTER(WHERE is_returning) AS returning
+            FROM campaign_arrivals WHERE campaign_code=%(code)s
+            AND created_at >= %(start)s AND created_at < %(end)s
+            AND NOT(telegram_id=ANY(%(excluded)s::bigint[]))''', args).fetchone()
         cohort = conn.execute('''SELECT count(*) AS acquired,
-            count(*) FILTER(WHERE EXISTS(SELECT 1 FROM interaction_events e WHERE e.user_id=u.id
-                AND e.created_at >= u.created_at AND e.created_at < %(end)s AND e.kind=ANY(%(meaningful)s))) AS activated
+            count(*) FILTER(WHERE EXISTS(SELECT 1 FROM notification_enablements e WHERE e.user_id=u.id
+                AND e.kind='daily' AND e.first_enabled_at >= u.created_at
+                AND e.first_enabled_at >= a.first_seen_at AND e.first_enabled_at < %(end)s)) AS daily_enabled,
+            count(*) FILTER(WHERE EXISTS(SELECT 1 FROM notification_enablements e WHERE e.user_id=u.id
+                AND e.kind='conditional' AND e.first_enabled_at >= u.created_at
+                AND e.first_enabled_at >= a.first_seen_at AND e.first_enabled_at < %(end)s)) AS conditional_enabled
             FROM users u JOIN acquisition_sources a ON a.telegram_id=u.telegram_id
             WHERE a.campaign_code=%(code)s AND u.created_at >= %(start)s AND u.created_at < %(end)s
             AND NOT(u.telegram_id=ANY(%(excluded)s::bigint[]))''', args).fetchone()
-        # Spend is campaign-lifetime, so CPA uses lifetime acquisition denominator.
-        lifetime = conn.execute('''SELECT count(*) AS n FROM users u JOIN acquisition_sources a ON a.telegram_id=u.telegram_id
-            WHERE a.campaign_code=%(code)s AND NOT(u.telegram_id=ANY(%(excluded)s::bigint[]))''', args).fetchone()['n']
-        result.append(dict(**row, **cohort, arrivals={r['channel']: r['users'] for r in arrivals},
-            activation_rate=cohort['activated']/cohort['acquired'] if cohort['acquired'] else None,
-            lifetime_acquired=lifetime, cost_per_acquired=str(round(row['spend']/lifetime, 2)) if row['spend'] is not None and lifetime else None,
-            bot_link=f'https://t.me/{bot_username}?start=c_{row["code"]}' if bot_username else None,
-            app_link=f'https://t.me/{bot_username}?startapp=c_{row["code"]}' if bot_username else None))
-    return dict(items=result, next_offset=offset+20 if len(rows)>20 else None)
+        result.append(dict(code=row['code'], **cohort, returning=arrivals['returning'],
+                           arrivals=dict(bot=arrivals['bot'], app=arrivals['app'])))
+    organic = conn.execute('''SELECT count(*) AS n FROM users u
+        LEFT JOIN acquisition_sources a ON a.telegram_id=u.telegram_id
+        WHERE a.campaign_code IS NULL AND u.created_at >= %(start)s AND u.created_at < %(end)s
+        AND NOT(u.telegram_id=ANY(%(excluded)s::bigint[]))''', args).fetchone()['n']
+    began = conn.execute('SELECT campaign_metrics_started_at FROM analytics_settings').fetchone()['campaign_metrics_started_at']
+    return dict(items=result, next_offset=offset+20 if len(rows)>20 else None,
+                organic_acquired=organic, campaign_metrics_started_at=began)

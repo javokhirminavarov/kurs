@@ -1,4 +1,4 @@
-"""Server-observed private-chat capability; this module never sends replies."""
+"""Private-chat capability, attribution, and one welcome per Telegram start update."""
 import hmac
 import os
 import re
@@ -147,6 +147,16 @@ def router(dsn, config):
             raise HTTPException(422, 'Invalid update')
         with connect(dsn) as conn, conn.transaction():
             outcome = handle_update(conn, update)
+            if outcome == 'private_start':
+                # Use persisted attribution, never an unverified/functional payload.
+                tracked = conn.execute('SELECT campaign_code FROM telegram_updates WHERE update_id=%s',
+                                       (update['update_id'],)).fetchone()
+        if outcome == 'private_start':
+            # The update receipt and attribution commit before Telegram can send
+            # this direct webhook reply. Retries never return another sendMessage.
+            # This user-requested response does not use the scheduled delivery queue.
+            from .message_format import welcome_response
+            return welcome_response(update['message']['chat']['id'], tracked['campaign_code'])
         return {'ok': True, 'outcome': outcome}
 
     return api

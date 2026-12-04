@@ -27,7 +27,7 @@ async function fixtures(page: Page, admin = true) {
     else if (path === '/support/conversation' || path === '/admin/conversations/person') value = { messages: replies, next_before: null, conversation: { resolved: false } };
     else if (path === '/admin/conversations') value = { items: [{ user_id: 'person', first_name: 'Ali', preview: 'Savol', updated_at: time, unread: true, resolved: false }], next_offset: null };
     else if (path === '/admin/statistics') value = { tracking_started_at: time, new_users: 12, active_users: 20, returning_users: 8, meaningful_users: 9, current_optins: { daily: 13, conditional: 3 }, features: [{ kind: 'bank_open', actions: 12, users: 9 }], chart: Array.from({ length: Number(url.searchParams.get('days')) }, (_, i) => ({ day: `2026-11-${String(i+1).padStart(2, '0')}`, new_users: i%5, active_users: i%8 })), bot: [], deliveries: [] };
-    else if (path === '/admin/campaigns') value = request.method() === 'GET' ? { items: [{ code: 'spring', name: 'Bahor', spend: '100', currency: 'USD', acquired: 10, activated: 5, activation_rate: .5, arrivals: { bot: 20, app: 12 }, lifetime_acquired: 20, cost_per_acquired: '5.00', bot_link: 'https://t.me/kursxabar_bot?start=c_spring', app_link: 'https://t.me/kursxabar_bot?startapp=c_spring' }], next_offset: null } : { code: 'new' };
+    else if (path === '/admin/campaigns' && request.method() === 'GET') value = { items: [{ code: 'Exact_Code-01', acquired: 10, returning: 4, daily_enabled: 3, conditional_enabled: 2, arrivals: { bot: 20, app: 12 } }], next_offset: null, organic_acquired: 5, campaign_metrics_started_at: time };
     else return route.fulfill({ status: 404, json: {} });
     return route.fulfill({ json: value });
   });
@@ -44,14 +44,12 @@ for (const width of [320, 390, 1440]) test(`admin statistics and inbox layout ${
   await expect(page.getByText('Faol Mini App foydalanuvchilari', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: '30 kun', exact: true }).click();
   await expect(page.locator('.chart-day')).toHaveCount(30);
-  await expect(page.locator('.campaign-table')).toContainText('50.0%');
+  await expect(page.locator('.campaign-table tbody tr')).toHaveText('Exact_Code-01201210432');
+  await expect(page.getByRole('button', { name: 'Kampaniya yaratish', exact: true })).toHaveCount(0);
+  await expect(page.locator('.campaign-table button, .campaign-table input')).toHaveCount(0);
+  await expect(page.getByText(/Organic \/ Unknown/)).toContainText('5');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: info.outputPath(`statistics-${width}.png`), fullPage: true });
-  await page.getByRole('button', { name: 'Kampaniya yaratish', exact: true }).click();
-  await page.getByLabel('Nomi', { exact: true }).fill('New campaign');
-  await page.getByLabel('Noyob kod').fill('new');
-  await page.getByRole('button', { name: 'Saqlash', exact: true }).click();
-  await expect(page.getByRole('dialog')).toHaveCount(0);
   await page.getByRole('tab', { name: 'Xabarlar' }).click();
   await page.getByRole('button', { name: /Ali/ }).click();
   await expect(page.locator('.support-message')).toHaveCount(2);
