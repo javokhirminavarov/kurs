@@ -97,7 +97,10 @@ notification setup still records private-chat capability without enabling consen
 Attribution and the update-ID receipt commit before the
 [Telegram webhook reply](https://core.telegram.org/bots/faq#how-can-i-make-requests-in-response-to-updates)
 returns `sendMessage`. Duplicate update IDs return acknowledgement only. A genuine
-later start receives a new welcome. This is an at-most-once reply attempt: Telegram
+later start receives a new welcome. If start attribution fails, the entire update
+and receipt roll back and the webhook returns 503 so Telegram can retry without
+losing the campaign. Other capability updates retain best-effort analytics.
+This is an at-most-once reply attempt: Telegram
 provides no send result for webhook replies, and a lost response is not resent.
 No separate welcome sender, scheduled job, broadcast or notification opt-in is
 introduced. Scheduled delivery modes, schedules and source approvals are unchanged.

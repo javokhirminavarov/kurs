@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from urllib.parse import urlparse
 
+import psycopg
 from fastapi import APIRouter, HTTPException, Request
 
 from .db import connect
@@ -102,7 +103,11 @@ def handle_update(conn, update):
     if status is None or type(date) is not int or not 0 < date < 253402300800:
         return 'ignored'
     from .analytics import bot_interaction, optional_tracking
-    with optional_tracking(conn):
+    # A welcome must not consume its retry receipt without saving attribution.
+    # Other capability updates keep their best-effort analytics behavior.
+    with conn.transaction() if evidence == 'private_start' else optional_tracking(conn):
+        if evidence == 'private_start':
+            conn.execute("SET LOCAL statement_timeout='1500ms'")
         conn.execute('SELECT pg_advisory_xact_lock(%s)', (tid,))
         if evidence == 'private_start':
             parts = item.get('text', '').split()
@@ -145,12 +150,16 @@ def router(dsn, config):
             raise HTTPException(422, 'Invalid update') from None
         if not isinstance(update, dict):
             raise HTTPException(422, 'Invalid update')
-        with connect(dsn) as conn, conn.transaction():
-            outcome = handle_update(conn, update)
-            if outcome == 'private_start':
-                # Use persisted attribution, never an unverified/functional payload.
-                tracked = conn.execute('SELECT campaign_code FROM telegram_updates WHERE update_id=%s',
-                                       (update['update_id'],)).fetchone()
+        try:
+            with connect(dsn) as conn, conn.transaction():
+                outcome = handle_update(conn, update)
+                if outcome == 'private_start':
+                    # Use persisted attribution, never an unverified/functional payload.
+                    tracked = conn.execute('SELECT campaign_code FROM telegram_updates WHERE update_id=%s',
+                                           (update['update_id'],)).fetchone()
+        except psycopg.Error:
+            # Roll back the receipt too, so Telegram can retry the same update.
+            raise HTTPException(503, 'Bot update temporarily unavailable') from None
         if outcome == 'private_start':
             # The update receipt and attribution commit before Telegram can send
             # this direct webhook reply. Retries never return another sendMessage.
