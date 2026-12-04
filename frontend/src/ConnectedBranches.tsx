@@ -28,7 +28,7 @@ export default function ConnectedBranches({ records, loading, error, refresh, ci
     }, () => { setLocationState('Joylashuv olinmadi. Shaharni qo‘lda tanlashingiz mumkin.'); }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 0 });
   }
   return <>
-    <div className="page-heading"><p className="eyebrow">Xarita</p><h1>Qulay filialni toping</h1><p>Banklarning rasmiy manzillari. Ayirboshlash xizmati ko‘rsatilgan filiallar birinchi.</p></div>
+    <h1 className="visually-hidden">Xarita</h1>
     <div className="map-filters"><label>Shahar<select aria-label="Shahar" value={city} onChange={e => { setCity(e.target.value); setPosition(null); setLocationState(''); }}><option value="all">Barcha shaharlar</option>{!cities.includes('Toshkent') && <option>Toshkent</option>}{cities.map(c => <option key={c}>{c}</option>)}</select></label><label>Bank<select aria-label="Bank" value={bank} onChange={e => setBank(e.target.value)}><option value="all">Barcha banklar</option>{bank !== 'all' && !banks.some(([id]) => id === bank) && <option value={bank}>{bank} · filial mavjud emas</option>}{banks.map(([id, name]) => <option value={id} key={id}>{name}</option>)}</select></label><button className="text-button nearby-button" onClick={nearby} disabled={locationState === 'Joylashuv aniqlanmoqda…'}><LocateFixed size={17}/>Yaqinimda</button><button className="text-button clear-filters" onClick={reset}><RotateCcw size={16}/>Tozalash</button></div>
     <label className="fx-only"><input type="checkbox" checked={fxOnly} onChange={e => setFxOnly(e.target.checked)}/>Faqat ayirboshlash xizmati ko‘rsatilgan filiallar</label>
     <p className="coverage" role="status">{locationState || 'Joylashuv faqat “Yaqinimda” bosilganda so‘raladi va saqlanmaydi.'}</p>

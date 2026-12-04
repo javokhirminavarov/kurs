@@ -96,21 +96,22 @@ export default function ConnectedApp() {
   };
   const navItems = [{ id: 'rates', title: t.rates, icon: ArrowDownUp }, { id: 'map', title: t.map, icon: MapPin }, { id: 'alerts', title: t.alerts, icon: Bell }] as const;
   return <>
-    <header className="app-header"><div className="header-inner"><a href="#" className="wordmark" aria-label="Kurs — bosh sahifa" onClick={e => { e.preventDefault(); navigate('rates'); }}><span className="brand-icon"><ArrowDownUp size={22}/></span>Kurs<span className="brand-dot">.</span></a><span className="demo-label">{label}</span><span className="header-meta">{source.apiMode === 'synthetic' ? 'Sinov ma’lumotlari' : 'Toshkent vaqti'}</span></div></header>
+    <header className="app-header connected-header"><div className="header-inner"><a href="#" className="wordmark" aria-label="Kurs — bosh sahifa" onClick={e => { e.preventDefault(); navigate('rates'); }}><img className="app-logo" src="/logo.png" width={44} height={44} alt=""/></a>
+      {screen === 'rates' && <label className="header-currency">Valyuta<select aria-label="Kurslar valyutasi" value={rateCurrency} onChange={e => setRateCurrency(e.target.value)} disabled={!available.length}>{!available.includes(rateCurrency) && <option>{rateCurrency}</option>}{available.map(c => <option key={c}>{c}</option>)}</select></label>}
+      {source.apiMode !== 'public' && <span className="demo-label">{label}</span>}<span className="header-meta">{source.apiMode === 'synthetic' ? 'Sinov ma’lumotlari' : 'Toshkent vaqti'}</span></div></header>
     <nav className="main-nav" aria-label="Asosiy navigatsiya"><div>{navItems.map(item => <button key={item.id} aria-current={screen === item.id ? 'page' : undefined} className={screen === item.id ? 'active' : ''} onClick={() => navigate(item.id)}><item.icon size={20}/><span>{item.title}</span></button>)}</div></nav>
     <main className={`app-main connected screen-${screen}`} onClickCapture={e => { const button = (e.target as HTMLElement).closest('button'); if (button) lastTrigger.current = button; }}>
       {screen === 'rates' && <>
-        <div className="page-heading"><p className="eyebrow">{t.rates}</p><h1>{t.title}</h1></div>
+        <h1 className="visually-hidden">{t.rates}</h1>
         <section className="rates-content" aria-label={t.banks}>
-          <div className="rates-toolbar"><label>Valyuta<select aria-label="Kurslar valyutasi" value={rateCurrency} onChange={e => setRateCurrency(e.target.value)} disabled={!available.length}>{!available.includes(rateCurrency) && <option>{rateCurrency}</option>}{available.map(c => <option key={c}>{c}</option>)}</select></label><p>1 {rateCurrency} uchun · UZS</p></div>
           {currencyData.error && <p className="input-help error-text">Valyutalar ro‘yxati olinmadi. <button className="text-button" onClick={currencyData.refresh}>{t.retry}</button></p>}
-          {rates.data && <p className="coverage">{rateChecked || 'Tekshirilgan kurs mavjud emas.'}</p>}
+          <div className="coverage rates-meta"><span>1 {rateCurrency} uchun · UZS</span>{rates.data && <span>{rateChecked || 'Tekshirilgan kurs mavjud emas.'}</span>}</div>
           <div className="search-field"><Search size={19}/><input aria-label={t.search} value={query} onChange={e => setQuery(e.target.value)} placeholder={t.search}/>{query && <button className="icon-button" aria-label={t.clearSearch} onClick={() => setQuery('')}><X size={18}/></button>}</div>
           <RatesTable buying={rates.data?.buying} selling={rates.data?.selling} sort={sort} setSort={changeSort} query={query} onSelect={bank => setBankDetail({ id: bank.id, name: bank.name })}/>
           {rates.loading || rates.error ? <State loading={rates.loading} error={rates.error} retry={refresh}/> : rates.data && <>
             {!rates.data.buying.offers.length && !rates.data.selling.offers.length && <State empty retry={refresh}/>}
             {query && !bankRates(rates.data.buying, rates.data.selling, sort).some(b => matches(b.name)) && <div className="empty-state"><Search/><h3>{t.noSearch}</h3><button className="text-button" onClick={() => setQuery('')}>{t.clearSearch}</button></div>}
-            <p className="basis-note">Eng qulay kurslar faqat yangi, taqqoslashga mos bank takliflari orasida belgilanadi.</p>
+            <p className="basis-note">Ajratilgan kurslar faqat yangi, taqqoslashga mos bank takliflari orasidan tanlangan.</p>
           </>}
         </section>
         <section className="reference-section"><div><Landmark size={21}/><h2>{t.cbu}</h2></div><div className="reference-values">{reference.data?.rates.filter(r => ['USD', 'EUR', 'RUB', rateCurrency].includes(r.currency)).map(r => <p key={r.currency}><span>{r.currency}</span><strong>{r.reference ? number(r.reference) : '—'}</strong><small>so‘m</small></p>)}</div><p>{t.reference} {source.apiMode === 'synthetic' ? 'Sintetik rejimda haqiqiy CBU ma’lumoti qo‘shilmaydi.' : reference.error ? 'CBU ma’lumoti olinmadi.' : reference.loading ? t.loading : !reference.data?.rates.length ? 'CBU ma’lumoti mavjud emas.' : `${reference.data.collection_stale ? 'Olingan ma’lumot eskirgan. ' : ''}Amal qilish sanasi: ${reference.data.rates[0].source_time || unknown}. Olingan: ${stamp(reference.data.rates[0].retrieved_at)} (Toshkent).`}</p></section>

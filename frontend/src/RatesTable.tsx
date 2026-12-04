@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUp, Check } from 'lucide-react';
+import { ArrowDown, ArrowUp } from 'lucide-react';
 import { BankLogo } from './BankLogo';
 import { RateChange } from './RateChange';
 import { formatDecimal } from './data/decimal';
@@ -16,7 +16,6 @@ function RateCell({ side }: { side: RateSide }) {
   return <span className={`unit-rate ${side.offer?.is_best ? 'best-rate' : ''} ${side.excluded ? 'excluded-rate' : ''}`}>
     <strong>{side.rate === null ? '—' : formatDecimal(side.rate)}</strong>
     <RateChange change={side.offer?.change ?? side.excluded?.change}/>
-    {side.offer?.is_best && <small><Check size={11}/>Eng qulay</small>}
   </span>;
 }
 export function RatesTable({ buying, selling, sort, setSort, query, onSelect }: {

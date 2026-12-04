@@ -25,7 +25,9 @@ test('rates keep source details in the sheet and retain stale labels', async ({ 
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });
 
-test('healthy settings are quiet, keep saved time, and confirm a save briefly', async ({ page }) => {
+for (const width of [320, 390, 1280]) test(`compact signed-in settings preserve preferences at ${width}px`, async ({ page }, info) => {
+  await page.setViewportSize({ width, height: 900 });
+  await page.route('https://telegram.org/**', route => route.abort());
   const preferences = { daily_enabled: true, conditional_enabled: false, digest_currencies: ['USD'], delivery_time: '18:37', timezone: 'Asia/Tashkent' };
   const writes: unknown[] = [];
   await page.route('**/api/**', async route => {
@@ -42,17 +44,47 @@ test('healthy settings are quiet, keep saved time, and confirm a save briefly', 
   await page.goto('/');
   await page.getByRole('button', { name: 'Bildirishnomalar', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Kunlik xulosa' })).toBeVisible();
+  await expect(page.getByText('Sizga kerakli paytda', { exact: true })).toHaveCount(0);
+  await expect(page.locator('.daily-preview, .feature-icon, .empty-bell')).toHaveCount(0);
+  await expect(page.getByText('Hozircha shartlar yo‘q.', { exact: true })).toBeVisible();
+  await expect(page.locator('.notification-panel').first()).toHaveCSS('padding', '16px');
   await expect(page.getByLabel('Xabar vaqti', { exact: true })).toHaveValue('18:37');
   await expect(page.getByText('Xabar yetkazish mavjud', { exact: false })).toHaveCount(0);
   await expect(page.getByRole('button', { name: 'Ulanishni tekshirish' })).toHaveCount(0);
   await expect(page.getByText('Kurslar har kuni 09:00', { exact: false })).toHaveCount(1);
+  await page.getByLabel('USD', { exact: true }).uncheck();
+  await expect(page.getByText('Kamida bitta valyuta tanlang.', { exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Saqlash', exact: true })).toBeDisabled();
+  await page.getByLabel('USD', { exact: true }).check();
   await page.getByLabel('EUR', { exact: true }).check();
   await page.getByRole('button', { name: 'Saqlash', exact: true }).click();
   await expect(page.getByText('Saqlandi', { exact: true })).toBeVisible();
   await expect(page.getByText('Saqlandi', { exact: true })).toHaveCount(0, { timeout: 5000 });
   expect(writes).toEqual([{ ...preferences, digest_currencies: ['USD', 'EUR'] }]);
+  await page.screenshot({ path: info.outputPath(`compact-settings-${width}.png`) });
   await page.getByRole('button', { name: 'Shart qo‘shish' }).click();
   await expect(page.getByRole('dialog').getByLabel('Shart', { exact: true })).toContainText('Kamida');
   await expect(page.getByRole('dialog').getByLabel('Shart', { exact: true })).toContainText('Ko‘pi bilan');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+});
+
+for (const width of [320, 390, 1280]) test(`compact signed-out settings retain login guidance at ${width}px`, async ({ page }, info) => {
+  await page.setViewportSize({ width, height: 900 });
+  await page.route('https://telegram.org/**', route => route.abort());
+  await page.route('**/api/**', route => {
+    const path = new URL(route.request().url()).pathname;
+    const body = path === '/api/currencies' ? { currencies: [] } : path === '/api/reference-rates' ? { rates: [] } : null;
+    return route.fulfill({ status: body ? 200 : 401, json: body || {} });
+  });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Bildirishnomalar', exact: true }).click();
+  await expect(page.getByText('Sozlamalarni saqlash uchun Telegram orqali kiring.')).toBeVisible();
+  await expect(page.getByRole('switch', { name: 'Kunlik xulosa', exact: true })).toBeDisabled();
+  await expect(page.getByRole('switch', { name: 'Kurs bo‘yicha bildirishnomalar', exact: true })).toBeDisabled();
+  await expect(page.getByRole('button', { name: 'Shart qo‘shish', exact: true })).toBeDisabled();
+  await expect(page.getByText('Hozircha shartlar yo‘q.', { exact: true })).toBeVisible();
+  await expect(page.locator('.daily-preview, .feature-icon, .empty-bell')).toHaveCount(0);
+  await expect(page.getByText('Kurslar har kuni 09:00', { exact: false })).toHaveCount(1);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await page.screenshot({ path: info.outputPath(`compact-signed-out-${width}.png`) });
 });

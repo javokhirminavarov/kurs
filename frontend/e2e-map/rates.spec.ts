@@ -53,6 +53,39 @@ async function fixtures(page: Page) {
 }
 const rowNames = (page: Page) => page.locator('.unit-bank-row .bank-identity strong').allTextContents();
 
+for (const width of [320, 390, 1280]) test(`compact rates header and rows at ${width}px`, async ({ page }, info) => {
+  await page.setViewportSize({ width, height: 900 });
+  await fixtures(page); await page.goto('/');
+  await expect(page.locator('.unit-bank-row')).toHaveCount(6);
+  const header = page.locator('.connected-header');
+  const currency = header.getByLabel('Kurslar valyutasi');
+  await expect(currency).toBeVisible();
+  await expect(header).not.toContainText('Kunlik bank kurslari');
+  await expect(header.locator('.wordmark')).toHaveText('');
+  await expect(header.locator('.app-logo')).toHaveJSProperty('complete', true);
+  expect(await header.locator('.app-logo').evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
+  expect((await header.boundingBox())?.height).toBe(60);
+  await expect(page.getByText('Har bir so‘m hisobda.', { exact: true })).toHaveCount(0);
+  await expect(page.locator('.rates-content')).not.toContainText('Eng qulay');
+  await expect(page.locator('.rates-toolbar')).toHaveCount(0);
+  const firstRow = page.locator('.unit-bank-row').first();
+  expect((await firstRow.boundingBox())?.height).toBe(64);
+  await expect(firstRow.locator('.movement-up')).toHaveCSS('color', 'rgb(4, 120, 87)');
+  await expect(firstRow.locator('.movement-down')).toHaveCSS('color', 'rgb(180, 35, 24)');
+  await currency.selectOption('EUR');
+  await expect(page.locator('.rates-meta')).toContainText('1 EUR uchun · UZS');
+  await expect(firstRow).toContainText('13 900');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await page.screenshot({ path: info.outputPath(`compact-rates-${width}.png`) });
+  await page.getByRole('button', { name: 'Hisoblash', exact: true }).click();
+  await expect(page.getByRole('dialog', { name: 'Hisoblash' }).getByLabel('Valyuta', { exact: true })).toHaveValue('EUR');
+  await page.getByRole('dialog').getByRole('button', { name: 'Yopish', exact: true }).click();
+  await page.getByRole('button', { name: 'Bildirishnomalar', exact: true }).click();
+  await expect(currency).toHaveCount(0);
+  await header.getByRole('link', { name: 'Kurs — bosh sahifa' }).click();
+  await expect(currency).toHaveValue('EUR');
+});
+
 test('both sorts, ties, missing sides, stale exclusions, search and saved sort', async ({ page }) => {
   await fixtures(page); await page.goto('/');
   await expect(page.locator('.unit-bank-row')).toHaveCount(6);

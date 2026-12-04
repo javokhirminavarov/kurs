@@ -8,6 +8,32 @@ test.beforeEach(async ({ page }) => {
     return route.fulfill({ status: body ? 200 : 401, json: body || { detail: 'Unauthenticated or unavailable' } });
   });
 });
+for (const width of [320, 390, 1280]) test(`compact map filters and branch rows at ${width}px`, async ({ page }, info) => {
+  await page.setViewportSize({ width, height: 900 });
+  await page.route('https://telegram.org/**', route => route.abort());
+  await page.route('https://tiles.openfreemap.org/**', route => route.abort());
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Xarita', exact: true }).click();
+  await expect(page.getByText('Qulay filialni toping', { exact: true })).toHaveCount(0);
+  const city = page.getByLabel('Shahar', { exact: true });
+  const bank = page.getByLabel('Bank', { exact: true });
+  await expect(city).toHaveValue('Toshkent');
+  await expect(city).toHaveCSS('height', '44px');
+  expect((await city.boundingBox())?.y).toBe((await bank.boundingBox())?.y);
+  if (width < 700) await page.getByRole('button', { name: /Ro‘yxat ·/ }).click();
+  const row = page.getByRole('button', { name: /Synthetic bank A Synthetic office/ });
+  await expect(row).toBeVisible();
+  await expect(row).toHaveCSS('padding-top', '12px');
+  await expect(row).toContainText('Synthetic address');
+  await expect(row).toContainText('Ayirboshlash xizmati ko‘rsatilgan');
+  await bank.selectOption('synthetic-b');
+  await expect(page.getByText('Bu filtrda filial topilmadi', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Tozalash', exact: true }).click();
+  await expect(row).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await page.screenshot({ path: info.outputPath(`compact-map-${width}.png`) });
+});
+
 test('tile failure and location denial retain manual filters, details and list access', async ({ page }, info) => {
   await page.route('https://tiles.openfreemap.org/**', route => route.abort());
   await page.addInitScript(() => {
