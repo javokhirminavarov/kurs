@@ -74,22 +74,25 @@ def read_snapshot(mode="public", snapshot_id=None, dsn=None, *, public_only=Fals
 
 
 def compare(currency, direction, amount, *, mode="public", snapshot_id=None, dsn=None, now=None, public_only=False):
+    now = now or utcnow()
     snapshot = read_snapshot(mode, snapshot_id, dsn, public_only=public_only)
     # CBU reference-only currencies are not supported commercial comparison inputs.
     supported = {q["currency"] for q in snapshot["observations"] if q["kind"] == "commercial"}
     if currency not in supported and not (public_only and currency in ('USD', 'EUR', 'RUB', 'GBP', 'CHF', 'JPY', 'KZT', 'CNY')):
         raise ValueError("unsupported comparison currency")
     result = calculate(snapshot["observations"], snapshot["source_policies"], snapshot_id=snapshot["id"],
-                       now=now or utcnow(), currency=currency, direction=direction, amount=amount, mode=mode)
+                       now=now, currency=currency, direction=direction, amount=amount, mode=mode)
     result["policy_version"] = snapshot["policy_version"]
     result["snapshot_created_at"] = snapshot["created_at"]
     from .daily import next_check
     result['daily_schedule'] = {'time': '09:00', 'timezone': 'Asia/Tashkent',
                                'checked_at': snapshot['created_at'],
-                               'next_check': next_check(now or utcnow()).isoformat()}
+                               'next_check': next_check(now).isoformat()}
     # Presentation enrichment only; eligibility and all monetary values remain
     # determined by the frozen snapshot and decimal calculation above.
     with connect(dsn) as conn:
+        from .rate_changes import load_history, enrich_changes
+        history = load_history(conn, snapshot, currency, now)
         names = {r["id"]: r["name"] for r in conn.execute("SELECT id,name FROM banks").fetchall()}
         failed = conn.execute("SELECT id,failure_reason,suspended,last_attempt,last_parse_success FROM sources WHERE synthetic=%s AND (failure_reason IS NOT NULL OR suspended) ORDER BY id", (mode == "synthetic",)).fetchall()
     result["source_health"] = {"failed_sources": [r["id"] for r in failed if not public_only or r['id'] in snapshot['source_policies']]}
@@ -117,6 +120,7 @@ def compare(currency, direction, amount, *, mode="public", snapshot_id=None, dsn
                                   ("source_time", "source_time_precision", "source_timezone", "source_url", "expires_at")}
             excluded["source"]["checked_at"] = quote["retrieved_at"]
             excluded['source']['conditions'] = quote.get('source_metadata', {}).get('conditions')
+    enrich_changes(result, snapshot, history, now)
     return result
 
 

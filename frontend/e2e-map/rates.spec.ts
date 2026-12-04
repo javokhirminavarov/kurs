@@ -32,6 +32,7 @@ async function fixtures(page: Page) {
         return { bank_id: id, bank_name: `Bank ${id.toUpperCase()}`, source_id: id, rate,
           display_total_uzs: total.toFixed(2, Decimal.ROUND_HALF_UP), total_uzs: total.toFixed(),
           display_difference_uzs: total.minus(new Decimal(best).mul(amount)).abs().toFixed(2),
+          change: { status: 'available', reason: null, delta_uzs: i === 1 ? '0' : isBuy ? '-0.125' : '25', baseline_date: '2026-12-03', baseline_rate: new Decimal(rate).minus(i === 1 ? '0' : isBuy ? '-0.125' : '25').toFixed() },
           is_best: new Decimal(rate).eq(best), checked_at: now, expires_at: '2099-12-04T04:00:00Z', source_url: 'https://example.invalid/rates' };
       }).sort((a, b) => new Decimal(a.rate).cmp(b.rate) * (isBuy ? 1 : -1) || a.bank_id.localeCompare(b.bank_id));
       const missing = isBuy ? 'b' : 'd';
@@ -58,7 +59,7 @@ test('both sorts, ties, missing sides, stale exclusions, search and saved sort',
   await expect(page.getByRole('button', { name: 'Bank oladi', exact: true })).toHaveAttribute('aria-pressed', 'true');
   expect(await rowNames(page)).toEqual(['Bank A', 'Bank B', 'Bank C', 'Bank E stale', 'Bank F ineligible', 'Bank D']);
   await expect(page.locator('.best-rate')).toHaveCount(4);
-  await expect(page.locator('.unit-bank-row').filter({ hasText: 'Bank D' }).locator('.unit-rate').first()).toHaveText('—');
+  await expect(page.locator('.unit-bank-row').filter({ hasText: 'Bank D' }).locator('.unit-rate strong').first()).toHaveText('—');
   await expect(page.locator('.unit-bank-row').filter({ hasText: 'Bank E' }).locator('.best-rate')).toHaveCount(0);
   await expect(page.locator('.unit-bank-row').filter({ hasText: 'Bank F' }).locator('.best-rate')).toHaveCount(0);
   await expect(page.locator('.best-summary')).toHaveCount(0);
@@ -176,4 +177,24 @@ test('currency changes and failed second side cannot display a mixed or previous
   await expect(page.getByText('Serverdan ma’lumot olinmadi.', { exact: false })).toBeVisible();
   await page.getByLabel('Kurslar valyutasi').selectOption('USD');
   await expect(page.locator('.unit-bank-row')).toHaveCount(6);
+});
+
+
+test('independent movements, zero, unavailable history and dated bank details', async ({ page }) => {
+  await fixtures(page); await page.goto('/');
+  await expect(page.getByText('O‘zgarishlar kechagi kursga nisbatan', { exact: true })).toHaveCount(1);
+  const a = page.locator('.unit-bank-row').filter({ hasText: 'Bank A' });
+  await expect(a.locator('.movement-up')).toHaveText('+25');
+  await expect(a.locator('.movement-down')).toHaveText('−0,125');
+  await expect(page.locator('.movement-zero').first()).toHaveText('0');
+  await expect(page.locator('.movement-zero svg')).toHaveCount(0);
+  const missing = page.locator('.unit-bank-row').filter({ hasText: 'Bank D' }).locator('.movement-unavailable');
+  await expect(missing).toHaveText('—');
+  await expect(missing.locator('svg')).toHaveCount(0);
+  await a.click();
+  const detail = page.getByRole('dialog', { name: 'Bank haqida' });
+  await expect(detail.locator('.change-details')).toHaveCount(2);
+  await expect(detail.locator('.change-details').first()).toContainText('03.12.2026');
+  await expect(detail.locator('.change-details').first()).toContainText('11 975,125 UZS');
+  await expect(detail.locator('.change-details').last()).toContainText('12 200,375 UZS');
 });

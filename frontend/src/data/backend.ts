@@ -22,7 +22,8 @@ export class BackendSource implements RatesSource<Comparison, CurrencyCoverage, 
     const buying = await this.compare({ currency, direction: 'sell', amount: '1' }, signal);
     if (!buying.snapshot_id) throw new Error('Missing quote snapshot');
     const selling = await this.compare({ currency, direction: 'buy', amount: '1', snapshot_id: buying.snapshot_id }, signal);
-    const expiries = [buying.freshness.next_expiry, selling.freshness.next_expiry].filter((v): v is string => !!v);
+    if (buying.change_dates?.today !== selling.change_dates?.today) throw new Error('Comparison date changed; refresh required');
+    const expiries = [buying.freshness.next_expiry, selling.freshness.next_expiry, buying.change_dates?.valid_until].filter((v): v is string => !!v);
     return { buying, selling, snapshot_id: buying.snapshot_id, calculated_at: buying.calculated_at,
       next_expiry: expiries.sort()[0] ?? null };
   }

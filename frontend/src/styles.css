@@ -67,6 +67,12 @@
 .unit-rate strong{font-size:16px;line-height:1.4;overflow-wrap:anywhere;max-width:100%}
 .unit-rate small{display:flex;gap:2px;align-items:center;font-size:10px;white-space:nowrap}
 .best-rate{color:var(--green)}.excluded-rate{color:var(--muted)}
+.change-explanation{font-size:11px;color:var(--muted);margin:12px 0 2px}
+.rate-change{display:flex;align-items:center;justify-content:flex-end;gap:2px;font-size:11px;line-height:1.3;color:var(--muted);max-width:100%;font-variant-numeric:tabular-nums}
+.rate-change>span{min-width:0;overflow-wrap:anywhere}.rate-change svg{flex-shrink:0}
+.movement-up{color:#476b88}.movement-down{color:#946443}
+.change-details{font-size:11px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere;margin-top:8px}
+.change-details p{margin:4px 0}.change-details b{font-weight:500}
 .calculate-action{position:fixed;bottom:calc(16px + var(--app-safe-bottom) + var(--content-bottom));left:50%;transform:translateX(-50%);z-index:4;padding:6px;border:1px solid var(--border);border-radius:15px;background:#ffffffed;box-shadow:0 3px 16px #14263d15}
 .calculate-action button{min-height:44px;min-width:150px}
 .connected.screen-rates{padding-bottom:calc(100px + var(--app-safe-bottom) + var(--content-bottom))}

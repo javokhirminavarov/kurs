@@ -14,6 +14,19 @@ describe('decimal strings', () => {
   });
 });
 describe('isolated providers', () => {
+  it('expires day comparisons at Tashkent midnight and rejects mixed calendar dates', async () => {
+    let rollover = false;
+    vi.stubGlobal('fetch', vi.fn().mockImplementation(async (url: string) => {
+      const p = new URL(url, 'https://example.invalid').searchParams;
+      return { ok: true, json: async () => ({ snapshot_id: 'one', data_kind: 'public', currency: p.get('currency'),
+        amount: p.get('amount'), direction: p.get('direction'), calculated_at: '2026-12-04T18:59:59Z',
+        change_dates: { today: rollover && p.has('snapshot_id') ? '2026-12-05' : '2026-12-04', valid_until: '2026-12-04T19:00:00Z' },
+        freshness: { next_expiry: '2026-12-05T04:30:00Z' } }) };
+    }));
+    expect((await new BackendSource().rates('USD')).next_expiry).toBe('2026-12-04T19:00:00Z');
+    rollover = true;
+    await expect(new BackendSource().rates('USD')).rejects.toThrow('Comparison date changed');
+  });
   it('pins both sides to the first snapshot and keeps the earliest expiry', async () => {
     const fetch = vi.fn().mockImplementation(async (url: string) => {
       const params = new URL(url, 'https://example.invalid').searchParams;

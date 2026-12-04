@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowUp, Check } from 'lucide-react';
 import { BankLogo } from './BankLogo';
+import { RateChange } from './RateChange';
 import { formatDecimal } from './data/decimal';
 import { bankRates, type BankRate, type RateSide } from './data/rates';
 import type { Comparison, Direction } from './data/types';
@@ -14,6 +15,7 @@ function status(side: RateSide) {
 function RateCell({ side }: { side: RateSide }) {
   return <span className={`unit-rate ${side.offer?.is_best ? 'best-rate' : ''} ${side.excluded ? 'excluded-rate' : ''}`}>
     <strong>{side.rate === null ? '—' : formatDecimal(side.rate)}</strong>
+    <RateChange change={side.offer?.change ?? side.excluded?.change}/>
     {side.offer?.is_best && <small><Check size={11}/>Eng qulay</small>}
   </span>;
 }
@@ -23,6 +25,7 @@ export function RatesTable({ buying, selling, sort, setSort, query, onSelect }: 
 }) {
   const rows = buying && selling ? bankRates(buying, selling, sort).filter(b => b.name.toLocaleLowerCase().includes(query.trim().toLocaleLowerCase())) : [];
   return <div className="unit-rates">
+    <p className="change-explanation">O‘zgarishlar kechagi kursga nisbatan</p>
     <div className="rates-columns rates-headers" role="group" aria-label="Kurs bo‘yicha saralash">
       <span>Bank</span>
       <button aria-pressed={sort === 'sell'} onClick={() => setSort('sell')}><span>Bank oladi</span>{sort === 'sell' && <ArrowDown size={14}/>}</button>
