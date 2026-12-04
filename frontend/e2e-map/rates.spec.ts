@@ -4,13 +4,16 @@ import Decimal from 'decimal.js';
 // Browser-only fixtures served by isolated CI. No production requests or writes.
 async function fixtures(page: Page) {
   await page.route('https://telegram.org/**', route => route.abort());
+  await page.route('https://tiles.openfreemap.org/**', route => route.abort());
   await page.addInitScript(() => {
     const callbacks = new Set<() => void>();
     Object.assign(window, { Telegram: { WebApp: { ready() {}, BackButton: {
       show() {}, hide() {}, onClick(fn: () => void) { callbacks.add(fn); }, offClick(fn: () => void) { callbacks.delete(fn); },
     } } }, testBack: () => callbacks.forEach(fn => fn()) });
-    document.documentElement.style.setProperty('--tg-safe-area-inset-bottom', '24px');
-    document.documentElement.style.setProperty('--tg-content-safe-area-inset-bottom', '8px');
+    document.addEventListener('DOMContentLoaded', () => {
+      document.documentElement.style.setProperty('--tg-safe-area-inset-bottom', '24px');
+      document.documentElement.style.setProperty('--tg-content-safe-area-inset-bottom', '8px');
+    });
   });
   await page.route('**/api/**', async route => {
     const url = new URL(route.request().url());
@@ -42,7 +45,8 @@ async function fixtures(page: Page) {
         ] } } });
     }
     const body = url.pathname === '/api/currencies' ? { currencies: [{ currency: 'USD' }, { currency: 'EUR' }] }
-      : url.pathname === '/api/reference-rates' ? { rates: [{ currency: 'USD', reference: '12300', source_time: '04.12.2026', retrieved_at: new Date().toISOString() }] } : null;
+      : url.pathname === '/api/reference-rates' ? { rates: [{ currency: 'USD', reference: '12300', source_time: '04.12.2026', retrieved_at: new Date().toISOString() }] }
+      : url.pathname === '/api/branches' ? { records: [{ id: 'branch-a', bank_id: 'a', bank_name: 'Bank A', name: 'Test office', address: 'CI only', city_id: 'Toshkent', published_coordinates: { latitude: null, longitude: null }, fx_service_evidence: { published: true }, phone: null, ordinary_weekly_hours: null, provenance: { source_url: 'https://example.invalid/branches', retrieved_at: new Date().toISOString() } }] } : null;
     return route.fulfill({ status: body ? 200 : 401, json: body || {} });
   });
 }
@@ -76,7 +80,7 @@ test('both sorts, ties, missing sides, stale exclusions, search and saved sort',
   await expect(sheet.locator('.best-total')).toHaveText('14 000 000 so‘m');
 });
 
-test('calculator uses the selected snapshot, exact totals, persisted inputs and Telegram sheet stack', async ({ page }) => {
+test('calculator uses the selected snapshot, exact totals, persisted inputs and Telegram sheet stack', async ({ page }, info) => {
   const requests: URL[] = [];
   page.on('request', request => { if (request.url().includes('/api/compare')) requests.push(new URL(request.url())); });
   await fixtures(page); await page.goto('/');
@@ -110,6 +114,17 @@ test('calculator uses the selected snapshot, exact totals, persisted inputs and 
   await expect(sheet.locator('.best-total')).toHaveCount(0);
   await expect(sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true })).toHaveAttribute('aria-invalid', 'true');
   expect(requests.filter(u => u.searchParams.get('amount') !== '1').every(u => u.searchParams.get('snapshot_id') === 'consistent-snapshot')).toBe(true);
+  await sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true }).fill('100.25');
+  await sheet.getByRole('button', { name: /Bank A/ }).click();
+  await page.getByRole('dialog', { name: 'Bank haqida' }).getByRole('button', { name: 'Filiallarni ko‘rish' }).click();
+  if (info.project.name === 'mobile') await page.getByRole('button', { name: /Ro‘yxat ·/ }).click();
+  await page.locator('.branch-row').click();
+  await expect(page.getByRole('dialog')).toContainText('1 EUR = 13 900 so‘m');
+  await page.keyboard.press('Escape');
+  await page.getByRole('button', { name: 'Kurslar', exact: true }).click();
+  await page.getByRole('button', { name: 'Hisoblash', exact: true }).click();
+  await expect(sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true })).toHaveValue('100.25');
+  await expect(sheet.getByLabel('Valyuta', { exact: true })).toHaveValue('EUR');
 });
 
 for (const width of [320, 360, 390]) test(`rates and sheet fit ${width}px with safe areas and reduced keyboard viewport`, async ({ page }, info) => {
@@ -124,6 +139,7 @@ for (const width of [320, 360, 390]) test(`rates and sheet fit ${width}px with s
   await page.locator('.unit-bank-row').last().scrollIntoViewIfNeeded();
   const action = (await page.locator('.calculate-action').boundingBox())!;
   const nav = (await page.locator('.main-nav').boundingBox())!;
+  expect(nav.height).toBeGreaterThanOrEqual(102);
   expect(action.y + action.height).toBeLessThanOrEqual(nav.y);
   await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
   const last = (await page.locator('.unit-bank-row').last().boundingBox())!;

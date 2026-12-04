@@ -52,6 +52,7 @@ export default function ConnectedApp() {
   const [city, setCity] = useState('Toshkent');
   const [bankFilter, setBankFilter] = useState('all');
   const [branchDetail, setBranchDetail] = useState<BranchRecord | null>(null);
+  const [branchContext, setBranchContext] = useState({ currency: 'USD', direction: 'sell' as Direction });
   const normalized = normalizeAmount(amount);
   const currencyData = useRemote('currencies', signal => source.currencies(signal));
   const available = currencyData.data?.currencies.map(c => c.currency) ?? [];
@@ -67,6 +68,9 @@ export default function ConnectedApp() {
   });
   const reference = useRemote('references', signal => source.references(signal));
   const branchCatalog = useRemote('branch-catalog', signal => source.branches(undefined, undefined, signal), { enabled: screen === 'map' });
+  const branchQuote = useRemote(`branch-quote:${snapshot}:${branchContext.currency}:${branchContext.direction}`, signal => source.compare({ ...branchContext, amount: '1', snapshot_id: snapshot }, signal), {
+    enabled: screen === 'map' && !!snapshot, expiry: data => data.freshness.next_expiry, serverTime: data => data.calculated_at,
+  });
   const result = comparison.data;
   const checked = result && checkedLabel(result.offers.map(o => o.checked_at));
   const winners = result?.offers.filter(o => o.is_best) ?? [];
@@ -79,7 +83,10 @@ export default function ConnectedApp() {
   const detailRow = rates.data && bankRates(rates.data.buying, rates.data.selling, sort).find(b => b.id === bankDetail?.id);
   const selectedOffer = activeResult?.offers.find(o => o.bank_id === bankDetail?.id);
   const selectedExcluded = activeResult?.coverage.excluded.find(o => o.bank_id === bankDetail?.id);
-  const navigate = (next: typeof screen) => { setScreen(next); window.scrollTo({ top: 0, behavior: 'instant' }); };
+  const navigate = (next: typeof screen, context = { currency: rateCurrency, direction: sort }) => {
+    if (next === 'map') setBranchContext(context);
+    setScreen(next); window.scrollTo({ top: 0, behavior: 'instant' });
+  };
   const refresh = () => { rates.refresh(); comparison.refresh(); currencyData.refresh(); reference.refresh(); };
   useTelegramLayout(screen !== 'rates', () => navigate('rates'));
   const openCalculator = () => {
@@ -132,7 +139,7 @@ export default function ConnectedApp() {
       {calculatorOpen ? <><div className="detail-total"><span>{direction === 'sell' ? t.receive : t.pay}</span><strong>{selectedOffer ? number(selectedOffer.display_total_uzs) + ' so‘m' : '—'}</strong></div>{selectedOffer && <div className="quote-pair"><div><span>{direction === 'sell' ? 'Bank oladi' : 'Bank sotadi'}</span><strong>{number(selectedOffer.rate)} <small>so‘m</small></strong></div></div>}</> : <div className="quote-pair">{(['sell', 'buy'] as const).map(side => <div key={side}><span>{side === 'sell' ? 'Bank oladi' : 'Bank sotadi'}</span><strong>{detailRow?.[side].rate ? number(detailRow[side].rate!) : '—'} <small>so‘m</small></strong>{detailRow?.[side].excluded && <p className="basis-note">{exclusionText(detailRow[side].excluded!.reasons)}</p>}</div>)}</div>}
       {calculatorOpen ? selectedOffer ? <SourceFacts offer={selectedOffer}/> : <><p className="section-description">{exclusionText(selectedExcluded?.reasons ?? [])}</p>{selectedExcluded?.source && <SourceFacts offer={selectedExcluded.source}/>}</> : <>{[detailRow?.sell.offer || detailRow?.sell.excluded?.source, detailRow?.buy.offer || detailRow?.buy.excluded?.source].filter((fact, i, all) => fact && (i === 0 || fact.source_url !== all[0]?.source_url || fact.checked_at !== all[0]?.checked_at)).map((fact, i) => fact && <SourceFacts key={i} offer={fact}/>)}</>}
       {activeResult?.source_health?.failed_sources.some(id => id === selectedOffer?.source_id || id === selectedExcluded?.source_id) && <p className="delivery-note">Manbadan yangi kurs olinmadi.</p>}
-      <div className="source-info"><p>{activeResult?.coverage.eligible_banks} bank taqqoslandi · {activeResult?.coverage.covered_sources} manba.</p><p>{t.overallBasis}</p></div><button className="primary-button full-width" onClick={() => { setBankFilter(bankDetail.id); setCity('all'); setBankDetail(null); setCalculatorOpen(false); navigate('map'); }}><MapPin size={18}/>{t.branchesAction}</button></Dialog>}
-    {branchDetail && <Dialog returnFocus={lastTrigger} title={t.branchDetail} onClose={() => setBranchDetail(null)}><RealBranchDetails branch={branchDetail} currency={rateCurrency} direction={sort} offer={(sort === 'sell' ? rates.data?.buying : rates.data?.selling)?.offers.find(o => o.bank_id === branchDetail.bank_id)}/></Dialog>}
+      <div className="source-info"><p>{activeResult?.coverage.eligible_banks} bank taqqoslandi · {activeResult?.coverage.covered_sources} manba.</p><p>{t.overallBasis}</p></div><button className="primary-button full-width" onClick={() => { setBankFilter(bankDetail.id); setCity('all'); setBankDetail(null); setCalculatorOpen(false); navigate('map', { currency: detailCurrency, direction: detailDirection }); }}><MapPin size={18}/>{t.branchesAction}</button></Dialog>}
+    {branchDetail && <Dialog returnFocus={lastTrigger} title={t.branchDetail} onClose={() => setBranchDetail(null)}><RealBranchDetails branch={branchDetail} currency={branchContext.currency} direction={branchContext.direction} offer={branchQuote.data?.offers.find(o => o.bank_id === branchDetail.bank_id)}/></Dialog>}
   </>;
 }
