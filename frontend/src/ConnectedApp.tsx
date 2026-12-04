@@ -1,4 +1,9 @@
 import { BankLogo } from './BankLogo';
+import AdminPanel from './AdminPanel';
+import { SupportEntry } from './Support';
+import { track } from './data/analytics';
+import { accountRequest } from './data/account';
+import type { Comparison } from './data/types';
 import { useRef, useState } from 'react';
 import { ArrowDownUp, MapPin, Bell, Search, ChevronRight, X, Check, Landmark, RotateCcw, CircleAlert, Calculator } from 'lucide-react';
 import { t as prototypeCopy } from './copy';
@@ -37,6 +42,9 @@ function SourceFacts({ offer }: { offer: SourceInfo }) {
 }
 export default function ConnectedApp() {
   const account = useAccount();
+  const [adminOpen, setAdminOpen] = useState(false);
+  const calculationIntent = useRef<string | null>(null);
+  const intendCalculation = () => { calculationIntent.current = crypto.randomUUID(); };
   const lastTrigger = useRef<HTMLElement | null>(null);
   const [screen, setScreen] = useState<'rates' | 'map' | 'alerts'>('rates');
   const calculatorTrigger = useRef<HTMLButtonElement | null>(null);
@@ -49,7 +57,8 @@ export default function ConnectedApp() {
   const [currency, setCurrency] = useState('USD');
   const [direction, setDirection] = useState<Direction>('sell');
   const [query, setQuery] = useState('');
-  const [bankDetail, setBankDetail] = useState<BankSelection | null>(null);
+  const [bankDetail, updateBankDetail] = useState<BankSelection | null>(null);
+  const setBankDetail = (bank: BankSelection | null) => { updateBankDetail(bank); if (bank) track(account.session, 'bank_open'); };
   const [city, setCity] = useState('Toshkent');
   const [bankFilter, setBankFilter] = useState('all');
   const [branchDetail, setBranchDetail] = useState<BranchRecord | null>(null);
@@ -64,7 +73,13 @@ export default function ConnectedApp() {
   const rateChecked = rates.data && checkedLabel([rates.data.buying, rates.data.selling].flatMap(side => [
     ...side.offers.map(o => o.checked_at), ...side.coverage.excluded.flatMap(o => o.source ? [o.source.checked_at] : []),
   ]));
-  const comparison = useRemote(`${snapshot}:${currency}:${direction}:${normalized}`, signal => source.compare({ currency, direction, amount: normalized!, snapshot_id: snapshot }, signal), {
+  const comparison = useRemote(`${snapshot}:${currency}:${direction}:${normalized}`, async signal => {
+    const key = calculationIntent.current; calculationIntent.current = null;
+    if (key && account.session && source.apiMode === 'public') {
+      try { return await accountRequest<Comparison>('/analytics/calculation', account.session, 'POST', { currency, direction: direction === 'sell' ? 'Sotaman' : 'Sotib olaman', amount: normalized!, snapshot_id: snapshot }, key); } catch { /* Analytics must not interrupt the calculator. */ }
+    }
+    return source.compare({ currency, direction, amount: normalized!, snapshot_id: snapshot }, signal);
+  }, {
     enabled: calculatorOpen && !!normalized && !!snapshot, expiry: comparisonExpiry, serverTime: data => data.calculated_at,
   });
   const reference = useRemote('references', signal => source.references(signal));
@@ -85,20 +100,23 @@ export default function ConnectedApp() {
   const selectedOffer = activeResult?.offers.find(o => o.bank_id === bankDetail?.id);
   const selectedExcluded = activeResult?.coverage.excluded.find(o => o.bank_id === bankDetail?.id);
   const navigate = (next: typeof screen, context = { currency: rateCurrency, direction: sort }) => {
-    if (next === 'map') setBranchContext(context);
+    if (next === 'map') { setBranchContext(context); if (screen !== 'map') track(account.session, 'map_open'); }
+    else if (screen !== next) track(account.session, 'interaction');
     setScreen(next); window.scrollTo({ top: 0, behavior: 'instant' });
   };
   const refresh = () => { rates.refresh(); comparison.refresh(); currencyData.refresh(); reference.refresh(); };
-  useTelegramLayout(screen !== 'rates', () => navigate('rates'));
+  useTelegramLayout(adminOpen || screen !== 'rates', () => { setAdminOpen(false); navigate('rates'); });
   const openCalculator = () => {
+    intendCalculation();
     if (!calculatorInitialized.current) { setCurrency(rateCurrency); setDirection(sort); calculatorInitialized.current = true; }
     setCalculatorOpen(true);
   };
   const navItems = [{ id: 'rates', title: t.rates, icon: ArrowDownUp }, { id: 'map', title: t.map, icon: MapPin }, { id: 'alerts', title: t.alerts, icon: Bell }] as const;
+  if (adminOpen && account.session?.is_admin) return <AdminPanel key={account.session.user.id} session={account.session} close={() => setAdminOpen(false)}/>;
   return <>
     <header className="app-header connected-header"><div className="header-inner"><a href="#" className="wordmark" aria-label="Kurs — bosh sahifa" onClick={e => { e.preventDefault(); navigate('rates'); }}><img className="app-logo" src="/logo.png" width={44} height={44} alt=""/></a>
-      {screen === 'rates' && <label className="header-currency">Valyuta<select aria-label="Kurslar valyutasi" value={rateCurrency} onChange={e => setRateCurrency(e.target.value)} disabled={!available.length}>{!available.includes(rateCurrency) && <option>{rateCurrency}</option>}{available.map(c => <option key={c}>{c}</option>)}</select></label>}
-      {source.apiMode !== 'public' && <span className="demo-label">{label}</span>}<span className="header-meta">{source.apiMode === 'synthetic' ? 'Sinov ma’lumotlari' : 'Toshkent vaqti'}</span></div></header>
+      {screen === 'rates' && <label className="header-currency">Valyuta<select aria-label="Kurslar valyutasi" value={rateCurrency} onChange={e => { setRateCurrency(e.target.value); track(account.session, 'interaction'); }} disabled={!available.length}>{!available.includes(rateCurrency) && <option>{rateCurrency}</option>}{available.map(c => <option key={c}>{c}</option>)}</select></label>}
+      {source.apiMode !== 'public' && <span className="demo-label">{label}</span>}<SupportEntry key={account.session?.user.id || "guest"} session={account.session}/>{account.session?.is_admin && <button className="text-button admin-entry" onClick={() => setAdminOpen(true)}>Admin</button>}<span className="header-meta">{source.apiMode === 'synthetic' ? 'Sinov ma’lumotlari' : 'Toshkent vaqti'}</span></div></header>
     <nav className="main-nav" aria-label="Asosiy navigatsiya"><div>{navItems.map(item => <button key={item.id} aria-current={screen === item.id ? 'page' : undefined} className={screen === item.id ? 'active' : ''} onClick={() => navigate(item.id)}><item.icon size={20}/><span>{item.title}</span></button>)}</div></nav>
     <main className={`app-main connected screen-${screen}`} onClickCapture={e => { const button = (e.target as HTMLElement).closest('button'); if (button) lastTrigger.current = button; }}>
       {screen === 'rates' && <>
@@ -123,7 +141,7 @@ export default function ConnectedApp() {
     {screen === 'rates' && <div className="calculate-action"><button ref={calculatorTrigger} className="primary-button" onClick={openCalculator}><Calculator size={18}/>Hisoblash</button></div>}
     {calculatorOpen && <Dialog sheet returnFocus={calculatorTrigger} title="Hisoblash" onClose={() => setCalculatorOpen(false)}><div onClickCapture={e => { const button = (e.target as HTMLElement).closest('button'); if (button) lastTrigger.current = button; }}>
         <div className="rates-layout"><section className="calculator-column" aria-label={t.amount}>
-          <div className="panel calculator"><DirectionControl value={direction} onChange={setDirection}/><label htmlFor="amount" className="field-label amount-label">{t.amount}</label><div className={`amount-field ${amount && !normalized ? 'invalid' : ''}`}><input id="amount" aria-describedby="amount-help" aria-invalid={!!amount && !normalized} inputMode="decimal" autoComplete="off" value={amount} onChange={e => setAmount(e.target.value)} placeholder="0"/><select id="currency" aria-label={t.currency} value={currency} onChange={e => setCurrency(e.target.value)} disabled={!available.length}>{!available.includes(currency) && <option value={currency}>{currency}</option>}{available.map(c => <option key={c}>{c}</option>)}</select></div><div className="presets">{['100', '1000', '10000'].map(v => <button key={v} className={amount === v ? 'selected' : ''} onClick={() => setAmount(v)}>{number(v)}</button>)}</div><p className={`input-help ${amount && !normalized ? 'error-text' : ''}`} id="amount-help">{amount && !normalized ? t.invalidAmount : t.decimalHelp}</p>
+          <div className="panel calculator"><DirectionControl value={direction} onChange={value => { intendCalculation(); setDirection(value); }}/><label htmlFor="amount" className="field-label amount-label">{t.amount}</label><div className={`amount-field ${amount && !normalized ? 'invalid' : ''}`}><input id="amount" aria-describedby="amount-help" aria-invalid={!!amount && !normalized} inputMode="decimal" autoComplete="off" value={amount} onChange={e => { intendCalculation(); setAmount(e.target.value); }} placeholder="0"/><select id="currency" aria-label={t.currency} value={currency} onChange={e => { intendCalculation(); setCurrency(e.target.value); }} disabled={!available.length}>{!available.includes(currency) && <option value={currency}>{currency}</option>}{available.map(c => <option key={c}>{c}</option>)}</select></div><div className="presets">{['100', '1000', '10000'].map(v => <button key={v} className={amount === v ? 'selected' : ''} onClick={() => { intendCalculation(); setAmount(v); }}>{number(v)}</button>)}</div><p className={`input-help ${amount && !normalized ? 'error-text' : ''}`} id="amount-help">{amount && !normalized ? t.invalidAmount : t.decimalHelp}</p>
           {currencyData.error && <p className="input-help error-text">Valyutalar ro‘yxati olinmadi. <button className="text-button" onClick={currencyData.refresh}>{t.retry}</button></p>}
           {normalized && winners.length > 0 ? <div className="best-summary" aria-live="polite"><div className="summary-label"><span className="check-circle"><Check size={15}/></span>{winners.length > 1 ? t.equal : t.best}</div><p className="supporting-label">{direction === 'sell' ? t.receive : t.pay}</p><div className="best-total">{number(winners[0].display_total_uzs)} <span>so‘m</span></div><div className="winner-names winner-banks">{winners.map(w => <span className="bank-identity" key={w.bank_id}><BankLogo bankId={w.bank_id} name={w.bank_name}/><span>{w.bank_name}</span></span>)}</div><div className="summary-bottom"><span>1 {currency} = {number(winners[0].rate)} so‘m</span><span>{source.apiMode === 'synthetic' ? 'Sinov' : 'Qamrov doirasida'}</span></div></div> : !normalized ? <div className="amount-empty"><ArrowDownUp size={22}/><p>{amount ? t.invalidAmount : t.emptyAmount}</p></div> : null}
           </div>
@@ -143,6 +161,6 @@ export default function ConnectedApp() {
       {calculatorOpen ? selectedOffer ? <SourceFacts offer={selectedOffer}/> : <><p className="section-description">{exclusionText(selectedExcluded?.reasons ?? [])}</p>{selectedExcluded?.source && <SourceFacts offer={selectedExcluded.source}/>}</> : <>{[detailRow?.sell.offer || detailRow?.sell.excluded?.source, detailRow?.buy.offer || detailRow?.buy.excluded?.source].filter((fact, i, all) => fact && (i === 0 || fact.source_url !== all[0]?.source_url || fact.checked_at !== all[0]?.checked_at)).map((fact, i) => fact && <SourceFacts key={i} offer={fact}/>)}</>}
       {activeResult?.source_health?.failed_sources.some(id => id === selectedOffer?.source_id || id === selectedExcluded?.source_id) && <p className="delivery-note">Manbadan yangi kurs olinmadi.</p>}
       <div className="source-info"><p>{activeResult?.coverage.eligible_banks} bank taqqoslandi · {activeResult?.coverage.covered_sources} manba.</p><p>{t.overallBasis}</p></div><button className="primary-button full-width" onClick={() => { setBankFilter(bankDetail.id); setCity('all'); setBankDetail(null); setCalculatorOpen(false); navigate('map', { currency: detailCurrency, direction: detailDirection }); }}><MapPin size={18}/>{t.branchesAction}</button></Dialog>}
-    {branchDetail && <Dialog returnFocus={lastTrigger} title={t.branchDetail} onClose={() => setBranchDetail(null)}><RealBranchDetails branch={branchDetail} currency={branchContext.currency} direction={branchContext.direction} offer={branchQuote.data?.offers.find(o => o.bank_id === branchDetail.bank_id)}/></Dialog>}
+    {branchDetail && <Dialog returnFocus={lastTrigger} title={t.branchDetail} onClose={() => setBranchDetail(null)}><RealBranchDetails onDirections={() => track(account.session, 'directions')} branch={branchDetail} currency={branchContext.currency} direction={branchContext.direction} offer={branchQuote.data?.offers.find(o => o.bank_id === branchDetail.bank_id)}/></Dialog>}
   </>;
 }

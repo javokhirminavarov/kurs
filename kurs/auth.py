@@ -76,7 +76,7 @@ def verify_init_data(raw: str, token: str, now=None):
         name = user.get("first_name")
         if not isinstance(name, str) or not name.strip() or len(name) > 256:
             raise ValueError()
-        return {"telegram_id": user["id"], "first_name": name}
+        return {"telegram_id": user["id"], "first_name": name, "start_param": fields.get("start_param")}
     except (ValueError, KeyError, TypeError, UnicodeError, RecursionError):
         raise HTTPException(401, "Invalid or expired Telegram authentication") from None
 
@@ -99,7 +99,7 @@ def current_session(request: Request, dsn, config, *, write=False):
     if not re.fullmatch(r"[A-Za-z0-9_-]{43}", token):
         raise HTTPException(401, "Session required")
     with connect(dsn) as conn:
-        row = conn.execute("""SELECT s.*, u.first_name FROM sessions s JOIN users u ON u.id=s.user_id
+        row = conn.execute("""SELECT s.*, u.first_name, u.telegram_id FROM sessions s JOIN users u ON u.id=s.user_id
             WHERE token_hash=%s AND revoked_at IS NULL AND expires_at > %s""", (token_hash(token), utcnow())).fetchone()
     if not row:
         raise HTTPException(401, "Session expired")
@@ -119,15 +119,20 @@ def issue_session(identity, raw, request, response, dsn, config):
     token = secrets.token_urlsafe(32)
     expiry = utcnow() + timedelta(seconds=SESSION_SECONDS)
     with connect(dsn) as conn, conn.transaction():
+        conn.execute("SELECT pg_advisory_xact_lock(%s)", (identity["telegram_id"],))
         user = conn.execute("""INSERT INTO users(id,telegram_id,first_name) VALUES (%s,%s,%s)
             ON CONFLICT(telegram_id) DO UPDATE SET first_name=excluded.first_name, updated_at=now()
-            RETURNING id,first_name""", (uuid4(), identity["telegram_id"], identity["first_name"])).fetchone()
+            RETURNING id,first_name,(xmax=0) AS new_user""", (uuid4(), identity["telegram_id"], identity["first_name"])).fetchone()
         conn.execute("INSERT INTO notification_preferences(user_id) VALUES (%s) ON CONFLICT DO NOTHING", (user["id"],))
         # Rotation invalidates the presented session, including on account changes.
         conn.execute("UPDATE sessions SET revoked_at=now() WHERE token_hash=%s", (token_hash(request.cookies.get(COOKIE, "")),))
         conn.execute("INSERT INTO sessions(token_hash,user_id,expires_at,launch_digest) VALUES (%s,%s,%s,%s)", (token_hash(token), user["id"], expiry, token_hash(raw)))
+        from .analytics import app_launch, optional_tracking
+        with optional_tracking(conn):
+            app_launch(conn, identity, user, token_hash(raw))
     response.set_cookie(COOKIE, token, max_age=SESSION_SECONDS, httponly=True,
                         secure=config.secure_cookie, samesite="strict", path="/")
-    return {"user": {"id": str(user["id"]), "first_name": user["first_name"]},
+    from .analytics import is_admin
+    return {"is_admin": is_admin(identity["telegram_id"]), "user": {"id": str(user["id"]), "first_name": user["first_name"]},
             "expires_at": expiry, "csrf_token": csrf_token(token), "launch_digest": token_hash(raw),
             "delivery": {"status": "not_activated", "messaging_permission": "unverified"}}

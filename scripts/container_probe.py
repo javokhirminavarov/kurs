@@ -70,8 +70,8 @@ assert os.environ.get('KURS_ALLOW_LIVE') == '0'
 assert not os.environ.get('KURS_TELEGRAM_BOT_TOKEN')
 assert not os.environ.get('KURS_TELEGRAM_WEBHOOK_SECRET')
 files = importlib.metadata.files('kurs-core')
-assert any(str(p).endswith('kurs/migrations/008_branch_refresh.sql') for p in files)
-assert len(list(Path('/app/kurs/migrations').glob('*.sql'))) == 8
+assert any(str(p).endswith('kurs/migrations/009_admin_support.sql') for p in files)
+assert len(list(Path('/app/kurs/migrations').glob('*.sql'))) == 9
 assert Path('/app/frontend/dist-connected/index.html').is_file()
 
 if phase == 'before':
