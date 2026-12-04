@@ -1,5 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
-import logos from '../src/data/bankLogos.json';
+import logos from '../src/data/bankLogos.json' with { type: 'json' };
 
 // Isolated browser fixtures only. No production host, credentials or writes.
 const banks = Object.entries(logos).map(([id, logo]) => ({ id, ...logo }));

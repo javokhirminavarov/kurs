@@ -4,6 +4,10 @@ import logos from './data/bankLogos.json';
 type LogoEntry = { name: string; asset: string | null; initials: string };
 const bankLogos: Record<string, LogoEntry> = logos;
 
+export function bankNameForId(bankId: string): string | undefined {
+  return bankLogos[bankId]?.name;
+}
+
 export function bankInitials(name: string): string {
   const words = name.trim().split(/\s+/).filter(Boolean);
   return (words.length > 1 ? words.slice(0, 2).map(word => [...word][0]).join('') : [...(words[0] || '?')].slice(0, 2).join('')).toLocaleUpperCase('uz');

@@ -1,4 +1,4 @@
-import { BankLogo } from './BankLogo';
+import { BankLogo, bankNameForId } from './BankLogo';
 import { useEffect, useRef, useState } from 'react';
 import { Bell, Clock3, Info, Pause, Pencil, Play, Plus, Trash2 } from 'lucide-react';
 import { Dialog, DirectionControl, Toggle } from './ui';
@@ -10,10 +10,11 @@ import { formatDecimal } from './data/decimal';
 type Account = ReturnType<typeof useAccount>;
 const empty: Preferences = { daily_enabled: false, conditional_enabled: false, digest_currencies: ['USD'], delivery_time: '09:00', timezone: 'Asia/Tashkent' };
 const entry = telegramEntry(import.meta.env.VITE_TELEGRAM_ENTRY_URL);
-const ruleText = (r: RuleInput, options: Options) => `${r.bank_id ? options.banks.find(b => b.id === r.bank_id)?.name || 'Tanlangan bank' : 'Istalgan mos bank'} · ${r.currency} · ${r.direction} · ${r.operator === 'gte' ? 'kamida' : 'ko‘pi bilan'} ${validTarget(r.target) ? formatDecimal(r.target) : '…'} so‘m.`;
+const ruleBankName = (id: string, options: Options) => options.banks.find(bank => bank.id === id)?.name || bankNameForId(id) || 'Tanlangan bank';
+const ruleText = (r: RuleInput, options: Options) => `${r.bank_id ? ruleBankName(r.bank_id, options) : 'Istalgan mos bank'} · ${r.currency} · ${r.direction} · ${r.operator === 'gte' ? 'kamida' : 'ko‘pi bilan'} ${validTarget(r.target) ? formatDecimal(r.target) : '…'} so‘m.`;
 
 function RuleDescription({ rule, options }: { rule: RuleInput; options: Options }) {
-  const name = options.banks.find(bank => bank.id === rule.bank_id)?.name || 'Tanlangan bank';
+  const name = rule.bank_id ? ruleBankName(rule.bank_id, options) : '';
   return <span className="rule-description">{rule.bank_id && <BankLogo bankId={rule.bank_id} name={name}/>}<span>{ruleText(rule, options)}</span></span>;
 }
 
