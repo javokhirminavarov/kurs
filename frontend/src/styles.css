@@ -143,7 +143,8 @@ body:has(dialog[open]){overflow:hidden}
   .dialog:not(.calculator-sheet){max-height:calc(min(100dvh,var(--visible-height,100dvh)) - 18px - var(--app-safe-top) - var(--content-top));bottom:var(--keyboard-bottom,0px)}
 }
 /* Admin and in-app support reuse the public panels, controls and dialog. */
-.support-entry { font-size: 12px; white-space: nowrap; margin-left: auto; }
+.support-entry { font-size: 12px; white-space: nowrap; margin-left: auto; position: relative; min-height: 44px; }
+.support-entry svg { display: none; }
 .admin-entry { font-size: 12px; }
 .unread-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #176b51; margin-left: 5px; }
 .admin-panel { max-width: 1120px; margin: 0 auto; padding: 24px 20px 80px; }
@@ -198,6 +199,10 @@ body:has(dialog[open]){overflow:hidden}
   .inbox-layout:not(.has-conversation) .inbox-detail { display: none; }
   .inbox-layout.has-conversation .inbox-list { display: none; }
   .connected-header .header-inner { gap: 10px; }
-  .support-entry { font-size: 11px; }
+  .support-entry { width: 30px; min-width: 30px; padding: 0; }
+  .support-entry svg { display: block; }
+  .support-entry-label { display: none; }
+  .support-entry .unread-dot { position: absolute; top: 7px; right: 1px; }
   .connected-header .header-meta { display: none; }
 }
+@media(max-width: 380px) { .connected-header .header-inner { gap: 6px; padding: 0 12px; } }

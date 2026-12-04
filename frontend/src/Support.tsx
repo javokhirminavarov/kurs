@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { MessageCircle } from 'lucide-react';
 import { accountRequest, AccountError, type Session } from './data/account';
 import { Dialog } from './ui';
 import { useRemote } from './data/useRemote';
@@ -50,7 +51,7 @@ export function Conversation({ session, userId, onRead }: { session: Session; us
     <div className="support-history">
       {before && <button className="text-button" onClick={() => setBefore(null)}>So‘nggi xabarlar</button>}
       {data.data?.next_before && <button className="text-button" onClick={() => setBefore(data.data!.next_before)}>Oldingi xabarlar</button>}
-      {data.data?.messages.map(m => <article key={m.id} className={`support-message ${m.from_admin ? 'admin-reply' : ''}`}><div><strong>{m.from_admin ? 'Admin' : 'Siz'}</strong><time dateTime={m.created_at}>{localTime(m.created_at)}</time></div><p>{m.body}</p></article>)}
+      {data.data?.messages.map(m => <article key={m.id} className={`support-message ${m.from_admin ? 'admin-reply' : ''}`}><div><strong>{m.from_admin ? 'Admin' : userId ? 'Foydalanuvchi' : 'Siz'}</strong><time dateTime={m.created_at}>{localTime(m.created_at)}</time></div><p>{m.body}</p></article>)}
       {data.data && !data.data.messages.length && <p>Hali xabar yo‘q. Savolingizni yozing.</p>}
     </div>
     {data.data?.conversation?.resolved && <p className="basis-note">Hal qilingan. Yangi xabar suhbatni qayta ochadi.</p>}
@@ -68,7 +69,7 @@ export function SupportEntry({ session }: { session: Session | null }) {
   const [open, setOpen] = useState(false);
   const trigger = useRef<HTMLButtonElement>(null);
   const unread = useRemote(`support-badge:${session?.user.id}`, () => accountRequest<{ unread: number }>('/support/unread', session), { enabled: !!session });
-  return <><button ref={trigger} className="text-button support-entry" onClick={() => setOpen(true)}>Adminga yozish{(unread.data?.unread || 0) > 0 && <span className="unread-dot" aria-label="O‘qilmagan javob bor"/>}</button>
+  return <><button ref={trigger} className="text-button support-entry" aria-label={(unread.data?.unread || 0) > 0 ? 'Adminga yozish — o‘qilmagan javob bor' : 'Adminga yozish'} title="Adminga yozish" onClick={() => setOpen(true)}><MessageCircle size={20}/><span className="support-entry-label">Adminga yozish</span>{(unread.data?.unread || 0) > 0 && <span className="unread-dot"/>}</button>
     {open && <Dialog returnFocus={trigger} title="Adminga yozish" onClose={() => setOpen(false)}>{session ? <Conversation key={session.user.id} session={session} onRead={unread.refresh}/> : <p>Xabar yuborish uchun ilovani Telegram orqali oching va hisobingizga kiring.</p>}</Dialog>}
   </>;
 }

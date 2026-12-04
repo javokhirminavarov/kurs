@@ -174,7 +174,10 @@ def router(dsn, config, delivery_config):
         if result['offers']:
             try:
                 with connect(dsn) as conn, optional_tracking(conn):
-                    event(conn, session['user_id'], 'calculation', idempotency_key)
+                    conn.execute('SELECT id FROM users WHERE id=%s FOR UPDATE', (session['user_id'],))
+                    count = conn.execute("SELECT count(*) AS n FROM interaction_events WHERE user_id=%s AND created_at>now()-interval '1 minute'", (session['user_id'],)).fetchone()['n']
+                    if count < 120:
+                        event(conn, session['user_id'], 'calculation', idempotency_key)
             except psycopg.Error:
                 pass
         return result
@@ -186,7 +189,7 @@ def router(dsn, config, delivery_config):
                 WHERE m.user_id=%s AND m.from_admin AND m.id>c.user_read_id''', (session['user_id'],)).fetchone()
 
     @api.get('/support/conversation')
-    def own_thread(before: int | None = Query(None, gt=0), session=Depends(reader)):
+    def own_thread(before: int | None = Query(None, gt=0, le=2**63-1), session=Depends(reader)):
         with connect(dsn) as conn:
             return thread(conn, session['user_id'], before)
 
@@ -211,7 +214,7 @@ def router(dsn, config, delivery_config):
             return dict(items=rows[:30], next_offset=offset+30 if len(rows)>30 else None)
 
     @api.get('/admin/conversations/{user_id}')
-    def admin_thread(user_id: UUID, before: int | None = Query(None, gt=0), session=Depends(admin_read)):
+    def admin_thread(user_id: UUID, before: int | None = Query(None, gt=0, le=2**63-1), session=Depends(admin_read)):
         with connect(dsn) as conn:
             return thread(conn, user_id, before)
 
