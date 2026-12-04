@@ -9,6 +9,7 @@ from test_accounts import CONFIG
 
 
 @pytest.mark.parametrize('value', [None, '', 123, 'notifications', 'Notifications',
+                                  'support', 'SUPPORT', 'support_fake', 'Support_123',
                                   'x' * 65, 'with space', 'a.b', 'a/b', 'x\n',
                                   '<script>', 'тест', 'a%20b', 'a?b', 'a&b'])
 def test_invalid_and_functional_parameters_are_not_campaigns(value):

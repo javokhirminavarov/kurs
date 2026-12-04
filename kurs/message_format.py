@@ -12,6 +12,15 @@ CURRENCY_UNITS = {'USD': 'dollar', 'EUR': 'yevro', 'RUB': 'rubl', 'GBP': 'funt',
                   'CHF': 'frank', 'JPY': 'iyena', 'KZT': 'tenge', 'CNY': 'yuan'}
 
 
+def support_reply_payload():
+    # Navigation only. No user ID, reply content, or access credential in the link.
+    return {'text': 'Xabaringizga admin javob berdi.\n\n'
+                    'Javobni o‘qish uchun quyidagi tugmani bosing.',
+            'reply_markup': {'inline_keyboard': [[{
+                'text': 'Javobni ko‘rish', 'url': MINI_APP_ENTRY + '=support',
+            }]]}}
+
+
 def safe(value):
     return escape(' '.join(str(value).split()), quote=False)
 

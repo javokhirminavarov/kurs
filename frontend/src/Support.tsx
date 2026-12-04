@@ -1,14 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
 import { MessageCircle } from 'lucide-react';
-import { accountRequest, AccountError, type Session } from './data/account';
+import { accountRequest, AccountError, botEntry, deliveryText, telegramEntry, type Session } from './data/account';
+import { replyNotificationText, supportLaunch, type ReplyNotification } from './data/support';
 import { Dialog } from './ui';
 import { useRemote } from './data/useRemote';
 
 export const localTime = (value: string) => new Intl.DateTimeFormat('uz-UZ', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Asia/Tashkent' }).format(new Date(value));
-type Message = { id: number; body: string; from_admin: boolean; created_at: string };
+type Message = { id: number; body: string; from_admin: boolean; created_at: string; unread?: boolean; notification?: ReplyNotification };
 type Thread = { messages: Message[]; next_before: number | null; conversation: { resolved: boolean } | null };
 
-export function Conversation({ session, userId, onRead }: { session: Session; userId?: string; onRead?: () => void }) {
+export function Conversation({ session, userId, onRead, onRefresh }: { session: Session; userId?: string; onRead?: () => void; onRefresh?: () => void }) {
   const path = userId ? `/admin/conversations/${userId}` : '/support';
   const [before, setBefore] = useState<number | null>(null);
   const data = useRemote(`${path}:${before}`, () => accountRequest<Thread>(`${path}${userId ? '' : '/conversation'}${before ? `?before=${before}` : ''}`, session));
@@ -17,16 +18,34 @@ export function Conversation({ session, userId, onRead }: { session: Session; us
   const [status, setStatus] = useState('');
   const receipt = useRef<{ body: string; key: string } | null>(null);
   const busy = useRef(false);
-  const latest = data.data?.messages.at(-1)?.id;
+  const history = useRef<HTMLDivElement>(null);
   const acknowledged = useRef(0);
+  const [readThrough, setReadThrough] = useState(0);
   useEffect(() => {
-    if (!latest || before || document.visibilityState !== 'visible' || latest <= acknowledged.current) return;
+    if (!data.data || !history.current) return;
     let disposed = false;
-    void accountRequest(`${path}/read`, session, 'POST', { through_id: latest }).then(() => {
-      if (!disposed) { acknowledged.current = latest; onRead?.(); }
-    }).catch(() => {});
-    return () => { disposed = true; };
-  }, [latest, before, data.data]);
+    let sending = false;
+    const visible = new Set<number>();
+    const acknowledge = () => {
+      const through = Math.max(0, ...visible);
+      if (disposed || sending || document.visibilityState !== 'visible' || through <= acknowledged.current) return;
+      sending = true;
+      let succeeded = false;
+      void accountRequest(`${path}/read`, session, 'POST', { through_id: through }).then(() => {
+        if (!disposed) { acknowledged.current = through; setReadThrough(through); onRead?.(); succeeded = true; }
+      }).catch(() => {}).finally(() => { sending = false; if (succeeded) acknowledge(); });
+    };
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        const id = Number((entry.target as HTMLElement).dataset.messageId);
+        if (entry.isIntersecting) visible.add(id); else visible.delete(id);
+      }
+      acknowledge();
+    });
+    history.current.querySelectorAll('[data-message-id]').forEach(element => observer.observe(element));
+    document.addEventListener('visibilitychange', acknowledge);
+    return () => { disposed = true; observer.disconnect(); document.removeEventListener('visibilitychange', acknowledge); };
+  }, [data.data, path, session.user.id]);
   async function submit() {
     if (busy.current || !body.trim()) return;
     busy.current = true; setPending(true); setStatus('');
@@ -45,13 +64,14 @@ export function Conversation({ session, userId, onRead }: { session: Session; us
     finally { setPending(false); }
   }
   return <div className="support-thread">
-    <p className="basis-note">Javob shu yerda ko‘rinadi. Telegram orqali yuborilmaydi.</p>
+    <p className="basis-note">{userId ? 'Javob ilovada saqlanadi. Bot orqali faqat javob haqida xabar beriladi.' : 'Admin javob berganda bot orqali xabar beramiz.'}</p>
+    {!userId && session.delivery.status !== 'available' && <div className="basis-note"><p>{deliveryText(session.delivery)}</p>{botEntry(session.delivery.bot_entry_url) && session.delivery.messaging_permission !== 'available' && <a className="text-button" href={botEntry(session.delivery.bot_entry_url)!}>Telegram botni ochish</a>}{onRefresh && <button type="button" className="text-button" onClick={onRefresh}>Ulanishni tekshirish</button>}</div>}
     {data.error && <p role="alert">Xabarlar olinmadi. <button className="text-button" onClick={data.refresh}>Qayta urinish</button></p>}
     {data.loading && <p role="status">Yuklanmoqda…</p>}
-    <div className="support-history">
+    <div className="support-history" ref={history}>
       {before && <button className="text-button" onClick={() => setBefore(null)}>So‘nggi xabarlar</button>}
       {data.data?.next_before && <button className="text-button" onClick={() => setBefore(data.data!.next_before)}>Oldingi xabarlar</button>}
-      {data.data?.messages.map(m => <article key={m.id} className={`support-message ${m.from_admin ? 'admin-reply' : ''}`}><div><strong>{m.from_admin ? 'Admin' : userId ? 'Foydalanuvchi' : 'Siz'}</strong><time dateTime={m.created_at}>{localTime(m.created_at)}</time></div><p>{m.body}</p></article>)}
+      {data.data?.messages.map(m => <article key={m.id} data-message-id={m.id} className={`support-message ${m.from_admin ? 'admin-reply' : ''}`}><div><strong>{m.from_admin ? 'Admin' : userId ? 'Foydalanuvchi' : 'Siz'}</strong><time dateTime={m.created_at}>{localTime(m.created_at)}</time></div>{!userId && m.unread && m.id > readThrough && <small>Yangi javob</small>}<p>{m.body}</p>{userId && m.from_admin && <small className="reply-delivery-status">{replyNotificationText(m.notification)}</small>}</article>)}
       {data.data && !data.data.messages.length && <p>Hali xabar yo‘q. Savolingizni yozing.</p>}
     </div>
     {data.data?.conversation?.resolved && <p className="basis-note">Hal qilingan. Yangi xabar suhbatni qayta ochadi.</p>}
@@ -65,11 +85,16 @@ export function Conversation({ session, userId, onRead }: { session: Session; us
   </div>;
 }
 
-export function SupportEntry({ session }: { session: Session | null }) {
-  const [open, setOpen] = useState(false);
+export function SupportEntry({ session, onRefresh }: { session: Session | null; onRefresh?: () => void }) {
+  const [open, setOpen] = useState(() => supportLaunch(window.Telegram?.WebApp?.initData || '', window.location.search));
+  useEffect(() => {
+    const navigate = () => { if (supportLaunch(window.Telegram?.WebApp?.initData || '', window.location.search)) setOpen(true); };
+    window.addEventListener('kurs:telegram-ready', navigate);
+    return () => window.removeEventListener('kurs:telegram-ready', navigate);
+  }, []);
   const trigger = useRef<HTMLButtonElement>(null);
   const unread = useRemote(`support-badge:${session?.user.id}`, () => accountRequest<{ unread: number }>('/support/unread', session), { enabled: !!session });
   return <><button ref={trigger} className="text-button support-entry" aria-label={(unread.data?.unread || 0) > 0 ? 'Adminga yozish — o‘qilmagan javob bor' : 'Adminga yozish'} title="Adminga yozish" onClick={() => setOpen(true)}><MessageCircle size={20}/><span className="support-entry-label">Adminga yozish</span>{(unread.data?.unread || 0) > 0 && <span className="unread-dot"/>}</button>
-    {open && <Dialog returnFocus={trigger} title="Adminga yozish" onClose={() => setOpen(false)}>{session ? <Conversation key={session.user.id} session={session} onRead={unread.refresh}/> : <p>Xabar yuborish uchun ilovani Telegram orqali oching va hisobingizga kiring.</p>}</Dialog>}
+    {open && <Dialog returnFocus={trigger} title="Adminga yozish" onClose={() => setOpen(false)}>{session ? <Conversation key={session.user.id} session={session} onRead={unread.refresh} onRefresh={onRefresh}/> : <><p>Xabar yuborish uchun ilovani Telegram orqali oching va hisobingizga kiring.</p>{telegramEntry(import.meta.env.VITE_TELEGRAM_ENTRY_URL) && <a className="text-button" href={`${telegramEntry(import.meta.env.VITE_TELEGRAM_ENTRY_URL)!.split('?')[0]}?startapp=support`}>Telegram orqali ochish</a>}</>}</Dialog>}
   </>;
 }

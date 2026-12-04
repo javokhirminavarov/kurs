@@ -1,7 +1,7 @@
 name: Verify deployment image
 on:
   push:
-    branches: [main, verify/railway-readiness, verify/fresh-pilot, verify/admin-support]
+    branches: [main, verify/railway-readiness, verify/fresh-pilot, verify/admin-support, verify/support-reply-notifications]
   workflow_dispatch:
 permissions:
   contents: read

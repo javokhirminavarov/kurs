@@ -59,7 +59,8 @@ def event(conn, user_id, kind, key):
 def campaign_code(value):
     # Functional entry points are not advertising codes. Preserve case otherwise.
     if (not isinstance(value, str) or not re.fullmatch(r'[A-Za-z0-9_-]{1,64}', value)
-            or value.casefold() in {'notifications'}):
+            or value.casefold() in {'notifications', 'support'}
+            or value.casefold().startswith('support_')):
         return None
     return value
 

@@ -104,7 +104,7 @@ def test_support_ownership_retries_read_races_resolve_rate_limits(dsn, monkeypat
     assert post(a, '/support/messages', {'body': 'Over limit'}).status_code == 429
     with connect(dsn) as conn:
         assert conn.execute("SELECT count(*) AS n FROM interaction_events WHERE kind='support_sent'").fetchone()['n'] == 5
-        assert conn.execute('SELECT count(*) AS n FROM notification_events').fetchone()['n'] == 0
+        assert conn.execute("SELECT count(*) AS n FROM notification_events WHERE kind='support_reply'").fetchone()['n'] == 2
 
 
 def test_support_concurrent_retry_and_pagination(dsn):

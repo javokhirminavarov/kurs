@@ -48,14 +48,14 @@ def cancel(conn, event_id, reason):
 
 
 def enqueue(conn, *, user_id, kind, key, payload, now, expiry, mode, available=None,
-            rule=None, local_date=None, fingerprint=None, skip=None):
+            rule=None, local_date=None, fingerprint=None, skip=None, support_reply_id=None):
     eid = uuid4()
     row = conn.execute('''INSERT INTO notification_events
         (id,user_id,kind,logical_key,rule_id,rule_version,local_date,preference_fingerprint,
-         data_mode,payload,created_at,expires_at,status,reason)
-        VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING RETURNING id''',
+         data_mode,payload,created_at,expires_at,status,reason,support_reply_id)
+        VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING RETURNING id''',
         (eid,user_id,kind,key,rule['id'] if rule else None,rule['evaluation_version'] if rule else None,
-         local_date,fingerprint,mode,jb(payload),now,expiry,'skipped' if skip else 'pending',skip)).fetchone()
+         local_date,fingerprint,mode,jb(payload),now,expiry,'skipped' if skip else 'pending',skip,support_reply_id)).fetchone()
     if not row and kind == 'digest' and not skip:
         # An explicit preference edit may schedule a never-attempted skipped
         # digest today. Reuse its unique row and retain the skip evidence.
@@ -183,6 +183,18 @@ class Worker:
             return row['id'],token
 
     def relevant(self, conn, e, now):
+        if e['kind'] == 'support_reply':
+            if e['expires_at'] <= now:
+                return 'event_expired', None
+            if e['data_mode'] != 'public' or self.data_mode != 'public':
+                return 'data_mode_forbidden', None
+            reply = conn.execute('''SELECT 1 FROM support_messages
+                WHERE id=%s AND user_id=%s AND from_admin''',
+                (e['support_reply_id'], e['user_id'])).fetchone()
+            if not reply:
+                return 'support_reply_unavailable', None
+            # Support is transactional: never consult rate preferences or quotes.
+            return self.destination(conn, e['user_id'])
         # Preference/rule/destination locks serialize the final decision against committed edits.
         p = conn.execute('SELECT * FROM notification_preferences WHERE user_id=%s FOR UPDATE', (e['user_id'],)).fetchone()
         if not p or e['expires_at'] <= now:
@@ -205,8 +217,11 @@ class Worker:
             # Do not deliver an obsolete opportunity after a newer quote replaced it.
             if not any(o['observation_id']==old['observation_id'] and o['rate']==old['rate'] for o in offers):
                 return 'quote_no_longer_eligible', None
+        return self.destination(conn, e['user_id'])
+
+    def destination(self, conn, user_id):
         dest = conn.execute('''SELECT d.* FROM users u JOIN bot_destinations d ON d.telegram_id=u.telegram_id
-            WHERE u.id=%s FOR UPDATE OF d''', (e['user_id'],)).fetchone()
+            WHERE u.id=%s FOR UPDATE OF d''', (user_id,)).fetchone()
         if dest and dest['status'] in ('blocked','unreachable'):
             return 'bot_blocked_or_unreachable', None
         if not dest or dest['status'] != 'available':
@@ -234,6 +249,12 @@ class Worker:
             reason, chat = self.relevant(conn,e,now)
             job = conn.execute('SELECT * FROM notification_outbox WHERE id=%s FOR UPDATE', (eid,)).fetchone()
             if job['status'] != 'claimed' or job['claim_token'] != token or job['lease_until'] <= now:
+                return None
+            if e['kind'] == 'support_reply' and reason == 'bot_messaging_unavailable' and e['status'] == 'pending':
+                # Allow Start/permission to arrive without spending a send attempt.
+                conn.execute("""UPDATE notification_outbox SET status='retry',last_reason=%s,
+                    available_at=%s,claim_token=NULL,lease_until=NULL WHERE id=%s""",
+                    (reason, now+timedelta(seconds=60), eid))
                 return None
             if e['status'] != 'pending' or reason:
                 cancel(conn,eid,reason or 'event_not_pending')

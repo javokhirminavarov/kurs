@@ -1,4 +1,5 @@
-"""Authenticated admin metrics and the small, in-app-only support inbox."""
+"""Authenticated admin metrics and support inbox with durable reply notices."""
+from datetime import timedelta
 from typing import Literal
 from uuid import UUID
 
@@ -9,6 +10,9 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 from .analytics import campaign_statistics, event, is_admin, optional_tracking, statistics
 from .auth import current_session
 from .db import connect
+from .domain import utcnow
+from .message_format import support_reply_payload
+from .worker import enqueue
 from .snapshots import compare
 
 
@@ -43,10 +47,28 @@ class Read(Input):
     through_id: int = Field(ge=0, le=2**63-1)
 
 
-def thread(conn, user_id, before=None):
+def thread(conn, user_id, before=None, *, admin=False, delivery_config=None):
     conversation = conn.execute('SELECT * FROM support_conversations WHERE user_id=%s', (user_id,)).fetchone()
-    messages = conn.execute('''SELECT id,body,from_admin,created_at FROM support_messages
-        WHERE user_id=%s AND id < %s ORDER BY id DESC LIMIT 51''', (user_id, before or 2**63-1)).fetchall()
+    messages = conn.execute('''SELECT m.id,m.body,m.from_admin,m.created_at,
+        (m.from_admin AND m.id>c.user_read_id) AS unread
+        FROM support_messages m JOIN support_conversations c USING(user_id)
+        WHERE m.user_id=%s AND m.id < %s ORDER BY m.id DESC LIMIT 51''', (user_id, before or 2**63-1)).fetchall()
+    if admin:
+        notices = {r['support_reply_id']: r for r in conn.execute('''SELECT e.support_reply_id,
+            e.status,e.reason,o.status AS delivery_status,o.last_reason,o.attempts
+            FROM notification_events e LEFT JOIN notification_outbox o ON o.id=e.id
+            WHERE e.support_reply_id=ANY(%s::bigint[])''',
+            ([m['id'] for m in messages[:50] if m['from_admin']],)).fetchall()}
+        for message in messages[:50]:
+            if not message['from_admin']:
+                continue
+            notice = notices.get(message['id'])
+            if notice:
+                message['notification'] = dict(status=notice['delivery_status'] or notice['status'],
+                    reason=notice['last_reason'] or notice['reason'], attempts=notice['attempts'] or 0,
+                    mode=delivery_config.mode if delivery_config else 'disabled')
+            else:
+                message['notification'] = dict(status='not_queued')
     return dict(conversation=conversation, messages=list(reversed(messages[:50])),
                 next_before=messages[49]['id'] if len(messages)>50 else None)
 
@@ -75,7 +97,12 @@ def send_message(conn, user_id, sender_id, body, key, from_admin):
         VALUES (%s,%s,%s,%s,%s) RETURNING id''', (user_id, sender_id, from_admin, body, key)).fetchone()
     conn.execute('''UPDATE support_conversations SET updated_at=now(),resolved=CASE WHEN %s THEN resolved ELSE false END
         WHERE user_id=%s''', (from_admin, user_id))
-    if not from_admin:
+    if from_admin:
+        now = utcnow()
+        enqueue(conn, user_id=user_id, kind='support_reply', key=f"support_reply:{row['id']}",
+                support_reply_id=row['id'], payload=support_reply_payload(), now=now,
+                expiry=now+timedelta(days=7), mode='public')
+    else:
         with optional_tracking(conn):
             event(conn, user_id, 'support_sent', key)
     return row
@@ -182,7 +209,7 @@ def router(dsn, config, delivery_config):
     @api.get('/admin/conversations/{user_id}')
     def admin_thread(user_id: UUID, before: int | None = Query(None, gt=0, le=2**63-1), session=Depends(admin_read)):
         with connect(dsn) as conn:
-            return thread(conn, user_id, before)
+            return thread(conn, user_id, before, admin=True, delivery_config=delivery_config)
 
     @api.post('/admin/conversations/{user_id}/messages', status_code=201)
     def reply(user_id: UUID, body: Message, idempotency_key: UUID = Header(), session=Depends(admin_write)):
