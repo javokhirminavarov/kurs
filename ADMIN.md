@@ -51,8 +51,10 @@ First source is immutable, including unknown/unattributed sources. A recognized
 bot start before registration preserves acquisition into the app; an existing
 registered user is never relabeled as acquired by a later campaign. A subsequent
 app launch without a start parameter inherits the latest observed bot campaign
-arrival within 30 days, only as a visit. An explicit unknown start parameter never
-inherits a campaign. All arrival times are server receipt times.
+start within 30 days, only as a visit. A later unknown bot start clears the carried
+visit context. An explicit unknown start parameter never inherits a campaign.
+Previously known bot identities without attribution remain unknown rather than
+being relabeled by a new campaign. All arrival times are server receipt times.
 
 Campaign arrivals count distinct Telegram identities separately per bot and app;
 they are not additive across channels or campaigns. Links can be shared, so these

@@ -37,7 +37,9 @@ CREATE INDEX users_registered ON users(created_at);
 CREATE INDEX acquisitions_campaign ON acquisition_sources(campaign_code,telegram_id);
 ALTER TABLE telegram_updates ADD COLUMN telegram_id bigint;
 ALTER TABLE telegram_updates ADD COLUMN interaction text CHECK(interaction IN ('start','block','unblock'));
+ALTER TABLE telegram_updates ADD COLUMN campaign_code text REFERENCES campaigns;
 CREATE INDEX telegram_updates_period ON telegram_updates(received_at,interaction,telegram_id);
+CREATE INDEX telegram_starts_identity ON telegram_updates(telegram_id,received_at DESC,update_id DESC) WHERE interaction='start';
 CREATE INDEX delivery_attempts_period ON delivery_attempts(started_at,outcome);
 CREATE TABLE support_conversations (
  user_id uuid PRIMARY KEY REFERENCES users ON DELETE CASCADE,

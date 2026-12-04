@@ -77,16 +77,17 @@ def arrival(conn, tid, code, channel, key):
 def app_launch(conn, identity, user, launch_digest):
     tid = identity['telegram_id']
     code = recognized(conn, identity.get('start_param'))
-    if user['new_user']:
+    known_bot = conn.execute('SELECT 1 FROM bot_destinations WHERE telegram_id=%s', (tid,)).fetchone()
+    if user['new_user'] and not known_bot:
         acquisition(conn, tid, code, 'app')
     else:
         acquisition(conn, tid, None, 'existing')
     # A bot campaign carries into a subsequent app launch for up to 30 days.
     # It never overwrites the immutable first acquisition source.
     if not identity.get('start_param'):
-        previous = conn.execute('''SELECT campaign_code FROM campaign_arrivals WHERE telegram_id=%s
-            AND channel='bot' AND created_at >= now()-interval '30 days'
-            ORDER BY created_at DESC,id DESC LIMIT 1''', (tid,)).fetchone()
+        previous = conn.execute('''SELECT campaign_code FROM telegram_updates WHERE telegram_id=%s
+            AND interaction='start' AND received_at >= now()-interval '30 days'
+            ORDER BY received_at DESC,update_id DESC LIMIT 1''', (tid,)).fetchone()
         code = previous['campaign_code'] if previous else None
     arrival(conn, tid, code, 'app', launch_digest)
     event(conn, user['id'], 'app_open', uuid5(NAMESPACE_URL, launch_digest))
@@ -96,8 +97,10 @@ def bot_interaction(conn, tid, update_id, kind, payload=None):
     conn.execute('UPDATE telegram_updates SET telegram_id=%s,interaction=%s WHERE update_id=%s', (tid, kind, update_id))
     if kind == 'start':
         code = recognized(conn, payload)
-        existing = conn.execute('SELECT 1 FROM users WHERE telegram_id=%s', (tid,)).fetchone()
+        existing = conn.execute('''SELECT 1 FROM users WHERE telegram_id=%s
+            UNION ALL SELECT 1 FROM bot_destinations WHERE telegram_id=%s LIMIT 1''', (tid, tid)).fetchone()
         acquisition(conn, tid, None if existing else code, 'existing' if existing else 'bot')
+        conn.execute('UPDATE telegram_updates SET campaign_code=%s WHERE update_id=%s', (code, update_id))
         arrival(conn, tid, code, 'bot', update_id)
 
 

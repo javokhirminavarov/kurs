@@ -194,6 +194,23 @@ def test_metrics_cohorts_exclusions_and_timezone(dsn, monkeypatch):
         assert statistics(conn, 1)['active_users'] == 0
 
 
+def test_unknown_bot_start_clears_visit_and_historical_bot_identity_stays_unknown(dsn):
+    campaign(dsn)
+    bot(dsn, 101, 1)
+    bot(dsn, 101, 2, 'unknown')
+    login(dsn, 101)
+    # Simulate the retained pre-tracking bot destination, without invented history.
+    with connect(dsn) as conn:
+        conn.execute('''INSERT INTO bot_destinations(telegram_id,chat_id,status,evidence,evidence_at,update_id)
+            VALUES (102,102,'available','private_start',now()-interval '60 days',100)''')
+    bot(dsn, 102, 3)
+    login(dsn, 102, signed(102, fields={'start_param': 'c_spring'}))
+    with connect(dsn) as conn:
+        assert conn.execute("SELECT count(*) AS n FROM campaign_arrivals WHERE telegram_id=101 AND channel='app'").fetchone()['n'] == 0
+        assert conn.execute('SELECT campaign_code FROM acquisition_sources WHERE telegram_id=101').fetchone()['campaign_code'] == 'spring'
+        assert conn.execute('SELECT campaign_code FROM acquisition_sources WHERE telegram_id=102').fetchone()['campaign_code'] is None
+
+
 def test_explicit_events_and_backend_success_only(dsn, monkeypatch):
     client, me = login(dsn)
     key = uuid4()
