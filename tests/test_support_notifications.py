@@ -27,6 +27,7 @@ def setup(dsn, monkeypatch, *, permission=True, results=None, mode='live'):
     assert user.put('/notifications/preferences', json=PREF).status_code == 200
     post(user, '/support/messages', {'body': 'Private question'})
     clock = Clock(); clock.now = utcnow()
+    monkeypatch.setattr('kurs.admin.utcnow', clock)
     if permission:
         start(dsn, clock)
     fake = FakeTransport(results)
