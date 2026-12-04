@@ -1,6 +1,6 @@
 import { lazy, Suspense, useMemo, useState } from 'react';
 import { MapPin, LocateFixed, RotateCcw, ChevronRight } from 'lucide-react';
-import { Mark } from './ui';
+import { BankLogo } from './BankLogo';
 import { branchPosition, distanceKm, filterBranches, type Position } from './data/branchMap';
 import type { BranchRecord } from './data/types';
 const BranchMap = lazy(() => import('./BranchMap'));
@@ -37,7 +37,7 @@ export default function ConnectedBranches({ records, loading, error, refresh, ci
       <section className="branch-list panel" aria-label="Filiallar"><div className="branch-list-heading"><h2>Filiallar</h2><span className="count">{loading ? '…' : filtered.length}</span></div>
         {loading ? <p className="empty-state" role="status">Filiallar yuklanmoqda…</p> : error ? <div className="empty-state" role="alert"><p>Filiallar olinmadi.</p><button className="text-button" onClick={refresh}>Qayta urinish</button></div> : !filtered.length ? <div className="empty-state"><MapPin/><h3>Bu filtrda filial topilmadi</h3><p>Boshqa shahar yoki bankni tanlang.</p><button className="text-button" onClick={reset}>Filtrlarni tozalash</button></div> : filtered.map(r => {
           const p = branchPosition(r);
-          return <button className={`branch-row ${selectedId === r.id ? 'selected' : ''}`} key={r.id} onClick={() => onSelect(r)}><Mark bank={{ id: r.bank_id, mark: r.bank_name.slice(0, 2).toUpperCase() }}/><span><strong>{r.bank_name}</strong><span>{r.name}</span><small>{r.address}</small><small className="hours-line">{r.fx_service_evidence.published === true ? 'Ayirboshlash xizmati ko‘rsatilgan' : 'Ayirboshlash xizmati tasdiqlanmagan'}</small>{!p && <small>Xaritadagi joylashuv mavjud emas</small>}{p && position && <small>{distanceKm(position, p).toLocaleString('uz-UZ', { maximumFractionDigits: 1 })} km · to‘g‘ri chiziq</small>}</span><ChevronRight size={17}/></button>;
+          return <button className={`branch-row ${selectedId === r.id ? 'selected' : ''}`} key={r.id} onClick={() => onSelect(r)}><BankLogo bankId={r.bank_id} name={r.bank_name}/><span><strong>{r.bank_name}</strong><span>{r.name}</span><small>{r.address}</small><small className="hours-line">{r.fx_service_evidence.published === true ? 'Ayirboshlash xizmati ko‘rsatilgan' : 'Ayirboshlash xizmati tasdiqlanmagan'}</small>{!p && <small>Xaritadagi joylashuv mavjud emas</small>}{p && position && <small>{distanceKm(position, p).toLocaleString('uz-UZ', { maximumFractionDigits: 1 })} km · to‘g‘ri chiziq</small>}</span><ChevronRight size={17}/></button>;
         })}
       </section>
       <div className="real-map-panel"><Suspense fallback={<div className="map-status">Xarita yuklanmoqda…</div>}><BranchMap records={loading || error ? [] : filtered} selectedId={selectedId} onSelect={onSelect}/></Suspense><p className="map-list-hint">{mapped} ta xaritada · {filtered.length - mapped} ta faqat ro‘yxatda.</p></div>

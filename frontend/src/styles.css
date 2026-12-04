@@ -17,7 +17,15 @@
 .connected-branches .branch-list{max-height:none}
 .connected .bank-row .bank-name{min-width:0}
 .connected .bank-result{flex-shrink:0}
-.connected .bank-mark{background:#edf3f1;color:var(--green)}
+.bank-logo{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;flex:0 0 32px;padding:3px;border-radius:7px;background:#fff;overflow:hidden}
+.bank-logo--detail{width:40px;height:40px;flex-basis:40px;padding:4px}
+.bank-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.bank-logo-initials{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:4px;background:#eef2f6;color:var(--navy);font-size:11px;font-weight:700;line-height:1}
+.bank-logo--detail .bank-logo-initials{font-size:13px}
+.winner-banks{display:flex;flex-direction:column;gap:7px}
+.bank-identity,.rule-description{display:flex;align-items:center;gap:8px;min-width:0}
+.bank-identity>span:last-child,.rule-description>span:last-child{min-width:0;overflow-wrap:anywhere}
+.detail-bank>div{min-width:0;overflow-wrap:anywhere}
 .connected .summary-bottom{gap:8px;flex-wrap:wrap}
 .source-info a{display:inline-block;min-height:44px;padding-top:12px;overflow-wrap:anywhere}
 @media(max-width:700px){.connected .bank-result{max-width:48%}.connected .bank-name strong{font-size:13px}.connected .bank-result>strong{overflow-wrap:anywhere}}

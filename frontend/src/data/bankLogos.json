@@ -1,0 +1,262 @@
+{
+  "cbu-87": {
+    "name": "Anorbank",
+    "asset": "/bank-logos/cbu-87.png",
+    "initials": "AN",
+    "officialPage": "https://www.anorbank.uz/about/exchange-rates/",
+    "source": "https://www.anorbank.uz/images/favicon.ico",
+    "sourceSha256": "a0eea5bcef10cbf9855dc8cc834e638e59ad6416c55baa1a9f6e15d3adfad9a4",
+    "sha256": "1d28f5262c4894fa32ed93f3f3a86f728074963a1638950381ce473a5ae12478"
+  },
+  "cbu-22": {
+    "name": "O‘zbekiston Milliy banki",
+    "asset": "/bank-logos/cbu-22.png",
+    "initials": "OM",
+    "officialPage": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
+    "source": "https://nbu.uz/img/containers/assets/theme/nbu-logo_favicon.png/c35f4b851337ec833463ff7942f1eb8a/nbu-logo_favicon.png",
+    "sourceSha256": "715d2bba55043a9b7ed72d033645b0a3c03f11f5a8fb9c6bca44c47edfc03fc6",
+    "sha256": "47eab3fd0f4e37c0043240739fcd22ccb8c5d9a0d77bd1372549518e683b7d94"
+  },
+  "cbu-53": {
+    "name": "Asakabank",
+    "asset": "/bank-logos/cbu-53.png",
+    "initials": "AS",
+    "officialPage": "https://www.asakabank.uz",
+    "source": "https://www.asakabank.uz/favicon.ico",
+    "sourceSha256": "a7959dec19456a297b800c3b7cb606461d0c7da3ac3bafed58d0e506a316bc5e",
+    "sha256": "e6fcfa2677b1a1ace6e618518a5313070725f3f3cae4fcbf790a9de86d1922d0"
+  },
+  "cbu-75": {
+    "name": "Infinbank",
+    "asset": "/bank-logos/cbu-75.png",
+    "initials": "IN",
+    "officialPage": "https://www.infinbank.com/uz/private/exchange-rates/",
+    "source": "https://www.infinbank.com/local/templates/infinbank/favicon/apple-touch-icon.png",
+    "sourceSha256": "cb906e618541654fea431fbf7ecce7d2f972a3728a959915cc365206f1abc174",
+    "sha256": "0ca71b79bcba5fc7a716246c8447e29134ad7bbc9d67e9db7513131cc01bf63e"
+  },
+  "cbu-77": {
+    "name": "BRB",
+    "asset": "/bank-logos/cbu-77.svg",
+    "initials": "BR",
+    "officialPage": "https://brb.uz/valyutalar-kursi",
+    "source": "https://brb.uz/assets/logo/korotkii-logotip-brb.svg",
+    "sourceSha256": "1f6eadb0393a5b4006d317a482c5a608c832c0a164ed76aaae3f101adcca39e1",
+    "sha256": "4ac36da0be774f52e00d0bca20465fa45e89324f080c0be61c3889455bcd89c4"
+  },
+  "cbu-91": {
+    "name": "Hayot Bank",
+    "asset": "/bank-logos/cbu-91.png",
+    "initials": "HB",
+    "officialPage": "https://hayotbank.uz/main/exchange-rate/individual",
+    "source": "https://hayotbank.uz/favicon-192.png",
+    "sourceSha256": "5267334213874b54e2ff7d3f614bbbae62a91710ca5aad3c958634aec2c6d1fe",
+    "sha256": "8967d749e8ecd86d2eccdb4242f369aea1929cd64b71b6514c05e36106d562d0"
+  },
+  "cbu-68": {
+    "name": "Universal bank",
+    "asset": "/bank-logos/cbu-68.png",
+    "initials": "UB",
+    "officialPage": "https://universalbank.uz/currency",
+    "source": "https://universalbank.uz/apple-touch-icon.png",
+    "sourceSha256": "038f3651a2c4fed2ed25ba787948c2429942ad62da784d30465dc2beda0c52e7",
+    "sha256": "608523513159d4db919e67905162cf57ede206daa1c97f34333f3734a4a71ab3"
+  },
+  "cbu-44": {
+    "name": "Trastbank",
+    "asset": "/bank-logos/cbu-44.png",
+    "initials": "TR",
+    "officialPage": "https://trustbank.uz/uz/services/exchange-rates/",
+    "source": "https://trustbank.uz/favicon.ico?v1",
+    "sourceSha256": "54087b7f46f680b74c849b32c0b0e639f3a7e6892eb95dad0abc17fb19772e2d",
+    "sha256": "4bfa2b1ab6bb84d8c48262a2555fe0d9b790116209e48eeee23a19e3905381e0"
+  },
+  "cbu-79": {
+    "name": "Asia Alliance Bank",
+    "asset": "/bank-logos/cbu-79.png",
+    "initials": "AA",
+    "officialPage": "https://www.aab.uz/uz/private/currency-operations/",
+    "source": "https://www.aab.uz/favicon.ico?v1",
+    "sourceSha256": "edeabc479153f8ebde840278a881354bcf1f08559c624e34ba7677dd520d7e34",
+    "sha256": "b0fe6f11e85228052b09abf513222fccdd714e3e8c82aef06b499309a0102f38"
+  },
+  "cbu-89": {
+    "name": "Openbank",
+    "asset": "/bank-logos/cbu-89.png",
+    "initials": "OP",
+    "officialPage": "https://www.openbank.uz",
+    "source": "https://openbank.uz/assets/favicons/apple-touch-icon.png",
+    "sourceSha256": "d06357c9a684ddc0becc68292068b9bc31fa76abd9a0e57fff44e85c8b0a1882",
+    "sha256": "2a3a42d50c410de021e30848ef8bacc9fc27a48060b46fc9d8c1f818ff5a7a5f"
+  },
+  "cbu-78": {
+    "name": "Agrobank",
+    "asset": "/bank-logos/cbu-78.png",
+    "initials": "AG",
+    "officialPage": "https://agrobank.uz/en",
+    "source": "https://agrobank.uz/f/dist/favicons/apple-touch-icon.png",
+    "sourceSha256": "f196944b9ee1cb927f15f7aaf5646e7237fbb785a7cdc0bd8c5ce12022719511",
+    "sha256": "e3291eb6e4d6fff3fcbe6f997c37430f6f37ff669906d1f4d679fdf468a3e4b2"
+  },
+  "cbu-10": {
+    "name": "Ipak Yuli Bank",
+    "asset": "/bank-logos/cbu-10.png",
+    "initials": "IY",
+    "officialPage": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
+    "source": "https://ipakyulibank.uz/favicon_v2.ico",
+    "sourceSha256": "d37204426ee01751f3d5c41cc9de402f9cfc2f043fa367e3d8187c6eaa0bfe38",
+    "sha256": "847877be7a6a5e568a7eed02c8a842ea86918f01b1b7ec19f7d1f1b359c3f7a0"
+  },
+  "cbu-81": {
+    "name": "Orient Finans Bank",
+    "asset": "/bank-logos/cbu-81.png",
+    "initials": "OF",
+    "officialPage": "https://ofb.uz/kursy-valyut",
+    "source": "https://ofb.uz/img/containers/assets/settings/favicon-32x32.webp/41ce0618770d58b999e2669d7a195842/favicon-32x32.webp",
+    "sourceSha256": "f2ce0127ee2c92893bbe8a2050ccda139a55d3bd908b1d9d230f97b4b038bc2a",
+    "sha256": "ca5b20239ef8dbd14f100af6fbcbcd2f811f2345478907e9a5666f824672b46d"
+  },
+  "cbu-85": {
+    "name": "Tenge Bank",
+    "asset": "/bank-logos/cbu-85.png",
+    "initials": "TB",
+    "officialPage": "https://www.tengebank.uz/exchange-rates",
+    "source": "https://www.tengebank.uz/themes/halyk/assets/favicon/apple-touch-icon.png",
+    "sourceSha256": "626947b08924d9ec4e36decd39f99efa2333ca7145d061e82f6a915a88772868",
+    "sha256": "be17b6c655c2d8222161614b74f65b8e2e8c98fe43e9e797bb73ee8cd2eea868"
+  },
+  "cbu-37": {
+    "name": "MKBank",
+    "asset": "/bank-logos/cbu-37.png",
+    "initials": "MK",
+    "officialPage": "https://mkbank.uz/uz/services/exchange-rates/",
+    "source": "https://mkbank.uz/favicon.ico",
+    "sourceSha256": "404436ed2c98f349b30b8550b4609ee679631ae47b2d04667414f41496539460",
+    "sha256": "a358ab2778c40be7c2d028fbe34fd31557335da0c493fec32078b92cb98de1c7"
+  },
+  "cbu-42": {
+    "name": "Garant bank",
+    "asset": "/bank-logos/cbu-42.png",
+    "initials": "GB",
+    "officialPage": "https://garantbank.uz/uz/exchange-rates",
+    "source": "https://garantbank.uz/favicon.ico",
+    "sourceSha256": "1dfc58ffbcb07c761f79eb6b46f50b3789bd21e41a0b4cb1aca82b1dd8020fcc",
+    "sha256": "18cd0ce0d129e5da11944b5811bcf7548f3000112186a969e65bccbd96d068de"
+  },
+  "cbu-70": {
+    "name": "Octobank",
+    "asset": "/bank-logos/cbu-70.png",
+    "initials": "OC",
+    "officialPage": "https://octobank.uz/jismoniy-shaxslarga/kurs-v-otdelenii",
+    "source": "https://octobank.uz/assets/octobankicon.png",
+    "sourceSha256": "107985a83c559770ba09d376b48982b79119175d248cbbad65f9e79b0bd60738",
+    "sha256": "ae87db208aa596d60d02f93930f7d802af467458215e3c9731d7a23ee5acb366"
+  },
+  "cbu-48": {
+    "name": "Aloqabank",
+    "asset": "/bank-logos/cbu-48.png",
+    "initials": "AL",
+    "officialPage": "https://aloqabank.uz/uz/services/exchange-rates/",
+    "source": "https://aloqabank.uz/favicon.ico",
+    "sourceSha256": "049783c38706c9a05fd809600bdaf5f6b317b9cc39e25b884ae74931631c2040",
+    "sha256": "2f8eff6c2001d289e8f51063ecb108cacd59b608198812b1eb6b644da0d15d6a"
+  },
+  "cbu-69": {
+    "name": "Kapitalbank",
+    "asset": null,
+    "initials": "KB",
+    "officialPage": "https://kapitalbank.uz/personal/exchange-rate",
+    "source": "https://kapitalbank.uz/favicon.ico",
+    "fallbackReason": "Official website and documented mobile-symbol asset returned HTTP 403."
+  },
+  "cbu-25": {
+    "name": "Xalq Banki",
+    "asset": "/bank-logos/cbu-25.png",
+    "initials": "XB",
+    "officialPage": "https://www.xb.uz/page/valyuta-ayirboshlash",
+    "source": "https://www.xb.uz/favicon.ico",
+    "sourceSha256": "0cfd5c0ec3e889d58b4c864b5e0bcc992f4e5c7f4253bf322e40868ef60c933e",
+    "sha256": "960ff372414063c573d74b089fcccbadf43c9b12b9cebe6dd2087d0af6b9062a"
+  },
+  "cbu-74": {
+    "name": "Ipoteka bank",
+    "asset": "/bank-logos/cbu-74.png",
+    "initials": "IB",
+    "officialPage": "https://www.ipotekabank.uz/services/currency/",
+    "source": "https://www.ipotekabank.uz/local/templates/ipotekatmpl/favicon.ico?v=3",
+    "sourceSha256": "dc9119075afb80ca326abd10e6f0747b5cf83397c67e370f9e590bfffba4476e",
+    "sha256": "7e5304e5feddefa8a5fabd7bfd6428f70e0c50f31785af03caf49fc8198f1d5e"
+  },
+  "cbu-1": {
+    "name": "Ziraat Bank",
+    "asset": "/bank-logos/cbu-1.png",
+    "initials": "ZB",
+    "officialPage": "https://ziraatbank.uz/ru/exchange-rates",
+    "source": "https://ziraatbank.uz/favicon.ico",
+    "sourceSha256": "a16abfcfc6cb882622fe2bbb6dc69c5793f73f06bb59240e76fb31eb2171fda2",
+    "sha256": "78f3a9df2b5642bd9215b7b1bdf5f28a10f06280ee9aa665f375762f2d17d024"
+  },
+  "cbu-84": {
+    "name": "Poytaxt bank",
+    "asset": "/bank-logos/cbu-84.svg",
+    "initials": "PB",
+    "officialPage": "https://poytaxtbank.uz/uz/services/exchange-rates/",
+    "source": "https://poytaxtbank.uz/favicons/favicon-120x120.svg",
+    "sourceSha256": "edee181517061818c7e6d70b4f1df595f2b70f409290440693dfd157fb9dfae2",
+    "sha256": "4bd63ad21266027610a69aa66270123ab974cdac26244fa36a768be87c60e6e7"
+  },
+  "cbu-90": {
+    "name": "APEXBANK",
+    "asset": "/bank-logos/cbu-90.svg",
+    "initials": "AP",
+    "officialPage": "https://www.apexbank.uz/about/exchange-rates/",
+    "source": "https://www.apexbank.uz/local/templates/main/assets/images/favicon/favicon-128x128.svg",
+    "sourceSha256": "67ce7822e0ab812b392453418bb0bb4edc99199ae8fd351b2fcc0e7b438bbe8d",
+    "sha256": "e159f89c790dd82d6c5574de45a9153a9be8d47c54de5e54220d79aa45477a51"
+  },
+  "cbu-17": {
+    "name": "O‘zsanoatqurilishbank",
+    "asset": "/bank-logos/cbu-17.png",
+    "initials": "O‘",
+    "officialPage": "https://www.sqb.uz/uz/individuals/exchange-money/",
+    "source": "https://www.sqb.uz/favicon-v2.ico",
+    "sourceSha256": "d9d4eb2182d838bb5cad1ad630e40631ee19334ec570858bcea9f74805c1c6d7",
+    "sha256": "4009a99960e8b0327a77ec6fd053b6aab6afe3da393e8ba60ae37268ef7802c0"
+  },
+  "cbu-8": {
+    "name": "Turon bank",
+    "asset": "/bank-logos/cbu-8.png",
+    "initials": "TB",
+    "officialPage": "https://turonbank.uz/uz/services/exchange-rates/",
+    "source": "https://turonbank.uz/favicon.ico",
+    "sourceSha256": "9238027357745bd1c2ec5401dc4e687470db182b9b56811b2360ae1f6d569790",
+    "sha256": "2b5d2a9c456c0b443250f36fbcb27e77571c8faa32996dbc50ce33df57962dbc"
+  },
+  "cbu-5": {
+    "name": "KDB Bank Uzbekiston",
+    "asset": "/bank-logos/cbu-5.png",
+    "initials": "KB",
+    "officialPage": "https://www.kdb.uz/uz/interactive-services/exchange-rates",
+    "source": "https://www.kdb.uz/img/logo.png",
+    "sourceSha256": "eeed71ee92def52034f2140ba0a55e0c495a31bb562e5db21b9c67acc2829502",
+    "sha256": "4cf0ae971365052259ec117f64d146ab427bd39bb11b51007623e9ab1f33f98e"
+  },
+  "cbu-64": {
+    "name": "Hamkorbank",
+    "asset": "/bank-logos/cbu-64.png",
+    "initials": "HA",
+    "officialPage": "https://hamkorbank.uz/exchange-rate/",
+    "source": "https://hamkorbank.uz/favicon.ico",
+    "sourceSha256": "0a388595bf8251e77cd2b8e08397c210db8f4f135cfe7d837ea1a6008fbfc357",
+    "sha256": "4bf48efa0254010e7e7332924d03b0feff94d8f7c2fe988b2bace47969dce418"
+  },
+  "cbu-71": {
+    "name": "Davr bank",
+    "asset": "/bank-logos/cbu-71.svg",
+    "initials": "DB",
+    "officialPage": "https://www.abbdavr-bank.uz/uz/exchange-rate",
+    "source": "https://www.abbdavr-bank.uz/icon.svg",
+    "sourceSha256": "8306b9c05995ecab5657be0c251a9ac381b2c0b364af2781f2b30ce582566eb8",
+    "sha256": "5dc8857332d4d6b9bcd40486daec40e2773377a1655c6471d9a93d3e52eabfb1"
+  }
+}
