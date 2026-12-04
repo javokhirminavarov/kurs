@@ -1,7 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { AccountError, accountRequest, type Session } from './data/account';
 
-declare global { interface Window { Telegram?: { WebApp?: { initData?: string; ready?: () => void } } } }
+declare global { interface Window { Telegram?: { WebApp?: {
+  initData?: string; ready?: () => void; viewportHeight?: number;
+  BackButton?: { show: () => void; hide: () => void; onClick: (fn: () => void) => void; offClick: (fn: () => void) => void };
+  onEvent?: (event: string, fn: () => void) => void; offEvent?: (event: string, fn: () => void) => void;
+} } } }
 let boot: Promise<Session> | undefined;
 const rawData = () => window.Telegram?.WebApp?.initData || '';
 function initialize() {

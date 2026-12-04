@@ -5,8 +5,9 @@ test('rates keep source details in the sheet and retain stale labels', async ({ 
   const now = new Date().toISOString();
   const offer = { bank_id: 'a', bank_name: 'Synthetic bank A', source_id: 'a', rate: '12100', display_total_uzs: '12100000', display_difference_uzs: '0', is_best: true, checked_at: checked, expires_at: '2099-12-03T04:00:00Z', source_time: '02.12.2026', source_url: 'https://example.invalid/rates', conditions: 'Faqat Toshkent filiallarida.' };
   await page.route('**/api/**', route => {
-    const path = new URL(route.request().url()).pathname;
-    const body = path === '/api/compare' ? { data_kind: 'public', currency: 'USD', direction: 'Sotaman', amount: '1000', offers: [offer], calculated_at: now, freshness: { next_expiry: null }, coverage: { eligible_banks: 1, covered_sources: 2, excluded: [{ bank_id: 'b', source_id: 'b', bank_name: 'Synthetic bank B', reasons: ['collection_failed', 'expired'], source: offer }] }, source_health: { failed_sources: ['b'] } } : path === '/api/currencies' ? { currencies: [{ currency: 'USD' }] } : path === '/api/reference-rates' ? { rates: [] } : null;
+    const url = new URL(route.request().url());
+    const path = url.pathname;
+    const body = path === '/api/compare' ? { snapshot_id: 'copy-snapshot', snapshot_created_at: checked, data_kind: 'public', currency: 'USD', direction: url.searchParams.get('direction'), amount: url.searchParams.get('amount'), offers: [offer], calculated_at: now, freshness: { next_expiry: null }, coverage: { eligible_banks: 1, covered_sources: 2, excluded: [{ bank_id: 'b', source_id: 'b', bank_name: 'Synthetic bank B', reasons: ['collection_failed', 'expired'], source: offer }] }, source_health: { failed_sources: ['b'] } } : path === '/api/currencies' ? { currencies: [{ currency: 'USD' }] } : path === '/api/reference-rates' ? { rates: [] } : null;
     return route.fulfill({ status: body ? 200 : 401, json: body || {} });
   });
   await page.goto('/');

@@ -52,3 +52,38 @@
 .digest-currencies input { width: 17px; height: 17px; accent-color: #087f64; }
 .rule-fields { border: 0; padding: 0; margin: 0; min-width: 0; }
 .telegram-entry { display: inline-flex; margin-bottom: 18px; text-decoration: none; }
+/* Rates first; the calculator uses the same approved emerald/navy components. */
+:root{--app-safe-bottom:max(env(safe-area-inset-bottom,0px),var(--tg-safe-area-inset-bottom,0px));--content-bottom:var(--tg-content-safe-area-inset-bottom,0px);--app-safe-top:max(env(safe-area-inset-top,0px),var(--tg-safe-area-inset-top,0px));--content-top:var(--tg-content-safe-area-inset-top,0px)}
+.rates-content{max-width:800px;margin:auto}
+.rates-toolbar{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:12px}
+.rates-toolbar label{width:145px}.rates-toolbar p{font-size:13px;color:var(--muted);padding-bottom:12px}
+.rates-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(76px,.48fr) minmax(76px,.48fr);gap:12px;padding:12px 16px}
+.rates-headers{padding-top:0;padding-bottom:0;align-items:center;color:var(--muted);font-size:13px}
+.rates-headers button{display:flex;justify-content:flex-end;align-items:center;gap:4px;background:transparent;min-height:48px;padding:4px 0;font-size:13px;border-bottom:2px solid transparent}
+.rates-headers button[aria-pressed=true]{color:var(--green);border-bottom-color:var(--green);font-weight:650}
+.unit-bank-row{min-height:74px;width:100%;text-align:left}
+.rate-bank{min-width:0}.rate-bank strong{font-size:14px;line-height:1.4;overflow-wrap:anywhere}.rate-bank>small{display:block;color:var(--muted);font-size:11px;line-height:1.4;margin-top:5px}
+.unit-rate{display:flex;flex-direction:column;align-items:flex-end;gap:5px;min-width:0;text-align:right;font-variant-numeric:tabular-nums}
+.unit-rate strong{font-size:16px;line-height:1.4;overflow-wrap:anywhere;max-width:100%}
+.unit-rate small{display:flex;gap:2px;align-items:center;font-size:10px;white-space:nowrap}
+.best-rate{color:var(--green)}.excluded-rate{color:var(--muted)}
+.calculate-action{position:fixed;bottom:calc(16px + var(--app-safe-bottom) + var(--content-bottom));left:50%;transform:translateX(-50%);z-index:4;padding:6px;border:1px solid var(--border);border-radius:15px;background:#ffffffed;box-shadow:0 3px 16px #14263d15}
+.calculate-action button{min-height:44px;min-width:150px}
+.connected.screen-rates{padding-bottom:calc(100px + var(--app-safe-bottom) + var(--content-bottom))}
+body:has(dialog[open]){overflow:hidden}
+.dialog.calculator-sheet{position:fixed;inset:auto 0 var(--keyboard-bottom,0px);margin:0 auto;width:100%;max-width:680px;max-height:calc(min(100dvh,var(--visible-height,100dvh)) - 16px - var(--app-safe-top) - var(--content-top));border-radius:20px 20px 0 0;border-bottom:0;scroll-padding:80px 0 24px}
+.calculator-sheet .dialog-inner{padding:0 20px calc(24px + var(--app-safe-bottom) + var(--content-bottom))}
+.calculator-sheet .dialog-header{position:sticky;top:0;z-index:2;background:white;margin:0 -1px 16px;padding:10px 0;border-bottom:1px solid var(--border)}
+.calculator-sheet .rates-layout{display:flex;flex-direction:column;gap:24px}
+.calculator-sheet .calculator-column{position:static;width:100%}.calculator-sheet .comparison-column{width:100%}
+.calculator-sheet input{scroll-margin:80px 0 24px}
+@media(max-width:700px){
+  .app-header{height:calc(70px + var(--app-safe-top) + var(--content-top));padding-top:calc(var(--app-safe-top) + var(--content-top))}
+  .main-nav{padding-bottom:calc(var(--app-safe-bottom) + var(--content-bottom))}
+  .connected.screen-rates{padding-bottom:calc(152px + var(--app-safe-bottom) + var(--content-bottom))}
+  .calculate-action{bottom:calc(78px + var(--app-safe-bottom) + var(--content-bottom))}
+  .rates-columns{grid-template-columns:minmax(0,1fr) minmax(76px,.55fr) minmax(76px,.55fr);gap:8px;padding-left:10px;padding-right:10px}
+  .rate-bank .bank-identity{gap:6px}.rate-bank strong{font-size:12px}.unit-rate strong{font-size:14px}.rates-headers button{font-size:11px;gap:2px}
+  .calculator-sheet .dialog-inner{padding-left:16px;padding-right:16px}
+  .dialog:not(.calculator-sheet){max-height:calc(min(100dvh,var(--visible-height,100dvh)) - 18px - var(--app-safe-top) - var(--content-top));bottom:var(--keyboard-bottom,0px)}
+}

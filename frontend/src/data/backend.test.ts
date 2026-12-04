@@ -14,6 +14,22 @@ describe('decimal strings', () => {
   });
 });
 describe('isolated providers', () => {
+  it('pins both sides to the first snapshot and keeps the earliest expiry', async () => {
+    const fetch = vi.fn().mockImplementation(async (url: string) => {
+      const params = new URL(url, 'https://example.invalid').searchParams;
+      return { ok: true, json: async () => ({ snapshot_id: 'one', data_kind: 'public', currency: params.get('currency'), amount: params.get('amount'), direction: params.get('direction'), calculated_at: '2026-12-04T04:00:00Z', freshness: { next_expiry: params.has('snapshot_id') ? '2026-12-04T05:00:00Z' : '2026-12-04T06:00:00Z' } }) };
+    });
+    vi.stubGlobal('fetch', fetch);
+    const result = await new BackendSource().rates('EUR');
+    expect(fetch.mock.calls[1][0]).toContain('snapshot_id=one');
+    expect(result.buying.currency).toBe('EUR');
+    expect(result.selling.currency).toBe('EUR');
+    expect(result.next_expiry).toBe('2026-12-04T05:00:00Z');
+  });
+  it('rejects a response from another snapshot', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => ({ amount: '1', currency: 'USD', direction: 'Sotaman', data_kind: 'public', snapshot_id: 'other' }) }));
+    await expect(new BackendSource().compare({ currency: 'USD', direction: 'sell', amount: '1', snapshot_id: 'one' })).rejects.toThrow('mismatch');
+  });
   it('passes the actual comparison contract, abort signal and no-store policy', async () => {
     const fetch = vi.fn().mockResolvedValue({ ok: true, json: async () => ({ amount: '100.25', currency: 'USD', direction: 'Sotib olaman', data_kind: 'synthetic' }) });
     vi.stubGlobal('fetch', fetch);

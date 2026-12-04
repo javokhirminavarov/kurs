@@ -15,8 +15,16 @@ export class BackendSource implements RatesSource<Comparison, CurrencyCoverage, 
     const direction = input.direction === 'sell' ? 'Sotaman' : 'Sotib olaman';
     const result = await this.get<Comparison>('/compare', { ...input, direction, mode: this.apiMode }, signal);
     const expectedKind = this.apiMode === 'research' ? 'real_research' : this.apiMode;
-    if (result.data_kind !== expectedKind || result.currency !== input.currency || result.direction !== direction || result.amount !== input.amount) throw new Error('Comparison contract mismatch');
+    if (result.data_kind !== expectedKind || result.currency !== input.currency || result.direction !== direction || result.amount !== input.amount || (input.snapshot_id && result.snapshot_id !== input.snapshot_id)) throw new Error('Comparison contract mismatch');
     return result;
+  }
+  async rates(currency: string, signal?: AbortSignal) {
+    const buying = await this.compare({ currency, direction: 'sell', amount: '1' }, signal);
+    if (!buying.snapshot_id) throw new Error('Missing quote snapshot');
+    const selling = await this.compare({ currency, direction: 'buy', amount: '1', snapshot_id: buying.snapshot_id }, signal);
+    const expiries = [buying.freshness.next_expiry, selling.freshness.next_expiry].filter((v): v is string => !!v);
+    return { buying, selling, snapshot_id: buying.snapshot_id, calculated_at: buying.calculated_at,
+      next_expiry: expiries.sort()[0] ?? null };
   }
   currencies(signal?: AbortSignal) { return this.get<CurrencyCoverage>('/currencies', { mode: this.apiMode }, signal); }
   branches(city?: string, bank?: string, signal?: AbortSignal) {

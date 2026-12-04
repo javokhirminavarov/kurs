@@ -12,7 +12,7 @@ async function fixtures(page: Page) {
     expect(route.request().method()).toBe('GET');
     const url = new URL(route.request().url());
     const offer = (bank: typeof banks[number]) => ({ bank_id: bank.id, bank_name: bank.name, source_id: bank.id, rate: '12100', display_total_uzs: '12100000', display_difference_uzs: '0', is_best: true, checked_at: '2026-12-04T04:00:00Z', expires_at: '2099-12-04T04:00:00Z', source_time: '04.12.2026', source_url: 'https://example.invalid/rates', conditions: null });
-    const body = url.pathname === '/api/compare' ? { data_kind: 'public', currency: url.searchParams.get('currency'), direction: url.searchParams.get('direction'), amount: url.searchParams.get('amount'), offers: banks.slice(0, 2).map(offer), calculated_at: new Date().toISOString(), freshness: { next_expiry: null }, coverage: { eligible_banks: 2, covered_sources: 29, excluded: banks.slice(2).map(bank => ({ bank_id: bank.id, bank_name: bank.name, source_id: bank.id, reasons: ['collection_failed'] })) } }
+    const body = url.pathname === '/api/compare' ? { snapshot_id: 'logo-snapshot', snapshot_created_at: new Date().toISOString(), data_kind: 'public', currency: url.searchParams.get('currency'), direction: url.searchParams.get('direction'), amount: url.searchParams.get('amount'), offers: banks.slice(0, 2).map(offer), calculated_at: new Date().toISOString(), freshness: { next_expiry: null }, coverage: { eligible_banks: 2, covered_sources: 29, excluded: banks.slice(2).map(bank => ({ bank_id: bank.id, bank_name: bank.name, source_id: bank.id, reasons: ['collection_failed'] })) } }
       : url.pathname === '/api/currencies' ? { currencies: [{ currency: 'USD' }, { currency: 'EUR' }] }
       : url.pathname === '/api/reference-rates' ? { rates: [] }
       : url.pathname === '/api/branches' ? { records: [branch] }
@@ -42,8 +42,8 @@ for (const width of [320, 360, 390, 1440]) {
     await expect(page.locator('.bank-row')).toHaveCount(29);
     await expect(page.locator('.bank-row .bank-logo img')).toHaveCount(28);
     await expect.poll(() => page.locator('.bank-row .bank-logo img').evaluateAll(images => images.every(image => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0))).toBe(true);
-    await expect(page.locator('.winner-banks .bank-logo')).toHaveCount(2);
-    await expect(page.locator('.bank-result').first()).toContainText('12 100 000');
+    await expect(page.locator('.best-rate')).toHaveCount(4);
+    await expect(page.locator('.unit-rate').first()).toContainText('12 100');
     await expect(page.getByRole('img', { name: /bank/i })).toHaveCount(0);
     await fits(page);
     if (width === 390 || width === 1440) await page.screenshot({ path: info.outputPath(`rates-${width}.png`) });

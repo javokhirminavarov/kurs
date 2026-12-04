@@ -1,6 +1,6 @@
 export type Direction = 'sell' | 'buy';
 export type ApiMode = 'public' | 'research' | 'synthetic';
-export type ComparisonInput = { amount: string; currency: string; direction: Direction };
+export type ComparisonInput = { amount: string; currency: string; direction: Direction; snapshot_id?: string };
 /** Providers never share a cache or substitute for one another. */
 export interface RatesSource<TComparison, TCurrencies, TBranches, TReferences> {
   readonly mode: 'demo' | 'connected';

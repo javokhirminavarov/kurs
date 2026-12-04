@@ -21,6 +21,33 @@ Development configuration chooses the mode at build/startup. `.env.connected` se
 
 ## Data and product behavior
 
+### Rates-first connected screen (4 December 2026)
+
+Kurslar shows both unit rates in UZS, with independent server-selected best-rate
+ties. Bank oladi sorts eligible buying quotes highest first; Bank sotadi sorts
+eligible selling quotes lowest first. Retained excluded quotes remain labelled
+and follow eligible offers; missing sides sort last. Bank IDs break ties. The
+separate `kurs.rates-sort.v1` browser preference remembers only this sort choice.
+
+The existing comparison API supplies both sides: request amount 1, then pin the
+opposite direction to its `snapshot_id`. Both responses must succeed before the
+table appears; the earliest expiry governs refresh. The calculator also pins to
+that displayed snapshot. No API, schema, source approval or monetary calculation
+changes were needed. CBU references remain separate.
+
+Hisoblash opens the existing calculator in a scrollable modal sheet. First open
+uses the table currency and sort direction; subsequent opens retain session
+inputs. Close, Escape and Telegram BackButton dismiss the topmost sheet and
+restore focus. Safe-area CSS and visual-viewport resizing accommodate the keyboard.
+Request identity also gates enable transitions, so reopening cannot revive an
+old response. Physical keyboard/Telegram WebView verification remains distinct
+from the simulated viewport and Telegram SDK tests.
+
+`e2e-map/rates.spec.ts` runs in the existing isolated CI browser job, including
+320/360/390px screenshots, sorting, missing sides, ties, exclusions, exact totals,
+currency/input changes, partial failures, sheet retention and BackButton nesting.
+No local server or production test database is used.
+
 - **Demo:** existing seven banks, eight invented branches, schematic map, separate invented CBU values, and simulated notifications. Only `kurs.frontend-demo.v1` stores settings. Both notification switches and the full rule lifecycle still work independently. The development scenario panel remains demo-only.
 - **Connected rates:** `/currencies`, `/compare`, and `/reference-rates`. The server supplies eligibility, sorting, tied winners, exact decimal totals, displayed totals, differences, coverage and snapshot metadata. Search only filters rows; it cannot change the winner or difference basis. Connected code formats strings without calculating monetary values with binary floats. Source sheets distinguish retrieval, publication and expiry; publication time remains unknown when absent.
 - **Freshness and failures:** input-key gating removes previous totals during the same render that inputs change. AbortController plus disposed-request guards prevent out-of-order writes. The next server expiry schedules a conservative refresh, with request duration subtracted to account for time in flight. A maximum 60-second refresh also picks up new snapshots; focus, pageshow and visibility return revalidate. Refresh and failures clear old results. There is no persisted quote cache or fallback.
