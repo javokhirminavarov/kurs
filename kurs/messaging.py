@@ -101,6 +101,18 @@ def handle_update(conn, update):
     date = item.get('date')
     if status is None or type(date) is not int or not 0 < date < 253402300800:
         return 'ignored'
+    from .analytics import bot_interaction, optional_tracking
+    with optional_tracking(conn):
+        conn.execute('SELECT pg_advisory_xact_lock(%s)', (tid,))
+        if evidence == 'private_start':
+            parts = item.get('text', '').split()
+            bot_interaction(conn, tid, uid, 'start', parts[1] if len(parts) == 2 else None)
+        elif evidence == 'my_chat_member':
+            old = item.get('old_chat_member', {})
+            if status == 'blocked':
+                bot_interaction(conn, tid, uid, 'block')
+            elif isinstance(old, dict) and old.get('status') in ('kicked', 'left'):
+                bot_interaction(conn, tid, uid, 'unblock')
     at = datetime.fromtimestamp(date, timezone.utc)
     # Telegram IDs may restart randomly after a week; order by event time first.
     conn.execute('''INSERT INTO bot_destinations(telegram_id,chat_id,status,evidence,evidence_at,update_id)

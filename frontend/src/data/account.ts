@@ -1,5 +1,5 @@
 export type Delivery = { status: 'not_activated' | 'setup_required' | 'available' | 'bot_unreachable'; messaging_permission: 'unverified' | 'available' | 'blocked' | 'unreachable'; mode?: 'disabled' | 'dry_run' | 'live'; bot_entry_url?: string | null };
-export type Session = { user: { id: string; first_name: string }; csrf_token: string; expires_at: string; launch_digest: string; delivery: Delivery };
+export type Session = { is_admin?: boolean; user: { id: string; first_name: string }; csrf_token: string; expires_at: string; launch_digest: string; delivery: Delivery };
 export function deliveryText(delivery: Delivery): string {
   if (delivery.status === 'bot_unreachable') return 'Xabar olish uchun Telegramda botni blokdan chiqaring va Start tugmasini bosing.';
   if (delivery.status === 'setup_required') return 'Xabar olish uchun botni ochib, Start tugmasini bosing.';

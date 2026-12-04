@@ -6,6 +6,7 @@ from fastapi import Depends, FastAPI, HTTPException, Query
 from fastapi.responses import JSONResponse
 from fastapi.exceptions import RequestValidationError
 from .auth import AuthConfig
+from .admin import router as admin_router
 from .notifications import router as notification_router
 from .messaging import DeliveryConfig, router as messaging_router
 
@@ -27,6 +28,7 @@ def create_app(dsn=None, auth_config=None, delivery_config=None, *, exposure="pu
                   openapi_url=None if public_only else "/openapi.json")
     delivery_config = delivery_config or DeliveryConfig.from_env()
     app.include_router(notification_router(dsn, auth_config or AuthConfig.from_env(), delivery_config, public_only=public_only))
+    app.include_router(admin_router(dsn, auth_config or AuthConfig.from_env(), delivery_config))
     app.include_router(messaging_router(dsn, delivery_config))
 
     def allowed_mode(mode: Mode = "public"):
@@ -38,7 +40,7 @@ def create_app(dsn=None, auth_config=None, delivery_config=None, *, exposure="pu
     async def private_responses(request, call_next):
         response = await call_next(request)
         path = request.url.path.removeprefix(request.scope.get('root_path', ''))
-        if path.startswith(('/auth/', '/notifications/')):
+        if path.startswith(('/auth/', '/notifications/', '/admin/', '/support/', '/analytics/')):
             response.headers['Cache-Control'] = 'no-store'
             response.headers['Pragma'] = 'no-cache'
         return response

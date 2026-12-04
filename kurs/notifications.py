@@ -10,6 +10,7 @@ from .auth import COOKIE, check_origin, csrf_token, current_session, issue_sessi
 from .db import connect
 from .domain import digest, jsonable
 from .messaging import delivery_status
+from .analytics import is_admin, event, optional_tracking
 
 CURRENCIES = ('USD', 'EUR', 'RUB', 'GBP', 'CHF', 'JPY', 'KZT', 'CNY')
 Currency = Literal['USD', 'EUR', 'RUB', 'GBP', 'CHF', 'JPY', 'KZT', 'CNY']
@@ -110,7 +111,7 @@ def router(dsn, config, delivery_config, *, public_only=False):
 
     @api.get('/auth/me')
     def me(request: Request, session=Depends(read_session)):
-        return {'user': {'id': str(session['user_id']), 'first_name': session['first_name']},
+        return {'is_admin': is_admin(session['telegram_id']), 'user': {'id': str(session['user_id']), 'first_name': session['first_name']},
                 'expires_at': session['expires_at'], 'csrf_token': csrf_token(request.cookies[COOKIE]), 'launch_digest': session['launch_digest'],
                 'delivery': delivery_status(dsn, session['user_id'], delivery_config)}
 
@@ -132,10 +133,14 @@ def router(dsn, config, delivery_config, *, public_only=False):
 
     @api.put('/notifications/preferences')
     def save_preferences(body: Preferences, session=Depends(write_session)):
-        with connect(dsn) as conn:
+        with connect(dsn) as conn, conn.transaction():
+            previous = conn.execute('SELECT * FROM notification_preferences WHERE user_id=%s FOR UPDATE', (session['user_id'],)).fetchone()
             row = conn.execute('''UPDATE notification_preferences SET daily_enabled=%s,digest_currencies=%s,
                 delivery_time=%s,timezone=%s,conditional_enabled=%s,updated_at=now() WHERE user_id=%s RETURNING *''',
                 (body.daily_enabled, body.digest_currencies, body.delivery_time, body.timezone, body.conditional_enabled, session['user_id'])).fetchone()
+            if (body.daily_enabled and not previous['daily_enabled']) or (body.conditional_enabled and not previous['conditional_enabled']):
+                with optional_tracking(conn):
+                    event(conn, session['user_id'], 'notification_enabled', uuid4())
             return preferences_view(row)
 
     @api.get('/notifications/rules')
