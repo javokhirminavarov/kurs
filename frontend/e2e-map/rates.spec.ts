@@ -84,7 +84,7 @@ test('calculator uses the selected snapshot, exact totals, persisted inputs and 
   await page.getByRole('button', { name: 'Hisoblash', exact: true }).click();
   const sheet = page.getByRole('dialog', { name: 'Hisoblash' });
   await expect(sheet.getByRole('button', { name: 'Sotib olaman', exact: true })).toHaveAttribute('aria-pressed', 'true');
-  await sheet.getByLabel('Valyuta miqdori').fill('100.25');
+  await sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true }).fill('100.25');
   await expect(sheet.locator('.best-total')).toHaveText('1 213 050,06 so‘m');
   await expect(sheet.locator('.winner-banks .bank-identity')).toHaveCount(2);
   await sheet.getByRole('button', { name: /Bank C/ }).click();
@@ -96,19 +96,19 @@ test('calculator uses the selected snapshot, exact totals, persisted inputs and 
   await expect(sheet).toHaveCount(0);
   await expect(page.getByRole('button', { name: 'Hisoblash', exact: true })).toBeFocused();
   await page.getByRole('button', { name: 'Hisoblash', exact: true }).click();
-  await expect(sheet.getByLabel('Valyuta miqdori')).toHaveValue('100.25');
+  await expect(sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true })).toHaveValue('100.25');
   await sheet.getByRole('button', { name: 'Sotaman', exact: true }).click();
   await expect(sheet.locator('.best-total')).toHaveText('1 203 012,53 so‘m');
-  await sheet.getByLabel('Valyuta miqdori').fill('2');
-  await sheet.getByLabel('Valyuta miqdori').fill('3');
+  await sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true }).fill('2');
+  await sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true }).fill('3');
   await expect(sheet.locator('.best-total')).toHaveText('36 000,38 so‘m');
   await page.waitForTimeout(800);
   await expect(sheet.locator('.best-total')).toHaveText('36 000,38 so‘m');
   await sheet.getByLabel('Valyuta', { exact: true }).selectOption('EUR');
   await expect(sheet.locator('.best-total')).toHaveText('41 700 so‘m');
-  await sheet.getByLabel('Valyuta miqdori').fill('0');
+  await sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true }).fill('0');
   await expect(sheet.locator('.best-total')).toHaveCount(0);
-  await expect(sheet.getByLabel('Valyuta miqdori')).toHaveAttribute('aria-invalid', 'true');
+  await expect(sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true })).toHaveAttribute('aria-invalid', 'true');
   expect(requests.filter(u => u.searchParams.get('amount') !== '1').every(u => u.searchParams.get('snapshot_id') === 'consistent-snapshot')).toBe(true);
 });
 
@@ -134,9 +134,9 @@ for (const width of [320, 360, 390]) test(`rates and sheet fit ${width}px with s
   const sheet = page.getByRole('dialog', { name: 'Hisoblash' });
   await expect(sheet.locator('.best-total')).toContainText('12 000 125');
   await page.screenshot({ path: info.outputPath(`calculator-${width}.png`) });
-  await sheet.getByLabel('Valyuta miqdori').focus();
+  await sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true }).focus();
   await page.setViewportSize({ width, height: 400 });
-  await sheet.getByLabel('Valyuta miqdori').fill('100.25');
+  await sheet.getByRole('textbox', { name: 'Valyuta miqdori', exact: true }).fill('100.25');
   await expect(sheet.locator('.best-total')).toContainText('1 203 012,53');
   await sheet.locator('.bank-row').last().scrollIntoViewIfNeeded();
   expect(await sheet.evaluate(el => el.scrollTop > 0 && el.scrollWidth <= el.clientWidth)).toBe(true);
