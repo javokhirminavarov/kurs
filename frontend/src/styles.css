@@ -63,7 +63,7 @@
 .rates-headers button[aria-pressed=true]{color:var(--green);border-bottom-color:var(--green);font-weight:650}
 .unit-bank-row{min-height:74px;width:100%;text-align:left}
 .rate-bank{min-width:0}.rate-bank strong{font-size:14px;line-height:1.4;overflow-wrap:anywhere}.rate-bank>small{display:block;color:var(--muted);font-size:11px;line-height:1.4;margin-top:5px}
-.unit-rate{display:flex;flex-direction:column;align-items:flex-end;gap:5px;min-width:0;text-align:right;font-variant-numeric:tabular-nums}
+.unit-rate{display:flex;flex-direction:column;align-items:flex-end;align-self:start;gap:5px;min-width:0;text-align:right;font-variant-numeric:tabular-nums}
 .unit-rate strong{font-size:16px;line-height:1.4;overflow-wrap:anywhere;max-width:100%}
 .unit-rate small{display:flex;gap:2px;align-items:center;font-size:10px;white-space:nowrap}
 .best-rate{color:var(--green)}.excluded-rate{color:var(--muted)}

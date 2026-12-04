@@ -136,6 +136,8 @@ for (const width of [320, 360, 390]) test(`rates and sheet fit ${width}px with s
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   for (const row of await page.locator('.unit-bank-row').all()) {
     expect(await row.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+    const tops = await row.locator('.unit-rate strong').evaluateAll(els => els.map(el => el.getBoundingClientRect().top));
+    expect(Math.abs(tops[0] - tops[1])).toBeLessThanOrEqual(1);
   }
   await page.locator('.unit-bank-row').last().scrollIntoViewIfNeeded();
   const action = (await page.locator('.calculate-action').boundingBox())!;
@@ -147,6 +149,12 @@ for (const width of [320, 360, 390]) test(`rates and sheet fit ${width}px with s
   expect(last.y + last.height).toBeLessThan(action.y);
   await page.evaluate(() => window.scrollTo(0, 0));
   await page.screenshot({ path: info.outputPath(`rates-${width}.png`) });
+  await page.locator('.unit-bank-row').first().click();
+  const details = page.getByRole('dialog', { name: 'Bank haqida' });
+  await expect(details.locator('.change-details')).toHaveCount(2);
+  expect(await details.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+  await page.screenshot({ path: info.outputPath(`change-details-${width}.png`) });
+  await details.getByRole('button', { name: 'Yopish', exact: true }).click();
   await page.getByRole('button', { name: 'Hisoblash', exact: true }).click();
   const sheet = page.getByRole('dialog', { name: 'Hisoblash' });
   await expect(sheet.locator('.best-total')).toContainText('12 000 125');
